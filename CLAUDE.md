@@ -22,5 +22,12 @@ After regenerating, check the diff of the output and the report.
 - The rest of each state goes to a new DS tag (DS01, DS02, ...; one per state), named after the state, with the state's homeland cultures as primary cultures.
 - In states with a vanilla d-tag, c-tag land is "colonial" if the owner's primary cultures aren't homeland cultures there; **colonial land goes back to the largest d-tag** in that state. Core land goes to the DS tag.
 - C-tags keep **20%** (`C_TAG_POP_SHARE`) of their own vanilla pops in the capital state; everything else goes to the new landowner.
-- C-tags keep **vanilla tech** and laws.
-- Starting diplomacy, treaties, power blocs, armies, lobbies, historical trade and c-tag characters are wiped.
+- C-tags keep **vanilla tech**, laws and characters.
+- DS tags copy vanilla decentralised nations (Noongar, Hehe, Maasai): tier-6 tech, principality, traditional politics. Keep them matching vanilla d-tags.
+- Starting diplomacy, treaties, power blocs, armies, lobbies and historical trade are wiped.
+
+## Terms
+- c-tag = centralised nation (recognised, unrecognised, colonial, company). d-tag = vanilla decentralised nation. DS tag = new decentralised nation made by the generator (one per state remainder). DS tags and d-tags work the same way in-game.
+
+## Colonisation tuning
+Goal: every c-tag, including European ones like GBR, should actually expand. Vanilla colonial growth is per 1000 incorporated pops (tiny for a one-province c-tag, so it sits at `MIN_BASE_COLONIAL_GROWTH`), and colonies slow down a lot in populous states (`COLONY_SPEED_MALUS_PER_POPULATION_INCREMENT`). The knobs are `COLONY_*` in the script settings: the `dw_frontier_charter` modifier plus `common/defines/zz_dw_defines.txt`. These values were picked by hand, so expect to tune them after playtests.

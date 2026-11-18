@@ -20,7 +20,7 @@ Rules:
   * A c-tag keeps C_TAG_POP_SHARE of its own vanilla pops in its capital state.
     Everything else goes to whoever now owns the land.
   * Starting diplomacy, treaties, power blocs, armies, lobbies, historical trade and
-    c-tag characters are wiped. C-tags keep their vanilla tech and laws.
+    lobbies are wiped. C-tags keep their vanilla tech, laws and characters.
 """
 import os, re, sys, glob, colorsys, hashlib, collections
 
@@ -33,7 +33,12 @@ DS_POLITICS_EFFECT = "effect_starting_politics_traditional"
 DS_CONSCRIPTION_EFFECT = "effect_native_conscription_5"
 DS_TIER = "principality"
 COLONY_CREATION_FACTOR = 0.2      # flat bonus (state_colony_growth_creation_factor)
-COLONY_SPEED_MULT = 0.5           # +50% colony growth speed
+COLONY_SPEED_MULT = 1.0           # +100% colony growth speed
+# Define overrides (NPops). Vanilla slows a colony by 1/(1 + 0.25 per 100k people in the
+# colonising + colonised states), which stalls colonies in populous Europe/Asia, and a
+# one-province c-tag only ever gets the minimum base growth.
+COLONY_MIN_BASE_GROWTH = 0.01     # vanilla MIN_BASE_COLONIAL_GROWTH = 0.005
+COLONY_POP_MALUS = 0.05           # vanilla COLONY_SPEED_MALUS_PER_POPULATION_INCREMENT = 0.25
 C_TAG_GOV_ADMIN_LEVEL = 1
 MOD_NAME = "Decentralised World"
 SUPPORTED_VERSION = "1.12.*"
@@ -43,6 +48,11 @@ GAME, MOD = sys.argv[1], sys.argv[2]
 C = os.path.join(GAME, "common")
 H = os.path.join(C, "history")
 BOM = "﻿"
+
+# common/ and localization/ are fully generated: clear them so removed outputs don't linger
+import shutil
+for _d in ("common", "localization"):
+    shutil.rmtree(os.path.join(MOD, _d), ignore_errors=True)
 
 
 def read(p):
@@ -405,11 +415,9 @@ for d, key in WIPES.items():
     for f in glob.glob(os.path.join(H, d, "*.txt")):
         write("common/history/%s/%s" % (d, os.path.basename(f)), "%s = {\n}\n" % key)
 
-ctag_set = set(ctags)
-for f in glob.glob(os.path.join(H, "characters", "*.txt")):
-    tags = set(re.findall(r"^\s*c:(\w+)\s*\??=", strip_comments(read(f)), re.M))
-    if tags and tags <= ctag_set:
-        write("common/history/characters/" + os.path.basename(f), "CHARACTERS = {\n}\n")
+write("common/defines/zz_dw_defines.txt",
+      "NPops = {\n\tMIN_BASE_COLONIAL_GROWTH = %s\n\tCOLONY_SPEED_MALUS_PER_POPULATION_INCREMENT = %s\n}\n"
+      % (COLONY_MIN_BASE_GROWTH, COLONY_POP_MALUS))
 
 # ---------------------------------------------------------------- localisation
 state_names = {}
