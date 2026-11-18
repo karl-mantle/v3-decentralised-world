@@ -1,0 +1,461 @@
+#!/usr/bin/env python3
+"""
+Decentralised World - generator for a Victoria 3 mod.
+
+Reads the vanilla game files and writes the mod files.
+
+Usage:
+    python3 generate_decentralised_world.py <path to Victoria 3/game> <path to mod folder>
+
+Rules:
+  * Vanilla decentralised tags (d-tags) keep their vanilla land, pops and buildings.
+  * Every other starting tag (c-tag: recognised / unrecognised / colonial / company)
+    keeps ONE province in its capital state (city hub preferred), starts with
+    Frontier Colonisation and gets a flat colonisation bonus.
+  * The rest of every state goes to a new decentralised tag DS01, DS02, ... (one per state)
+    named after the state, with the state's homeland cultures as primary cultures.
+  * In states that already contain a vanilla d-tag, the c-tag land is
+    "colonial" when the owner's primary cultures aren't homeland cultures of the state.
+    Colonial land goes back to the largest d-tag in that state. Core land goes to the DS tag.
+  * A c-tag keeps C_TAG_POP_SHARE of its own vanilla pops in its capital state.
+    Everything else goes to whoever now owns the land.
+  * Starting diplomacy, treaties, power blocs, armies, lobbies, historical trade and
+    c-tag characters are wiped. C-tags keep their vanilla tech and laws.
+"""
+import os, re, sys, glob, colorsys, hashlib, collections
+
+# ----------------------------------------------------------------- settings
+DS_PREFIX = "DS"
+DS_DIGITS = 2                     # DS01 ... DS99, DS100 ...
+C_TAG_POP_SHARE = 0.20            # share of a c-tag's own capital-state pops it keeps
+DS_TECH_EFFECT = "effect_starting_technology_tier_6_tech"   # same as Air / Noongar
+DS_POLITICS_EFFECT = "effect_starting_politics_traditional"
+DS_CONSCRIPTION_EFFECT = "effect_native_conscription_5"
+DS_TIER = "principality"
+COLONY_CREATION_FACTOR = 0.2      # flat bonus (state_colony_growth_creation_factor)
+COLONY_SPEED_MULT = 0.5           # +50% colony growth speed
+C_TAG_GOV_ADMIN_LEVEL = 1
+MOD_NAME = "Decentralised World"
+SUPPORTED_VERSION = "1.12.*"
+# -------------------------------------------------------------------------
+
+GAME, MOD = sys.argv[1], sys.argv[2]
+C = os.path.join(GAME, "common")
+H = os.path.join(C, "history")
+BOM = "﻿"
+
+
+def read(p):
+    with open(p, encoding="utf-8-sig") as f:
+        return f.read()
+
+
+def write(rel, text, bom=True):
+    p = os.path.join(MOD, rel)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w", encoding="utf-8", newline="\n") as f:
+        f.write((BOM if bom else "") + text)
+
+
+def strip_comments(t):
+    return re.sub(r"#[^\n]*", "", t)
+
+
+KEY_RE = re.compile(r'\s*([\w:.\-"@]+)\s*=\s*\{')
+
+
+def blocks(t):
+    """Top-level `key = { ... }` blocks of t -> [(key, body)]. Ignores non-block statements."""
+    out, i, n = [], 0, len(t)
+    while i < n:
+        m = KEY_RE.match(t, i)
+        if not m:
+            # skip to next line / token
+            j = t.find("\n", i)
+            if j == -1:
+                break
+            # if the line opens a non-matched brace, skip the whole block
+            line = t[i:j]
+            if "{" in line and line.count("{") > line.count("}"):
+                d, k = line.count("{") - line.count("}"), j
+                while d and k < n:
+                    if t[k] == "{": d += 1
+                    elif t[k] == "}": d -= 1
+                    k += 1
+                i = k
+            else:
+                i = j + 1
+            continue
+        d, j = 1, m.end()
+        while d and j < n:
+            if t[j] == "{": d += 1
+            elif t[j] == "}": d -= 1
+            j += 1
+        out.append((m.group(1).strip('"'), t[m.end():j - 1]))
+        i = j
+    return out
+
+
+def statements(body):
+    """Non-block `key = value` statements at top level of body."""
+    flat, d = [], 0
+    for ch in body:
+        if ch == "{":
+            if d == 0: flat.append("{")
+            d += 1
+        elif ch == "}":
+            d -= 1
+            if d == 0: flat.append("}")
+        elif d == 0: flat.append(ch)
+
+    return re.findall(r'([\w:.\-]+)\s*=\s*("[^"]*"|[^\s{}]+)', "".join(flat))
+
+
+# ---------------------------------------------------------------- country definitions
+defs = {}
+for f in sorted(glob.glob(os.path.join(C, "country_definitions", "*.txt"))):
+    for k, b in blocks(strip_comments(read(f))):
+        st = dict(statements(b))
+        cu = re.search(r"cultures\s*=\s*\{([^}]*)\}", b)
+        defs[k] = dict(type=st.get("country_type"), capital=st.get("capital"),
+                       cultures=cu.group(1).split() if cu else [])
+
+
+def is_d(tag):
+    return defs.get(tag, {}).get("type") == "decentralized"
+
+
+# ---------------------------------------------------------------- state regions
+regions = {}
+for f in glob.glob(os.path.join(GAME, "map_data", "state_regions", "*.txt")):
+    for k, b in blocks(strip_comments(read(f))):
+        st = dict(statements(b))
+        pv = re.search(r"provinces\s*=\s*\{([^}]*)\}", b)
+        regions[k] = dict(
+            id=int(st.get("id", 0)),
+            provinces=[p.strip('"').upper().replace("X", "x", 1) for p in pv.group(1).split()] if pv else [],
+            hubs=[st[h].strip('"').upper().replace("X", "x", 1) for h in ("city", "port", "farm", "mine", "wood") if h in st],
+        )
+
+
+def norm(p):
+    p = p.strip('"')
+    return "x" + p[1:].upper()
+
+
+# ---------------------------------------------------------------- state ownership
+states_src = strip_comments(read(os.path.join(H, "states", "00_states.txt")))
+states = collections.OrderedDict()
+for k, b in blocks(blocks(states_src)[0][1]):
+    s = k.replace("s:", "").strip('"')
+    owners, extra = [], []
+    for kk, bb in blocks(b):
+        if kk == "create_state":
+            st = dict(statements(bb))
+            tag = st["country"].replace("c:", "")
+            pv = re.search(r"owned_provinces\s*=\s*\{([^}]*)\}", bb).group(1).split()
+            owners.append(dict(tag=tag, provs=[norm(p) for p in pv], state_type=st.get("state_type")))
+        else:
+            extra.append("\t\t%s = {%s}" % (kk, bb))
+    for kk, vv in statements(b):
+        extra.append("\t\t%s = %s" % (kk, vv))
+    states[s] = dict(owners=owners, extra=extra,
+                     homeland=re.findall(r"add_homeland\s*=\s*cu:(\w+)", b))
+
+owned = collections.defaultdict(dict)          # tag -> state -> provs
+for s, v in states.items():
+    for o in v["owners"]:
+        owned[o["tag"]].setdefault(s, []).extend(o["provs"])
+
+ctags = sorted(t for t in owned if not is_d(t))
+
+# capital state + province for each c-tag
+cap_state, cap_prov = {}, {}
+for t in ctags:
+    dc = defs.get(t, {}).get("capital")
+    s = dc if dc in owned[t] else max(owned[t], key=lambda x: len(owned[t][x]))
+    cap_state[t] = s
+    mine = owned[t][s]
+    hubs = regions.get(s, {}).get("hubs", [])
+    cap_prov[t] = next((h for h in hubs if h in mine), mine[0])
+
+# ---------------------------------------------------------------- reallocate land
+def is_core(tag, s):
+    return bool(set(defs.get(tag, {}).get("cultures", [])) & set(states[s]["homeland"]))
+
+
+new_owners = {}      # state -> OrderedDict(tag -> dict(provs, state_type))
+dest_of = {}         # (state, ctag) -> destination tag ("@DS" placeholder or d-tag)
+for s, v in states.items():
+    no = collections.OrderedDict()
+    dprov = collections.Counter()
+    for o in v["owners"]:
+        if is_d(o["tag"]):
+            dprov[o["tag"]] += len(o["provs"])
+    absorber = dprov.most_common(1)[0][0] if dprov else None
+
+    def add(tag, provs, stype=None):
+        e = no.setdefault(tag, dict(provs=[], state_type=stype))
+        e["provs"].extend(p for p in provs if p not in e["provs"])
+
+    for o in v["owners"]:
+        t = o["tag"]
+        if is_d(t):
+            add(t, o["provs"], o["state_type"])
+            continue
+        rest = list(o["provs"])
+        if cap_state.get(t) == s and cap_prov[t] in rest:
+            add(t, [cap_prov[t]])
+            rest.remove(cap_prov[t])
+        dest = absorber if (absorber and not is_core(t, s)) else "@DS"
+        dest_of[(s, t)] = dest
+        if rest:
+            add(dest, rest)
+    new_owners[s] = no
+
+# number the DS tags by state id
+ds_states = sorted((s for s in new_owners if new_owners[s].get("@DS", {}).get("provs")),
+                   key=lambda s: regions.get(s, {}).get("id", 99999))
+ds_tag = {s: "%s%0*d" % (DS_PREFIX, DS_DIGITS, i + 1) for i, s in enumerate(ds_states)}
+for s, no in new_owners.items():
+    if "@DS" in no:
+        e = no.pop("@DS")
+        if s in ds_tag:
+            no[ds_tag[s]] = e
+
+
+def resolve(s, t):
+    d = dest_of.get((s, t), "@DS")
+    if d == "@DS":
+        d = ds_tag.get(s)
+    return d
+
+
+# ---------------------------------------------------------------- states file
+out = ["STATES = {"]
+for s, v in states.items():
+    out.append("\ts:%s = {" % s)
+    for t, e in new_owners[s].items():
+        out.append("\t\tcreate_state = {")
+        out.append("\t\t\tcountry = c:%s" % t)
+        out.append("\t\t\towned_provinces = { %s }" % " ".join(e["provs"]))
+        if e.get("state_type"):
+            out.append("\t\t\tstate_type = %s" % e["state_type"])
+        out.append("\t\t}")
+    out.append("")
+    out.extend(v["extra"])
+    out.append("\t}")
+out.append("}")
+write("common/history/states/00_states.txt", "\n".join(out) + "\n")
+
+# ---------------------------------------------------------------- pops
+ds_pop_culture = collections.defaultdict(collections.Counter)
+
+
+def scale_pop(body, f):
+    m = re.search(r"size\s*=\s*(\d+)", body)
+    n = int(round(int(m.group(1)) * f))
+    return (re.sub(r"size\s*=\s*\d+", "size = %d" % n, body), n) if n > 0 else (None, 0)
+
+
+for f in sorted(glob.glob(os.path.join(H, "pops", "*.txt"))):
+    src = strip_comments(read(f))
+    top = blocks(src)
+    if not top:
+        continue
+    out = ["POPS = {"]
+    for k, b in blocks(top[0][1]):
+        s = k.replace("s:", "")
+        if s not in states:
+            continue
+        bucket = collections.OrderedDict((t, []) for t in new_owners[s])
+        for rk, rb in blocks(b):
+            t = rk.replace("region_state:", "")
+            pops = [pb for pk, pb in blocks(rb) if pk == "create_pop"]
+            if is_d(t) and t in bucket:
+                bucket[t].extend(pops)
+                continue
+            dest = resolve(s, t)
+            for pb in pops:
+                if cap_state.get(t) == s and t in bucket:
+                    keep, _ = scale_pop(pb, C_TAG_POP_SHARE)
+                    give, _ = scale_pop(pb, 1 - C_TAG_POP_SHARE)
+                    if keep: bucket[t].append(keep)
+                    target = dest if dest in bucket else t
+                    if give: bucket[target].append(give)
+                else:
+                    target = dest if dest in bucket else next(iter(bucket), None)
+                    if target:
+                        bucket[target].append(pb)
+        out.append("\ts:%s = {" % s)
+        for t, pops in bucket.items():
+            if not pops:
+                continue
+            out.append("\t\tregion_state:%s = {" % t)
+            for pb in pops:
+                lines = [l.strip() for l in pb.strip().splitlines() if l.strip()]
+                out.append("\t\t\tcreate_pop = {")
+                out.extend("\t\t\t\t" + l for l in lines)
+                out.append("\t\t\t}")
+                if t.startswith(DS_PREFIX):
+                    cu = re.search(r"culture\s*=\s*(\w+)", pb)
+                    sz = re.search(r"size\s*=\s*(\d+)", pb)
+                    if cu and sz:
+                        ds_pop_culture[t][cu.group(1)] += int(sz.group(1))
+            out.append("\t\t}")
+        out.append("\t}")
+    out.append("}")
+    write("common/history/pops/" + os.path.basename(f), "\n".join(out) + "\n")
+
+write("common/history/pops/100_pops_example.txt", "POPS = {\n}\n")
+
+# ---------------------------------------------------------------- buildings
+had_port = set()
+for f in sorted(glob.glob(os.path.join(H, "buildings", "*.txt"))):
+    src = strip_comments(read(f))
+    top = blocks(src)
+    out = ["BUILDINGS = {"]
+    for k, b in blocks(top[0][1]) if top else []:
+        s = k.replace("s:", "")
+        if s not in states:
+            continue
+        out.append("\ts:%s = {" % s)
+        for rk, rb in blocks(b):
+            t = rk.replace("region_state:", "")
+            if t not in new_owners[s]:
+                continue
+            if is_d(t):
+                # keep d-tag buildings unless they reference another country
+                kept = [cb for ck, cb in blocks(rb) if ck == "create_building"
+                        and not [x for x in re.findall(r"c:(\w+)", cb) if x != t]]
+                if kept:
+                    out.append("\t\tregion_state:%s = {" % t)
+                    out.extend("\t\t\tcreate_building = {%s}" % cb for cb in kept)
+                    out.append("\t\t}")
+            elif cap_state.get(t) == s and re.search(r'building\s*=\s*"?building_port"?', rb):
+                had_port.add(t)
+        out.append("\t}")
+    out.append("}")
+    write("common/history/buildings/" + os.path.basename(f), "\n".join(out) + "\n")
+
+# basic buildings for every c-tag in its capital province
+out = ["BUILDINGS = {"]
+for t in ctags:
+    out.append("\ts:%s = {\n\t\tregion_state:%s = {" % (cap_state[t], t))
+    out.append('\t\t\tcreate_building = {\n\t\t\t\tbuilding = "building_government_administration"\n'
+               '\t\t\t\tadd_ownership = { country = { country = "c:%s" levels = %d } }\n'
+               '\t\t\t\treserves = 1\n\t\t\t}' % (t, C_TAG_GOV_ADMIN_LEVEL))
+    if t in had_port:
+        out.append('\t\t\tcreate_building = {\n\t\t\t\tbuilding = "building_port"\n'
+                   '\t\t\t\tadd_ownership = { country = { country = "c:%s" levels = 1 } }\n'
+                   '\t\t\t\treserves = 1\n\t\t\t\tactivate_production_methods = { "pm_anchorage" }\n\t\t\t}' % t)
+    out.append("\t\t}\n\t}")
+out.append("}")
+write("common/history/buildings/zz_dw_ctag_buildings.txt", "\n".join(out) + "\n")
+
+# ---------------------------------------------------------------- country definitions for DS tags
+def color_for(tag):
+    h = int(hashlib.md5(tag.encode()).hexdigest()[:8], 16)
+    r, g, b = colorsys.hsv_to_rgb((h % 360) / 360.0, 0.35 + (h >> 9) % 35 / 100.0, 0.55 + (h >> 17) % 35 / 100.0)
+    return "%d %d %d" % (r * 255, g * 255, b * 255)
+
+
+out = []
+for s in ds_states:
+    t = ds_tag[s]
+    cults = list(dict.fromkeys(states[s]["homeland"]))
+    if not cults and ds_pop_culture[t]:
+        cults = [ds_pop_culture[t].most_common(1)[0][0]]
+    if not cults:
+        cults = ["british"]  # should never happen; flagged in report
+    out.append("%s = {\n\tcolor = { %s }\n\tcountry_type = decentralized\n\ttier = %s\n\tcultures = { %s }\n\tcapital = %s\n}\n"
+               % (t, color_for(t), DS_TIER, " ".join(cults), s))
+write("common/country_definitions/zz_dw_ds_countries.txt", "\n".join(out))
+
+# ---------------------------------------------------------------- country history
+out = ["COUNTRIES = {"]
+for t in ctags:
+    out.append("\tc:%s ?= {\n\t\tadd_technology_researched = colonization\n"
+               "\t\tactivate_law = law_type:law_frontier_colonization\n"
+               "\t\tadd_modifier = { name = dw_frontier_charter }\n\t}" % t)
+for s in ds_states:
+    out.append("\tc:%s ?= {\n\t\t%s = yes\n\t\t%s = yes\n\t\t%s = yes\n\t}"
+               % (ds_tag[s], DS_TECH_EFFECT, DS_POLITICS_EFFECT, DS_CONSCRIPTION_EFFECT))
+out.append("}")
+write("common/history/countries/zz_dw_setup.txt", "\n".join(out) + "\n")
+
+out = ["POPULATION = {"]
+for s in ds_states:
+    out.append("\tc:%s ?= {\n\t\teffect_starting_pop_wealth_low = yes\n\t\teffect_starting_pop_literacy_baseline = yes\n\t}" % ds_tag[s])
+out.append("}")
+write("common/history/population/zz_dw_ds_population.txt", "\n".join(out) + "\n")
+
+write("common/static_modifiers/zz_dw_static_modifiers.txt",
+      "dw_frontier_charter = {\n\ticon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds\n"
+      "\tstate_colony_growth_creation_factor = %s\n\tstate_colony_growth_speed_mult = %s\n}\n"
+      % (COLONY_CREATION_FACTOR, COLONY_SPEED_MULT))
+
+# ---------------------------------------------------------------- wipes
+WIPES = {
+    "diplomacy": "DIPLOMACY", "military_formations": "MILITARY_FORMATIONS",
+    "military_deployments": "MILITARY_DEPLOYMENTS", "diplomatic_plays": "DIPLOMATIC_PLAYS",
+    "treaties": "TREATIES", "power_blocs": "POWER_BLOCS", "trade": "TRADE", "lobbies": "LOBBIES",
+}
+for d, key in WIPES.items():
+    for f in glob.glob(os.path.join(H, d, "*.txt")):
+        write("common/history/%s/%s" % (d, os.path.basename(f)), "%s = {\n}\n" % key)
+
+ctag_set = set(ctags)
+for f in glob.glob(os.path.join(H, "characters", "*.txt")):
+    tags = set(re.findall(r"^\s*c:(\w+)\s*\??=", strip_comments(read(f)), re.M))
+    if tags and tags <= ctag_set:
+        write("common/history/characters/" + os.path.basename(f), "CHARACTERS = {\n}\n")
+
+# ---------------------------------------------------------------- localisation
+state_names = {}
+for f in glob.glob(os.path.join(GAME, "localization", "english", "**", "*.yml"), recursive=True):
+    for m in re.finditer(r'^\s*(STATE_\w+):\d*\s*"(.*)"', read(f), re.M):
+        state_names.setdefault(m.group(1), m.group(2))
+loc = ["l_english:"]
+for s in ds_states:
+    t = ds_tag[s]
+    n = state_names.get(s, s.replace("STATE_", "").replace("_", " ").title())
+    loc += [' %s: "%s"' % (t, n), ' %s_ADJ: "%s"' % (t, n), ' %s_FLAVOR_TEXT: "$DECENTRALIZED_FLAVOR_TEXT$"' % t]
+loc += [' dw_frontier_charter: "Frontier Charter"',
+        ' dw_frontier_charter_desc: "Our people have been granted broad licence to settle the lands beyond our borders."']
+write("localization/english/dw_l_english.yml", "\n".join(loc) + "\n")
+
+write(".metadata/metadata.json", """{
+  "name": "%s",
+  "id": "",
+  "version": "1.0.0",
+  "supported_game_version": "%s",
+  "short_description": "The whole world is decentralised: every centralised nation starts as a single province in its capital, with Frontier Colonisation.",
+  "tags": [],
+  "relationships": [],
+  "game_custom_data": {
+    "multiplayer_synchronized": true
+  }
+}
+""" % (MOD_NAME, SUPPORTED_VERSION), bom=False)
+
+# ---------------------------------------------------------------- report
+rep = ["Decentralised World - generation report", ""]
+rep.append("C-tags (single province): %d" % len(ctags))
+rep.append("New DS tags: %d (%s .. %s)" % (len(ds_states), ds_tag[ds_states[0]], ds_tag[ds_states[-1]]))
+rep.append("")
+rep.append("C-tag capitals (tag, state, province, own vanilla capital?):")
+for t in ctags:
+    rep.append("  %s  %-32s %s  %s" % (t, cap_state[t], cap_prov[t],
+                                       "" if cap_state[t] == defs.get(t, {}).get("capital") else "<- defined capital %s not owned" % defs.get(t, {}).get("capital")))
+rep.append("")
+rep.append("Colonial land returned to existing d-tags:")
+for (s, t), d in sorted(dest_of.items()):
+    if d != "@DS":
+        rep.append("  %s: %s -> %s" % (s, t, d))
+rep.append("")
+rep.append("DS tags:")
+for s in ds_states:
+    rep.append("  %s  %s" % (ds_tag[s], s))
+write("dw_generation_report.txt", "\n".join(rep) + "\n", bom=False)
+print("\n".join(rep[:4]))

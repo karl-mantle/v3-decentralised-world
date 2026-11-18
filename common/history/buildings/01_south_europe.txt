@@ -1,0 +1,128 @@
+﻿BUILDINGS = {
+	s:STATE_LOMBARDY = {
+	}
+	s:STATE_PIEDMONT = {
+	}
+	s:STATE_SARDINIA = {
+	}
+	s:STATE_MALTA = {
+	}
+	s:STATE_UMBRIA = {
+	}
+	s:STATE_CORSICA = {
+	}
+	s:STATE_CAMPANIA = {
+	}
+	s:STATE_CALABRIA = {
+	}
+	s:STATE_APULIA = {
+	}
+	s:STATE_ABRUZZO = {
+	}
+	s:STATE_SAVOY = {
+	}
+	s:STATE_EMILIA = {
+	}
+	s:STATE_TUSCANY = {
+	}
+	s:STATE_ROMAGNA = {
+	}
+	s:STATE_LAZIO = {
+	}
+	s:STATE_VENETIA = {
+	}
+	s:STATE_SICILY = {
+	}
+	s:STATE_NEW_CASTILE = {
+	}
+	s:STATE_GALICIA = {
+	}
+	s:STATE_ASTURIAS = {
+	}
+	s:STATE_OLD_CASTILE = {
+	}
+	s:STATE_BASQUE_COUNTRY = {
+	}
+	s:STATE_ARAGON = {
+	}
+	s:STATE_LEON = {
+	}
+	s:STATE_CATALONIA = {
+	}
+	s:STATE_BALEARIC_ISLANDS = {
+	}
+	s:STATE_LOWER_ANDALUSIA = {
+	}
+	s:STATE_UPPER_ANDALUSIA = {
+	}
+	s:STATE_EXTREMADURA = {
+	}
+	s:STATE_MURCIA = {
+	}
+	s:STATE_VALENCIA = {
+	}
+	s:STATE_ENTRE_DOURO_E_MINHO = {
+	}
+	s:STATE_BEIRA = {
+	}
+	s:STATE_ESTREMADURA = {
+	}
+	s:STATE_ALENTEJO = {
+	}
+	s:STATE_CAPE_VERDE = {
+	}
+	s:STATE_CANARY_ISLANDS = {
+	}
+	s:STATE_AZORES = {
+	}
+	s:STATE_MADEIRA = {
+	}
+	s:STATE_EASTERN_THRACE = {
+	}
+	s:STATE_DOBRUDJA = {
+	}
+	s:STATE_ALBANIA = {
+	}
+	s:STATE_BOSNIA = {
+	}
+	s:STATE_NORTHERN_THRACE = {
+	}
+	s:STATE_BULGARIA = {
+	}
+	s:STATE_SLOVENIA = {
+	}
+	s:STATE_DALMATIA = {
+	}
+	s:STATE_CROATIA = {
+	}
+	s:STATE_SLAVONIA = {
+	}
+	s:STATE_ISTRIA = {
+	}
+	s:STATE_MONTENEGRO = {
+	}
+	s:STATE_WESTERN_SERBIA = {
+	}
+	s:STATE_EASTERN_SERBIA = {
+	}
+	s:STATE_CRETE = {
+	}
+	s:STATE_WEST_AEGEAN_ISLANDS = {
+	}
+	s:STATE_EAST_AEGEAN_ISLANDS = {
+	}
+	s:STATE_ATTICA = {
+	}
+	s:STATE_THESSALIA = {
+	}
+	s:STATE_SKOPIA = {
+	}
+	s:STATE_MACEDONIA = {
+	}
+	s:STATE_WESTERN_THRACE = {
+	}
+	s:STATE_IONIAN_ISLANDS = {
+	}
+	s:STATE_PELOPONNESE = {
+	}
+}

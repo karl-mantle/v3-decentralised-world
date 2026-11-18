@@ -1,0 +1,152 @@
+﻿BUILDINGS = {
+	s:STATE_SVEALAND = {
+	}
+	s:STATE_GOTALAND = {
+	}
+	s:STATE_SCANIA = {
+	}
+	s:STATE_NORRLAND = {
+	}
+	s:STATE_GOTLAND = {
+	}
+	s:STATE_JUTLAND = {
+	}
+	s:STATE_ZEALAND = {
+	}
+	s:STATE_WESTERN_NORWAY = {
+	}
+	s:STATE_NORTHERN_NORWAY = {
+	}
+	s:STATE_EASTERN_NORWAY = {
+	}
+	s:STATE_ICELAND = {
+	}
+	s:STATE_GREENLAND = {
+	}
+	s:STATE_HOME_COUNTIES = {
+	}
+	s:STATE_LANCASHIRE = {
+	}
+	s:STATE_WALES = {
+	}
+	s:STATE_YORKSHIRE = {
+	}
+	s:STATE_HIGHLANDS = {
+	}
+	s:STATE_MIDLANDS = {
+	}
+	s:STATE_EAST_ANGLIA = {
+	}
+	s:STATE_WEST_COUNTRY = {
+	}
+	s:STATE_LOWLANDS = {
+	}
+	s:STATE_ULSTER = {
+	}
+	s:STATE_MUNSTER = {
+	}
+	s:STATE_LEINSTER = {
+	}
+	s:STATE_CONNAUGHT = {
+	}
+	s:STATE_ILE_DE_FRANCE = {
+	}
+	s:STATE_PROVENCE = {
+	}
+	s:STATE_NORMANDY = {
+	}
+	s:STATE_LANGUEDOC = {
+	}
+	s:STATE_RHONE = {
+	}
+	s:STATE_FRENCH_LOW_COUNTRIES = {
+	}
+	s:STATE_PICARDY = {
+	}
+	s:STATE_ALSACE_LORRAINE = {
+	}
+	s:STATE_POITOU = {
+	}
+	s:STATE_GUYENNE = {
+	}
+	s:STATE_AUVERGNE_LIMOUSIN = {
+	}
+	s:STATE_BRITTANY = {
+	}
+	s:STATE_BURGUNDY = {
+	}
+	s:STATE_CHAMPAGNE = {
+	}
+	s:STATE_FRANCHE_COMTE = {
+	}
+	s:STATE_LORRAINE = {
+	}
+	s:STATE_AQUITAINE = {
+	}
+	s:STATE_ORLEANS = {
+	}
+	s:STATE_HOLLAND = {
+	}
+	s:STATE_FRIESLAND = {
+	}
+	s:STATE_GELRE = {
+	}
+	s:STATE_WALLONIA = {
+	}
+	s:STATE_FLANDERS = {
+	}
+	s:STATE_AUSTRIA = {
+	}
+	s:STATE_BOHEMIA = {
+	}
+	s:STATE_MORAVIA = {
+	}
+	s:STATE_STYRIA = {
+	}
+	s:STATE_TYROL = {
+	}
+	s:STATE_SOUTH_TYROL = {
+	}
+	s:STATE_POMERANIA = {
+	}
+	s:STATE_ELBE = {
+	}
+	s:STATE_EAST_SWITZERLAND = {
+	}
+	s:STATE_WEST_SWITZERLAND = {
+	}
+	s:STATE_WESTPHALIA = {
+	}
+	s:STATE_ANHALT = {
+	}
+	s:STATE_RHINELAND = {
+	}
+	s:STATE_NORTH_RHINE = {
+	}
+	s:STATE_BRANDENBURG = {
+	}
+	s:STATE_SCHLESWIG_HOLSTEIN = {
+	}
+	s:STATE_WURTTEMBERG = {
+	}
+	s:STATE_BADEN = {
+	}
+	s:STATE_HANNOVER = {
+	}
+	s:STATE_BRUNSWICK = {
+	}
+	s:STATE_BAVARIA = {
+	}
+	s:STATE_FRANCONIA = {
+	}
+	s:STATE_SAXONY = {
+	}
+	s:STATE_HESSE = {
+	}
+	s:STATE_MECKLENBURG = {
+	}
+	s:STATE_RUHR = {
+	}
+	s:STATE_MAINE_ANJOU = {
+	}
+}

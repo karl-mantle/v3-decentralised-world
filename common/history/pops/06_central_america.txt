@@ -1,0 +1,522 @@
+﻿POPS = {
+	s:STATE_SAN_SALVADOR = {
+		region_state:UCA = {
+			create_pop = {
+				culture = central_american
+				size = 85641
+			}
+		}
+		region_state:DS292 = {
+			create_pop = {
+				culture = central_american
+				size = 342563
+			}
+		}
+	}
+	s:STATE_GUATEMALA = {
+		region_state:DS293 = {
+			create_pop = {
+				culture = central_american
+				size = 164404
+			}
+			create_pop = {
+				culture = mayan
+				size = 312000
+			}
+			create_pop = {
+				culture = afro_caribbean
+				size = 7104
+			}
+			create_pop = {
+				culture = british
+				size = 104
+			}
+		}
+	}
+	s:STATE_HONDURAS = {
+		region_state:DS294 = {
+			create_pop = {
+				culture = central_american
+				size = 385204
+			}
+			create_pop = {
+				culture = miskito
+				size = 3000
+			}
+		}
+	}
+	s:STATE_NICARAGUA = {
+		region_state:MKT = {
+			create_pop = {
+				culture = miskito
+				size = 6000
+			}
+			create_pop = {
+				culture = miskito
+				religion = protestant
+				size = 2000
+			}
+			create_pop = {
+				culture = afro_caribbean
+				size = 4000
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 100
+			}
+			create_pop = {
+				culture = british
+				size = 100
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = afro_caribeno
+				size = 200
+			}
+		}
+		region_state:DS295 = {
+			create_pop = {
+				culture = central_american
+				size = 284000
+			}
+			create_pop = {
+				culture = miskito
+				size = 4000
+			}
+			create_pop = {
+				culture = miskito
+				size = 24000
+			}
+			create_pop = {
+				culture = miskito
+				religion = protestant
+				size = 8000
+			}
+			create_pop = {
+				culture = afro_caribbean
+				size = 16000
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 400
+			}
+			create_pop = {
+				culture = british
+				size = 400
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = afro_caribeno
+				size = 800
+			}
+		}
+	}
+	s:STATE_COSTA_RICA = {
+		region_state:DS296 = {
+			create_pop = {
+				culture = central_american
+				size = 83992
+			}
+		}
+	}
+	s:STATE_PANAMA = {
+		region_state:DS297 = {
+			create_pop = {
+				culture = central_american
+				size = 87792
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 28300
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = afro_caribeno
+				size = 4100
+			}
+			create_pop = {
+				culture = north_andean
+				size = 4000
+			}
+			create_pop = {
+				culture = cariban
+				size = 4000
+			}
+		}
+	}
+	s:STATE_HAITI = {
+		region_state:HAI = {
+			create_pop = {
+				culture = afro_antillean
+				size = 166165
+			}
+			create_pop = {
+				culture = afro_antillean
+				size = 1612
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 2709
+			}
+			create_pop = {
+				culture = caribeno
+				size = 1024
+			}
+			create_pop = {
+				culture = spanish
+				size = 24
+			}
+			create_pop = {
+				culture = polish
+				size = 78
+			}
+			create_pop = {
+				culture = afro_american
+				size = 42
+			}
+		}
+		region_state:DS298 = {
+			create_pop = {
+				culture = afro_antillean
+				size = 664659
+			}
+			create_pop = {
+				culture = afro_antillean
+				size = 6448
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 10834
+			}
+			create_pop = {
+				culture = caribeno
+				size = 4096
+			}
+			create_pop = {
+				culture = spanish
+				size = 97
+			}
+			create_pop = {
+				culture = polish
+				size = 312
+			}
+			create_pop = {
+				culture = afro_american
+				size = 170
+			}
+		}
+	}
+	s:STATE_SANTO_DOMINGO = {
+		region_state:DS299 = {
+			create_pop = {
+				culture = afro_antillean
+				size = 4007
+			}
+			create_pop = {
+				culture = caribeno
+				size = 84126
+			}
+			create_pop = {
+				culture = caribeno
+				pop_type = clergymen
+				size = 2000
+			}
+			create_pop = {
+				culture = caribeno
+				pop_type = bureaucrats
+				size = 2000
+			}
+			create_pop = {
+				culture = caribeno
+				pop_type = soldiers
+				size = 10000
+			}
+			create_pop = {
+				culture = caribeno
+				pop_type = clerks
+				size = 2500
+			}
+			create_pop = {
+				culture = caribeno
+				religion = protestant
+				size = 1013
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 14896
+			}
+			create_pop = {
+				culture = afro_caribeno
+				pop_type = soldiers
+				size = 5000
+			}
+			create_pop = {
+				culture = spanish
+				size = 1034
+			}
+			create_pop = {
+				culture = spanish
+				pop_type = bureaucrats
+				size = 1000
+			}
+			create_pop = {
+				culture = spanish
+				pop_type = aristocrats
+				size = 700
+			}
+			create_pop = {
+				culture = spanish
+				pop_type = officers
+				size = 600
+			}
+			create_pop = {
+				culture = spanish
+				pop_type = clergymen
+				size = 500
+			}
+			create_pop = {
+				culture = afro_american
+				size = 2154
+			}
+		}
+	}
+	s:STATE_PUERTO_RICO = {
+		region_state:PCO = {
+			create_pop = {
+				culture = caribeno
+				size = 27331
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 24022
+			}
+			create_pop = {
+				culture = spanish
+				size = 1181
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = afro_caribeno
+				size = 6400
+			}
+		}
+		region_state:DS300 = {
+			create_pop = {
+				culture = caribeno
+				size = 109322
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 96087
+			}
+			create_pop = {
+				culture = spanish
+				size = 4723
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = afro_caribeno
+				size = 25602
+			}
+		}
+	}
+	s:STATE_BAHAMAS = {
+		region_state:DS301 = {
+			create_pop = {
+				culture = british
+				size = 19200
+			}
+			create_pop = {
+				culture = afro_caribbean
+				size = 100400
+			}
+		}
+	}
+	s:STATE_WEST_INDIES = {
+		region_state:DS302 = {
+			create_pop = {
+				culture = french
+				size = 22200
+			}
+			create_pop = {
+				culture = afro_antillean
+				size = 216104
+			}
+			create_pop = {
+				culture = danish
+				size = 3992
+			}
+			create_pop = {
+				culture = afro_caribbean
+				size = 39996
+			}
+			create_pop = {
+				culture = british
+				size = 34704
+			}
+			create_pop = {
+				culture = afro_caribbean
+				size = 234768
+			}
+			create_pop = {
+				culture = dutch
+				size = 396
+			}
+			create_pop = {
+				culture = afro_brazilian
+				size = 10212
+			}
+			create_pop = {
+				culture = afro_brazilian
+				size = 8312
+			}
+			create_pop = {
+				culture = dutch
+				size = 1112
+			}
+			create_pop = {
+				culture = sephardic
+				size = 1202
+			}
+			create_pop = {
+				culture = north_andean
+				size = 17123
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 1310
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = afro_caribeno
+				size = 1012
+			}
+		}
+	}
+	s:STATE_JAMAICA = {
+		region_state:DS303 = {
+			create_pop = {
+				culture = afro_caribbean
+				size = 358596
+			}
+			create_pop = {
+				culture = british
+				size = 23040
+			}
+		}
+	}
+	s:STATE_WESTERN_CUBA = {
+		region_state:CUB = {
+			create_pop = {
+				culture = caribeno
+				size = 31922
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 7824
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = afro_caribeno
+				size = 35907
+			}
+			create_pop = {
+				culture = spanish
+				size = 3000
+			}
+			create_pop = {
+				culture = galician
+				size = 1200
+			}
+			create_pop = {
+				culture = catalan
+				size = 400
+			}
+			create_pop = {
+				culture = basque
+				size = 600
+			}
+			create_pop = {
+				culture = han
+				size = 240
+			}
+		}
+		region_state:DS304 = {
+			create_pop = {
+				culture = caribeno
+				size = 127690
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 31298
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = afro_caribeno
+				size = 143629
+			}
+			create_pop = {
+				culture = spanish
+				size = 12000
+			}
+			create_pop = {
+				culture = galician
+				size = 4800
+			}
+			create_pop = {
+				culture = catalan
+				size = 1600
+			}
+			create_pop = {
+				culture = basque
+				size = 2400
+			}
+			create_pop = {
+				culture = han
+				size = 960
+			}
+		}
+	}
+	s:STATE_EASTERN_CUBA = {
+		region_state:DS590 = {
+			create_pop = {
+				culture = caribeno
+				size = 78491
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 39122
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = afro_caribeno
+				size = 91777
+			}
+			create_pop = {
+				culture = spanish
+				size = 8000
+			}
+		}
+	}
+	s:STATE_CENTRAL_CUBA = {
+		region_state:DS591 = {
+			create_pop = {
+				culture = caribeno
+				size = 100616
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 32104
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = afro_caribeno
+				size = 137198
+			}
+			create_pop = {
+				culture = spanish
+				size = 12000
+			}
+		}
+	}
+}

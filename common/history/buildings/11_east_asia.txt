@@ -1,0 +1,140 @@
+﻿BUILDINGS = {
+	s:STATE_DZUNGARIA = {
+	}
+	s:STATE_TIANSHAN = {
+	}
+	s:STATE_SICHUAN = {
+	}
+	s:STATE_YUNNAN = {
+	}
+	s:STATE_GUIZHOU = {
+	}
+	s:STATE_SHAOZHOU = {
+	}
+	s:STATE_ALXA = {
+	}
+	s:STATE_HINGGAN = {
+	}
+	s:STATE_GUANGXI = {
+	}
+	s:STATE_BEIJING = {
+	}
+	s:STATE_SHENGJING = {
+	}
+	s:STATE_OUTER_MANCHURIA = {
+	}
+	s:STATE_SOUTHERN_MANCHURIA = {
+	}
+	s:STATE_NORTHERN_MANCHURIA = {
+	}
+	s:STATE_SHANXI = {
+	}
+	s:STATE_NINGXIA = {
+	}
+	s:STATE_GANSU = {
+	}
+	s:STATE_XIAN = {
+	}
+	s:STATE_QINGHAI = {
+	}
+	s:STATE_CHONGQING = {
+	}
+	s:STATE_GUANGDONG = {
+	}
+	s:STATE_FUJIAN = {
+	}
+	s:STATE_ZHEJIANG = {
+	}
+	s:STATE_JIANGSU = {
+	}
+	s:STATE_NANJING = {
+	}
+	s:STATE_HENAN = {
+	}
+	s:STATE_ZHILI = {
+	}
+	s:STATE_JIANGXI = {
+	}
+	s:STATE_SOUTHERN_ANHUI = {
+	}
+	s:STATE_NORTHERN_ANHUI = {
+	}
+	s:STATE_WESTERN_HUBEI = {
+	}
+	s:STATE_EASTERN_HUBEI = {
+	}
+	s:STATE_HUNAN = {
+	}
+	s:STATE_FORMOSA = {
+	}
+	s:STATE_SHANDONG = {
+	}
+	s:STATE_SUZHOU = {
+	}
+	s:STATE_ULIASTAI = {
+	}
+	s:STATE_URGA = {
+	}
+	s:STATE_SAKHALIN = {
+	}
+	s:STATE_HOKKAIDO = {
+	}
+	s:STATE_TOHOKU = {
+	}
+	s:STATE_HOKUSHINETSU = {
+	}
+	s:STATE_KANTO = {
+	}
+	s:STATE_KYOTO = {
+	}
+	s:STATE_TOKAI = {
+	}
+	s:STATE_KANSAI = {
+	}
+	s:STATE_KYUSHU = {
+	}
+	s:STATE_RYUKYU_ISLANDS = {
+	}
+	s:STATE_CHUGOKU = {
+	}
+	s:STATE_SHIKOKU = {
+	}
+	s:STATE_CAMBODIA = {
+	}
+	s:STATE_BANGKOK = {
+	}
+	s:STATE_TONKIN = {
+	}
+	s:STATE_ANNAM = {
+	}
+	s:STATE_MEKONG = {
+	}
+	s:STATE_LAOS = {
+	}
+	s:STATE_CHIANG_MAI = {
+	}
+	s:STATE_NAKHON_RATCHASIMA = {
+	}
+	s:STATE_TENASSERIM = {
+	}
+	s:STATE_KACHIN = {
+	}
+	s:STATE_SHAN_STATES = {
+	}
+	s:STATE_MANDALAY = {
+	}
+	s:STATE_PEGU = {
+	}
+	s:STATE_ARAKAN = {
+	}
+	s:STATE_SEOUL = {
+	}
+	s:STATE_BUSAN = {
+	}
+	s:STATE_YANGHO = {
+	}
+	s:STATE_SARIWON = {
+	}
+	s:STATE_PYONGYANG = {
+	}
+}

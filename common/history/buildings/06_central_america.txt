@@ -1,0 +1,32 @@
+﻿BUILDINGS = {
+	s:STATE_SAN_SALVADOR = {
+	}
+	s:STATE_GUATEMALA = {
+	}
+	s:STATE_HONDURAS = {
+	}
+	s:STATE_NICARAGUA = {
+	}
+	s:STATE_COSTA_RICA = {
+	}
+	s:STATE_PANAMA = {
+	}
+	s:STATE_HAITI = {
+	}
+	s:STATE_SANTO_DOMINGO = {
+	}
+	s:STATE_PUERTO_RICO = {
+	}
+	s:STATE_BAHAMAS = {
+	}
+	s:STATE_WEST_INDIES = {
+	}
+	s:STATE_JAMAICA = {
+	}
+	s:STATE_WESTERN_CUBA = {
+	}
+	s:STATE_CENTRAL_CUBA = {
+	}
+	s:STATE_EASTERN_CUBA = {
+	}
+}

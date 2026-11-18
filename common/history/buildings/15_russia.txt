@@ -1,0 +1,136 @@
+﻿BUILDINGS = {
+	s:STATE_TALINN = {
+	}
+	s:STATE_TARTU = {
+	}
+	s:STATE_RIGA = {
+	}
+	s:STATE_COURLAND = {
+	}
+	s:STATE_LITHUANIA = {
+	}
+	s:STATE_VILNIUS = {
+	}
+	s:STATE_KUOPIO = {
+	}
+	s:STATE_UUSIMAA = {
+	}
+	s:STATE_WEST_KARELIA = {
+	}
+	s:STATE_ALAND = {
+	}
+	s:STATE_OSTROBOTHNIA = {
+	}
+	s:STATE_OULU = {
+	}
+	s:STATE_EAST_KARELIA = {
+	}
+	s:STATE_KOLA = {
+	}
+	s:STATE_INGRIA = {
+	}
+	s:STATE_MOSCOW = {
+	}
+	s:STATE_BREST = {
+	}
+	s:STATE_VOLHYNIA = {
+	}
+	s:STATE_KIEV = {
+	}
+	s:STATE_ORYOL = {
+	}
+	s:STATE_TULA = {
+	}
+	s:STATE_SMOLENSK = {
+	}
+	s:STATE_MOGILEV = {
+	}
+	s:STATE_ARKHANGELSK = {
+	}
+	s:STATE_NOVGOROD = {
+	}
+	s:STATE_CRIMEA = {
+	}
+	s:STATE_KHARKOV = {
+	}
+	s:STATE_KURSK = {
+	}
+	s:STATE_TVER = {
+	}
+	s:STATE_CHERSON = {
+	}
+	s:STATE_VOLOGDA = {
+	}
+	s:STATE_MINSK = {
+	}
+	s:STATE_ROSTOV = {
+	}
+	s:STATE_PERM = {
+	}
+	s:STATE_KAZAN = {
+	}
+	s:STATE_URALSK = {
+	}
+	s:STATE_KHIVA = {
+	}
+	s:STATE_SEMIRECHE = {
+	}
+	s:STATE_JETISY = {
+	}
+	s:STATE_AKMOLINSK = {
+	}
+	s:STATE_FERGANA = {
+	}
+	s:STATE_MERZ = {
+	}
+	s:STATE_SYRDARYA = {
+	}
+	s:STATE_AKTOBE = {
+	}
+	s:STATE_KALMYKIA = {
+	}
+	s:STATE_NORTH_CAUCASUS = {
+	}
+	s:STATE_TAURIDA = {
+	}
+	s:STATE_TAMBOV = {
+	}
+	s:STATE_RYAZAN = {
+	}
+	s:STATE_VITEBSK = {
+	}
+	s:STATE_PSKOV = {
+	}
+	s:STATE_KOSTROMA = {
+	}
+	s:STATE_YAROSLAVL = {
+	}
+	s:STATE_NIZHNY_NOVGOROD = {
+	}
+	s:STATE_VYATKA = {
+	}
+	s:STATE_UFA = {
+	}
+	s:STATE_SURGUT = {
+	}
+	s:STATE_KRASNOYARSK = {
+	}
+	s:STATE_ALTAI = {
+	}
+	s:STATE_BURYATIA = {
+	}
+	s:STATE_KOLYMA = {
+	}
+	s:STATE_AMUR = {
+	}
+	s:STATE_ELIZAVETPOL = {
+	}
+	s:STATE_STAVROPOL = {
+	}
+	s:STATE_CHUVASHIA = {
+	}
+	s:STATE_CHERNIHIV = {
+	}
+	s:STATE_NENETSIA = {
+	}
+}

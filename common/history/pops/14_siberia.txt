@@ -1,0 +1,382 @@
+﻿POPS = {
+	s:STATE_TOMSK = {
+		region_state:DS513 = {
+			create_pop = {
+				culture = russian
+				size = 309600
+			}
+			create_pop = {
+				culture = evenki
+				size = 2400
+			}
+			create_pop = {
+				culture = tatar
+				religion = animist
+				size = 10200
+			}
+			create_pop = {
+				culture = tatar
+				size = 15000
+			}
+			create_pop = {
+				culture = kazak
+				size = 10200
+			}
+			create_pop = {
+				culture = ukrainian
+				size = 14400
+			}
+		}
+	}
+	s:STATE_CHELYABINSK = {
+		region_state:DS569 = {
+			create_pop = {
+				culture = russian
+				size = 10045
+			}
+			create_pop = {
+				culture = bashkir
+				size = 34132
+			}
+			create_pop = {
+				culture = kazak
+				size = 39601
+			}
+			create_pop = {
+				culture = tatar
+				size = 9149
+			}
+			create_pop = {
+				culture = mordvin
+				size = 4978
+			}
+			create_pop = {
+				culture = ukrainian
+				size = 5785
+			}
+			create_pop = {
+				culture = chuvash
+				size = 1346
+			}
+			create_pop = {
+				culture = russian
+				size = 22140
+			}
+			create_pop = {
+				culture = kazak
+				size = 34440
+			}
+			create_pop = {
+				culture = ukrainian
+				size = 3780
+			}
+			create_pop = {
+				culture = tatar
+				size = 420
+			}
+			create_pop = {
+				culture = mordvin
+				size = 710
+			}
+			create_pop = {
+				culture = russian
+				size = 86355
+			}
+			create_pop = {
+				culture = bashkir
+				size = 46034
+			}
+			create_pop = {
+				culture = mordvin
+				size = 1218
+			}
+		}
+	}
+	s:STATE_URAL = {
+		region_state:DS512 = {
+			create_pop = {
+				culture = russian
+				size = 320760
+			}
+			create_pop = {
+				culture = ugrian
+				size = 23760
+			}
+			create_pop = {
+				culture = bashkir
+				size = 13484
+			}
+			create_pop = {
+				culture = tatar
+				size = 19800
+			}
+		}
+	}
+	s:STATE_TOBOLSK = {
+		region_state:DS514 = {
+			create_pop = {
+				culture = russian
+				size = 386252
+			}
+			create_pop = {
+				culture = tatar
+				size = 17424
+			}
+			create_pop = {
+				culture = ugrian
+				size = 1257
+			}
+			create_pop = {
+				culture = ukrainian
+				size = 12111
+			}
+		}
+	}
+	s:STATE_TUVA = {
+		region_state:DS528 = {
+			create_pop = {
+				culture = tuvan
+				size = 43710
+			}
+			create_pop = {
+				culture = mongol
+				size = 3290
+			}
+			create_pop = {
+				culture = mongol
+				size = 2000
+			}
+		}
+	}
+	s:STATE_KRASNOYARSK = {
+		region_state:DS564 = {
+			create_pop = {
+				culture = russian
+				size = 169990
+			}
+			create_pop = {
+				culture = tatar
+				size = 17665
+			}
+			create_pop = {
+				culture = ukrainian
+				size = 8785
+			}
+		}
+	}
+	s:STATE_UPPER_YENISEYSK = {
+		region_state:DS515 = {
+			create_pop = {
+				culture = russian
+				size = 18000
+			}
+			create_pop = {
+				culture = evenki
+				size = 26000
+			}
+		}
+	}
+	s:STATE_BURYATIA = {
+		region_state:DS566 = {
+			create_pop = {
+				culture = russian
+				size = 75555
+			}
+			create_pop = {
+				culture = buryat
+				size = 93847
+			}
+			create_pop = {
+				culture = evenki
+				size = 3665
+			}
+			create_pop = {
+				culture = ashkenazi
+				size = 2520
+			}
+		}
+	}
+	s:STATE_IRKUTSK = {
+		region_state:DS523 = {
+			create_pop = {
+				culture = russian
+				size = 172920
+			}
+			create_pop = {
+				culture = buryat
+				size = 73920
+			}
+			create_pop = {
+				culture = evenki
+				size = 2640
+			}
+			create_pop = {
+				culture = ashkenazi
+				size = 3960
+			}
+			create_pop = {
+				culture = tatar
+				size = 7920
+			}
+		}
+	}
+	s:STATE_OB = {
+		region_state:DS516 = {
+			create_pop = {
+				culture = ugrian
+				size = 4980
+			}
+			create_pop = {
+				culture = russian
+				size = 506
+			}
+			create_pop = {
+				culture = tatar
+				size = 431
+			}
+		}
+	}
+	s:STATE_SURGUT = {
+		region_state:DS563 = {
+			create_pop = {
+				culture = ugrian
+				size = 8604
+			}
+			create_pop = {
+				culture = russian
+				size = 3204
+			}
+			create_pop = {
+				culture = tatar
+				size = 250
+			}
+		}
+	}
+	s:STATE_KAMCHATKA = {
+		region_state:DS519 = {
+			create_pop = {
+				culture = russian
+				size = 2003
+			}
+			create_pop = {
+				culture = inuit
+				size = 1310
+			}
+			create_pop = {
+				culture = chukchi
+				size = 15710
+			}
+		}
+	}
+	s:STATE_OKHOTSK = {
+		region_state:DS520 = {
+			create_pop = {
+				culture = evenki
+				size = 5800
+			}
+			create_pop = {
+				culture = evenki
+				religion = orthodox
+				size = 4900
+			}
+			create_pop = {
+				culture = russian
+				size = 1170
+			}
+		}
+	}
+	s:STATE_YAKUTSK = {
+		region_state:DS521 = {
+			create_pop = {
+				culture = yakut
+				size = 92805
+			}
+			create_pop = {
+				culture = yakut
+				religion = animist
+				size = 27200
+			}
+			create_pop = {
+				culture = russian
+				size = 22343
+			}
+			create_pop = {
+				culture = evenki
+				size = 4410
+			}
+		}
+	}
+	s:STATE_KOLYMA = {
+		region_state:DS567 = {
+			create_pop = {
+				culture = yakut
+				size = 21490
+			}
+			create_pop = {
+				culture = yakut
+				religion = animist
+				size = 15411
+			}
+			create_pop = {
+				culture = russian
+				size = 1640
+			}
+			create_pop = {
+				culture = chukchi
+				size = 3280
+			}
+		}
+	}
+	s:STATE_TRANS_BAIKAL = {
+		region_state:DS522 = {
+			create_pop = {
+				culture = russian
+				size = 152455
+			}
+			create_pop = {
+				culture = buryat
+				size = 25151
+			}
+			create_pop = {
+				culture = evenki
+				size = 15298
+			}
+			create_pop = {
+				culture = mongol
+				size = 207
+			}
+			create_pop = {
+				culture = ashkenazi
+				size = 2036
+			}
+		}
+	}
+	s:STATE_OUTER_MANCHURIA = {
+		region_state:DS439 = {
+			create_pop = {
+				culture = evenki
+				size = 67800
+			}
+			create_pop = {
+				culture = manchu
+				size = 8200
+			}
+		}
+	}
+	s:STATE_AMUR = {
+		region_state:DS568 = {
+			create_pop = {
+				culture = evenki
+				size = 81123
+			}
+			create_pop = {
+				culture = manchu
+				size = 1040
+			}
+			create_pop = {
+				culture = russian
+				size = 450
+			}
+		}
+	}
+}

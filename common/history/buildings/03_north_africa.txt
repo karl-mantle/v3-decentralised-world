@@ -1,0 +1,64 @@
+﻿BUILDINGS = {
+	s:STATE_LOWER_EGYPT = {
+	}
+	s:STATE_UPPER_EGYPT = {
+	}
+	s:STATE_MIDDLE_EGYPT = {
+	}
+	s:STATE_EGYPTIAN_DESERT = {
+	}
+	s:STATE_MATRUH = {
+	}
+	s:STATE_SINAI = {
+	}
+	s:STATE_ERITREA = {
+	}
+	s:STATE_DONGOLA = {
+	}
+	s:STATE_KORDOFAN = {
+	}
+	s:STATE_DARFUR = {
+	}
+	s:STATE_BLUE_NILE = {
+	}
+	s:STATE_MARRAKECH = {
+	}
+	s:STATE_FEZ = {
+	}
+	s:STATE_AL_RIF = {
+	}
+	s:STATE_INNER_MOROCCO = {
+	}
+	s:STATE_ALGIERS = {
+	}
+	s:STATE_CONSTANTINE = {
+	}
+	s:STATE_ORAN = {
+	}
+	s:STATE_TUNISIA = {
+	}
+	s:STATE_TRIPOLI = {
+	}
+	s:STATE_LIBYA = {
+	}
+	s:STATE_LIBYAN_DESERT = {
+	}
+	s:STATE_SAHARA = {
+	}
+	s:STATE_EAST_SAHARA = {
+	}
+	s:STATE_MAURITANIA = {
+	}
+	s:STATE_INNER_MAURITANIA = {
+	}
+	s:STATE_EASTERN_MALI = {
+	}
+	s:STATE_WESTERN_MALI = {
+	}
+	s:STATE_TIMBUKTU = {
+	}
+	s:STATE_NIGER = {
+	}
+	s:STATE_CHAD = {
+	}
+}

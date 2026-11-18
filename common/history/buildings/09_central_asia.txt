@@ -1,0 +1,48 @@
+﻿BUILDINGS = {
+	s:STATE_DAGESTAN = {
+	}
+	s:STATE_KUBAN = {
+	}
+	s:STATE_ARMENIA = {
+	}
+	s:STATE_AZERBAIJAN = {
+	}
+	s:STATE_GREATER_CAUCASUS = {
+	}
+	s:STATE_SAMARA = {
+	}
+	s:STATE_SARATOV = {
+	}
+	s:STATE_ASTRAKHAN = {
+	}
+	s:STATE_UZBEKIA = {
+	}
+	s:STATE_TAJIKISTAN = {
+	}
+	s:STATE_KIRGHIZIA = {
+	}
+	s:STATE_JETISY = {
+	}
+	s:STATE_TURKMENIA = {
+	}
+	s:STATE_PASHTUNISTAN = {
+	}
+	s:STATE_KANDAHAR = {
+	}
+	s:STATE_BALKH = {
+	}
+	s:STATE_HERAT = {
+	}
+	s:STATE_KABUL = {
+	}
+	s:STATE_BALUCHISTAN = {
+	}
+	s:STATE_LHASA = {
+	}
+	s:STATE_NGARI = {
+	}
+	s:STATE_HIMALAYAS = {
+	}
+	s:STATE_EASTERN_HIMALAYAS = {
+	}
+}
