@@ -3056,4 +3056,1669 @@
 			}
 		}
 	}
+	s:STATE_PERNAMBUCO = {
+		region_state:AGJ = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:AGJ" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SOUTHERN_ANHUI = {
+		region_state:AHU = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:AHU" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_HIGHLANDS = {
+		region_state:ALA = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ALA" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_ALBANIA = {
+		region_state:ALB = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ALB" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_ALTAI = {
+		region_state:ALI = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ALI" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_GUATEMALA = {
+		region_state:ALT = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ALT" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_AMAZONAS = {
+		region_state:AMZ = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:AMZ" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LOWER_ANDALUSIA = {
+		region_state:ANL = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ANL" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_ARAKAN = {
+		region_state:ARK = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ARK" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_ARMENIA = {
+		region_state:ARM = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ARM" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_ARAGON = {
+		region_state:ARN = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ARN" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_GEORGIA = {
+		region_state:ASA = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ASA" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_MOSUL = {
+		region_state:ASS = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ASS" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_ASTURIAS = {
+		region_state:ASU = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ASU" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LA_PAZ = {
+		region_state:AYM = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:AYM" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_AZERBAIJAN = {
+		region_state:AZB = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:AZB" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BAHAMAS = {
+		region_state:BAH = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:BAH" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BEIJING = {
+		region_state:BEI = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:BEI" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BAHIA = {
+		region_state:BHI = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:BHI" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BIHAR = {
+		region_state:BIH = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:BIH" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_UFA = {
+		region_state:BKR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:BKR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_DELVIDEK = {
+		region_state:BNT = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:BNT" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BOHEMIA = {
+		region_state:BOH = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:BOH" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BOSNIA = {
+		region_state:BOS = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:BOS" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BRITTANY = {
+		region_state:BRI = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:BRI" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BURYATIA = {
+		region_state:BRY = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:BRY" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BULGARIA = {
+		region_state:BUL = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:BUL" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_MINSK = {
+		region_state:BYE = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:BYE" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_CALIFORNIA = {
+		region_state:CAL = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:CAL" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_NEW_CASTILE = {
+		region_state:CAS = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:CAS" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_CATALONIA = {
+		region_state:CAT = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:CAT" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_CEYLON = {
+		region_state:CEY = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:CEY" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_ARKANSAS = {
+		region_state:CHE = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:CHE" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_CHUVASHIA = {
+		region_state:CHV = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:CHV" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_KAMCHATKA = {
+		region_state:CKC = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:CKC" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_WEST_COUNTRY = {
+		region_state:CNW = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:CNW" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BRITISH_COLUMBIA = {
+		region_state:COL = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:COL" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_CORSICA = {
+		region_state:COR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:COR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_COSTA_RICA = {
+		region_state:COS = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:COS" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_CRETE = {
+		region_state:CRE = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:CRE" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_CRIMEA = {
+		region_state:CRI = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:CRI" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_VIRGINIA = {
+		region_state:CSA = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:CSA" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SANTA_CATARINA = {
+		region_state:CTR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:CTR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_CYPRUS = {
+		region_state:CYP = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:CYP" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LIBYA = {
+		region_state:CYR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:CYR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_DAGESTAN = {
+		region_state:DAG = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:DAG" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_UTAH = {
+		region_state:DES = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:DES" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_PASHTUNISTAN = {
+		region_state:DIR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:DIR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SANTO_DOMINGO = {
+		region_state:DOM = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:DOM" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_ROSTOV = {
+		region_state:DON = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:DON" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_WEST_PRUSSIA = {
+		region_state:DZG = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:DZG" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BAVARIA = {
+		region_state:EDE = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:EDE" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SAN_SALVADOR = {
+		region_state:ELS = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ELS" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_TRANSJORDAN = {
+		region_state:EOT = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:EOT" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_PERNAMBUCO = {
+		region_state:EQT = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:EQT" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_TALINN = {
+		region_state:EST = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:EST" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_TRANS_BAIKAL = {
+		region_state:FER = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:FER" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_FLANDERS = {
+		region_state:FLA = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:FLA" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_FLORIDA = {
+		region_state:FLR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:FLR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_FORMOSA = {
+		region_state:FRS = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:FRS" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_GALICIA = {
+		region_state:GLI = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:GLI" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_GUANGXI = {
+		region_state:GNG = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:GNG" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_GEORGIA = {
+		region_state:GRG = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:GRG" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_AMAZONAS = {
+		region_state:GRI = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:GRI" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_GREENLAND = {
+		region_state:GRN = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:GRN" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_GUATEMALA = {
+		region_state:GUA = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:GUA" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_GUIZHOU = {
+		region_state:GUI = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:GUI" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_HUNAN = {
+		region_state:HNA = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:HNA" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_DELHI = {
+		region_state:HND = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:HND" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SOMALILAND = {
+		region_state:HOB = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:HOB" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_HONDURAS = {
+		region_state:HON = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:HON" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_PEGU = {
+		region_state:HTH = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:HTH" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_CENTRAL_HIGHLANDS = {
+		region_state:HZJ = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:HZJ" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_ICELAND = {
+		region_state:ICL = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ICL" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_PUNJAB = {
+		region_state:IDS = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:IDS" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_NEW_YORK = {
+		region_state:IRO = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:IRO" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BAGHDAD = {
+		region_state:IRQ = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:IRQ" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_PALESTINE = {
+		region_state:ISR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ISR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_KAZAN = {
+		region_state:IUS = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:IUS" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_JAMAICA = {
+		region_state:JAM = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:JAM" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_NORTHERN_NORWAY = {
+		region_state:JAN = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:JAN" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_WEST_JAVA = {
+		region_state:JAV = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:JAV" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LAOS = {
+		region_state:KHM = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:KHM" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_KACHIN = {
+		region_state:KHN = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:KHN" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BALUCHISTAN = {
+		region_state:KHR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:KHR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_KALMYKIA = {
+		region_state:KLM = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:KLM" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_WEST_BORNEO = {
+		region_state:KLT = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:KLT" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_KAMCHATKA = {
+		region_state:KMC = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:KMC" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SURGUT = {
+		region_state:KNT = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:KNT" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SINDH = {
+		region_state:KPR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:KPR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_EAST_KARELIA = {
+		region_state:KRL = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:KRL" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_PEGU = {
+		region_state:KRN = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:KRN" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_MOSUL = {
+		region_state:KUR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:KUR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_RIGA = {
+		region_state:LAT = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:LAT" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BALUCHISTAN = {
+		region_state:LBL = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:LBL" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LEBANON = {
+		region_state:LEB = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:LEB" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LEON = {
+		region_state:LEO = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:LEO" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_GELRE = {
+		region_state:LIM = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:LIM" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LITHUANIA = {
+		region_state:LIT = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:LIT" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LOMBARDY = {
+		region_state:LOM = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:LOM" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LOUISIANA = {
+		region_state:LOU = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:LOU" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LURISTAN = {
+		region_state:LUR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:LUR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_YUCATAN = {
+		region_state:MAY = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:MAY" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_MAZANDARAN = {
+		region_state:MAZ = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:MAZ" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SOUTHERN_MANCHURIA = {
+		region_state:MCH = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:MCH" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_URGA = {
+		region_state:MGL = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:MGL" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_MALTA = {
+		region_state:MLT = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:MLT" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_MINAS_GERAIS = {
+		region_state:MNG = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:MNG" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LAOS = {
+		region_state:MPH = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:MPH" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_TAMBOV = {
+		region_state:MRD = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:MRD" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_CHUVASHIA = {
+		region_state:MRI = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:MRI" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_FLORIDA = {
+		region_state:MSC = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:MSC" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_MANITOBA = {
+		region_state:MTC = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:MTC" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_MEXICO = {
+		region_state:NAH = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:NAH" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_ZULULAND = {
+		region_state:NAL = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:NAL" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BASQUE_COUNTRY = {
+		region_state:NAV = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:NAV" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_NORTH_CAUCASUS = {
+		region_state:NCA = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:NCA" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_NORTH_CAROLINA = {
+		region_state:NCR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:NCR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_MASSACHUSETTS = {
+		region_state:NEN = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:NEN" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_NEWFOUNDLAND = {
+		region_state:NEW = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:NEW" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_NICARAGUA = {
+		region_state:NIC = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:NIC" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_NUNAVUT = {
+		region_state:NNV = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:NNV" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_NORTH_ISLAND = {
+		region_state:NZL = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:NZL" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LANGUEDOC = {
+		region_state:OCC = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:OCC" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_PALESTINE = {
+		region_state:PAL = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:PAL" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SAO_PAULO = {
+		region_state:PAU = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:PAU" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LA_PAZ = {
+		region_state:PBC = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:PBC" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_PANAMA = {
+		region_state:PNM = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:PNM" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_POMERANIA = {
+		region_state:POM = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:POM" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_ILE_DE_FRANCE = {
+		region_state:PRC = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:PRC" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_PERM = {
+		region_state:PRM = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:PRM" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_NEW_MEXICO = {
+		region_state:PUE = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:PUE" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_GUANGDONG = {
+		region_state:QIA = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:QIA" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_NORTH_RHINE = {
+		region_state:RHE = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:RHE" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_RIO_GRANDE = {
+		region_state:RIO = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:RIO" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LOMBARDY = {
+		region_state:RSM = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:RSM" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_INGRIA = {
+		region_state:RSR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:RSR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SAVOY = {
+		region_state:SAV = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SAV" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_MEXICO = {
+		region_state:SC1 = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SC1" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_CUNDINAMARCA = {
+		region_state:SC2 = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SC2" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LIMA = {
+		region_state:SC3 = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SC3" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BUENOS_AIRES = {
+		region_state:SC4 = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SC4" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SCANIA = {
+		region_state:SCN = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SCN" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LOWLANDS = {
+		region_state:SCO = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SCO" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SOUTH_CAROLINA = {
+		region_state:SCR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SCR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SHANDONG = {
+		region_state:SHA = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SHA" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SHANXI = {
+		region_state:SHN = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SHN" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_TOMSK = {
+		region_state:SIB = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SIB" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SICHUAN = {
+		region_state:SIH = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SIH" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SLOVENIA = {
+		region_state:SLO = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SLO" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SLOVAKIA = {
+		region_state:SLV = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SLV" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_NORTHERN_NORWAY = {
+		region_state:SMI = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SMI" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SAXONY = {
+		region_state:SRB = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SRB" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_BLUE_NILE = {
+		region_state:SUD = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SUD" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_PASHTUNISTAN = {
+		region_state:SWT = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SWT" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_SYRIA = {
+		region_state:SYR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:SYR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_KAZAN = {
+		region_state:TAR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:TAR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_OKLAHOMA = {
+		region_state:TIS = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:TIS" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_UPPER_YENISEYSK = {
+		region_state:TNS = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:TNS" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_NORTH_SUMATRA = {
+		region_state:TOB = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:TOB" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_NANJING = {
+		region_state:TPG = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:TPG" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_TURKMENIA = {
+		region_state:TRC = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:TRC" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_ISTRIA = {
+		region_state:TRE = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:TRE" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_TUVA = {
+		region_state:TUV = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:TUV" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_VYATKA = {
+		region_state:UDM = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:UDM" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_KIEV = {
+		region_state:UKR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:UKR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_ULSTER = {
+		region_state:ULS = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ULS" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_MICHIGAN = {
+		region_state:UOM = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:UOM" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_URAL = {
+		region_state:URL = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:URL" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_CONGO_ORIENTALE = {
+		region_state:UTR = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:UTR" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_VENETIA = {
+		region_state:VEN = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:VEN" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_LAOS = {
+		region_state:VIE = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:VIE" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_WESTPHALIA = {
+		region_state:WES = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:WES" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_WALLONIA = {
+		region_state:WLL = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:WLL" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_AMHARA = {
+		region_state:WLO = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:WLO" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_WALES = {
+		region_state:WLS = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:WLS" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_NINGXIA = {
+		region_state:XIB = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:XIB" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_TIANSHAN = {
+		region_state:XIN = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:XIN" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_YAKUTSK = {
+		region_state:YAK = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:YAK" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_YUCATAN = {
+		region_state:YUC = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:YUC" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_GUANGDONG = {
+		region_state:YUE = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:YUE" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_YUNNAN = {
+		region_state:YUN = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:YUN" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_FORMOSA = {
+		region_state:YUZ = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:YUZ" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_ZANZIBAR = {
+		region_state:ZAN = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ZAN" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
+	s:STATE_ZHILI = {
+		region_state:ZHI = {
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = { country = { country = "c:ZHI" levels = 1 } }
+				reserves = 1
+			}
+		}
+	}
 }

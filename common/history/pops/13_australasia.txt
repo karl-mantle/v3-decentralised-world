@@ -467,7 +467,13 @@
 			}
 			create_pop = {
 				culture = australian
-				size = 1004
+				size = 803
+			}
+		}
+		region_state:NZL = {
+			create_pop = {
+				culture = australian
+				size = 201
 			}
 		}
 	}

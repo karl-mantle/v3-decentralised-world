@@ -40,6 +40,8 @@ COLONY_SPEED_MULT = 1.0           # +100% colony growth speed
 COLONY_MIN_BASE_GROWTH = 0.01     # vanilla MIN_BASE_COLONIAL_GROWTH = 0.005
 COLONY_POP_MALUS = 0.05           # vanilla COLONY_SPEED_MALUS_PER_POPULATION_INCREMENT = 0.25
 C_TAG_GOV_ADMIN_LEVEL = 1
+NEW_TAG_POP_SHARE = 0.20          # share of its own cultures' pops in its capital state a new (releasable) tag takes
+NEW_TAG_FALLBACK_POP_SHARE = 0.05 # share of all pops it takes if none of its cultures live there
 MOD_NAME = "Decentralised World"
 SUPPORTED_VERSION = "1.12.*"
 # -------------------------------------------------------------------------
@@ -241,6 +243,61 @@ def resolve(s, t):
     return d
 
 
+# ---------------------------------------------------------------- new one-province nations
+# Tags that don't exist at start (releasables) become one-province c-tags in their defined
+# capital state. Formables (country_formation) and decentralised/dynamic tags are skipped.
+formables = set()
+for f in glob.glob(os.path.join(C, "country_formation", "*.txt")):
+    formables.update(k for k, _ in blocks(strip_comments(read(f))))
+vprov = {p: o["tag"] for v in states.values() for o in v["owners"] for p in o["provs"]}
+
+# safe lines from vanilla country history, to copy onto new tags
+hist = {}
+for f in glob.glob(os.path.join(H, "countries", "*.txt")):
+    top = blocks(strip_comments(read(f)).replace("?=", "="))
+    for k, b in blocks(top[0][1]) if top else []:
+        hist[k.replace("c:", "")] = ["%s = %s" % (kk, vv) for kk, vv in statements(b)
+                                     if kk in ("activate_law", "add_technology_researched", "set_tax_level")
+                                     or (kk.startswith("effect_starting_") and vv == "yes")]
+
+pop_hist = {}
+for f in glob.glob(os.path.join(H, "population", "*.txt")):
+    top = blocks(strip_comments(read(f)).replace("?=", "="))
+    for k, b in blocks(top[0][1]) if top else []:
+        pop_hist[k.replace("c:", "")] = ["%s = %s" % (kk, vv) for kk, vv in statements(b)
+                                         if kk.startswith("effect_starting_pop_") and vv == "yes"]
+
+newtags, new_parent, new_skipped = [], {}, []
+taken = set(cap_prov.values())
+for t in sorted(defs):
+    d = defs[t]
+    s = d["capital"]
+    if t in owned or t in formables or d["type"] in (None, "decentralized") or s not in new_owners:
+        continue
+    no = new_owners[s]
+    owner_of = {p: o for o, e in no.items() for p in e["provs"]}
+    pick = None
+    for p in list(dict.fromkeys(regions.get(s, {}).get("hubs", []) + regions.get(s, {}).get("provinces", []))):
+        o = owner_of.get(p)
+        if o and p not in taken and (o in ds_tag.values() or is_d(o)) and len(no[o]["provs"]) > 1:
+            pick = p
+            break
+    if not pick:
+        new_skipped.append((t, s))
+        continue
+    o = owner_of[pick]
+    no[o]["provs"].remove(pick)
+    no[t] = dict(provs=[pick], state_type=None)
+    taken.add(pick)
+    cap_state[t], cap_prov[t] = s, pick
+    vo = vprov.get(pick)
+    if not vo or is_d(vo):   # copy from the biggest vanilla c-tag in the state, if any
+        cs = collections.Counter({x["tag"]: len(x["provs"]) for x in states[s]["owners"] if not is_d(x["tag"])})
+        vo = cs.most_common(1)[0][0] if cs else None
+    new_parent[t] = (o, vo)
+    newtags.append(t)
+
+
 # ---------------------------------------------------------------- states file
 out = ["STATES = {"]
 for s, v in states.items():
@@ -297,6 +354,27 @@ for f in sorted(glob.glob(os.path.join(H, "pops", "*.txt"))):
                     target = dest if dest in bucket else next(iter(bucket), None)
                     if target:
                         bucket[target].append(pb)
+        # new tags take NEW_TAG_POP_SHARE of their own cultures' pops from the other non-c-tags here
+        for t in newtags:
+            if cap_state[t] != s:
+                continue
+            cults = set(defs[t]["cultures"])
+            donors = [d for d in bucket if d in ds_tag.values() or is_d(d)]
+            mine = [(d, i) for d in donors for i, pb in enumerate(bucket[d])
+                    if re.search(r"culture\s*=\s*(\w+)", pb).group(1) in cults]
+            share = NEW_TAG_POP_SHARE
+            if not mine:     # none of its cultures live here: take a small slice of everyone
+                mine = [(d, i) for d in donors for i in range(len(bucket[d]))]
+                share = NEW_TAG_FALLBACK_POP_SHARE
+            for d, i in mine:
+                pb = bucket[d][i]
+                give, _ = scale_pop(pb, share)
+                keep, _ = scale_pop(pb, 1 - share)
+                if give:
+                    bucket[t].append(give)
+                    bucket[d][i] = keep
+            for d in donors:
+                bucket[d] = [pb for pb in bucket[d] if pb]
         out.append("\ts:%s = {" % s)
         for t, pops in bucket.items():
             if not pops:
@@ -350,7 +428,7 @@ for f in sorted(glob.glob(os.path.join(H, "buildings", "*.txt"))):
 
 # basic buildings for every c-tag in its capital province
 out = ["BUILDINGS = {"]
-for t in ctags:
+for t in ctags + newtags:
     out.append("\ts:%s = {\n\t\tregion_state:%s = {" % (cap_state[t], t))
     out.append('\t\t\tcreate_building = {\n\t\t\t\tbuilding = "building_government_administration"\n'
                '\t\t\t\tadd_ownership = { country = { country = "c:%s" levels = %d } }\n'
@@ -384,7 +462,11 @@ write("common/country_definitions/zz_dw_ds_countries.txt", "\n".join(out))
 
 # ---------------------------------------------------------------- country history
 out = ["COUNTRIES = {"]
-for t in ctags:
+for t in newtags:   # tech, laws and tax from the vanilla owner; DS-style if there is none
+    vo = new_parent[t][1]
+    lines = hist.get(vo) if vo else [DS_TECH_EFFECT + " = yes", DS_POLITICS_EFFECT + " = yes"]
+    out.append("\tc:%s ?= {\n%s\n\t}" % (t, "\n".join("\t\t" + l for l in lines or [])))
+for t in ctags + newtags:
     out.append("\tc:%s ?= {\n\t\tadd_technology_researched = colonization\n"
                "\t\tactivate_law = law_type:law_frontier_colonization\n"
                "\t\tadd_modifier = { name = dw_frontier_charter }\n\t}" % t)
@@ -397,6 +479,11 @@ write("common/history/countries/zz_dw_setup.txt", "\n".join(out) + "\n")
 out = ["POPULATION = {"]
 for s in ds_states:
     out.append("\tc:%s ?= {\n\t\teffect_starting_pop_wealth_low = yes\n\t\teffect_starting_pop_literacy_baseline = yes\n\t}" % ds_tag[s])
+for t in newtags:
+    vo = new_parent[t][1]
+    lines = pop_hist.get(vo) if vo else None
+    lines = lines or ["effect_starting_pop_wealth_low = yes", "effect_starting_pop_literacy_baseline = yes"]
+    out.append("\tc:%s ?= {\n%s\n\t}" % (t, "\n".join("\t\t" + l for l in lines)))
 out.append("}")
 write("common/history/population/zz_dw_ds_population.txt", "\n".join(out) + "\n")
 
@@ -457,6 +544,14 @@ for t in ctags:
     rep.append("  %s  %-32s %s  %s" % (t, cap_state[t], cap_prov[t],
                                        "" if cap_state[t] == defs.get(t, {}).get("capital") else "<- defined capital %s not owned" % defs.get(t, {}).get("capital")))
 rep.append("")
+rep.append("New one-province nations: %d (tag, state, province, province taken from, tech/laws copied from)" % len(newtags))
+for t in newtags:
+    rep.append("  %s  %-32s %s  from %-6s copy %s" % (t, cap_state[t], cap_prov[t], new_parent[t][0],
+                                                      new_parent[t][1] or "(DS-style)"))
+rep.append("Skipped (no free province in capital state): %d" % len(new_skipped))
+for t, s in new_skipped:
+    rep.append("  %s  %s" % (t, s))
+rep.append("")
 rep.append("Colonial land returned to existing d-tags:")
 for (s, t), d in sorted(dest_of.items()):
     if d != "@DS":
@@ -467,3 +562,4 @@ for s in ds_states:
     rep.append("  %s  %s" % (ds_tag[s], s))
 write("dw_generation_report.txt", "\n".join(rep) + "\n", bom=False)
 print("\n".join(rep[:4]))
+print("New one-province nations: %d, skipped: %d" % (len(newtags), len(new_skipped)))

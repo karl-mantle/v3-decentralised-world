@@ -1,4 +1,3272 @@
 ﻿COUNTRIES = {
+	c:AGJ ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_slave_trade
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_agrarianism
+	}
+	c:AHU ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:ALA ?= {
+		effect_starting_technology_tier_1_tech = yes
+		add_technology_researched = labor_movement
+		add_technology_researched = joint_stock_companies
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_anti_strike_laws
+	}
+	c:ALB ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		add_technology_researched = mandatory_service
+		add_technology_researched = urban_planning
+		add_technology_researched = line_infantry
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_millet_system
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_slave_trade
+	}
+	c:ALI ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:ALT ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_census_voting
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+		activate_law = law_type:law_freedom_of_conscience
+	}
+	c:AMZ ?= {
+		effect_starting_technology_tier_3_tech = yes
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_consumption_based_taxation
+		activate_law = law_type:law_censorship
+	}
+	c:ANL ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = atmospheric_engine
+		add_technology_researched = empiricism
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = mass_communication
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_state_religion
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_latifundias
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_diplomatic_navy
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_elected_bureaucrats
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_colonial_slavery
+	}
+	c:ARK ?= {
+		effect_starting_technology_tier_2_tech = yes
+		add_technology_researched = mechanical_tools
+		add_technology_researched = atmospheric_engine
+		add_technology_researched = railways
+		add_technology_researched = corporate_charters
+		activate_law = law_type:law_colonial_administration
+		activate_law = law_type:law_total_separation
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_extraction_economy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_debt_slavery
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_hindu_caste_not_enforced
+		activate_law = law_type:law_combination_acts
+		set_tax_level = high
+	}
+	c:ARM ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:ARN ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = atmospheric_engine
+		add_technology_researched = empiricism
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = mass_communication
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_state_religion
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_latifundias
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_diplomatic_navy
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_elected_bureaucrats
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_colonial_slavery
+	}
+	c:ASA ?= {
+		set_tax_level = low
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_liberal = yes
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_militia
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_no_womens_rights
+	}
+	c:ASS ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		add_technology_researched = mandatory_service
+		add_technology_researched = urban_planning
+		add_technology_researched = line_infantry
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_millet_system
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_slave_trade
+	}
+	c:ASU ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = atmospheric_engine
+		add_technology_researched = empiricism
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = mass_communication
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_state_religion
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_latifundias
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_diplomatic_navy
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_elected_bureaucrats
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_colonial_slavery
+	}
+	c:AYM ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+	}
+	c:AZB ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:BAH ?= {
+		effect_starting_technology_tier_1_tech = yes
+		add_technology_researched = labor_movement
+		add_technology_researched = joint_stock_companies
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_anti_strike_laws
+	}
+	c:BEI ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:BHI ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_slave_trade
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_agrarianism
+	}
+	c:BIH ?= {
+		effect_starting_technology_tier_2_tech = yes
+		add_technology_researched = mechanical_tools
+		add_technology_researched = atmospheric_engine
+		add_technology_researched = railways
+		add_technology_researched = corporate_charters
+		activate_law = law_type:law_colonial_administration
+		activate_law = law_type:law_total_separation
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_extraction_economy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_debt_slavery
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_hindu_caste_not_enforced
+		activate_law = law_type:law_combination_acts
+		set_tax_level = high
+	}
+	c:BKR ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:BNT ?= {
+		effect_starting_technology_tier_2_tech = yes
+		effect_starting_politics_conservative = yes
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_state_religion
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_crownland_diets
+		activate_law = law_type:law_manorialism
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_guild_system
+	}
+	c:BOH ?= {
+		effect_starting_technology_tier_2_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = central_archives
+		add_technology_researched = railways
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_crownland_diets
+		activate_law = law_type:law_manorialism
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_secret_police
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_secret_police
+		activate_law = law_type:law_guild_system
+	}
+	c:BOS ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		add_technology_researched = mandatory_service
+		add_technology_researched = urban_planning
+		add_technology_researched = line_infantry
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_millet_system
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_slave_trade
+	}
+	c:BRI ?= {
+		effect_starting_technology_tier_1_tech = yes
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_peasant_proprietorship
+		activate_law = law_type:law_combination_acts
+		activate_law = law_type:law_colonial_slavery
+	}
+	c:BRY ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:BUL ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		add_technology_researched = mandatory_service
+		add_technology_researched = urban_planning
+		add_technology_researched = line_infantry
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_millet_system
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_slave_trade
+	}
+	c:BYE ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:CAL ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+	}
+	c:CAS ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = atmospheric_engine
+		add_technology_researched = empiricism
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = mass_communication
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_state_religion
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_latifundias
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_diplomatic_navy
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_elected_bureaucrats
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_colonial_slavery
+	}
+	c:CAT ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = atmospheric_engine
+		add_technology_researched = empiricism
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = mass_communication
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_state_religion
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_latifundias
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_diplomatic_navy
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_elected_bureaucrats
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_colonial_slavery
+	}
+	c:CEY ?= {
+		effect_starting_technology_tier_2_tech = yes
+		activate_law = law_type:law_colonial_administration
+		activate_law = law_type:law_total_separation
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_debt_slavery
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_oligarchy
+	}
+	c:CHE ?= {
+		set_tax_level = low
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_liberal = yes
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_militia
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_no_womens_rights
+	}
+	c:CHV ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:CKC ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:CNW ?= {
+		effect_starting_technology_tier_1_tech = yes
+		add_technology_researched = labor_movement
+		add_technology_researched = joint_stock_companies
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_anti_strike_laws
+	}
+	c:COL ?= {
+		effect_starting_technology_tier_2_tech = yes
+		effect_starting_politics_liberal = yes
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_free_trade
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_frontier_colonization
+	}
+	c:COR ?= {
+		effect_starting_technology_tier_1_tech = yes
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_peasant_proprietorship
+		activate_law = law_type:law_combination_acts
+		activate_law = law_type:law_colonial_slavery
+	}
+	c:COS ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_census_voting
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+		activate_law = law_type:law_freedom_of_conscience
+	}
+	c:CRE ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_traditional = yes
+		add_technology_researched = napoleonic_warfare
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_people_of_the_book
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_slave_trade
+	}
+	c:CRI ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:CSA ?= {
+		set_tax_level = low
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_liberal = yes
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_militia
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_no_womens_rights
+	}
+	c:CTR ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_slave_trade
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_agrarianism
+	}
+	c:CYP ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		add_technology_researched = mandatory_service
+		add_technology_researched = urban_planning
+		add_technology_researched = line_infantry
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_millet_system
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_slave_trade
+	}
+	c:CYR ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_traditional = yes
+		activate_law = law_type:law_slave_trade
+	}
+	c:DAG ?= {
+		effect_starting_technology_tier_3_tech = yes
+		activate_law = law_type:law_theocracy
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_peasant_proprietorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_national_militia
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_people_of_the_book
+		activate_law = law_type:law_slavery_banned
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_cultural_exclusion
+	}
+	c:DES ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+	}
+	c:DIR ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_traditional = yes
+		activate_law = law_type:law_debt_slavery
+	}
+	c:DOM ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+		activate_law = law_type:law_homesteading
+		set_tax_level = high
+	}
+	c:DON ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:DZG ?= {
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_conservative = yes
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_combination_acts
+	}
+	c:EDE ?= {
+		effect_starting_technology_tier_2_tech = yes
+		effect_starting_politics_conservative = yes
+		activate_law = law_type:law_freedom_of_conscience
+		add_technology_researched = intensive_agriculture
+		add_technology_researched = railways
+	}
+	c:ELS ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_census_voting
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+		activate_law = law_type:law_freedom_of_conscience
+	}
+	c:EOT ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_traditional = yes
+		add_technology_researched = napoleonic_warfare
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_people_of_the_book
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_slave_trade
+	}
+	c:EQT ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_slave_trade
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_agrarianism
+	}
+	c:EST ?= {
+		effect_starting_technology_tier_2_tech = yes
+		effect_starting_politics_conservative = yes
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_landed_voting
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_freedom_of_conscience
+	}
+	c:FER ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:FLA ?= {
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_liberal = yes
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_peasant_proprietorship
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_professional_army
+		set_tax_level = medium
+	}
+	c:FLR ?= {
+		set_tax_level = low
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_liberal = yes
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_militia
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_no_womens_rights
+	}
+	c:FRS ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:GLI ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = atmospheric_engine
+		add_technology_researched = empiricism
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = mass_communication
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_state_religion
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_latifundias
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_diplomatic_navy
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_elected_bureaucrats
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_colonial_slavery
+	}
+	c:GNG ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:GRG ?= {
+		set_tax_level = low
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_liberal = yes
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_militia
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_no_womens_rights
+	}
+	c:GRI ?= {
+		effect_starting_technology_tier_3_tech = yes
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_consumption_based_taxation
+		activate_law = law_type:law_censorship
+	}
+	c:GRN ?= {
+		effect_starting_technology_tier_2_tech = yes
+		add_technology_researched = dialectics
+		effect_starting_politics_conservative = yes
+		set_tax_level = high
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_diplomatic_navy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_exploitation
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_colonial_slavery
+	}
+	c:GUA ?= {
+		effect_starting_technology_tier_1_tech = yes
+		add_technology_researched = labor_movement
+		add_technology_researched = joint_stock_companies
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_anti_strike_laws
+	}
+	c:GUI ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:HNA ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:HND ?= {
+		effect_starting_technology_tier_2_tech = yes
+		add_technology_researched = mechanical_tools
+		add_technology_researched = atmospheric_engine
+		add_technology_researched = railways
+		add_technology_researched = corporate_charters
+		activate_law = law_type:law_colonial_administration
+		activate_law = law_type:law_total_separation
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_extraction_economy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_debt_slavery
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_hindu_caste_not_enforced
+		activate_law = law_type:law_combination_acts
+		set_tax_level = high
+	}
+	c:HOB ?= {
+		effect_starting_technology_tier_5_tech = yes
+		add_technology_researched = international_trade
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_debt_slavery
+		activate_law = law_type:law_right_of_assembly
+	}
+	c:HON ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_census_voting
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+		activate_law = law_type:law_freedom_of_conscience
+	}
+	c:HTH ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_traditional = yes
+		add_technology_researched = mandatory_service
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_debt_slavery
+	}
+	c:HZJ ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_traditional = yes
+		activate_law = law_type:law_debt_slavery
+	}
+	c:ICL ?= {
+		effect_starting_technology_tier_2_tech = yes
+		add_technology_researched = dialectics
+		effect_starting_politics_conservative = yes
+		set_tax_level = high
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_diplomatic_navy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_exploitation
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_colonial_slavery
+	}
+	c:IDS ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = mandatory_service
+		add_technology_researched = line_infantry
+		effect_starting_politics_traditional = yes
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_migration_controls
+	}
+	c:IRO ?= {
+		set_tax_level = low
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_liberal = yes
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_militia
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_no_womens_rights
+	}
+	c:IRQ ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		add_technology_researched = mandatory_service
+		add_technology_researched = urban_planning
+		add_technology_researched = line_infantry
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_millet_system
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_slave_trade
+	}
+	c:ISR ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_traditional = yes
+		add_technology_researched = napoleonic_warfare
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_people_of_the_book
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_slave_trade
+	}
+	c:IUS ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:JAM ?= {
+		effect_starting_technology_tier_1_tech = yes
+		add_technology_researched = labor_movement
+		add_technology_researched = joint_stock_companies
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_anti_strike_laws
+	}
+	c:JAN ?= {
+		effect_starting_politics_liberal = yes
+		effect_starting_technology_tier_2_tech = yes
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_census_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_peasant_proprietorship
+		activate_law = law_type:law_right_of_assembly
+		set_tax_level = medium
+	}
+	c:JAV ?= {
+		effect_starting_politics_traditional = yes
+		effect_starting_technology_tier_2_tech = yes
+		activate_law = law_type:law_colonial_administration
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_total_separation
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_extraction_economy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_debt_slavery
+		activate_law = law_type:law_colonial_exploitation
+	}
+	c:KHM ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_traditional = yes
+		activate_law = law_type:law_isolationism
+		activate_law = law_type:law_debt_slavery
+		add_technology_researched = sericulture
+	}
+	c:KHN ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_traditional = yes
+		add_technology_researched = mandatory_service
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_debt_slavery
+	}
+	c:KHR ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = currency_standards
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_slave_trade
+		activate_law = law_type:law_right_of_assembly
+	}
+	c:KLM ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:KLT ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_traditional = yes
+		activate_law = law_type:law_debt_slavery
+	}
+	c:KMC ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:KNT ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:KPR ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_traditional = yes
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_debt_slavery
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_appointed_bureaucrats
+	}
+	c:KRL ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:KRN ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_traditional = yes
+		add_technology_researched = mandatory_service
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_debt_slavery
+	}
+	c:KUR ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		add_technology_researched = mandatory_service
+		add_technology_researched = urban_planning
+		add_technology_researched = line_infantry
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_millet_system
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_slave_trade
+	}
+	c:LAT ?= {
+		effect_starting_technology_tier_2_tech = yes
+		effect_starting_politics_conservative = yes
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_landed_voting
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_freedom_of_conscience
+	}
+	c:LBL ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_traditional = yes
+		activate_law = law_type:law_debt_slavery
+	}
+	c:LEB ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_traditional = yes
+		add_technology_researched = napoleonic_warfare
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_people_of_the_book
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_slave_trade
+	}
+	c:LEO ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = atmospheric_engine
+		add_technology_researched = empiricism
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = mass_communication
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_state_religion
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_latifundias
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_diplomatic_navy
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_elected_bureaucrats
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_colonial_slavery
+	}
+	c:LIM ?= {
+		effect_starting_technology_tier_2_tech = yes
+		effect_starting_politics_liberal = yes
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_diplomatic_navy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_peasant_proprietorship
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_colonial_exploitation
+		activate_law = law_type:law_colonial_slavery
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_right_of_assembly
+	}
+	c:LIT ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:LOM ?= {
+		effect_starting_technology_tier_2_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = central_archives
+		add_technology_researched = railways
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_crownland_diets
+		activate_law = law_type:law_manorialism
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_secret_police
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_secret_police
+		activate_law = law_type:law_guild_system
+	}
+	c:LOU ?= {
+		set_tax_level = low
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_liberal = yes
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_militia
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_no_womens_rights
+	}
+	c:LUR ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = admiralty
+		add_technology_researched = law_enforcement
+		add_technology_researched = urban_planning
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_people_of_the_book
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_hereditary_bureaucrats
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_slave_trade
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_no_schools
+		set_tax_level = medium
+	}
+	c:MAY ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+	}
+	c:MAZ ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = admiralty
+		add_technology_researched = law_enforcement
+		add_technology_researched = urban_planning
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_people_of_the_book
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_hereditary_bureaucrats
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_slave_trade
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_no_schools
+		set_tax_level = medium
+	}
+	c:MCH ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:MGL ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:MLT ?= {
+		effect_starting_technology_tier_1_tech = yes
+		add_technology_researched = labor_movement
+		add_technology_researched = joint_stock_companies
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_anti_strike_laws
+	}
+	c:MNG ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_slave_trade
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_agrarianism
+	}
+	c:MPH ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_traditional = yes
+		activate_law = law_type:law_isolationism
+		activate_law = law_type:law_debt_slavery
+		add_technology_researched = sericulture
+	}
+	c:MRD ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:MRI ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:MSC ?= {
+		set_tax_level = low
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_liberal = yes
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_militia
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_no_womens_rights
+	}
+	c:MTC ?= {
+		effect_starting_technology_tier_2_tech = yes
+		activate_law = law_type:law_colonial_administration
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_total_separation
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_anti_strike_laws
+	}
+	c:NAH ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+	}
+	c:NAL ?= {
+		effect_starting_technology_tier_6_tech = yes
+		add_technology_researched = international_trade
+		effect_starting_politics_traditional = yes
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_slave_trade
+	}
+	c:NAV ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = atmospheric_engine
+		add_technology_researched = empiricism
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = mass_communication
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_state_religion
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_guild_system
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_charitable_health_system
+	}
+	c:NCA ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:NCR ?= {
+		set_tax_level = low
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_liberal = yes
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_militia
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_no_womens_rights
+	}
+	c:NEN ?= {
+		set_tax_level = low
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_liberal = yes
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_militia
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_no_womens_rights
+	}
+	c:NEW ?= {
+		effect_starting_technology_tier_1_tech = yes
+		add_technology_researched = labor_movement
+		add_technology_researched = joint_stock_companies
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_anti_strike_laws
+	}
+	c:NIC ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_census_voting
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+		activate_law = law_type:law_freedom_of_conscience
+	}
+	c:NNV ?= {
+		effect_starting_technology_tier_2_tech = yes
+		activate_law = law_type:law_colonial_administration
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_total_separation
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_anti_strike_laws
+	}
+	c:NZL ?= {
+		effect_starting_technology_tier_2_tech = yes
+		activate_law = law_type:law_colonial_administration
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_anti_strike_laws
+	}
+	c:OCC ?= {
+		effect_starting_technology_tier_1_tech = yes
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_peasant_proprietorship
+		activate_law = law_type:law_combination_acts
+		activate_law = law_type:law_colonial_slavery
+	}
+	c:PAL ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_traditional = yes
+		add_technology_researched = napoleonic_warfare
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_people_of_the_book
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_slave_trade
+	}
+	c:PAU ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_slave_trade
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_agrarianism
+	}
+	c:PBC ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+	}
+	c:PNM ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+	}
+	c:POM ?= {
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_conservative = yes
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_combination_acts
+	}
+	c:PRC ?= {
+		effect_starting_technology_tier_1_tech = yes
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_peasant_proprietorship
+		activate_law = law_type:law_combination_acts
+		activate_law = law_type:law_colonial_slavery
+	}
+	c:PRM ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:PUE ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+	}
+	c:QIA ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:RHE ?= {
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_conservative = yes
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_combination_acts
+	}
+	c:RIO ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+	}
+	c:RSM ?= {
+		effect_starting_technology_tier_2_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = central_archives
+		add_technology_researched = railways
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_crownland_diets
+		activate_law = law_type:law_manorialism
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_secret_police
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_secret_police
+		activate_law = law_type:law_guild_system
+	}
+	c:RSR ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:SAV ?= {
+		effect_starting_technology_tier_2_tech = yes
+		effect_starting_politics_reactionary = yes
+		activate_law = law_type:law_national_supremacy
+		set_tax_level = medium
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_religious_schools
+	}
+	c:SC1 ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+	}
+	c:SC2 ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+	}
+	c:SC3 ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_state_religion
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+	}
+	c:SC4 ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_national_militia
+		activate_law = law_type:law_national_guard
+		set_tax_level = high
+	}
+	c:SCN ?= {
+		effect_starting_technology_tier_2_tech = yes
+		add_technology_researched = dialectics
+		effect_starting_politics_conservative = yes
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_right_of_assembly
+	}
+	c:SCO ?= {
+		effect_starting_technology_tier_1_tech = yes
+		add_technology_researched = labor_movement
+		add_technology_researched = joint_stock_companies
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_anti_strike_laws
+	}
+	c:SCR ?= {
+		set_tax_level = low
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_liberal = yes
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_militia
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_no_womens_rights
+	}
+	c:SHA ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:SHN ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:SIB ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:SIH ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:SLO ?= {
+		effect_starting_technology_tier_2_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = central_archives
+		add_technology_researched = railways
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_crownland_diets
+		activate_law = law_type:law_manorialism
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_secret_police
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_secret_police
+		activate_law = law_type:law_guild_system
+	}
+	c:SLV ?= {
+		effect_starting_technology_tier_2_tech = yes
+		effect_starting_politics_conservative = yes
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_state_religion
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_crownland_diets
+		activate_law = law_type:law_manorialism
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_guild_system
+	}
+	c:SMI ?= {
+		effect_starting_politics_liberal = yes
+		effect_starting_technology_tier_2_tech = yes
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_census_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_peasant_proprietorship
+		activate_law = law_type:law_right_of_assembly
+		set_tax_level = medium
+	}
+	c:SRB ?= {
+		effect_starting_technology_tier_2_tech = yes
+		effect_starting_politics_conservative = yes
+		activate_law = law_type:law_freedom_of_conscience
+		add_technology_researched = railways
+	}
+	c:SUD ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_traditional = yes
+		add_technology_researched = napoleonic_warfare
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_people_of_the_book
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_slave_trade
+	}
+	c:SWT ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_traditional = yes
+		activate_law = law_type:law_debt_slavery
+	}
+	c:SYR ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_traditional = yes
+		add_technology_researched = napoleonic_warfare
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_people_of_the_book
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_slave_trade
+	}
+	c:TAR ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:TIS ?= {
+		effect_starting_technology_tier_4_tech = yes
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_closed_borders
+	}
+	c:TNS ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:TOB ?= {
+		effect_starting_politics_traditional = yes
+		effect_starting_technology_tier_2_tech = yes
+		activate_law = law_type:law_colonial_administration
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_total_separation
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_extraction_economy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_debt_slavery
+		activate_law = law_type:law_colonial_exploitation
+	}
+	c:TPG ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:TRC ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_traditional = yes
+		activate_law = law_type:law_debt_slavery
+	}
+	c:TRE ?= {
+		effect_starting_technology_tier_2_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = central_archives
+		add_technology_researched = railways
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_crownland_diets
+		activate_law = law_type:law_manorialism
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_secret_police
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_secret_police
+		activate_law = law_type:law_guild_system
+	}
+	c:TUV ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:UDM ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:UKR ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:ULS ?= {
+		effect_starting_technology_tier_1_tech = yes
+		add_technology_researched = labor_movement
+		add_technology_researched = joint_stock_companies
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_anti_strike_laws
+	}
+	c:UOM ?= {
+		set_tax_level = low
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_liberal = yes
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_legacy_slavery
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_homesteading
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_national_militia
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_no_womens_rights
+	}
+	c:URL ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:UTR ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+	}
+	c:VEN ?= {
+		effect_starting_technology_tier_2_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = central_archives
+		add_technology_researched = railways
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_crownland_diets
+		activate_law = law_type:law_manorialism
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_secret_police
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_secret_police
+		activate_law = law_type:law_guild_system
+	}
+	c:VIE ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_traditional = yes
+		activate_law = law_type:law_debt_slavery
+		activate_law = law_type:law_freedom_of_conscience
+		add_technology_researched = sericulture
+	}
+	c:WES ?= {
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_conservative = yes
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_local_police
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_combination_acts
+	}
+	c:WLL ?= {
+		effect_starting_technology_tier_1_tech = yes
+		effect_starting_politics_liberal = yes
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_peasant_proprietorship
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_professional_army
+		set_tax_level = medium
+	}
+	c:WLO ?= {
+		effect_starting_technology_tier_5_tech = yes
+		effect_starting_politics_traditional = yes
+		activate_law = law_type:law_slave_trade
+		activate_law = law_type:law_mercantilism
+	}
+	c:WLS ?= {
+		effect_starting_technology_tier_1_tech = yes
+		add_technology_researched = labor_movement
+		add_technology_researched = joint_stock_companies
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_anti_strike_laws
+	}
+	c:XIB ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:XIN ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:YAK ?= {
+		effect_starting_technology_tier_3_tech = yes
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = corporate_charters
+		add_technology_researched = fractional_distillation
+		set_tax_level = low
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_military_bureaucrats
+		activate_law = law_type:law_caesaropapism
+		activate_law = law_type:law_official_nationality
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_peasant_levies
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_third_section
+		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_women_own_property
+	}
+	c:YUC ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = empiricism
+		activate_law = law_type:law_presidential_republic
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_no_schools
+		activate_law = law_type:law_no_police
+	}
+	c:YUE ?= {
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = atmospheric_engine
+		add_technology_researched = empiricism
+		add_technology_researched = napoleonic_warfare
+		add_technology_researched = stock_exchange
+		add_technology_researched = mass_communication
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_elected_bureaucrats
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_national_guard
+		activate_law = law_type:law_diplomatic_navy
+		activate_law = law_type:law_no_police
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_colonial_exploitation
+		activate_law = law_type:law_colonial_slavery
+		activate_law = law_type:law_latifundias
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_public_schools
+		set_tax_level = medium
+	}
+	c:YUN ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:YUZ ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
+	c:ZAN ?= {
+		effect_starting_technology_tier_4_tech = yes
+		effect_starting_politics_conservative = yes
+		add_technology_researched = currency_standards
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_slave_trade
+		activate_law = law_type:law_right_of_assembly
+	}
+	c:ZHI ?= {
+		effect_starting_technology_tier_4_tech = yes
+		add_technology_researched = urban_planning
+		add_technology_researched = sericulture
+		add_technology_researched = academia
+		add_technology_researched = law_enforcement
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_serfdom
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_subjecthood
+		activate_law = law_type:law_traditionalism
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_closed_borders
+		activate_law = law_type:law_canton_system
+		activate_law = law_type:law_freedom_of_conscience
+		set_tax_level = low
+	}
 	c:ABK ?= {
 		add_technology_researched = colonization
 		activate_law = law_type:law_frontier_colonization
@@ -1450,6 +4718,931 @@
 		add_modifier = { name = dw_frontier_charter }
 	}
 	c:ZUL ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:AGJ ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:AHU ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ALA ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ALB ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ALI ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ALT ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:AMZ ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ANL ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ARK ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ARM ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ARN ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ASA ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ASS ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ASU ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:AYM ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:AZB ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:BAH ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:BEI ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:BHI ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:BIH ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:BKR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:BNT ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:BOH ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:BOS ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:BRI ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:BRY ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:BUL ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:BYE ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:CAL ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:CAS ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:CAT ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:CEY ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:CHE ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:CHV ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:CKC ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:CNW ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:COL ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:COR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:COS ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:CRE ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:CRI ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:CSA ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:CTR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:CYP ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:CYR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:DAG ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:DES ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:DIR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:DOM ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:DON ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:DZG ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:EDE ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ELS ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:EOT ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:EQT ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:EST ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:FER ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:FLA ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:FLR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:FRS ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:GLI ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:GNG ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:GRG ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:GRI ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:GRN ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:GUA ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:GUI ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:HNA ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:HND ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:HOB ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:HON ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:HTH ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:HZJ ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ICL ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:IDS ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:IRO ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:IRQ ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ISR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:IUS ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:JAM ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:JAN ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:JAV ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:KHM ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:KHN ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:KHR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:KLM ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:KLT ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:KMC ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:KNT ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:KPR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:KRL ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:KRN ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:KUR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:LAT ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:LBL ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:LEB ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:LEO ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:LIM ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:LIT ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:LOM ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:LOU ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:LUR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:MAY ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:MAZ ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:MCH ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:MGL ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:MLT ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:MNG ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:MPH ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:MRD ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:MRI ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:MSC ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:MTC ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:NAH ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:NAL ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:NAV ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:NCA ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:NCR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:NEN ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:NEW ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:NIC ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:NNV ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:NZL ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:OCC ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:PAL ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:PAU ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:PBC ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:PNM ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:POM ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:PRC ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:PRM ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:PUE ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:QIA ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:RHE ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:RIO ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:RSM ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:RSR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SAV ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SC1 ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SC2 ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SC3 ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SC4 ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SCN ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SCO ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SCR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SHA ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SHN ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SIB ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SIH ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SLO ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SLV ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SMI ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SRB ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SUD ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SWT ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:SYR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:TAR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:TIS ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:TNS ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:TOB ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:TPG ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:TRC ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:TRE ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:TUV ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:UDM ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:UKR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ULS ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:UOM ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:URL ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:UTR ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:VEN ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:VIE ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:WES ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:WLL ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:WLO ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:WLS ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:XIB ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:XIN ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:YAK ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:YUC ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:YUE ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:YUN ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:YUZ ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ZAN ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:ZHI ?= {
 		add_technology_researched = colonization
 		activate_law = law_type:law_frontier_colonization
 		add_modifier = { name = dw_frontier_charter }

@@ -413,7 +413,7 @@
 		region_state:DS185 = {
 			create_pop = {
 				culture = sudanese
-				size = 307600
+				size = 246080
 			}
 			create_pop = {
 				culture = misri
@@ -429,7 +429,7 @@
 			}
 			create_pop = {
 				culture = bedouin
-				size = 64004
+				size = 51203
 			}
 			create_pop = {
 				culture = nuer
@@ -437,12 +437,31 @@
 			}
 			create_pop = {
 				culture = beja
-				size = 16000
+				size = 12800
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = sudanese
-				size = 228000
+				size = 182400
+			}
+		}
+		region_state:SUD = {
+			create_pop = {
+				culture = sudanese
+				size = 61520
+			}
+			create_pop = {
+				culture = bedouin
+				size = 12801
+			}
+			create_pop = {
+				culture = beja
+				size = 3200
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = sudanese
+				size = 45600
 			}
 		}
 	}
@@ -993,7 +1012,7 @@
 			}
 			create_pop = {
 				culture = maghrebi
-				size = 173132
+				size = 138506
 			}
 			create_pop = {
 				culture = sephardic
@@ -1003,6 +1022,12 @@
 				pop_type = slaves
 				culture = equatorial_bantu
 				size = 20000
+			}
+		}
+		region_state:CYR = {
+			create_pop = {
+				culture = maghrebi
+				size = 34626
 			}
 		}
 	}

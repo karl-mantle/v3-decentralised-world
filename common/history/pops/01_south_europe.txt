@@ -3,12 +3,34 @@
 		region_state:DS76 = {
 			create_pop = {
 				culture = north_italian
-				size = 2376996
+				size = 1521278
 			}
 			create_pop = {
 				culture = north_italian
 				religion = jewish
-				size = 396
+				size = 254
+			}
+		}
+		region_state:LOM = {
+			create_pop = {
+				culture = north_italian
+				size = 475399
+			}
+			create_pop = {
+				culture = north_italian
+				religion = jewish
+				size = 79
+			}
+		}
+		region_state:RSM = {
+			create_pop = {
+				culture = north_italian
+				size = 380319
+			}
+			create_pop = {
+				culture = north_italian
+				religion = jewish
+				size = 63
 			}
 		}
 	}
@@ -56,11 +78,17 @@
 		region_state:DS79 = {
 			create_pop = {
 				culture = maltese
-				size = 117192
+				size = 93754
 			}
 			create_pop = {
 				culture = british
 				size = 2792
+			}
+		}
+		region_state:MLT = {
+			create_pop = {
+				culture = maltese
+				size = 23438
 			}
 		}
 	}
@@ -76,7 +104,7 @@
 		region_state:DS81 = {
 			create_pop = {
 				culture = corsican
-				size = 190540
+				size = 152432
 			}
 			create_pop = {
 				culture = north_italian
@@ -89,7 +117,18 @@
 			create_pop = {
 				culture = corsican
 				religion = protestant
-				size = 124
+				size = 99
+			}
+		}
+		region_state:COR = {
+			create_pop = {
+				culture = corsican
+				size = 38108
+			}
+			create_pop = {
+				culture = corsican
+				religion = protestant
+				size = 25
 			}
 		}
 	}
@@ -139,11 +178,17 @@
 			}
 			create_pop = {
 				culture = francoprovencal
-				size = 195568
+				size = 156454
 			}
 			create_pop = {
 				culture = north_italian
 				size = 181200
+			}
+		}
+		region_state:SAV = {
+			create_pop = {
+				culture = francoprovencal
+				size = 39114
 			}
 		}
 	}
@@ -241,12 +286,23 @@
 		region_state:DS91 = {
 			create_pop = {
 				culture = north_italian
-				size = 1855196
+				size = 1484157
 			}
 			create_pop = {
 				culture = north_italian
 				religion = jewish
-				size = 2000
+				size = 1600
+			}
+		}
+		region_state:VEN = {
+			create_pop = {
+				culture = north_italian
+				size = 371039
+			}
+			create_pop = {
+				culture = north_italian
+				religion = jewish
+				size = 400
 			}
 		}
 	}
@@ -268,7 +324,13 @@
 		region_state:DS93 = {
 			create_pop = {
 				culture = spanish
-				size = 1263086
+				size = 1010469
+			}
+		}
+		region_state:CAS = {
+			create_pop = {
+				culture = spanish
+				size = 252617
 			}
 		}
 	}
@@ -276,7 +338,7 @@
 		region_state:DS94 = {
 			create_pop = {
 				culture = galician
-				size = 1331476
+				size = 1065181
 			}
 			create_pop = {
 				culture = spanish
@@ -287,12 +349,18 @@
 				size = 20102
 			}
 		}
+		region_state:GLI = {
+			create_pop = {
+				culture = galician
+				size = 266295
+			}
+		}
 	}
 	s:STATE_ASTURIAS = {
 		region_state:DS542 = {
 			create_pop = {
 				culture = asturleonese
-				size = 364438
+				size = 291550
 			}
 			create_pop = {
 				culture = spanish
@@ -301,6 +369,12 @@
 			create_pop = {
 				culture = galician
 				size = 38002
+			}
+		}
+		region_state:ASU = {
+			create_pop = {
+				culture = asturleonese
+				size = 72888
 			}
 		}
 	}
@@ -334,7 +408,13 @@
 			}
 			create_pop = {
 				culture = basque
-				size = 235310
+				size = 188248
+			}
+		}
+		region_state:NAV = {
+			create_pop = {
+				culture = basque
+				size = 47062
 			}
 		}
 	}
@@ -350,11 +430,17 @@
 			}
 			create_pop = {
 				culture = aragonese
-				size = 214874
+				size = 171899
 			}
 			create_pop = {
 				culture = spanish
 				size = 100123
+			}
+		}
+		region_state:ARN = {
+			create_pop = {
+				culture = aragonese
+				size = 42975
 			}
 		}
 	}
@@ -362,7 +448,7 @@
 		region_state:DS98 = {
 			create_pop = {
 				culture = catalan
-				size = 926100
+				size = 740880
 			}
 			create_pop = {
 				culture = spanish
@@ -370,7 +456,17 @@
 			}
 			create_pop = {
 				culture = catalan
-				size = 74512
+				size = 59610
+			}
+		}
+		region_state:CAT = {
+			create_pop = {
+				culture = catalan
+				size = 185220
+			}
+			create_pop = {
+				culture = catalan
+				size = 14902
 			}
 		}
 	}
@@ -390,7 +486,13 @@
 		region_state:DS100 = {
 			create_pop = {
 				culture = spanish
-				size = 1215991
+				size = 972793
+			}
+		}
+		region_state:ANL = {
+			create_pop = {
+				culture = spanish
+				size = 243198
 			}
 		}
 	}
@@ -470,11 +572,17 @@
 			}
 			create_pop = {
 				culture = asturleonese
-				size = 372894
+				size = 298315
 			}
 			create_pop = {
 				culture = galician
 				size = 10003
+			}
+		}
+		region_state:LEO = {
+			create_pop = {
+				culture = asturleonese
+				size = 74579
 			}
 		}
 	}
@@ -688,7 +796,7 @@
 		region_state:DS110 = {
 			create_pop = {
 				culture = albanian
-				size = 1004808
+				size = 803846
 			}
 			create_pop = {
 				culture = greek
@@ -697,12 +805,28 @@
 			create_pop = {
 				culture = albanian
 				religion = catholic
-				size = 127200
+				size = 101760
 			}
 			create_pop = {
 				culture = albanian
 				religion = orthodox
-				size = 91200
+				size = 72960
+			}
+		}
+		region_state:ALB = {
+			create_pop = {
+				culture = albanian
+				size = 200962
+			}
+			create_pop = {
+				culture = albanian
+				religion = catholic
+				size = 25440
+			}
+			create_pop = {
+				culture = albanian
+				religion = orthodox
+				size = 18240
 			}
 		}
 	}
@@ -710,7 +834,7 @@
 		region_state:DS111 = {
 			create_pop = {
 				culture = bosniak
-				size = 304908
+				size = 243926
 			}
 			create_pop = {
 				culture = sephardic
@@ -723,6 +847,12 @@
 			create_pop = {
 				culture = croat
 				size = 183996
+			}
+		}
+		region_state:BOS = {
+			create_pop = {
+				culture = bosniak
+				size = 60982
 			}
 		}
 	}
@@ -759,11 +889,17 @@
 			}
 			create_pop = {
 				culture = bulgarian
-				size = 660000
+				size = 528000
 			}
 			create_pop = {
 				culture = sephardic
 				size = 4004
+			}
+		}
+		region_state:BUL = {
+			create_pop = {
+				culture = bulgarian
+				size = 132000
 			}
 		}
 	}
@@ -771,11 +907,17 @@
 		region_state:DS114 = {
 			create_pop = {
 				culture = slovene
-				size = 464400
+				size = 371520
 			}
 			create_pop = {
 				culture = south_german
 				size = 21388
+			}
+		}
+		region_state:SLO = {
+			create_pop = {
+				culture = slovene
+				size = 92880
 			}
 		}
 	}
@@ -867,7 +1009,7 @@
 		region_state:DS118 = {
 			create_pop = {
 				culture = north_italian
-				size = 197800
+				size = 158240
 			}
 			create_pop = {
 				culture = hungarian
@@ -884,6 +1026,12 @@
 			create_pop = {
 				culture = croat
 				size = 124000
+			}
+		}
+		region_state:TRE = {
+			create_pop = {
+				culture = north_italian
+				size = 39560
 			}
 		}
 	}
@@ -1076,7 +1224,13 @@
 			}
 			create_pop = {
 				culture = greek
-				size = 80000
+				size = 64000
+			}
+		}
+		region_state:CRE = {
+			create_pop = {
+				culture = greek
+				size = 16000
 			}
 		}
 	}

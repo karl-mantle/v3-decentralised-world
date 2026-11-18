@@ -3,7 +3,7 @@
 		region_state:DS407 = {
 			create_pop = {
 				culture = bihari
-				size = 9969689
+				size = 7975751
 			}
 			create_pop = {
 				culture = british
@@ -13,23 +13,50 @@
 			create_pop = {
 				culture = bihari
 				religion = sunni
-				size = 1442941
+				size = 1154353
 			}
 			create_pop = {
 				culture = bihari
 				religion = theravada
-				size = 102011
+				size = 81609
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = bihari
-				size = 597575
+				size = 478060
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = bihari
 				religion = sunni
-				size = 128903
+				size = 103122
+			}
+		}
+		region_state:BIH = {
+			create_pop = {
+				culture = bihari
+				size = 1993938
+			}
+			create_pop = {
+				culture = bihari
+				religion = sunni
+				size = 288588
+			}
+			create_pop = {
+				culture = bihari
+				religion = theravada
+				size = 20402
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = bihari
+				size = 119515
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = bihari
+				religion = sunni
+				size = 25781
 			}
 		}
 	}
@@ -409,72 +436,144 @@
 			create_pop = {
 				culture = hindustani
 				religion = hindu
-				size = 1881169
+				size = 1787111
 			}
 			create_pop = {
 				culture = panjabi
 				religion = hindu
-				size = 152527
+				size = 144901
 			}
 			create_pop = {
 				culture = hindustani
 				religion = sunni
-				size = 706490
+				size = 671166
 			}
 			create_pop = {
 				culture = panjabi
 				religion = sunni
-				size = 57283
+				size = 54419
 			}
 			create_pop = {
 				culture = panjabi
 				religion = sikh
-				size = 74401
+				size = 70681
 			}
 			create_pop = {
 				culture = hindustani
 				religion = hindu
-				size = 16764
+				size = 15926
 			}
 			create_pop = {
 				culture = hindustani
 				religion = hindu
-				size = 284446
+				size = 270224
 			}
 			create_pop = {
 				culture = panjabi
 				religion = hindu
-				size = 21873
+				size = 20779
 			}
 			create_pop = {
 				culture = hindustani
 				religion = sunni
-				size = 93205
+				size = 88545
 			}
 			create_pop = {
 				culture = panjabi
 				religion = sunni
-				size = 7168
+				size = 6810
 			}
 			create_pop = {
 				culture = hindustani
 				religion = sikh
-				size = 176
+				size = 167
 			}
 			create_pop = {
 				culture = hindustani
 				religion = hindu
-				size = 4635
+				size = 4403
 			}
 			create_pop = {
 				culture = panjabi
 				religion = hindu
-				size = 14123
+				size = 13417
 			}
 			create_pop = {
 				culture = panjabi
 				religion = sunni
-				size = 4123
+				size = 3917
+			}
+		}
+		region_state:HND = {
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 94058
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 7626
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 35324
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 2864
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 3720
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 838
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 14222
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 1094
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 4660
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 358
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sikh
+				size = 9
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 232
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 706
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 206
 			}
 		}
 	}
@@ -1453,7 +1552,7 @@
 			create_pop = {
 				culture = panjabi
 				religion = sunni
-				size = 2793200
+				size = 2234560
 			}
 			create_pop = {
 				culture = pashtun
@@ -1463,7 +1562,7 @@
 			create_pop = {
 				culture = panjabi
 				religion = hindu
-				size = 960801
+				size = 768641
 			}
 			create_pop = {
 				culture = hindustani
@@ -1473,11 +1572,11 @@
 			create_pop = {
 				culture = panjabi
 				religion = sikh
-				size = 342400
+				size = 273920
 			}
 			create_pop = {
 				culture = sindi
-				size = 29696
+				size = 23757
 			}
 			create_pop = {
 				culture = baluchi
@@ -1486,18 +1585,18 @@
 			create_pop = {
 				culture = panjabi
 				religion = sunni
-				size = 129618
+				size = 103694
 			}
 			create_pop = {
 				culture = panjabi
 				religion = hindu
-				size = 25610
+				size = 20488
 			}
 			create_pop = {
 				culture = panjabi
 				religion = hindu
 				pop_type = slaves
-				size = 9610
+				size = 7688
 			}
 			create_pop = {
 				culture = rajput
@@ -1505,12 +1604,58 @@
 			}
 			create_pop = {
 				culture = sindi
-				size = 5696
+				size = 4557
 			}
 			create_pop = {
 				culture = panjabi
 				religion = sikh
-				size = 7201
+				size = 5761
+			}
+		}
+		region_state:IDS = {
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 558640
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 192160
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 68480
+			}
+			create_pop = {
+				culture = sindi
+				size = 5939
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 25924
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 5122
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				pop_type = slaves
+				size = 1922
+			}
+			create_pop = {
+				culture = sindi
+				size = 1139
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 1440
 			}
 		}
 	}
@@ -1788,27 +1933,53 @@
 		region_state:DS418 = {
 			create_pop = {
 				culture = sindi
-				size = 1315680
+				size = 1249896
 			}
 			create_pop = {
 				culture = sindi
 				religion = shiite
-				size = 19523
+				size = 18547
 			}
 			create_pop = {
 				culture = sindi
 				religion = hindu
-				size = 198400
+				size = 188480
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = lacustrine_bantu
-				size = 24800
+				size = 23560
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = sindi
-				size = 9600
+				size = 9120
+			}
+		}
+		region_state:KPR = {
+			create_pop = {
+				culture = sindi
+				size = 65784
+			}
+			create_pop = {
+				culture = sindi
+				religion = shiite
+				size = 976
+			}
+			create_pop = {
+				culture = sindi
+				religion = hindu
+				size = 9920
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = lacustrine_bantu
+				size = 1240
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = sindi
+				size = 480
 			}
 		}
 	}
@@ -2285,7 +2456,7 @@
 		region_state:DS420 = {
 			create_pop = {
 				culture = sinhala
-				size = 679366
+				size = 543493
 			}
 			create_pop = {
 				culture = lacustrine_bantu
@@ -2303,7 +2474,7 @@
 			create_pop = {
 				culture = sinhala
 				religion = sunni
-				size = 19200
+				size = 15360
 			}
 			create_pop = {
 				culture = malay
@@ -2315,12 +2486,12 @@
 			}
 			create_pop = {
 				culture = sinhala
-				size = 28960
+				size = 23168
 			}
 			create_pop = {
 				culture = sinhala
 				religion = protestant
-				size = 9600
+				size = 7680
 			}
 			create_pop = {
 				pop_type = slaves
@@ -2330,12 +2501,12 @@
 			create_pop = {
 				pop_type = slaves
 				culture = sinhala
-				size = 5120
+				size = 4096
 			}
 			create_pop = {
 				culture = sinhala
 				religion = sunni
-				size = 42416
+				size = 33933
 			}
 			create_pop = {
 				culture = bedouin
@@ -2371,6 +2542,36 @@
 				culture = afro_antillean
 				religion = catholic
 				size = 2801
+			}
+		}
+		region_state:CEY = {
+			create_pop = {
+				culture = sinhala
+				size = 135873
+			}
+			create_pop = {
+				culture = sinhala
+				religion = sunni
+				size = 3840
+			}
+			create_pop = {
+				culture = sinhala
+				size = 5792
+			}
+			create_pop = {
+				culture = sinhala
+				religion = protestant
+				size = 1920
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = sinhala
+				size = 1024
+			}
+			create_pop = {
+				culture = sinhala
+				religion = sunni
+				size = 8483
 			}
 		}
 	}

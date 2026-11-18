@@ -7,7 +7,7 @@
 			}
 			create_pop = {
 				culture = evenki
-				size = 2400
+				size = 1920
 			}
 			create_pop = {
 				culture = tatar
@@ -25,6 +25,12 @@
 			create_pop = {
 				culture = ukrainian
 				size = 14400
+			}
+		}
+		region_state:SIB = {
+			create_pop = {
+				culture = evenki
+				size = 480
 			}
 		}
 	}
@@ -96,7 +102,7 @@
 		region_state:DS512 = {
 			create_pop = {
 				culture = russian
-				size = 320760
+				size = 256608
 			}
 			create_pop = {
 				culture = ugrian
@@ -109,6 +115,12 @@
 			create_pop = {
 				culture = tatar
 				size = 19800
+			}
+		}
+		region_state:URL = {
+			create_pop = {
+				culture = russian
+				size = 64152
 			}
 		}
 	}
@@ -136,7 +148,7 @@
 		region_state:DS528 = {
 			create_pop = {
 				culture = tuvan
-				size = 43710
+				size = 34968
 			}
 			create_pop = {
 				culture = mongol
@@ -145,6 +157,12 @@
 			create_pop = {
 				culture = mongol
 				size = 2000
+			}
+		}
+		region_state:TUV = {
+			create_pop = {
+				culture = tuvan
+				size = 8742
 			}
 		}
 	}
@@ -172,7 +190,13 @@
 			}
 			create_pop = {
 				culture = evenki
-				size = 26000
+				size = 20800
+			}
+		}
+		region_state:TNS = {
+			create_pop = {
+				culture = evenki
+				size = 5200
 			}
 		}
 	}
@@ -184,7 +208,7 @@
 			}
 			create_pop = {
 				culture = buryat
-				size = 93847
+				size = 75078
 			}
 			create_pop = {
 				culture = evenki
@@ -193,6 +217,12 @@
 			create_pop = {
 				culture = ashkenazi
 				size = 2520
+			}
+		}
+		region_state:BRY = {
+			create_pop = {
+				culture = buryat
+				size = 18769
 			}
 		}
 	}
@@ -240,7 +270,7 @@
 		region_state:DS563 = {
 			create_pop = {
 				culture = ugrian
-				size = 8604
+				size = 6883
 			}
 			create_pop = {
 				culture = russian
@@ -249,6 +279,12 @@
 			create_pop = {
 				culture = tatar
 				size = 250
+			}
+		}
+		region_state:KNT = {
+			create_pop = {
+				culture = ugrian
+				size = 1721
 			}
 		}
 	}
@@ -264,7 +300,19 @@
 			}
 			create_pop = {
 				culture = chukchi
-				size = 15710
+				size = 10054
+			}
+		}
+		region_state:CKC = {
+			create_pop = {
+				culture = chukchi
+				size = 3142
+			}
+		}
+		region_state:KMC = {
+			create_pop = {
+				culture = chukchi
+				size = 2514
 			}
 		}
 	}
@@ -289,12 +337,12 @@
 		region_state:DS521 = {
 			create_pop = {
 				culture = yakut
-				size = 92805
+				size = 74244
 			}
 			create_pop = {
 				culture = yakut
 				religion = animist
-				size = 27200
+				size = 21760
 			}
 			create_pop = {
 				culture = russian
@@ -303,6 +351,17 @@
 			create_pop = {
 				culture = evenki
 				size = 4410
+			}
+		}
+		region_state:YAK = {
+			create_pop = {
+				culture = yakut
+				size = 18561
+			}
+			create_pop = {
+				culture = yakut
+				religion = animist
+				size = 5440
 			}
 		}
 	}
@@ -339,7 +398,7 @@
 			}
 			create_pop = {
 				culture = evenki
-				size = 15298
+				size = 12238
 			}
 			create_pop = {
 				culture = mongol
@@ -348,6 +407,12 @@
 			create_pop = {
 				culture = ashkenazi
 				size = 2036
+			}
+		}
+		region_state:FER = {
+			create_pop = {
+				culture = evenki
+				size = 3060
 			}
 		}
 	}

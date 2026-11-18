@@ -36,7 +36,7 @@
 			create_pop = {
 				culture = cajun
 				religion = catholic
-				size = 35992
+				size = 28794
 			}
 			create_pop = {
 				culture = dixie
@@ -60,7 +60,20 @@
 				pop_type = slaves
 				culture = afro_antillean
 				religion = catholic
-				size = 16000
+				size = 12800
+			}
+		}
+		region_state:LOU = {
+			create_pop = {
+				culture = cajun
+				religion = catholic
+				size = 7198
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = afro_antillean
+				religion = catholic
+				size = 3200
 			}
 		}
 	}
@@ -90,7 +103,13 @@
 			}
 			create_pop = {
 				culture = iroquoian
-				size = 8000
+				size = 6400
+			}
+		}
+		region_state:IRO = {
+			create_pop = {
+				culture = iroquoian
+				size = 1600
 			}
 		}
 	}
@@ -98,12 +117,12 @@
 		region_state:DS234 = {
 			create_pop = {
 				culture = dixie
-				size = 423597
+				size = 338878
 			}
 			create_pop = {
 				culture = dixie
 				religion = catholic
-				size = 48000
+				size = 38400
 			}
 			create_pop = {
 				culture = afro_american
@@ -113,6 +132,17 @@
 				pop_type = slaves
 				culture = afro_american
 				size = 312079
+			}
+		}
+		region_state:CSA = {
+			create_pop = {
+				culture = dixie
+				size = 84719
+			}
+			create_pop = {
+				culture = dixie
+				religion = catholic
+				size = 9600
 			}
 		}
 	}
@@ -439,13 +469,13 @@
 		region_state:COM = {
 			create_pop = {
 				culture = siouan
-				size = 18000
+				size = 14400
 			}
 		}
 		region_state:DS237 = {
 			create_pop = {
 				culture = siouan
-				size = 1600
+				size = 1280
 			}
 			create_pop = {
 				pop_type = slaves
@@ -458,7 +488,21 @@
 			}
 			create_pop = {
 				culture = cherokee
-				size = 40640
+				size = 32512
+			}
+		}
+		region_state:TIS = {
+			create_pop = {
+				culture = siouan
+				size = 3600
+			}
+			create_pop = {
+				culture = siouan
+				size = 320
+			}
+			create_pop = {
+				culture = cherokee
+				size = 8128
 			}
 		}
 	}
@@ -484,7 +528,13 @@
 			}
 			create_pop = {
 				culture = cherokee
-				size = 30136
+				size = 24109
+			}
+		}
+		region_state:CHE = {
+			create_pop = {
+				culture = cherokee
+				size = 6027
 			}
 		}
 	}
@@ -593,7 +643,7 @@
 		region_state:DS244 = {
 			create_pop = {
 				culture = yankee
-				size = 123996
+				size = 99197
 			}
 			create_pop = {
 				culture = algonquian
@@ -610,7 +660,18 @@
 			create_pop = {
 				culture = yankee
 				religion = catholic
-				size = 4004
+				size = 3203
+			}
+		}
+		region_state:UOM = {
+			create_pop = {
+				culture = yankee
+				size = 24799
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 801
 			}
 		}
 	}
@@ -743,13 +804,13 @@
 		region_state:SML = {
 			create_pop = {
 				culture = muskogean
-				size = 10000
+				size = 8000
 			}
 		}
 		region_state:DS250 = {
 			create_pop = {
 				culture = dixie
-				size = 47996
+				size = 38397
 			}
 			create_pop = {
 				culture = afro_american
@@ -762,7 +823,23 @@
 			}
 			create_pop = {
 				culture = muskogean
-				size = 3000
+				size = 2400
+			}
+		}
+		region_state:FLR = {
+			create_pop = {
+				culture = dixie
+				size = 9599
+			}
+		}
+		region_state:MSC = {
+			create_pop = {
+				culture = muskogean
+				size = 2000
+			}
+			create_pop = {
+				culture = muskogean
+				size = 600
 			}
 		}
 	}
@@ -770,12 +847,12 @@
 		region_state:DS251 = {
 			create_pop = {
 				culture = dixie
-				size = 329836
+				size = 263869
 			}
 			create_pop = {
 				culture = dixie
 				religion = jewish
-				size = 1000
+				size = 800
 			}
 			create_pop = {
 				culture = cherokee
@@ -783,12 +860,34 @@
 			}
 			create_pop = {
 				culture = afro_american
-				size = 2620
+				size = 2096
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_american
-				size = 256172
+				size = 204938
+			}
+		}
+		region_state:ASA = {
+			create_pop = {
+				culture = afro_american
+				size = 524
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = afro_american
+				size = 51234
+			}
+		}
+		region_state:GRG = {
+			create_pop = {
+				culture = dixie
+				size = 65967
+			}
+			create_pop = {
+				culture = dixie
+				religion = jewish
+				size = 200
 			}
 		}
 	}
@@ -923,7 +1022,7 @@
 		region_state:DS259 = {
 			create_pop = {
 				culture = yankee
-				size = 754484
+				size = 603587
 			}
 			create_pop = {
 				culture = afro_american
@@ -936,7 +1035,18 @@
 			create_pop = {
 				culture = yankee
 				religion = catholic
-				size = 28400
+				size = 22720
+			}
+		}
+		region_state:NEN = {
+			create_pop = {
+				culture = yankee
+				size = 150897
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 5680
 			}
 		}
 	}
@@ -981,7 +1091,7 @@
 		region_state:DS263 = {
 			create_pop = {
 				culture = dixie
-				size = 492500
+				size = 394000
 			}
 			create_pop = {
 				culture = afro_american
@@ -997,26 +1107,50 @@
 				size = 3644
 			}
 		}
+		region_state:NCR = {
+			create_pop = {
+				culture = dixie
+				size = 98500
+			}
+		}
 	}
 	s:STATE_UTAH = {
 		region_state:UTE = {
 			create_pop = {
 				culture = paiute
-				size = 3000
+				size = 2850
 			}
 			create_pop = {
 				culture = paiute
-				size = 11000
+				size = 10450
 			}
 		}
 		region_state:NVJ = {
 			create_pop = {
 				culture = paiute
-				size = 2000
+				size = 1900
 			}
 			create_pop = {
 				culture = navajo
-				size = 4000
+				size = 3800
+			}
+		}
+		region_state:DES = {
+			create_pop = {
+				culture = paiute
+				size = 150
+			}
+			create_pop = {
+				culture = paiute
+				size = 550
+			}
+			create_pop = {
+				culture = paiute
+				size = 100
+			}
+			create_pop = {
+				culture = navajo
+				size = 200
 			}
 		}
 	}
@@ -1024,12 +1158,12 @@
 		region_state:DS264 = {
 			create_pop = {
 				culture = dixie
-				size = 253836
+				size = 203069
 			}
 			create_pop = {
 				culture = dixie
 				religion = jewish
-				size = 1000
+				size = 800
 			}
 			create_pop = {
 				culture = cherokee
@@ -1043,6 +1177,17 @@
 				pop_type = slaves
 				culture = afro_american
 				size = 318693
+			}
+		}
+		region_state:SCR = {
+			create_pop = {
+				culture = dixie
+				size = 50767
+			}
+			create_pop = {
+				culture = dixie
+				religion = jewish
+				size = 200
 			}
 		}
 	}
@@ -1318,7 +1463,13 @@
 			}
 			create_pop = {
 				culture = anglo_canadian
-				size = 39996
+				size = 31997
+			}
+		}
+		region_state:NEW = {
+			create_pop = {
+				culture = anglo_canadian
+				size = 7999
 			}
 		}
 	}
@@ -1362,29 +1513,55 @@
 		region_state:ATB = {
 			create_pop = {
 				culture = athabaskan
-				size = 35200
+				size = 33440
 			}
 		}
 		region_state:DS271 = {
 			create_pop = {
 				culture = anglo_canadian
-				size = 6500
+				size = 6175
 			}
 			create_pop = {
 				culture = salish
-				size = 27396
+				size = 26026
 			}
 			create_pop = {
 				culture = athabaskan
-				size = 7000
+				size = 6650
 			}
 			create_pop = {
 				culture = anglo_canadian
-				size = 1500
+				size = 1425
 			}
 			create_pop = {
 				culture = athabaskan
-				size = 13000
+				size = 12350
+			}
+		}
+		region_state:COL = {
+			create_pop = {
+				culture = athabaskan
+				size = 1760
+			}
+			create_pop = {
+				culture = anglo_canadian
+				size = 325
+			}
+			create_pop = {
+				culture = salish
+				size = 1370
+			}
+			create_pop = {
+				culture = athabaskan
+				size = 350
+			}
+			create_pop = {
+				culture = anglo_canadian
+				size = 75
+			}
+			create_pop = {
+				culture = athabaskan
+				size = 650
 			}
 		}
 	}
@@ -1456,7 +1633,7 @@
 			create_pop = {
 				culture = metis
 				religion = protestant
-				size = 3197
+				size = 2558
 			}
 			create_pop = {
 				culture = athabaskan
@@ -1464,7 +1641,18 @@
 			}
 			create_pop = {
 				culture = metis
-				size = 16003
+				size = 12802
+			}
+		}
+		region_state:MTC = {
+			create_pop = {
+				culture = metis
+				religion = protestant
+				size = 639
+			}
+			create_pop = {
+				culture = metis
+				size = 3201
 			}
 		}
 	}
@@ -1494,7 +1682,13 @@
 		region_state:DS276 = {
 			create_pop = {
 				culture = inuit
-				size = 11980
+				size = 9584
+			}
+		}
+		region_state:NNV = {
+			create_pop = {
+				culture = inuit
+				size = 2396
 			}
 		}
 	}
@@ -1652,7 +1846,13 @@
 			}
 			create_pop = {
 				culture = pueblo
-				size = 18000
+				size = 14400
+			}
+		}
+		region_state:PUE = {
+			create_pop = {
+				culture = pueblo
+				size = 3600
 			}
 		}
 	}
@@ -1664,7 +1864,13 @@
 			}
 			create_pop = {
 				culture = mexican
-				size = 11996
+				size = 9597
+			}
+		}
+		region_state:CAL = {
+			create_pop = {
+				culture = mexican
+				size = 2399
 			}
 		}
 	}
@@ -1700,7 +1906,7 @@
 		region_state:DS283 = {
 			create_pop = {
 				culture = mexican
-				size = 121499
+				size = 97199
 			}
 			create_pop = {
 				culture = oodham
@@ -1714,6 +1920,12 @@
 			create_pop = {
 				culture = afro_caribeno
 				size = 6000
+			}
+		}
+		region_state:RIO = {
+			create_pop = {
+				culture = mexican
+				size = 24300
 			}
 		}
 	}
@@ -1781,15 +1993,27 @@
 		region_state:DS285 = {
 			create_pop = {
 				culture = mexican
-				size = 226764
+				size = 181411
 			}
 			create_pop = {
 				culture = mayan
-				size = 388804
+				size = 311043
 			}
 			create_pop = {
 				culture = afro_caribeno
 				size = 1400
+			}
+		}
+		region_state:MAY = {
+			create_pop = {
+				culture = mayan
+				size = 77761
+			}
+		}
+		region_state:YUC = {
+			create_pop = {
+				culture = mexican
+				size = 45353
 			}
 		}
 	}
@@ -1820,24 +2044,62 @@
 		region_state:DS286 = {
 			create_pop = {
 				culture = mexican
-				size = 610789
+				size = 580250
 			}
 			create_pop = {
 				culture = mixtec
 				religion = catholic
-				size = 31997
+				size = 24318
 			}
 			create_pop = {
 				culture = nahua
-				size = 551683
+				size = 419279
 			}
 			create_pop = {
 				culture = zapotec
-				size = 211203
+				size = 160514
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 43200
+				size = 41040
+			}
+		}
+		region_state:NAH = {
+			create_pop = {
+				culture = mixtec
+				religion = catholic
+				size = 6399
+			}
+			create_pop = {
+				culture = nahua
+				size = 110337
+			}
+			create_pop = {
+				culture = zapotec
+				size = 42241
+			}
+		}
+		region_state:SC1 = {
+			create_pop = {
+				culture = mexican
+				size = 30539
+			}
+			create_pop = {
+				culture = mixtec
+				religion = catholic
+				size = 1280
+			}
+			create_pop = {
+				culture = nahua
+				size = 22067
+			}
+			create_pop = {
+				culture = zapotec
+				size = 8448
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 2160
 			}
 		}
 	}

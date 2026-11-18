@@ -23,6 +23,7 @@ After regenerating, check the diff of the output and the report.
 - In states with a vanilla d-tag, c-tag land is "colonial" if the owner's primary cultures aren't homeland cultures there; **colonial land goes back to the largest d-tag** in that state. Core land goes to the DS tag.
 - C-tags keep **20%** (`C_TAG_POP_SHARE`) of their own vanilla pops in the capital state; everything else goes to the new landowner.
 - C-tags keep **vanilla tech**, laws and characters.
+- **Releasables become one-province nations too**: every tag not present at start, except formables (anything in `common/country_formation`, majors and minors) and decentralised/dynamic tags. Each takes its capital state's city hub, or the next free province if an existing or new c-tag holds the hub. The province comes from the DS tag or d-tag there, which always keeps at least one province. Tech, laws, tax and pop wealth are copied from the province's vanilla c-tag owner. They take 20% of their own cultures' pops in that state (5% of everyone if none of their cultures live there). Same colonisation package as other c-tags.
 - DS tags copy vanilla decentralised nations (Noongar, Hehe, Maasai): tier-6 tech, principality, traditional politics. Keep them matching vanilla d-tags.
 - Starting diplomacy, treaties, power blocs, armies, lobbies and historical trade are wiped.
 
