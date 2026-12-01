@@ -217,11 +217,11 @@
 			create_pop = {
 				culture = bengali
 				religion = hindu
-				size = 5692400
+				size = 4553920
 			}
 			create_pop = {
 				culture = bengali
-				size = 14617600
+				size = 11694080
 			}
 			create_pop = {
 				culture = pathan
@@ -230,18 +230,18 @@
 			create_pop = {
 				culture = bengali
 				religion = theravada
-				size = 154080
+				size = 123264
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = bengali
 				religion = hindu
-				size = 299600
+				size = 239680
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = bengali
-				size = 770400
+				size = 616320
 			}
 			create_pop = {
 				culture = british
@@ -252,6 +252,33 @@
 				culture = scottish
 				size = 301
 				pop_type = bureaucrats
+			}
+		}
+		region_state:BGL = {
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 1138480
+			}
+			create_pop = {
+				culture = bengali
+				size = 2923520
+			}
+			create_pop = {
+				culture = bengali
+				religion = theravada
+				size = 30816
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = bengali
+				religion = hindu
+				size = 59920
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = bengali
+				size = 154080
 			}
 		}
 	}

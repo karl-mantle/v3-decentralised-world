@@ -296,7 +296,7 @@ C-tag capitals (tag, state, province, own vanilla capital?):
   ZAI  STATE_YEMEN                      x49FCAB  
   ZUL  STATE_ZULULAND                   x41C070  
 
-New one-province nations: 186 (tag, state, province, province taken from, tech/laws copied from)
+New one-province nations: 188 (tag, state, province, province taken from, tech/laws copied from)
   AGJ  STATE_PERNAMBUCO                 x0E7CA9  from DS31   copy BRZ
   AHU  STATE_SOUTHERN_ANHUI             x36029B  from DS154  copy CHI
   ALA  STATE_HIGHLANDS                  xCCBBD1  from DS09   copy ENG
@@ -315,6 +315,7 @@ New one-province nations: 186 (tag, state, province, province taken from, tech/l
   AZB  STATE_AZERBAIJAN                 x6EB08E  from DS121  copy RUS
   BAH  STATE_BAHAMAS                    x686279  from DS103  copy ENG
   BEI  STATE_BEIJING                    xB00D9D  from DS154  copy CHI
+  BGL  STATE_EAST_BENGAL                xD2E951  from DS138  copy BIC
   BHI  STATE_BAHIA                      x4695F8  from DS31   copy BRZ
   BIH  STATE_BIHAR                      x21B060  from DS137  copy BIC
   BKR  STATE_UFA                        xF413F5  from DS127  copy RUS
@@ -483,23 +484,23 @@ New one-province nations: 186 (tag, state, province, province taken from, tech/l
   YUZ  STATE_FORMOSA                    xE73B31  from DS160  copy CHI
   ZAN  STATE_ZANZIBAR                   xE020B0  from DS68   copy OMA
   ZHI  STATE_ZHILI                      xF54194  from DS154  copy CHI
+  ZIM  STATE_ZAMBEZIA                   xF0ABE1  from MSK    copy POR
 Skipped (no free province in capital state): 0
 
-Defined in vanilla but not on the map: 100
+Defined in vanilla but not on the map: 98
   major formable (5):
     FND  Federation of the Andes          STATE_PANAMA
     GER  Germany                          STATE_BRANDENBURG
     ITA  Italy                            STATE_LAZIO
     SCA  Scandinavia                      STATE_SVEALAND
     YUG  Yugoslavia                       STATE_WESTERN_SERBIA
-  formable (53):
+  formable (51):
     AFG  Afghanistan                      STATE_KABUL
     ALD  Algeria                          STATE_ALGIERS
     AOT  Aotearoa                         STATE_NORTH_ISLAND
     ARA  Arabia                           STATE_HEDJAZ
     AST  Australia                        STATE_NEW_SOUTH_WALES
     ATL  Antillean Confederation          STATE_SANTO_DOMINGO
-    BGL  Bengal                           STATE_EAST_BENGAL
     BHT  India                            STATE_DELHI
     BLH  Baluchistan                      STATE_BALUCHISTAN
     BYZ  Byzantium                        STATE_EASTERN_THRACE
@@ -545,7 +546,6 @@ Defined in vanilla but not on the map: 100
     UZB  Uzbekistan                       STATE_FERGANA
     WIN  West Indies                      STATE_WEST_INDIES
     YEM  Yemen                            STATE_YEMEN
-    ZIM  Zimbabwe                         STATE_ZAMBEZIA
   decentralised (41):
     BJA  Beja                             STATE_DONGOLA
     BSS  Bassa                            STATE_LIBERIA

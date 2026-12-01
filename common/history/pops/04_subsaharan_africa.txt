@@ -3730,7 +3730,7 @@
 			}
 			create_pop = {
 				culture = shona
-				size = 96004
+				size = 76803
 			}
 			create_pop = {
 				culture = lacustrine_bantu
@@ -3750,7 +3750,7 @@
 			}
 			create_pop = {
 				culture = shona
-				size = 96004
+				size = 76803
 			}
 			create_pop = {
 				culture = lacustrine_bantu
@@ -3762,11 +3762,11 @@
 			}
 			create_pop = {
 				culture = nguni
-				size = 23500
+				size = 18800
 			}
 			create_pop = {
 				culture = shona
-				size = 109900
+				size = 87920
 			}
 			create_pop = {
 				culture = sena
@@ -3785,7 +3785,7 @@
 		region_state:MNC = {
 			create_pop = {
 				culture = shona
-				size = 200000
+				size = 160000
 			}
 			create_pop = {
 				culture = sena
@@ -3809,7 +3809,33 @@
 		region_state:MTP = {
 			create_pop = {
 				culture = shona
-				size = 63000
+				size = 50400
+			}
+		}
+		region_state:ZIM = {
+			create_pop = {
+				culture = shona
+				size = 19201
+			}
+			create_pop = {
+				culture = shona
+				size = 19201
+			}
+			create_pop = {
+				culture = nguni
+				size = 4700
+			}
+			create_pop = {
+				culture = shona
+				size = 21980
+			}
+			create_pop = {
+				culture = shona
+				size = 40000
+			}
+			create_pop = {
+				culture = shona
+				size = 12600
 			}
 		}
 	}

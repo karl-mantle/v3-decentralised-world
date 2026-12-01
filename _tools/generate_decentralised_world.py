@@ -61,7 +61,7 @@ HISTORY_GLOBAL_DROP = ("add_journal_entry", "add_contextless_journal_entry", "tr
 # starting tags swapped for another tag everywhere in vanilla history (land, pops, laws, characters...)
 TAG_REPLACEMENTS = {"GBR": "ENG"}
 # formables that still spawn as one-province nations like releasables
-FORMABLES_AS_RELEASABLES = {"IRE"}
+FORMABLES_AS_RELEASABLES = {"IRE", "ZIM", "BGL"}
 MOD_NAME = "Decentralised World"
 SUPPORTED_VERSION = "1.15.*"
 # -------------------------------------------------------------------------
