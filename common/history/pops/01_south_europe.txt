@@ -1,6 +1,6 @@
 ﻿POPS = {
 	s:STATE_LOMBARDY = {
-		region_state:DS76 = {
+		region_state:DS21 = {
 			create_pop = {
 				culture = north_italian
 				size = 1521278
@@ -50,7 +50,7 @@
 				size = 561
 			}
 		}
-		region_state:DS77 = {
+		region_state:DS21 = {
 			create_pop = {
 				culture = north_italian
 				size = 1893750
@@ -67,7 +67,7 @@
 		}
 	}
 	s:STATE_SARDINIA = {
-		region_state:DS78 = {
+		region_state:DS23 = {
 			create_pop = {
 				culture = south_italian
 				size = 524084
@@ -75,7 +75,7 @@
 		}
 	}
 	s:STATE_MALTA = {
-		region_state:DS79 = {
+		region_state:DS24 = {
 			create_pop = {
 				culture = maltese
 				size = 93754
@@ -93,7 +93,7 @@
 		}
 	}
 	s:STATE_UMBRIA = {
-		region_state:DS80 = {
+		region_state:DS23 = {
 			create_pop = {
 				culture = south_italian
 				size = 451000
@@ -101,7 +101,7 @@
 		}
 	}
 	s:STATE_CORSICA = {
-		region_state:DS81 = {
+		region_state:DS25 = {
 			create_pop = {
 				culture = corsican
 				size = 152432
@@ -139,7 +139,7 @@
 				size = 511479
 			}
 		}
-		region_state:DS82 = {
+		region_state:DS23 = {
 			create_pop = {
 				culture = south_italian
 				size = 2045917
@@ -147,7 +147,7 @@
 		}
 	}
 	s:STATE_CALABRIA = {
-		region_state:DS83 = {
+		region_state:DS23 = {
 			create_pop = {
 				culture = south_italian
 				size = 882848
@@ -155,7 +155,7 @@
 		}
 	}
 	s:STATE_APULIA = {
-		region_state:DS84 = {
+		region_state:DS23 = {
 			create_pop = {
 				culture = south_italian
 				size = 1284392
@@ -163,7 +163,7 @@
 		}
 	}
 	s:STATE_ABRUZZO = {
-		region_state:DS85 = {
+		region_state:DS23 = {
 			create_pop = {
 				culture = south_italian
 				size = 660448
@@ -171,7 +171,7 @@
 		}
 	}
 	s:STATE_SAVOY = {
-		region_state:DS86 = {
+		region_state:DS13 = {
 			create_pop = {
 				culture = french
 				size = 92032
@@ -211,7 +211,7 @@
 				size = 129680
 			}
 		}
-		region_state:DS87 = {
+		region_state:DS21 = {
 			create_pop = {
 				culture = north_italian
 				size = 377603
@@ -238,7 +238,7 @@
 				size = 1399
 			}
 		}
-		region_state:DS88 = {
+		region_state:DS21 = {
 			create_pop = {
 				culture = north_italian
 				size = 1300320
@@ -251,7 +251,7 @@
 		}
 	}
 	s:STATE_ROMAGNA = {
-		region_state:DS89 = {
+		region_state:DS21 = {
 			create_pop = {
 				culture = north_italian
 				size = 803600
@@ -270,7 +270,7 @@
 				size = 1119
 			}
 		}
-		region_state:DS90 = {
+		region_state:DS23 = {
 			create_pop = {
 				culture = south_italian
 				size = 1067094
@@ -283,7 +283,7 @@
 		}
 	}
 	s:STATE_VENETIA = {
-		region_state:DS91 = {
+		region_state:DS21 = {
 			create_pop = {
 				culture = north_italian
 				size = 1484157
@@ -307,7 +307,7 @@
 		}
 	}
 	s:STATE_SICILY = {
-		region_state:DS92 = {
+		region_state:DS23 = {
 			create_pop = {
 				culture = south_italian
 				size = 1647596
@@ -321,7 +321,7 @@
 				size = 315772
 			}
 		}
-		region_state:DS93 = {
+		region_state:DS26 = {
 			create_pop = {
 				culture = spanish
 				size = 1010469
@@ -335,7 +335,7 @@
 		}
 	}
 	s:STATE_GALICIA = {
-		region_state:DS94 = {
+		region_state:DS27 = {
 			create_pop = {
 				culture = galician
 				size = 1065181
@@ -357,7 +357,7 @@
 		}
 	}
 	s:STATE_ASTURIAS = {
-		region_state:DS542 = {
+		region_state:DS189 = {
 			create_pop = {
 				culture = asturleonese
 				size = 291550
@@ -379,7 +379,7 @@
 		}
 	}
 	s:STATE_OLD_CASTILE = {
-		region_state:DS95 = {
+		region_state:DS26 = {
 			create_pop = {
 				culture = spanish
 				size = 1254058
@@ -401,7 +401,7 @@
 				size = 58827
 			}
 		}
-		region_state:DS96 = {
+		region_state:DS28 = {
 			create_pop = {
 				culture = spanish
 				size = 183202
@@ -419,7 +419,7 @@
 		}
 	}
 	s:STATE_ARAGON = {
-		region_state:DS97 = {
+		region_state:DS26 = {
 			create_pop = {
 				culture = spanish
 				size = 389486
@@ -445,7 +445,7 @@
 		}
 	}
 	s:STATE_CATALONIA = {
-		region_state:DS98 = {
+		region_state:DS29 = {
 			create_pop = {
 				culture = catalan
 				size = 740880
@@ -471,7 +471,7 @@
 		}
 	}
 	s:STATE_BALEARIC_ISLANDS = {
-		region_state:DS99 = {
+		region_state:DS29 = {
 			create_pop = {
 				culture = catalan
 				size = 211167
@@ -483,7 +483,7 @@
 		}
 	}
 	s:STATE_LOWER_ANDALUSIA = {
-		region_state:DS100 = {
+		region_state:DS26 = {
 			create_pop = {
 				culture = spanish
 				size = 972793
@@ -497,7 +497,7 @@
 		}
 	}
 	s:STATE_UPPER_ANDALUSIA = {
-		region_state:DS101 = {
+		region_state:DS26 = {
 			create_pop = {
 				culture = spanish
 				size = 1188141
@@ -529,7 +529,7 @@
 		}
 	}
 	s:STATE_EXTREMADURA = {
-		region_state:DS102 = {
+		region_state:DS26 = {
 			create_pop = {
 				culture = spanish
 				size = 508179
@@ -541,7 +541,7 @@
 		}
 	}
 	s:STATE_VALENCIA = {
-		region_state:DS103 = {
+		region_state:DS29 = {
 			create_pop = {
 				culture = catalan
 				size = 764685
@@ -553,7 +553,7 @@
 		}
 	}
 	s:STATE_MURCIA = {
-		region_state:DS587 = {
+		region_state:DS26 = {
 			create_pop = {
 				culture = spanish
 				size = 464203
@@ -565,7 +565,7 @@
 		}
 	}
 	s:STATE_LEON = {
-		region_state:DS588 = {
+		region_state:DS189 = {
 			create_pop = {
 				culture = spanish
 				size = 260024
@@ -587,7 +587,7 @@
 		}
 	}
 	s:STATE_CANARY_ISLANDS = {
-		region_state:DS597 = {
+		region_state:DS26 = {
 			create_pop = {
 				culture = spanish
 				size = 231268
@@ -595,7 +595,7 @@
 		}
 	}
 	s:STATE_BEIRA = {
-		region_state:DS104 = {
+		region_state:DS30 = {
 			create_pop = {
 				culture = portuguese
 				size = 1106122
@@ -609,7 +609,7 @@
 				size = 158202
 			}
 		}
-		region_state:DS105 = {
+		region_state:DS30 = {
 			create_pop = {
 				culture = portuguese
 				size = 632810
@@ -617,7 +617,7 @@
 		}
 	}
 	s:STATE_ALENTEJO = {
-		region_state:DS106 = {
+		region_state:DS30 = {
 			create_pop = {
 				culture = portuguese
 				size = 457012
@@ -625,7 +625,7 @@
 		}
 	}
 	s:STATE_ENTRE_DOURO_E_MINHO = {
-		region_state:DS589 = {
+		region_state:DS30 = {
 			create_pop = {
 				culture = portuguese
 				size = 1194781
@@ -637,7 +637,7 @@
 		}
 	}
 	s:STATE_CAPE_VERDE = {
-		region_state:DS107 = {
+		region_state:DS31 = {
 			create_pop = {
 				culture = portuguese
 				pop_type = aristocrats
@@ -659,7 +659,7 @@
 		}
 	}
 	s:STATE_MADEIRA = {
-		region_state:DS599 = {
+		region_state:DS30 = {
 			create_pop = {
 				culture = portuguese
 				size = 110202
@@ -667,7 +667,7 @@
 		}
 	}
 	s:STATE_AZORES = {
-		region_state:DS598 = {
+		region_state:DS30 = {
 			create_pop = {
 				culture = portuguese
 				size = 210532
@@ -711,7 +711,7 @@
 				size = 3200
 			}
 		}
-		region_state:DS108 = {
+		region_state:DS32 = {
 			create_pop = {
 				culture = turkish
 				size = 666397
@@ -749,7 +749,7 @@
 		}
 	}
 	s:STATE_DOBRUDJA = {
-		region_state:DS109 = {
+		region_state:DS33 = {
 			create_pop = {
 				culture = turkish
 				size = 59044
@@ -793,7 +793,7 @@
 		}
 	}
 	s:STATE_ALBANIA = {
-		region_state:DS110 = {
+		region_state:DS34 = {
 			create_pop = {
 				culture = albanian
 				size = 803846
@@ -831,7 +831,7 @@
 		}
 	}
 	s:STATE_BOSNIA = {
-		region_state:DS111 = {
+		region_state:DS35 = {
 			create_pop = {
 				culture = bosniak
 				size = 243926
@@ -857,7 +857,7 @@
 		}
 	}
 	s:STATE_NORTHERN_THRACE = {
-		region_state:DS112 = {
+		region_state:DS33 = {
 			create_pop = {
 				culture = turkish
 				size = 273408
@@ -882,7 +882,7 @@
 		}
 	}
 	s:STATE_BULGARIA = {
-		region_state:DS113 = {
+		region_state:DS33 = {
 			create_pop = {
 				culture = turkish
 				size = 210404
@@ -904,7 +904,7 @@
 		}
 	}
 	s:STATE_SLOVENIA = {
-		region_state:DS114 = {
+		region_state:DS36 = {
 			create_pop = {
 				culture = slovene
 				size = 371520
@@ -922,7 +922,7 @@
 		}
 	}
 	s:STATE_DALMATIA = {
-		region_state:DS115 = {
+		region_state:DS37 = {
 			create_pop = {
 				culture = croat
 				size = 297796
@@ -961,7 +961,7 @@
 				size = 35200
 			}
 		}
-		region_state:DS116 = {
+		region_state:DS37 = {
 			create_pop = {
 				culture = croat
 				size = 450874
@@ -986,7 +986,7 @@
 		}
 	}
 	s:STATE_SLAVONIA = {
-		region_state:DS117 = {
+		region_state:DS37 = {
 			create_pop = {
 				culture = croat
 				size = 282048
@@ -1006,7 +1006,7 @@
 		}
 	}
 	s:STATE_ISTRIA = {
-		region_state:DS118 = {
+		region_state:DS36 = {
 			create_pop = {
 				culture = north_italian
 				size = 158240
@@ -1050,7 +1050,7 @@
 				size = 760
 			}
 		}
-		region_state:DS119 = {
+		region_state:DS35 = {
 			create_pop = {
 				culture = bosniak
 				size = 23196
@@ -1108,7 +1108,7 @@
 				size = 182
 			}
 		}
-		region_state:DS120 = {
+		region_state:DS35 = {
 			create_pop = {
 				culture = serb
 				size = 349283
@@ -1148,7 +1148,7 @@
 		}
 	}
 	s:STATE_EASTERN_SERBIA = {
-		region_state:DS121 = {
+		region_state:DS35 = {
 			create_pop = {
 				culture = serb
 				size = 203567
@@ -1188,7 +1188,7 @@
 		}
 	}
 	s:STATE_KOSOVO = {
-		region_state:DS585 = {
+		region_state:DS34 = {
 			create_pop = {
 				culture = albanian
 				size = 167012
@@ -1217,7 +1217,7 @@
 		}
 	}
 	s:STATE_CRETE = {
-		region_state:DS122 = {
+		region_state:DS38 = {
 			create_pop = {
 				culture = turkish
 				size = 59992
@@ -1235,7 +1235,7 @@
 		}
 	}
 	s:STATE_WEST_AEGEAN_ISLANDS = {
-		region_state:DS123 = {
+		region_state:DS38 = {
 			create_pop = {
 				culture = greek
 				size = 80404
@@ -1243,7 +1243,7 @@
 		}
 	}
 	s:STATE_EAST_AEGEAN_ISLANDS = {
-		region_state:DS596 = {
+		region_state:DS38 = {
 			create_pop = {
 				culture = turkish
 				size = 8992
@@ -1265,7 +1265,7 @@
 				size = 127518
 			}
 		}
-		region_state:DS124 = {
+		region_state:DS38 = {
 			create_pop = {
 				culture = greek
 				size = 510074
@@ -1273,7 +1273,7 @@
 		}
 	}
 	s:STATE_THESSALIA = {
-		region_state:DS125 = {
+		region_state:DS38 = {
 			create_pop = {
 				culture = turkish
 				size = 76208
@@ -1298,7 +1298,7 @@
 		}
 	}
 	s:STATE_SKOPIA = {
-		region_state:DS126 = {
+		region_state:DS33 = {
 			create_pop = {
 				culture = turkish
 				size = 157296
@@ -1322,7 +1322,7 @@
 		}
 	}
 	s:STATE_MACEDONIA = {
-		region_state:DS127 = {
+		region_state:DS38 = {
 			create_pop = {
 				culture = turkish
 				size = 84000
@@ -1352,7 +1352,7 @@
 		}
 	}
 	s:STATE_WESTERN_THRACE = {
-		region_state:DS128 = {
+		region_state:DS38 = {
 			create_pop = {
 				culture = turkish
 				size = 274808
@@ -1392,7 +1392,7 @@
 				size = 400
 			}
 		}
-		region_state:DS129 = {
+		region_state:DS38 = {
 			create_pop = {
 				culture = greek
 				size = 149123
@@ -1408,7 +1408,7 @@
 		}
 	}
 	s:STATE_PELOPONNESE = {
-		region_state:DS130 = {
+		region_state:DS38 = {
 			create_pop = {
 				culture = greek
 				size = 221996

@@ -14,7 +14,7 @@
 				size = 400
 			}
 		}
-		region_state:DS384 = {
+		region_state:DS123 = {
 			create_pop = {
 				culture = dagestani
 				size = 69680
@@ -90,7 +90,7 @@
 				size = 10000
 			}
 		}
-		region_state:DS385 = {
+		region_state:DS124 = {
 			create_pop = {
 				culture = circassian
 				size = 149000
@@ -126,7 +126,7 @@
 		}
 	}
 	s:STATE_ARMENIA = {
-		region_state:DS386 = {
+		region_state:DS125 = {
 			create_pop = {
 				culture = armenian
 				size = 108276
@@ -169,7 +169,7 @@
 		}
 	}
 	s:STATE_AZERBAIJAN = {
-		region_state:DS387 = {
+		region_state:DS121 = {
 			create_pop = {
 				culture = azerbaijani
 				size = 72196
@@ -244,7 +244,7 @@
 				size = 4800
 			}
 		}
-		region_state:DS388 = {
+		region_state:DS126 = {
 			create_pop = {
 				culture = georgian
 				size = 580950
@@ -314,7 +314,7 @@
 		}
 	}
 	s:STATE_SAMARA = {
-		region_state:DS389 = {
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 700000
@@ -368,7 +368,7 @@
 		}
 	}
 	s:STATE_KAZAN = {
-		region_state:DS390 = {
+		region_state:DS127 = {
 			create_pop = {
 				culture = tatar
 				size = 293580
@@ -439,7 +439,7 @@
 		}
 	}
 	s:STATE_SARATOV = {
-		region_state:DS391 = {
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 909377
@@ -473,7 +473,7 @@
 		}
 	}
 	s:STATE_ASTRAKHAN = {
-		region_state:DS527 = {
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 205000
@@ -552,7 +552,7 @@
 				size = 240
 			}
 		}
-		region_state:DS392 = {
+		region_state:DS128 = {
 			create_pop = {
 				culture = kazak
 				size = 40960
@@ -576,7 +576,7 @@
 		}
 	}
 	s:STATE_AKTOBE = {
-		region_state:DS551 = {
+		region_state:DS128 = {
 			create_pop = {
 				culture = kazak
 				size = 126349
@@ -598,7 +598,7 @@
 				size = 684
 			}
 		}
-		region_state:DS398 = {
+		region_state:DS128 = {
 			create_pop = {
 				culture = kazak
 				size = 156099
@@ -618,7 +618,7 @@
 		}
 	}
 	s:STATE_AKMOLINSK = {
-		region_state:DS399 = {
+		region_state:DS128 = {
 			create_pop = {
 				culture = kazak
 				size = 113348
@@ -642,7 +642,7 @@
 		}
 	}
 	s:STATE_JETISY = {
-		region_state:DS540 = {
+		region_state:DS128 = {
 			create_pop = {
 				culture = kazak
 				size = 50642
@@ -702,7 +702,7 @@
 				size = 2010
 			}
 		}
-		region_state:DS393 = {
+		region_state:DS129 = {
 			create_pop = {
 				culture = uzbek
 				size = 342774
@@ -793,7 +793,7 @@
 				size = 1000
 			}
 		}
-		region_state:DS394 = {
+		region_state:DS129 = {
 			create_pop = {
 				culture = uzbek
 				size = 553917
@@ -842,7 +842,7 @@
 		}
 	}
 	s:STATE_TAJIKISTAN = {
-		region_state:DS395 = {
+		region_state:DS130 = {
 			create_pop = {
 				culture = tajik
 				size = 181004
@@ -890,7 +890,7 @@
 		}
 	}
 	s:STATE_KIRGHIZIA = {
-		region_state:DS396 = {
+		region_state:DS131 = {
 			create_pop = {
 				culture = kirgiz
 				size = 182150
@@ -969,7 +969,7 @@
 				size = 1021
 			}
 		}
-		region_state:DS550 = {
+		region_state:DS128 = {
 			create_pop = {
 				culture = kazak
 				size = 136096
@@ -1072,7 +1072,7 @@
 				size = 2444
 			}
 		}
-		region_state:DS549 = {
+		region_state:DS129 = {
 			create_pop = {
 				culture = uzbek
 				size = 432474
@@ -1117,7 +1117,7 @@
 				size = 44021
 			}
 		}
-		region_state:DS397 = {
+		region_state:DS132 = {
 			create_pop = {
 				culture = turkmen
 				size = 38403
@@ -1180,7 +1180,7 @@
 				size = 500
 			}
 		}
-		region_state:DS400 = {
+		region_state:DS133 = {
 			create_pop = {
 				culture = pashtun
 				size = 64026
@@ -1428,7 +1428,7 @@
 				size = 2200
 			}
 		}
-		region_state:DS613 = {
+		region_state:DS133 = {
 			create_pop = {
 				culture = tajik
 				size = 56138
@@ -1518,7 +1518,7 @@
 				size = 881
 			}
 		}
-		region_state:DS402 = {
+		region_state:DS133 = {
 			create_pop = {
 				culture = pashtun
 				size = 504989
@@ -1605,7 +1605,7 @@
 				size = 4038
 			}
 		}
-		region_state:DS610 = {
+		region_state:DS118 = {
 			create_pop = {
 				culture = persian
 				size = 385610
@@ -1643,7 +1643,7 @@
 		}
 	}
 	s:STATE_NORTHERN_BALUCHISTAN = {
-		region_state:DS609 = {
+		region_state:DS119 = {
 			create_pop = {
 				culture = baluchi
 				size = 21400
@@ -1727,7 +1727,7 @@
 				pop_type = slaves
 			}
 		}
-		region_state:DS611 = {
+		region_state:DS130 = {
 			create_pop = {
 				culture = tajik
 				size = 65617
@@ -1833,7 +1833,7 @@
 		}
 	}
 	s:STATE_QUETTA = {
-		region_state:DS612 = {
+		region_state:DS133 = {
 			create_pop = {
 				culture = pashtun
 				size = 75779
@@ -1885,7 +1885,7 @@
 		}
 	}
 	s:STATE_CENTRAL_HIGHLANDS = {
-		region_state:DS401 = {
+		region_state:DS134 = {
 			create_pop = {
 				culture = hazara
 				size = 32960
@@ -2005,7 +2005,7 @@
 				size = 1400
 			}
 		}
-		region_state:DS403 = {
+		region_state:DS119 = {
 			create_pop = {
 				culture = baluchi
 				size = 225432
@@ -2142,7 +2142,7 @@
 				size = 20000
 			}
 		}
-		region_state:DS404 = {
+		region_state:DS135 = {
 			create_pop = {
 				culture = tibetan
 				size = 1376000
@@ -2155,7 +2155,7 @@
 		}
 	}
 	s:STATE_NGARI = {
-		region_state:DS405 = {
+		region_state:DS135 = {
 			create_pop = {
 				culture = tibetan
 				size = 824000
@@ -2187,7 +2187,7 @@
 				size = 153602
 			}
 		}
-		region_state:DS406 = {
+		region_state:DS136 = {
 			create_pop = {
 				culture = nepali
 				size = 2229134
@@ -2224,7 +2224,7 @@
 				size = 3201
 			}
 		}
-		region_state:DS583 = {
+		region_state:DS135 = {
 			create_pop = {
 				culture = naga
 				size = 20102

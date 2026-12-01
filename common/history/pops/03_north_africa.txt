@@ -59,7 +59,7 @@
 				size = 15846
 			}
 		}
-		region_state:DS175 = {
+		region_state:DS50 = {
 			create_pop = {
 				culture = misri
 				size = 1854678
@@ -120,7 +120,7 @@
 		}
 	}
 	s:STATE_UPPER_EGYPT = {
-		region_state:DS176 = {
+		region_state:DS50 = {
 			create_pop = {
 				culture = misri
 				size = 320008
@@ -156,7 +156,7 @@
 		}
 	}
 	s:STATE_MIDDLE_EGYPT = {
-		region_state:DS177 = {
+		region_state:DS50 = {
 			create_pop = {
 				culture = misri
 				size = 942937
@@ -197,7 +197,7 @@
 		}
 	}
 	s:STATE_EGYPTIAN_DESERT = {
-		region_state:DS178 = {
+		region_state:DS50 = {
 			create_pop = {
 				culture = bedouin
 				size = 10948
@@ -223,7 +223,7 @@
 		}
 	}
 	s:STATE_MATRUH = {
-		region_state:DS179 = {
+		region_state:DS50 = {
 			create_pop = {
 				culture = bedouin
 				size = 7801
@@ -244,7 +244,7 @@
 		}
 	}
 	s:STATE_SINAI = {
-		region_state:DS180 = {
+		region_state:DS51 = {
 			create_pop = {
 				culture = misri
 				size = 8012
@@ -270,7 +270,7 @@
 		}
 	}
 	s:STATE_ERITREA = {
-		region_state:DS181 = {
+		region_state:DS52 = {
 			create_pop = {
 				culture = tigray
 				size = 75764
@@ -318,7 +318,7 @@
 		}
 	}
 	s:STATE_DONGOLA = {
-		region_state:DS182 = {
+		region_state:DS51 = {
 			create_pop = {
 				culture = bedouin
 				size = 156000
@@ -344,7 +344,7 @@
 		}
 	}
 	s:STATE_KORDOFAN = {
-		region_state:DS183 = {
+		region_state:DS53 = {
 			create_pop = {
 				culture = sudanese
 				size = 224396
@@ -389,7 +389,7 @@
 				size = 1600
 			}
 		}
-		region_state:DS184 = {
+		region_state:DS54 = {
 			create_pop = {
 				culture = fur
 				size = 159354
@@ -410,7 +410,7 @@
 		}
 	}
 	s:STATE_BLUE_NILE = {
-		region_state:DS185 = {
+		region_state:DS53 = {
 			create_pop = {
 				culture = sudanese
 				size = 246080
@@ -466,7 +466,7 @@
 		}
 	}
 	s:STATE_MARRAKECH = {
-		region_state:DS186 = {
+		region_state:DS55 = {
 			create_pop = {
 				culture = maghrebi
 				size = 686700
@@ -506,7 +506,7 @@
 				size = 12400
 			}
 		}
-		region_state:DS187 = {
+		region_state:DS55 = {
 			create_pop = {
 				culture = maghrebi
 				size = 702957
@@ -527,7 +527,7 @@
 		}
 	}
 	s:STATE_AL_RIF = {
-		region_state:DS188 = {
+		region_state:DS55 = {
 			create_pop = {
 				culture = maghrebi
 				size = 374188
@@ -583,7 +583,7 @@
 				size = 2000
 			}
 		}
-		region_state:DS189 = {
+		region_state:DS56 = {
 			create_pop = {
 				culture = berber
 				size = 322000
@@ -604,7 +604,7 @@
 		}
 	}
 	s:STATE_ALGIERS = {
-		region_state:DS190 = {
+		region_state:DS56 = {
 			create_pop = {
 				culture = maghrebi
 				size = 541914
@@ -695,7 +695,7 @@
 				size = 1856
 			}
 		}
-		region_state:DS191 = {
+		region_state:DS56 = {
 			create_pop = {
 				culture = maghrebi
 				size = 196762
@@ -784,7 +784,7 @@
 				size = 3680
 			}
 		}
-		region_state:DS192 = {
+		region_state:DS55 = {
 			create_pop = {
 				culture = maghrebi
 				size = 489742
@@ -870,7 +870,7 @@
 				size = 2600
 			}
 		}
-		region_state:DS193 = {
+		region_state:DS55 = {
 			create_pop = {
 				culture = maghrebi
 				size = 932643
@@ -938,7 +938,7 @@
 				size = 10000
 			}
 		}
-		region_state:DS525 = {
+		region_state:DS51 = {
 			create_pop = {
 				culture = maghrebi
 				size = 111702
@@ -1001,7 +1001,7 @@
 				size = 5000
 			}
 		}
-		region_state:DS526 = {
+		region_state:DS55 = {
 			create_pop = {
 				culture = bedouin
 				size = 153396
@@ -1175,7 +1175,7 @@
 				size = 8000
 			}
 		}
-		region_state:DS194 = {
+		region_state:DS56 = {
 			create_pop = {
 				culture = maghrebi
 				size = 12816
@@ -1400,7 +1400,7 @@
 				size = 5000
 			}
 		}
-		region_state:DS195 = {
+		region_state:DS57 = {
 			create_pop = {
 				culture = bambara
 				size = 348086
@@ -1459,7 +1459,7 @@
 				size = 2800
 			}
 		}
-		region_state:DS196 = {
+		region_state:DS58 = {
 			create_pop = {
 				culture = fulbe
 				size = 32003
@@ -1569,7 +1569,7 @@
 				size = 1000
 			}
 		}
-		region_state:DS197 = {
+		region_state:DS59 = {
 			create_pop = {
 				culture = songhai
 				size = 149000
@@ -1689,7 +1689,7 @@
 				size = 7000
 			}
 		}
-		region_state:DS198 = {
+		region_state:DS51 = {
 			create_pop = {
 				culture = bedouin
 				size = 42000

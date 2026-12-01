@@ -45,7 +45,7 @@
 				size = 4400
 			}
 		}
-		region_state:DS491 = {
+		region_state:DS171 = {
 			create_pop = {
 				culture = malay
 				size = 319680
@@ -141,7 +141,7 @@
 				size = 20039
 			}
 		}
-		region_state:DS492 = {
+		region_state:DS172 = {
 			create_pop = {
 				culture = dayak
 				size = 60000
@@ -303,7 +303,7 @@
 				size = 420
 			}
 		}
-		region_state:DS493 = {
+		region_state:DS173 = {
 			create_pop = {
 				culture = bornean
 				size = 20480
@@ -575,7 +575,7 @@
 				size = 14000
 			}
 		}
-		region_state:DS494 = {
+		region_state:DS173 = {
 			create_pop = {
 				culture = bornean
 				size = 86074
@@ -685,7 +685,7 @@
 				size = 4721
 			}
 		}
-		region_state:DS495 = {
+		region_state:DS174 = {
 			create_pop = {
 				culture = javan
 				size = 2196480
@@ -729,7 +729,7 @@
 		}
 	}
 	s:STATE_EAST_JAVA = {
-		region_state:DS496 = {
+		region_state:DS174 = {
 			create_pop = {
 				culture = javan
 				size = 1873792
@@ -798,7 +798,7 @@
 				size = 682
 			}
 		}
-		region_state:DS575 = {
+		region_state:DS174 = {
 			create_pop = {
 				culture = javan
 				size = 1772712
@@ -911,7 +911,7 @@
 				size = 201
 			}
 		}
-		region_state:DS497 = {
+		region_state:DS175 = {
 			create_pop = {
 				culture = sumatran
 				size = 130123
@@ -1024,7 +1024,7 @@
 		}
 	}
 	s:STATE_SOUTH_SUMATRA = {
-		region_state:DS577 = {
+		region_state:DS175 = {
 			create_pop = {
 				culture = sumatran
 				size = 90122
@@ -1083,7 +1083,7 @@
 				size = 2800
 			}
 		}
-		region_state:DS498 = {
+		region_state:DS175 = {
 			create_pop = {
 				culture = sumatran
 				size = 204797
@@ -1204,7 +1204,7 @@
 				size = 2416
 			}
 		}
-		region_state:DS499 = {
+		region_state:DS176 = {
 			create_pop = {
 				culture = moluccan
 				size = 96808
@@ -1307,7 +1307,7 @@
 				size = 1676
 			}
 		}
-		region_state:DS576 = {
+		region_state:DS176 = {
 			create_pop = {
 				culture = moluccan
 				size = 15742
@@ -1374,7 +1374,7 @@
 				size = 11199
 			}
 		}
-		region_state:DS500 = {
+		region_state:DS176 = {
 			create_pop = {
 				culture = balinese
 				religion = hindu
@@ -1513,7 +1513,7 @@
 				size = 4001
 			}
 		}
-		region_state:DS501 = {
+		region_state:DS177 = {
 			create_pop = {
 				culture = spanish
 				size = 12
@@ -1614,7 +1614,7 @@
 				size = 23590
 			}
 		}
-		region_state:DS502 = {
+		region_state:DS178 = {
 			create_pop = {
 				culture = spanish
 				size = 754
@@ -1662,7 +1662,7 @@
 		}
 	}
 	s:STATE_VISAYAS = {
-		region_state:DS503 = {
+		region_state:DS179 = {
 			create_pop = {
 				culture = spanish
 				size = 475
@@ -1817,7 +1817,7 @@
 				size = 80
 			}
 		}
-		region_state:DS504 = {
+		region_state:DS180 = {
 			create_pop = {
 				culture = polynesian
 				size = 135203

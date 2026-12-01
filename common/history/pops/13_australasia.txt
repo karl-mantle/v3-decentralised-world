@@ -54,7 +54,7 @@
 				size = 4290
 			}
 		}
-		region_state:DS505 = {
+		region_state:DS181 = {
 			create_pop = {
 				culture = aborigine
 				size = 22205
@@ -86,7 +86,7 @@
 				size = 10781
 			}
 		}
-		region_state:DS506 = {
+		region_state:DS181 = {
 			create_pop = {
 				culture = aborigine
 				size = 21783
@@ -116,7 +116,7 @@
 				size = 8240
 			}
 		}
-		region_state:DS601 = {
+		region_state:DS181 = {
 			create_pop = {
 				culture = aborigine
 				size = 160
@@ -176,7 +176,7 @@
 				size = 4800
 			}
 		}
-		region_state:DS507 = {
+		region_state:DS181 = {
 			create_pop = {
 				culture = aborigine
 				size = 3746
@@ -260,7 +260,7 @@
 				size = 8609
 			}
 		}
-		region_state:DS508 = {
+		region_state:DS182 = {
 			create_pop = {
 				culture = australian
 				size = 5174
@@ -348,7 +348,7 @@
 				size = 20300
 			}
 		}
-		region_state:DS509 = {
+		region_state:DS181 = {
 			create_pop = {
 				culture = aborigine
 				size = 3211
@@ -422,7 +422,7 @@
 				size = 11500
 			}
 		}
-		region_state:DS510 = {
+		region_state:DS181 = {
 			create_pop = {
 				culture = aborigine
 				size = 2165
@@ -451,7 +451,7 @@
 				size = 32000
 			}
 		}
-		region_state:DS511 = {
+		region_state:DS183 = {
 			create_pop = {
 				culture = maori
 				religion = protestant

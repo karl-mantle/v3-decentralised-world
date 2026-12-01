@@ -30,7 +30,7 @@
 		}
 	}
 	s:STATE_GOTALAND = {
-		region_state:DS02 = {
+		region_state:DS01 = {
 			create_pop = {
 				culture = swedish
 				size = 800208
@@ -46,7 +46,7 @@
 		}
 	}
 	s:STATE_SCANIA = {
-		region_state:DS03 = {
+		region_state:DS01 = {
 			create_pop = {
 				culture = swedish
 				size = 410288
@@ -64,7 +64,7 @@
 		}
 	}
 	s:STATE_NORRLAND = {
-		region_state:DS04 = {
+		region_state:DS01 = {
 			create_pop = {
 				culture = swedish
 				size = 289400
@@ -80,7 +80,7 @@
 		}
 	}
 	s:STATE_GOTLAND = {
-		region_state:DS05 = {
+		region_state:DS01 = {
 			create_pop = {
 				culture = swedish
 				size = 33208
@@ -88,7 +88,7 @@
 		}
 	}
 	s:STATE_JUTLAND = {
-		region_state:DS06 = {
+		region_state:DS02 = {
 			create_pop = {
 				culture = danish
 				size = 548908
@@ -110,7 +110,7 @@
 				size = 880
 			}
 		}
-		region_state:DS07 = {
+		region_state:DS02 = {
 			create_pop = {
 				culture = danish
 				size = 518397
@@ -126,7 +126,7 @@
 		}
 	}
 	s:STATE_WESTERN_NORWAY = {
-		region_state:DS08 = {
+		region_state:DS03 = {
 			create_pop = {
 				culture = norwegian
 				size = 546800
@@ -134,7 +134,7 @@
 		}
 	}
 	s:STATE_NORTHERN_NORWAY = {
-		region_state:DS09 = {
+		region_state:DS03 = {
 			create_pop = {
 				culture = norwegian
 				size = 227888
@@ -172,7 +172,7 @@
 				size = 1400
 			}
 		}
-		region_state:DS10 = {
+		region_state:DS03 = {
 			create_pop = {
 				culture = norwegian
 				size = 276640
@@ -184,7 +184,7 @@
 		}
 	}
 	s:STATE_ICELAND = {
-		region_state:DS11 = {
+		region_state:DS04 = {
 			create_pop = {
 				culture = icelandic
 				size = 50560
@@ -202,7 +202,7 @@
 		}
 	}
 	s:STATE_GREENLAND = {
-		region_state:DS12 = {
+		region_state:DS05 = {
 			create_pop = {
 				culture = danish
 				size = 328
@@ -256,7 +256,7 @@
 				size = 5680
 			}
 		}
-		region_state:DS15 = {
+		region_state:DS07 = {
 			create_pop = {
 				culture = british
 				size = 2126077
@@ -278,7 +278,7 @@
 		}
 	}
 	s:STATE_LANCASHIRE = {
-		region_state:DS16 = {
+		region_state:DS07 = {
 			create_pop = {
 				culture = british
 				size = 1986404
@@ -295,7 +295,7 @@
 		}
 	}
 	s:STATE_WALES = {
-		region_state:DS17 = {
+		region_state:DS08 = {
 			create_pop = {
 				culture = welsh
 				size = 622846
@@ -313,7 +313,7 @@
 		}
 	}
 	s:STATE_YORKSHIRE = {
-		region_state:DS18 = {
+		region_state:DS07 = {
 			create_pop = {
 				culture = british
 				size = 2026592
@@ -330,7 +330,7 @@
 		}
 	}
 	s:STATE_HIGHLANDS = {
-		region_state:DS19 = {
+		region_state:DS09 = {
 			create_pop = {
 				culture = scottish
 				size = 434886
@@ -358,7 +358,7 @@
 		}
 	}
 	s:STATE_MIDLANDS = {
-		region_state:DS20 = {
+		region_state:DS07 = {
 			create_pop = {
 				culture = british
 				size = 2543604
@@ -375,7 +375,7 @@
 		}
 	}
 	s:STATE_EAST_ANGLIA = {
-		region_state:DS21 = {
+		region_state:DS07 = {
 			create_pop = {
 				culture = british
 				size = 1565208
@@ -388,7 +388,7 @@
 		}
 	}
 	s:STATE_WEST_COUNTRY = {
-		region_state:DS22 = {
+		region_state:DS07 = {
 			create_pop = {
 				culture = british
 				size = 1575680
@@ -416,7 +416,7 @@
 		}
 	}
 	s:STATE_LOWLANDS = {
-		region_state:DS23 = {
+		region_state:DS09 = {
 			create_pop = {
 				culture = scottish
 				size = 1078458
@@ -452,7 +452,7 @@
 		}
 	}
 	s:STATE_ULSTER = {
-		region_state:DS24 = {
+		region_state:DS10 = {
 			create_pop = {
 				culture = scottish
 				pop_type = aristocrats
@@ -568,7 +568,7 @@
 		}
 	}
 	s:STATE_MUNSTER = {
-		region_state:DS25 = {
+		region_state:DS10 = {
 			create_pop = {
 				culture = british
 				pop_type = officers
@@ -609,7 +609,7 @@
 		}
 	}
 	s:STATE_LEINSTER = {
-		region_state:DS26 = {
+		region_state:DS10 = {
 			create_pop = {
 				culture = british
 				pop_type = officers
@@ -659,7 +659,7 @@
 		}
 	}
 	s:STATE_CONNAUGHT = {
-		region_state:DS27 = {
+		region_state:DS10 = {
 			create_pop = {
 				culture = british
 				pop_type = officers
@@ -714,7 +714,7 @@
 				size = 1844
 			}
 		}
-		region_state:DS28 = {
+		region_state:DS11 = {
 			create_pop = {
 				culture = french
 				size = 1185754
@@ -742,7 +742,7 @@
 		}
 	}
 	s:STATE_PROVENCE = {
-		region_state:DS29 = {
+		region_state:DS12 = {
 			create_pop = {
 				culture = north_italian
 				size = 131100
@@ -771,7 +771,7 @@
 		}
 	}
 	s:STATE_NORMANDY = {
-		region_state:DS30 = {
+		region_state:DS11 = {
 			create_pop = {
 				culture = french
 				size = 2670494
@@ -788,7 +788,7 @@
 		}
 	}
 	s:STATE_LANGUEDOC = {
-		region_state:DS31 = {
+		region_state:DS12 = {
 			create_pop = {
 				culture = occitan
 				size = 1595878
@@ -824,7 +824,7 @@
 		}
 	}
 	s:STATE_RHONE = {
-		region_state:DS32 = {
+		region_state:DS13 = {
 			create_pop = {
 				culture = francoprovencal
 				size = 1709209
@@ -854,7 +854,7 @@
 		}
 	}
 	s:STATE_FRENCH_LOW_COUNTRIES = {
-		region_state:DS33 = {
+		region_state:DS11 = {
 			create_pop = {
 				culture = french
 				size = 1608005
@@ -880,7 +880,7 @@
 		}
 	}
 	s:STATE_PICARDY = {
-		region_state:DS34 = {
+		region_state:DS11 = {
 			create_pop = {
 				culture = french
 				size = 1470989
@@ -897,7 +897,7 @@
 		}
 	}
 	s:STATE_ALSACE_LORRAINE = {
-		region_state:DS35 = {
+		region_state:DS14 = {
 			create_pop = {
 				culture = alemannic
 				size = 719210
@@ -927,7 +927,7 @@
 		}
 	}
 	s:STATE_POITOU = {
-		region_state:DS36 = {
+		region_state:DS11 = {
 			create_pop = {
 				culture = french
 				size = 1680062
@@ -948,7 +948,7 @@
 		}
 	}
 	s:STATE_GUYENNE = {
-		region_state:DS37 = {
+		region_state:DS12 = {
 			create_pop = {
 				culture = occitan
 				size = 1693584
@@ -965,7 +965,7 @@
 		}
 	}
 	s:STATE_AUVERGNE_LIMOUSIN = {
-		region_state:DS38 = {
+		region_state:DS12 = {
 			create_pop = {
 				culture = occitan
 				size = 1949056
@@ -986,7 +986,7 @@
 		}
 	}
 	s:STATE_BRITTANY = {
-		region_state:DS39 = {
+		region_state:DS15 = {
 			create_pop = {
 				culture = breton
 				size = 1279266
@@ -1018,7 +1018,7 @@
 		}
 	}
 	s:STATE_BURGUNDY = {
-		region_state:DS40 = {
+		region_state:DS11 = {
 			create_pop = {
 				culture = french
 				size = 1561366
@@ -1039,7 +1039,7 @@
 		}
 	}
 	s:STATE_MAINE_ANJOU = {
-		region_state:DS594 = {
+		region_state:DS11 = {
 			create_pop = {
 				culture = french
 				size = 1608973
@@ -1056,7 +1056,7 @@
 		}
 	}
 	s:STATE_CHAMPAGNE = {
-		region_state:DS41 = {
+		region_state:DS11 = {
 			create_pop = {
 				culture = french
 				size = 1153438
@@ -1077,7 +1077,7 @@
 		}
 	}
 	s:STATE_FRANCHE_COMTE = {
-		region_state:DS42 = {
+		region_state:DS11 = {
 			create_pop = {
 				culture = french
 				size = 770731
@@ -1098,7 +1098,7 @@
 		}
 	}
 	s:STATE_LORRAINE = {
-		region_state:DS43 = {
+		region_state:DS11 = {
 			create_pop = {
 				culture = french
 				size = 1133731
@@ -1115,7 +1115,7 @@
 		}
 	}
 	s:STATE_AQUITAINE = {
-		region_state:DS44 = {
+		region_state:DS12 = {
 			create_pop = {
 				culture = occitan
 				size = 1703916
@@ -1140,7 +1140,7 @@
 		}
 	}
 	s:STATE_ORLEANS = {
-		region_state:DS45 = {
+		region_state:DS11 = {
 			create_pop = {
 				culture = french
 				size = 1375047
@@ -1185,7 +1185,7 @@
 				size = 582
 			}
 		}
-		region_state:DS46 = {
+		region_state:DS16 = {
 			create_pop = {
 				culture = dutch
 				size = 673865
@@ -1215,7 +1215,7 @@
 		}
 	}
 	s:STATE_FRIESLAND = {
-		region_state:DS47 = {
+		region_state:DS16 = {
 			create_pop = {
 				culture = dutch
 				size = 528678
@@ -1237,7 +1237,7 @@
 		}
 	}
 	s:STATE_GELRE = {
-		region_state:DS48 = {
+		region_state:DS16 = {
 			create_pop = {
 				culture = dutch
 				size = 153673
@@ -1313,7 +1313,7 @@
 				size = 42
 			}
 		}
-		region_state:DS49 = {
+		region_state:DS17 = {
 			create_pop = {
 				culture = wallonian
 				size = 66555
@@ -1398,7 +1398,7 @@
 				size = 226
 			}
 		}
-		region_state:DS50 = {
+		region_state:DS18 = {
 			create_pop = {
 				culture = flemish
 				size = 1423486
@@ -1463,7 +1463,7 @@
 				size = 1600
 			}
 		}
-		region_state:DS51 = {
+		region_state:DS19 = {
 			create_pop = {
 				culture = south_german
 				size = 1571523
@@ -1489,7 +1489,7 @@
 		}
 	}
 	s:STATE_BOHEMIA = {
-		region_state:DS52 = {
+		region_state:DS20 = {
 			create_pop = {
 				culture = south_german
 				size = 1499608
@@ -1564,7 +1564,7 @@
 		}
 	}
 	s:STATE_MORAVIA = {
-		region_state:DS53 = {
+		region_state:DS20 = {
 			create_pop = {
 				culture = south_german
 				size = 10000
@@ -1648,7 +1648,7 @@
 		}
 	}
 	s:STATE_STYRIA = {
-		region_state:DS54 = {
+		region_state:DS19 = {
 			create_pop = {
 				culture = south_german
 				size = 664796
@@ -1660,7 +1660,7 @@
 		}
 	}
 	s:STATE_TYROL = {
-		region_state:DS55 = {
+		region_state:DS19 = {
 			create_pop = {
 				culture = south_german
 				size = 429286
@@ -1673,7 +1673,7 @@
 		}
 	}
 	s:STATE_SOUTH_TYROL = {
-		region_state:DS56 = {
+		region_state:DS21 = {
 			create_pop = {
 				culture = south_german
 				size = 183000
@@ -1685,7 +1685,7 @@
 		}
 	}
 	s:STATE_POMERANIA = {
-		region_state:DS57 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				size = 815040
@@ -1738,7 +1738,7 @@
 				size = 1600
 			}
 		}
-		region_state:DS58 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				size = 81603
@@ -1763,7 +1763,7 @@
 		}
 	}
 	s:STATE_EAST_SWITZERLAND = {
-		region_state:DS59 = {
+		region_state:DS14 = {
 			create_pop = {
 				culture = alemannic
 				religion = catholic
@@ -1800,7 +1800,7 @@
 				size = 41327
 			}
 		}
-		region_state:DS60 = {
+		region_state:DS14 = {
 			create_pop = {
 				culture = francoprovencal
 				size = 103805
@@ -1844,7 +1844,7 @@
 				size = 1609
 			}
 		}
-		region_state:DS61 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				religion = catholic
@@ -1919,7 +1919,7 @@
 				size = 3200
 			}
 		}
-		region_state:DS62 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				size = 1196400
@@ -1945,7 +1945,7 @@
 		}
 	}
 	s:STATE_RHINELAND = {
-		region_state:DS63 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				religion = catholic
@@ -1975,7 +1975,7 @@
 		}
 	}
 	s:STATE_NORTH_RHINE = {
-		region_state:DS64 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				religion = catholic
@@ -2007,7 +2007,7 @@
 		}
 	}
 	s:STATE_RUHR = {
-		region_state:DS524 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				religion = catholic
@@ -2043,7 +2043,7 @@
 				size = 4000
 			}
 		}
-		region_state:DS65 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				size = 1246963
@@ -2104,7 +2104,7 @@
 				size = 27281
 			}
 		}
-		region_state:DS66 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				size = 299683
@@ -2168,7 +2168,7 @@
 				size = 4205
 			}
 		}
-		region_state:DS67 = {
+		region_state:DS19 = {
 			create_pop = {
 				culture = south_german
 				religion = protestant
@@ -2213,7 +2213,7 @@
 				size = 28631
 			}
 		}
-		region_state:DS68 = {
+		region_state:DS19 = {
 			create_pop = {
 				culture = south_german
 				size = 724197
@@ -2264,7 +2264,7 @@
 				size = 801
 			}
 		}
-		region_state:DS69 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				size = 175757
@@ -2305,7 +2305,7 @@
 				size = 800
 			}
 		}
-		region_state:DS70 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				size = 180000
@@ -2346,7 +2346,7 @@
 				size = 1001
 			}
 		}
-		region_state:DS71 = {
+		region_state:DS19 = {
 			create_pop = {
 				culture = south_german
 				size = 1278320
@@ -2378,7 +2378,7 @@
 		}
 	}
 	s:STATE_FRANCONIA = {
-		region_state:DS72 = {
+		region_state:DS19 = {
 			create_pop = {
 				culture = south_german
 				size = 1051792
@@ -2479,7 +2479,7 @@
 				size = 59
 			}
 		}
-		region_state:DS73 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				size = 1162570
@@ -2639,7 +2639,7 @@
 				size = 5602
 			}
 		}
-		region_state:DS74 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				size = 80698
@@ -2720,7 +2720,7 @@
 				size = 17000
 			}
 		}
-		region_state:DS75 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				size = 392002

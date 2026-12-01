@@ -20,7 +20,7 @@ After regenerating, check the diff of the output and the report.
 ## Design rules (chosen deliberately; don't change without asking)
 - Vanilla decentralised tags (d-tags) keep their vanilla land, pops and buildings.
 - Every other starting tag (c-tag) keeps **one province** in its capital state (city hub preferred), starts with Frontier Colonisation and a flat colonisation bonus.
-- The rest of each state goes to a new DS tag (DS01, DS02, ...; one per state), named after the state, with the state's homeland cultures as primary cultures.
+- The rest of each state goes to a new DS tag, **one per culture worldwide** (DS01, DS02, ...). A state's DS land goes to the tag of the state's majority culture (largest culture among its vanilla non-d-tag pops). The tag's primary culture is that culture, its capital is its state with the most of that culture's pops, its colour is the culture's colour, and its name is the culture name in the plural ("Norwegians"; odd plurals go in `DS_NAME_OVERRIDES`). Far-flung same-culture land (Bedouin in Tripoli and Nejd, English in Bermuda) is one country for now; edge cases get handled later.
 - In states with a vanilla d-tag, c-tag land is "colonial" if the owner's primary cultures aren't homeland cultures there; **colonial land goes back to the largest d-tag** in that state. Core land goes to the DS tag.
 - C-tags keep **20%** (`C_TAG_POP_SHARE`) of their own vanilla pops in the capital state; everything else goes to the new landowner.
 - C-tags keep **vanilla tech**, laws and characters.
@@ -30,7 +30,7 @@ After regenerating, check the diff of the output and the report.
 - **No 1836 historical situation**: journal entries and scripted events started from vanilla country/global history are stripped (`HISTORY_*_DROP`), as are the global-history radicals, debts, modifiers, truces and involvement. Generic auto-activating JEs (urbanisation, prestige goods, ideologies) and later tag-specific JEs are left alone. Identity variables, ideologies, tech and laws stay.
 
 ## Terms
-- c-tag = centralised nation (recognised, unrecognised, colonial, company). d-tag = vanilla decentralised nation. DS tag = new decentralised nation made by the generator (one per state remainder). DS tags and d-tags work the same way in-game.
+- c-tag = centralised nation (recognised, unrecognised, colonial, company). d-tag = vanilla decentralised nation. DS tag = new decentralised nation made by the generator (one per majority culture). DS tags and d-tags work the same way in-game.
 
 ## Colonisation tuning
 Goal: every c-tag, including European ones like GBR, should actually expand. Vanilla colonial growth is per 1000 incorporated pops (tiny for a one-province c-tag, so it sits at `MIN_BASE_COLONIAL_GROWTH`), and colonies slow down a lot in populous states (`COLONY_SPEED_MALUS_PER_POPULATION_INCREMENT`). The knobs are `COLONY_*` in the script settings: the `dw_frontier_charter` modifier plus `common/defines/zz_dw_defines.txt`. These values were picked by hand, so expect to tune them after playtests.

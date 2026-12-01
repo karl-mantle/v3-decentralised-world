@@ -1,6 +1,6 @@
 ﻿POPS = {
 	s:STATE_BIHAR = {
-		region_state:DS407 = {
+		region_state:DS137 = {
 			create_pop = {
 				culture = bihari
 				size = 7975751
@@ -137,7 +137,7 @@
 				size = 1802
 			}
 		}
-		region_state:DS408 = {
+		region_state:DS138 = {
 			create_pop = {
 				culture = bengali
 				religion = hindu
@@ -213,7 +213,7 @@
 		}
 	}
 	s:STATE_EAST_BENGAL = {
-		region_state:DS417 = {
+		region_state:DS138 = {
 			create_pop = {
 				culture = bengali
 				religion = hindu
@@ -356,7 +356,7 @@
 				size = 62201
 			}
 		}
-		region_state:DS409 = {
+		region_state:DS139 = {
 			create_pop = {
 				culture = manipuri
 				size = 206483
@@ -432,7 +432,7 @@
 				size = 1159
 			}
 		}
-		region_state:DS410 = {
+		region_state:DS140 = {
 			create_pop = {
 				culture = hindustani
 				religion = hindu
@@ -600,7 +600,7 @@
 				size = 9241
 			}
 		}
-		region_state:DS411 = {
+		region_state:DS141 = {
 			create_pop = {
 				culture = avadhi
 				religion = hindu
@@ -878,7 +878,7 @@
 				size = 144
 			}
 		}
-		region_state:DS412 = {
+		region_state:DS142 = {
 			create_pop = {
 				culture = gujarati
 				religion = hindu
@@ -1277,7 +1277,7 @@
 				size = 1700
 			}
 		}
-		region_state:DS413 = {
+		region_state:DS143 = {
 			create_pop = {
 				culture = rajput
 				size = 213759
@@ -1423,7 +1423,7 @@
 				size = 1202
 			}
 		}
-		region_state:DS414 = {
+		region_state:DS144 = {
 			create_pop = {
 				culture = kashmiri
 				size = 742402
@@ -1548,7 +1548,7 @@
 				size = 1800
 			}
 		}
-		region_state:DS415 = {
+		region_state:DS145 = {
 			create_pop = {
 				culture = panjabi
 				religion = sunni
@@ -1742,7 +1742,7 @@
 				size = 5014
 			}
 		}
-		region_state:DS416 = {
+		region_state:DS146 = {
 			create_pop = {
 				culture = marathi
 				size = 1302500
@@ -1930,7 +1930,7 @@
 				size = 2400
 			}
 		}
-		region_state:DS418 = {
+		region_state:DS147 = {
 			create_pop = {
 				culture = sindi
 				size = 1249896
@@ -2169,7 +2169,7 @@
 				size = 340
 			}
 		}
-		region_state:DS419 = {
+		region_state:DS143 = {
 			create_pop = {
 				culture = rajput
 				size = 263761
@@ -2453,7 +2453,7 @@
 				size = 460
 			}
 		}
-		region_state:DS420 = {
+		region_state:DS148 = {
 			create_pop = {
 				culture = sinhala
 				size = 543493
@@ -2576,7 +2576,7 @@
 		}
 	}
 	s:STATE_INDIAN_OCEAN_TERRITORY = {
-		region_state:DS421 = {
+		region_state:DS100 = {
 			create_pop = {
 				culture = french
 				size = 29992
@@ -2673,7 +2673,7 @@
 				size = 70
 			}
 		}
-		region_state:DS422 = {
+		region_state:DS149 = {
 			create_pop = {
 				culture = oriya
 				size = 28500
@@ -2759,7 +2759,7 @@
 				religion = animist
 			}
 		}
-		region_state:DS423 = {
+		region_state:DS150 = {
 			create_pop = {
 				culture = telegu
 				size = 2295020
@@ -2871,7 +2871,7 @@
 				size = 8005
 			}
 		}
-		region_state:DS424 = {
+		region_state:DS151 = {
 			create_pop = {
 				culture = kannada
 				size = 2677872
@@ -2984,7 +2984,7 @@
 				size = 4004
 			}
 		}
-		region_state:DS425 = {
+		region_state:DS152 = {
 			create_pop = {
 				culture = malayalam
 				size = 677588
@@ -3071,7 +3071,7 @@
 				size = 1430
 			}
 		}
-		region_state:DS426 = {
+		region_state:DS153 = {
 			create_pop = {
 				culture = tamil
 				size = 182284
@@ -3218,7 +3218,7 @@
 				size = 17879
 			}
 		}
-		region_state:DS427 = {
+		region_state:DS150 = {
 			create_pop = {
 				culture = telegu
 				size = 2431155
@@ -3303,7 +3303,7 @@
 				size = 6240
 			}
 		}
-		region_state:DS428 = {
+		region_state:DS146 = {
 			create_pop = {
 				culture = marathi
 				religion = catholic
@@ -3491,7 +3491,7 @@
 				size = 4240
 			}
 		}
-		region_state:DS578 = {
+		region_state:DS150 = {
 			create_pop = {
 				culture = telegu
 				size = 960075
@@ -3601,7 +3601,7 @@
 				size = 7859
 			}
 		}
-		region_state:DS579 = {
+		region_state:DS194 = {
 			create_pop = {
 				culture = bundeli
 				size = 548262
@@ -3673,7 +3673,7 @@
 				size = 1824
 			}
 		}
-		region_state:DS581 = {
+		region_state:DS140 = {
 			create_pop = {
 				culture = hindustani
 				size = 17962075
@@ -3775,7 +3775,7 @@
 				size = 983
 			}
 		}
-		region_state:DS582 = {
+		region_state:DS145 = {
 			create_pop = {
 				culture = panjabi
 				religion = hindu

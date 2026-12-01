@@ -1,6 +1,6 @@
 ﻿POPS = {
 	s:STATE_DZUNGARIA = {
-		region_state:DS429 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 100000
@@ -63,7 +63,7 @@
 		}
 	}
 	s:STATE_TIANSHAN = {
-		region_state:DS430 = {
+		region_state:DS155 = {
 			create_pop = {
 				culture = han
 				size = 1300
@@ -106,7 +106,7 @@
 		}
 	}
 	s:STATE_SICHUAN = {
-		region_state:DS431 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 3583920
@@ -152,7 +152,7 @@
 		}
 	}
 	s:STATE_YUNNAN = {
-		region_state:DS432 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 2000000
@@ -201,7 +201,7 @@
 		}
 	}
 	s:STATE_GUIZHOU = {
-		region_state:DS433 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 1350762
@@ -251,7 +251,7 @@
 		}
 	}
 	s:STATE_SHAOZHOU = {
-		region_state:DS434 = {
+		region_state:DS156 = {
 			create_pop = {
 				culture = yue
 				size = 3781992
@@ -282,7 +282,7 @@
 		}
 	}
 	s:STATE_ALXA = {
-		region_state:DS435 = {
+		region_state:DS157 = {
 			create_pop = {
 				culture = mongol
 				size = 42992
@@ -298,7 +298,7 @@
 		}
 	}
 	s:STATE_HINGGAN = {
-		region_state:DS436 = {
+		region_state:DS157 = {
 			create_pop = {
 				culture = mongol
 				size = 1123002
@@ -324,7 +324,7 @@
 		}
 	}
 	s:STATE_GUANGXI = {
-		region_state:DS437 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 4245203
@@ -417,7 +417,7 @@
 				size = 16399
 			}
 		}
-		region_state:DS438 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 7422464
@@ -455,7 +455,7 @@
 		}
 	}
 	s:STATE_SHENGJING = {
-		region_state:DS539 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 1091006
@@ -477,7 +477,7 @@
 		}
 	}
 	s:STATE_SOUTHERN_MANCHURIA = {
-		region_state:DS440 = {
+		region_state:DS159 = {
 			create_pop = {
 				culture = manchu
 				size = 4168640
@@ -508,7 +508,7 @@
 		}
 	}
 	s:STATE_NORTHERN_MANCHURIA = {
-		region_state:DS441 = {
+		region_state:DS159 = {
 			create_pop = {
 				culture = manchu
 				size = 2821200
@@ -524,7 +524,7 @@
 		}
 	}
 	s:STATE_SHANXI = {
-		region_state:DS442 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 9102074
@@ -562,7 +562,7 @@
 		}
 	}
 	s:STATE_NINGXIA = {
-		region_state:DS443 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 3709914
@@ -608,7 +608,7 @@
 		}
 	}
 	s:STATE_GANSU = {
-		region_state:DS444 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 3633588
@@ -638,7 +638,7 @@
 		}
 	}
 	s:STATE_XIAN = {
-		region_state:DS445 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 6351000
@@ -664,7 +664,7 @@
 		}
 	}
 	s:STATE_QINGHAI = {
-		region_state:DS446 = {
+		region_state:DS135 = {
 			create_pop = {
 				culture = tibetan
 				size = 819404
@@ -694,7 +694,7 @@
 		}
 	}
 	s:STATE_CHONGQING = {
-		region_state:DS447 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 10546404
@@ -707,7 +707,7 @@
 		}
 	}
 	s:STATE_GUANGDONG = {
-		region_state:DS448 = {
+		region_state:DS156 = {
 			create_pop = {
 				culture = yue
 				size = 3206400
@@ -823,7 +823,7 @@
 		}
 	}
 	s:STATE_FUJIAN = {
-		region_state:DS449 = {
+		region_state:DS160 = {
 			create_pop = {
 				culture = min
 				size = 3210004
@@ -867,7 +867,7 @@
 		}
 	}
 	s:STATE_ZHEJIANG = {
-		region_state:DS450 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 4664400
@@ -897,7 +897,7 @@
 		}
 	}
 	s:STATE_JIANGSU = {
-		region_state:DS451 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 7985904
@@ -914,7 +914,7 @@
 		}
 	}
 	s:STATE_NANJING = {
-		region_state:DS452 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 6464154
@@ -942,7 +942,7 @@
 		}
 	}
 	s:STATE_HENAN = {
-		region_state:DS453 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 15338400
@@ -969,7 +969,7 @@
 		}
 	}
 	s:STATE_ZHILI = {
-		region_state:DS454 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 5600032
@@ -1007,7 +1007,7 @@
 		}
 	}
 	s:STATE_JIANGXI = {
-		region_state:DS455 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 12549900
@@ -1046,7 +1046,7 @@
 		}
 	}
 	s:STATE_SOUTHERN_ANHUI = {
-		region_state:DS456 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 13978726
@@ -1092,7 +1092,7 @@
 		}
 	}
 	s:STATE_NORTHERN_ANHUI = {
-		region_state:DS457 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 7312000
@@ -1110,7 +1110,7 @@
 		}
 	}
 	s:STATE_WESTERN_HUBEI = {
-		region_state:DS458 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 8116000
@@ -1132,7 +1132,7 @@
 		}
 	}
 	s:STATE_EASTERN_HUBEI = {
-		region_state:DS459 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 9222096
@@ -1158,7 +1158,7 @@
 		}
 	}
 	s:STATE_HUNAN = {
-		region_state:DS460 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 6400320
@@ -1204,7 +1204,7 @@
 		}
 	}
 	s:STATE_FORMOSA = {
-		region_state:DS461 = {
+		region_state:DS160 = {
 			create_pop = {
 				culture = min
 				size = 800000
@@ -1251,7 +1251,7 @@
 		}
 	}
 	s:STATE_SHANDONG = {
-		region_state:DS462 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 8070400
@@ -1275,7 +1275,7 @@
 		}
 	}
 	s:STATE_SUZHOU = {
-		region_state:DS463 = {
+		region_state:DS154 = {
 			create_pop = {
 				culture = han
 				size = 10836004
@@ -1288,7 +1288,7 @@
 		}
 	}
 	s:STATE_ULIASTAI = {
-		region_state:DS464 = {
+		region_state:DS157 = {
 			create_pop = {
 				culture = mongol
 				size = 270000
@@ -1304,7 +1304,7 @@
 		}
 	}
 	s:STATE_URGA = {
-		region_state:DS465 = {
+		region_state:DS157 = {
 			create_pop = {
 				culture = mongol
 				size = 272000
@@ -1385,7 +1385,7 @@
 				size = 2802
 			}
 		}
-		region_state:DS466 = {
+		region_state:DS161 = {
 			create_pop = {
 				culture = khmer
 				size = 498562
@@ -1426,7 +1426,7 @@
 				size = 6000
 			}
 		}
-		region_state:DS467 = {
+		region_state:DS162 = {
 			create_pop = {
 				culture = thai
 				size = 1227203
@@ -1450,7 +1450,7 @@
 				size = 29000
 			}
 		}
-		region_state:DS468 = {
+		region_state:DS163 = {
 			create_pop = {
 				culture = vietnamese
 				size = 1241220
@@ -1523,7 +1523,7 @@
 				size = 6013
 			}
 		}
-		region_state:DS469 = {
+		region_state:DS163 = {
 			create_pop = {
 				culture = vietnamese
 				size = 1312266
@@ -1566,7 +1566,7 @@
 				size = 5000
 			}
 		}
-		region_state:DS470 = {
+		region_state:DS163 = {
 			create_pop = {
 				culture = vietnamese
 				size = 1002396
@@ -1705,7 +1705,7 @@
 				size = 1000
 			}
 		}
-		region_state:DS471 = {
+		region_state:DS164 = {
 			create_pop = {
 				culture = lao
 				size = 110603
@@ -1862,7 +1862,7 @@
 				size = 6040
 			}
 		}
-		region_state:DS472 = {
+		region_state:DS162 = {
 			create_pop = {
 				culture = thai
 				size = 420877
@@ -1887,7 +1887,7 @@
 		}
 	}
 	s:STATE_NAKHON_RATCHASIMA = {
-		region_state:DS473 = {
+		region_state:DS164 = {
 			create_pop = {
 				culture = lao
 				size = 588000
@@ -1917,7 +1917,7 @@
 		}
 	}
 	s:STATE_TENASSERIM = {
-		region_state:DS474 = {
+		region_state:DS165 = {
 			create_pop = {
 				culture = karen
 				size = 180800
@@ -1971,7 +1971,7 @@
 		}
 	}
 	s:STATE_KACHIN = {
-		region_state:DS475 = {
+		region_state:DS166 = {
 			create_pop = {
 				culture = burmese
 				size = 480300
@@ -2044,7 +2044,7 @@
 				size = 6040
 			}
 		}
-		region_state:DS476 = {
+		region_state:DS167 = {
 			create_pop = {
 				culture = shan
 				size = 330123
@@ -2119,7 +2119,7 @@
 				size = 37012
 			}
 		}
-		region_state:DS604 = {
+		region_state:DS166 = {
 			create_pop = {
 				culture = burmese
 				size = 672160
@@ -2146,7 +2146,7 @@
 		}
 	}
 	s:STATE_PEGU = {
-		region_state:DS477 = {
+		region_state:DS166 = {
 			create_pop = {
 				culture = burmese
 				size = 945030
@@ -2326,7 +2326,7 @@
 				size = 3060
 			}
 		}
-		region_state:DS478 = {
+		region_state:DS168 = {
 			create_pop = {
 				culture = ainu
 				size = 601
@@ -2338,7 +2338,7 @@
 		}
 	}
 	s:STATE_TOHOKU = {
-		region_state:DS480 = {
+		region_state:DS169 = {
 			create_pop = {
 				culture = japanese
 				size = 3157725
@@ -2346,7 +2346,7 @@
 		}
 	}
 	s:STATE_HOKUSHINETSU = {
-		region_state:DS593 = {
+		region_state:DS169 = {
 			create_pop = {
 				culture = japanese
 				size = 4138700
@@ -2360,7 +2360,7 @@
 				size = 275590
 			}
 		}
-		region_state:DS592 = {
+		region_state:DS169 = {
 			create_pop = {
 				culture = japanese
 				size = 1102358
@@ -2368,7 +2368,7 @@
 		}
 	}
 	s:STATE_KANTO = {
-		region_state:DS481 = {
+		region_state:DS169 = {
 			create_pop = {
 				culture = japanese
 				size = 5004465
@@ -2376,7 +2376,7 @@
 		}
 	}
 	s:STATE_TOKAI = {
-		region_state:DS482 = {
+		region_state:DS169 = {
 			create_pop = {
 				culture = japanese
 				size = 4192918
@@ -2384,7 +2384,7 @@
 		}
 	}
 	s:STATE_KANSAI = {
-		region_state:DS483 = {
+		region_state:DS169 = {
 			create_pop = {
 				culture = japanese
 				size = 3986882
@@ -2392,7 +2392,7 @@
 		}
 	}
 	s:STATE_KYUSHU = {
-		region_state:DS484 = {
+		region_state:DS169 = {
 			create_pop = {
 				culture = japanese
 				size = 4137366
@@ -2419,7 +2419,7 @@
 		}
 	}
 	s:STATE_CHUGOKU = {
-		region_state:DS485 = {
+		region_state:DS169 = {
 			create_pop = {
 				culture = japanese
 				size = 4077516
@@ -2427,7 +2427,7 @@
 		}
 	}
 	s:STATE_SHIKOKU = {
-		region_state:DS486 = {
+		region_state:DS169 = {
 			create_pop = {
 				culture = japanese
 				size = 2319419
@@ -2445,7 +2445,7 @@
 				size = 346
 			}
 		}
-		region_state:DS479 = {
+		region_state:DS169 = {
 			create_pop = {
 				culture = ainu
 				size = 102
@@ -2486,7 +2486,7 @@
 				size = 30
 			}
 		}
-		region_state:DS603 = {
+		region_state:DS195 = {
 			create_pop = {
 				culture = ryukyuan
 				size = 130330
@@ -2554,7 +2554,7 @@
 				size = 197328
 			}
 		}
-		region_state:DS487 = {
+		region_state:DS170 = {
 			create_pop = {
 				culture = korean
 				size = 1465869
@@ -2567,7 +2567,7 @@
 		}
 	}
 	s:STATE_BUSAN = {
-		region_state:DS488 = {
+		region_state:DS170 = {
 			create_pop = {
 				culture = korean
 				size = 2409741
@@ -2585,7 +2585,7 @@
 		}
 	}
 	s:STATE_YANGHO = {
-		region_state:DS541 = {
+		region_state:DS170 = {
 			create_pop = {
 				culture = korean
 				size = 2685968
@@ -2598,7 +2598,7 @@
 		}
 	}
 	s:STATE_SARIWON = {
-		region_state:DS489 = {
+		region_state:DS170 = {
 			create_pop = {
 				culture = korean
 				size = 1053067
@@ -2611,7 +2611,7 @@
 		}
 	}
 	s:STATE_PYONGYANG = {
-		region_state:DS490 = {
+		region_state:DS170 = {
 			create_pop = {
 				culture = korean
 				size = 2528980

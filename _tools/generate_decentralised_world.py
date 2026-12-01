@@ -12,8 +12,8 @@ Rules:
   * Every other starting tag (c-tag: recognised / unrecognised / colonial / company)
     keeps ONE province in its capital state (city hub preferred), starts with
     Frontier Colonisation and gets a flat colonisation bonus.
-  * The rest of every state goes to a new decentralised tag DS01, DS02, ... (one per state)
-    named after the state, with the state's homeland cultures as primary cultures.
+  * The rest of every state goes to a new decentralised tag DS01, DS02, ... - one per culture:
+    a state's DS land goes to the tag of its majority culture, named after that culture.
   * In states that already contain a vanilla d-tag, the c-tag land is
     "colonial" when the owner's primary cultures aren't homeland cultures of the state.
     Colonial land goes back to the largest d-tag in that state. Core land goes to the DS tag.
@@ -32,6 +32,17 @@ DS_TECH_EFFECT = "effect_starting_technology_tier_6_tech"   # same as Air / Noon
 DS_POLITICS_EFFECT = "effect_starting_politics_traditional"
 DS_CONSCRIPTION_EFFECT = "effect_native_conscription_5"
 DS_TIER = "principality"
+# DS tag names are the plural of the culture name ('Norwegians'); fix odd plurals here
+DS_NAME_OVERRIDES = {
+    "swedish": "Swedes", "danish": "Danes", "finnish": "Finns", "icelandic": "Icelanders",
+    "scottish": "Scots", "czech": "Czechs", "polish": "Poles", "turkish": "Turks", "kurdish": "Kurds",
+    "wallonian": "Walloons", "serb": "Serbs", "croat": "Croats", "inuit": "Inuit",
+    "han": "Han", "yue": "Yue", "min": "Min", "lao": "Lao", "fur": "Fur", "edo": "Edo", "fon": "Fon",
+    "tonga": "Tonga", "tigray": "Tigrayans", "ruanda": "Rwandans", "sinhala": "Sinhalese",
+    "oriya": "Odias", "kannada": "Kannadigas", "malayalam": "Malayalis", "javan": "Javanese",
+    "mayan": "Maya", "quechua": "Quechua", "aimara": "Aymara", "nez_perce": "Nez Perce",
+    "hokan": "Hokan Peoples", "dixie": "Southerners",
+}
 COLONY_CREATION_FACTOR = 0.2      # flat bonus (state_colony_growth_creation_factor)
 COLONY_SPEED_MULT = 1.0           # +100% colony growth speed
 # Define overrides (NPops). Vanilla slows a colony by 1/(1 + 0.25 per 100k people in the
@@ -230,10 +241,37 @@ for s, v in states.items():
             add(dest, rest)
     new_owners[s] = no
 
-# number the DS tags by state id
+# DS tags are per culture: each state's DS land goes to the DS tag of the state's majority
+# culture (largest culture among its vanilla non-d-tag pops), one tag per culture worldwide.
+state_culture_pops = collections.defaultdict(collections.Counter)   # state -> culture -> pops
+for f in glob.glob(os.path.join(H, "pops", "*.txt")):
+    top = blocks(strip_comments(read(f)))
+    for k, b in blocks(top[0][1]) if top else []:
+        s = k.replace("s:", "")
+        for rk, rb in blocks(b):
+            if is_d(rk.replace("region_state:", "")):
+                continue
+            for pk, pb in blocks(rb):
+                cu = re.search(r"culture\s*=\s*(\w+)", pb)
+                sz = re.search(r"size\s*=\s*(\d+)", pb)
+                if pk == "create_pop" and cu and sz:
+                    state_culture_pops[s][cu.group(1)] += int(sz.group(1))
+
 ds_states = sorted((s for s in new_owners if new_owners[s].get("@DS", {}).get("provs")),
                    key=lambda s: regions.get(s, {}).get("id", 99999))
-ds_tag = {s: "%s%0*d" % (DS_PREFIX, DS_DIGITS, i + 1) for i, s in enumerate(ds_states)}
+ds_culture = {}
+for s in ds_states:
+    c = state_culture_pops[s].most_common(1)
+    ds_culture[s] = c[0][0] if c else (states[s]["homeland"] or ["british"])[0]
+ds_cultures = list(dict.fromkeys(ds_culture[s] for s in ds_states))   # numbered by first state id
+ds_of_culture = {c: "%s%0*d" % (DS_PREFIX, DS_DIGITS, i + 1) for i, c in enumerate(ds_cultures)}
+ds_tag = {s: ds_of_culture[ds_culture[s]] for s in ds_states}
+ds_tags = [ds_of_culture[c] for c in ds_cultures]
+ds_info = {ds_of_culture[c]: dict(culture=c, states=[s for s in ds_states if ds_culture[s] == c])
+           for c in ds_cultures}
+for t, e in ds_info.items():   # capital: the state with most of the culture's pops
+    e["capital"] = max(e["states"], key=lambda s: state_culture_pops[s][e["culture"]])
+ds_set = set(ds_tags)
 for s, no in new_owners.items():
     if "@DS" in no:
         e = no.pop("@DS")
@@ -284,7 +322,7 @@ for t in sorted(defs):
     pick = None
     for p in list(dict.fromkeys(regions.get(s, {}).get("hubs", []) + regions.get(s, {}).get("provinces", []))):
         o = owner_of.get(p)
-        if o and p not in taken and (o in ds_tag.values() or is_d(o)) and len(no[o]["provs"]) > 1:
+        if o and p not in taken and (o in ds_set or is_d(o)) and len(no[o]["provs"]) > 1:
             pick = p
             break
     if not pick:
@@ -321,7 +359,6 @@ out.append("}")
 write("common/history/states/00_states.txt", "\n".join(out) + "\n")
 
 # ---------------------------------------------------------------- pops
-ds_pop_culture = collections.defaultdict(collections.Counter)
 
 
 def scale_pop(body, f):
@@ -364,7 +401,7 @@ for f in sorted(glob.glob(os.path.join(H, "pops", "*.txt"))):
             if cap_state[t] != s:
                 continue
             cults = set(defs[t]["cultures"])
-            donors = [d for d in bucket if d in ds_tag.values() or is_d(d)]
+            donors = [d for d in bucket if d in ds_set or is_d(d)]
             mine = [(d, i) for d in donors for i, pb in enumerate(bucket[d])
                     if re.search(r"culture\s*=\s*(\w+)", pb).group(1) in cults]
             share = NEW_TAG_POP_SHARE
@@ -390,11 +427,6 @@ for f in sorted(glob.glob(os.path.join(H, "pops", "*.txt"))):
                 out.append("\t\t\tcreate_pop = {")
                 out.extend("\t\t\t\t" + l for l in lines)
                 out.append("\t\t\t}")
-                if t.startswith(DS_PREFIX):
-                    cu = re.search(r"culture\s*=\s*(\w+)", pb)
-                    sz = re.search(r"size\s*=\s*(\d+)", pb)
-                    if cu and sz:
-                        ds_pop_culture[t][cu.group(1)] += int(sz.group(1))
             out.append("\t\t}")
         out.append("\t}")
     out.append("}")
@@ -462,16 +494,18 @@ def color_for(tag):
     return "%d %d %d" % (r * 255, g * 255, b * 255)
 
 
+culture_rgb = {}
+for f in glob.glob(os.path.join(C, "cultures", "*.txt")):
+    for k, b in blocks(strip_comments(read(f))):
+        m = re.search(r"color\s*=\s*rgb\s*\{\s*(\d+)\s+(\d+)\s+(\d+)\s*\}", b)
+        if m:
+            culture_rgb[k] = "%s %s %s" % m.groups()
+
 out = []
-for s in ds_states:
-    t = ds_tag[s]
-    cults = list(dict.fromkeys(states[s]["homeland"]))
-    if not cults and ds_pop_culture[t]:
-        cults = [ds_pop_culture[t].most_common(1)[0][0]]
-    if not cults:
-        cults = ["british"]  # should never happen; flagged in report
+for t in ds_tags:
+    e = ds_info[t]
     out.append("%s = {\n\tcolor = { %s }\n\tcountry_type = decentralized\n\ttier = %s\n\tcultures = { %s }\n\tcapital = %s\n}\n"
-               % (t, color_for(t), DS_TIER, " ".join(cults), s))
+               % (t, culture_rgb.get(e["culture"]) or color_for(t), DS_TIER, e["culture"], e["capital"]))
 write("common/country_definitions/zz_dw_ds_countries.txt", "\n".join(out))
 
 # ---------------------------------------------------------------- country history
@@ -484,15 +518,15 @@ for t in ctags + newtags:
     out.append("\tc:%s ?= {\n\t\tadd_technology_researched = colonization\n"
                "\t\tactivate_law = law_type:law_frontier_colonization\n"
                "\t\tadd_modifier = { name = dw_frontier_charter }\n\t}" % t)
-for s in ds_states:
+for t in ds_tags:
     out.append("\tc:%s ?= {\n\t\t%s = yes\n\t\t%s = yes\n\t\t%s = yes\n\t}"
-               % (ds_tag[s], DS_TECH_EFFECT, DS_POLITICS_EFFECT, DS_CONSCRIPTION_EFFECT))
+               % (t, DS_TECH_EFFECT, DS_POLITICS_EFFECT, DS_CONSCRIPTION_EFFECT))
 out.append("}")
 write("common/history/countries/zz_dw_setup.txt", "\n".join(out) + "\n")
 
 out = ["POPULATION = {"]
-for s in ds_states:
-    out.append("\tc:%s ?= {\n\t\teffect_starting_pop_wealth_low = yes\n\t\teffect_starting_pop_literacy_baseline = yes\n\t}" % ds_tag[s])
+for t in ds_tags:
+    out.append("\tc:%s ?= {\n\t\teffect_starting_pop_wealth_low = yes\n\t\teffect_starting_pop_literacy_baseline = yes\n\t}" % t)
 for t in newtags:
     vo = new_parent[t][1]
     lines = pop_hist.get(vo) if vo else None
@@ -560,15 +594,26 @@ write("common/defines/zz_dw_defines.txt",
       % (COLONY_MIN_BASE_GROWTH, COLONY_POP_MALUS))
 
 # ---------------------------------------------------------------- localisation
-state_names = {}
+vanilla_loc = {}
 for f in glob.glob(os.path.join(GAME, "localization", "english", "**", "*.yml"), recursive=True):
-    for m in re.finditer(r'^\s*(STATE_\w+):\d*\s*"(.*)"', read(f), re.M):
-        state_names.setdefault(m.group(1), m.group(2))
+    for m in re.finditer(r'^\s*([\w.]+):\d*\s*"(.*)"', read(f), re.M):
+        vanilla_loc.setdefault(m.group(1), m.group(2))
+
+
+def plural(name):
+    """'Norwegian' -> 'Norwegians'; leaves 'Swiss', 'Chinese', 'Maasai' alone."""
+    if not name or name[-1] in "siuyz" or name.endswith(("ese", "sh", "ch", "x")):
+        return name
+    return name + "s"
+
+
 loc = ["l_english:"]
-for s in ds_states:
-    t = ds_tag[s]
-    n = state_names.get(s, s.replace("STATE_", "").replace("_", " ").title())
-    loc += [' %s: "%s"' % (t, n), ' %s_ADJ: "%s"' % (t, n), ' %s_FLAVOR_TEXT: "$DECENTRALIZED_FLAVOR_TEXT$"' % t]
+for t in ds_tags:
+    c = ds_info[t]["culture"]
+    adj = vanilla_loc.get(c, c.replace("_", " ").title())
+    n = DS_NAME_OVERRIDES.get(c, plural(adj))
+    ds_info[t]["name"] = n
+    loc += [' %s: "%s"' % (t, n), ' %s_ADJ: "%s"' % (t, adj), ' %s_FLAVOR_TEXT: "$DECENTRALIZED_FLAVOR_TEXT$"' % t]
 loc += [' dw_frontier_charter: "Frontier Charter"',
         ' dw_frontier_charter_desc: "Our people have been granted broad licence to settle the lands beyond our borders."']
 write("localization/english/dw_l_english.yml", "\n".join(loc) + "\n")
@@ -590,7 +635,8 @@ write(".metadata/metadata.json", """{
 # ---------------------------------------------------------------- report
 rep = ["Decentralised World - generation report", ""]
 rep.append("C-tags (single province): %d" % len(ctags))
-rep.append("New DS tags: %d (%s .. %s)" % (len(ds_states), ds_tag[ds_states[0]], ds_tag[ds_states[-1]]))
+rep.append("New DS tags (one per majority culture): %d (%s .. %s), covering %d states"
+           % (len(ds_tags), ds_tags[0], ds_tags[-1], len(ds_states)))
 rep.append("")
 rep.append("C-tag capitals (tag, state, province, own vanilla capital?):")
 for t in ctags:
@@ -613,9 +659,11 @@ for (s, t), d in sorted(dest_of.items()):
     if d != "@DS":
         rep.append("  %s: %s -> %s" % (s, t, d))
 rep.append("")
-rep.append("DS tags:")
-for s in ds_states:
-    rep.append("  %s  %s" % (ds_tag[s], s))
+rep.append("DS tags (tag, name, culture, capital, states):")
+for t in ds_tags:
+    e = ds_info[t]
+    rep.append("  %s  %-24s %-20s %s  [%s]" % (t, e["name"], e["culture"], e["capital"],
+                                               " ".join(x.replace("STATE_", "") for x in e["states"])))
 write("dw_generation_report.txt", "\n".join(rep) + "\n", bom=False)
 print("\n".join(rep[:4]))
 print("New one-province nations: %d, skipped: %d" % (len(newtags), len(new_skipped)))

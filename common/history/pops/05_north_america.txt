@@ -15,7 +15,7 @@
 				size = 1564
 			}
 		}
-		region_state:DS231 = {
+		region_state:DS82 = {
 			create_pop = {
 				culture = yankee
 				size = 22035
@@ -32,7 +32,7 @@
 		}
 	}
 	s:STATE_LOUISIANA = {
-		region_state:DS232 = {
+		region_state:DS83 = {
 			create_pop = {
 				culture = cajun
 				religion = catholic
@@ -78,7 +78,7 @@
 		}
 	}
 	s:STATE_NEW_YORK = {
-		region_state:DS233 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = yankee
 				size = 2135000
@@ -114,7 +114,7 @@
 		}
 	}
 	s:STATE_VIRGINIA = {
-		region_state:DS234 = {
+		region_state:DS82 = {
 			create_pop = {
 				culture = dixie
 				size = 338878
@@ -195,7 +195,7 @@
 		}
 	}
 	s:STATE_WASHINGTON = {
-		region_state:DS235 = {
+		region_state:DS85 = {
 			create_pop = {
 				culture = yankee
 				size = 2000
@@ -229,7 +229,7 @@
 				size = 800
 			}
 		}
-		region_state:DS236 = {
+		region_state:DS86 = {
 			create_pop = {
 				culture = yankee
 				size = 3878
@@ -472,7 +472,7 @@
 				size = 14400
 			}
 		}
-		region_state:DS237 = {
+		region_state:DS87 = {
 			create_pop = {
 				culture = siouan
 				size = 1280
@@ -507,7 +507,7 @@
 		}
 	}
 	s:STATE_ARKANSAS = {
-		region_state:DS238 = {
+		region_state:DS82 = {
 			create_pop = {
 				culture = cajun
 				religion = catholic
@@ -539,7 +539,7 @@
 		}
 	}
 	s:STATE_MISSOURI = {
-		region_state:DS239 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = cajun
 				religion = catholic
@@ -578,7 +578,7 @@
 		}
 	}
 	s:STATE_IOWA = {
-		region_state:DS240 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = algonquian
 				size = 12000
@@ -600,7 +600,7 @@
 				size = 22000
 			}
 		}
-		region_state:DS241 = {
+		region_state:DS88 = {
 			create_pop = {
 				culture = algonquian
 				size = 16000
@@ -608,7 +608,7 @@
 		}
 	}
 	s:STATE_WISCONSIN = {
-		region_state:DS242 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = algonquian
 				size = 8000
@@ -620,7 +620,7 @@
 		}
 	}
 	s:STATE_INDIANA = {
-		region_state:DS243 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = yankee
 				size = 631504
@@ -640,7 +640,7 @@
 		}
 	}
 	s:STATE_MICHIGAN = {
-		region_state:DS244 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = yankee
 				size = 99197
@@ -676,7 +676,7 @@
 		}
 	}
 	s:STATE_OHIO = {
-		region_state:DS245 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = yankee
 				size = 1092200
@@ -696,7 +696,7 @@
 		}
 	}
 	s:STATE_KENTUCKY = {
-		region_state:DS246 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = dixie
 				size = 239988
@@ -721,7 +721,7 @@
 		}
 	}
 	s:STATE_TENNESSEE = {
-		region_state:DS247 = {
+		region_state:DS82 = {
 			create_pop = {
 				culture = dixie
 				size = 369604
@@ -754,7 +754,7 @@
 		}
 	}
 	s:STATE_MISSISSIPPI = {
-		region_state:DS248 = {
+		region_state:DS82 = {
 			create_pop = {
 				culture = dixie
 				size = 172804
@@ -771,7 +771,7 @@
 		}
 	}
 	s:STATE_ALABAMA = {
-		region_state:DS249 = {
+		region_state:DS82 = {
 			create_pop = {
 				culture = dixie
 				size = 329008
@@ -807,7 +807,7 @@
 				size = 8000
 			}
 		}
-		region_state:DS250 = {
+		region_state:DS82 = {
 			create_pop = {
 				culture = dixie
 				size = 38397
@@ -844,7 +844,7 @@
 		}
 	}
 	s:STATE_GEORGIA = {
-		region_state:DS251 = {
+		region_state:DS82 = {
 			create_pop = {
 				culture = dixie
 				size = 263869
@@ -892,7 +892,7 @@
 		}
 	}
 	s:STATE_WEST_VIRGINIA = {
-		region_state:DS252 = {
+		region_state:DS82 = {
 			create_pop = {
 				culture = dixie
 				size = 160916
@@ -914,7 +914,7 @@
 		}
 	}
 	s:STATE_MARYLAND = {
-		region_state:DS253 = {
+		region_state:DS82 = {
 			create_pop = {
 				culture = dixie
 				size = 251997
@@ -931,7 +931,7 @@
 		}
 	}
 	s:STATE_DELAWARE = {
-		region_state:DS602 = {
+		region_state:DS82 = {
 			create_pop = {
 				culture = dixie
 				size = 77000
@@ -948,7 +948,7 @@
 		}
 	}
 	s:STATE_PENNSYLVANIA = {
-		region_state:DS254 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = yankee
 				size = 1250496
@@ -974,7 +974,7 @@
 		}
 	}
 	s:STATE_NEW_JERSEY = {
-		region_state:DS255 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = yankee
 				size = 303200
@@ -991,7 +991,7 @@
 		}
 	}
 	s:STATE_ILLINOIS = {
-		region_state:DS256 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = yankee
 				size = 452400
@@ -1003,7 +1003,7 @@
 		}
 	}
 	s:STATE_RHODE_ISLAND = {
-		region_state:DS257 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = yankee
 				size = 104820
@@ -1011,7 +1011,7 @@
 		}
 	}
 	s:STATE_CONNECTICUT = {
-		region_state:DS258 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = yankee
 				size = 199228
@@ -1019,7 +1019,7 @@
 		}
 	}
 	s:STATE_MASSACHUSETTS = {
-		region_state:DS259 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = yankee
 				size = 603587
@@ -1051,7 +1051,7 @@
 		}
 	}
 	s:STATE_NEW_HAMPSHIRE = {
-		region_state:DS260 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = yankee
 				size = 223300
@@ -1068,7 +1068,7 @@
 		}
 	}
 	s:STATE_VERMONT = {
-		region_state:DS261 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = yankee
 				size = 282848
@@ -1076,7 +1076,7 @@
 		}
 	}
 	s:STATE_MAINE = {
-		region_state:DS262 = {
+		region_state:DS84 = {
 			create_pop = {
 				culture = anglo_canadian
 				size = 16000
@@ -1088,7 +1088,7 @@
 		}
 	}
 	s:STATE_NORTH_CAROLINA = {
-		region_state:DS263 = {
+		region_state:DS82 = {
 			create_pop = {
 				culture = dixie
 				size = 394000
@@ -1155,7 +1155,7 @@
 		}
 	}
 	s:STATE_SOUTH_CAROLINA = {
-		region_state:DS264 = {
+		region_state:DS83 = {
 			create_pop = {
 				culture = dixie
 				size = 203069
@@ -1230,7 +1230,7 @@
 				size = 10000
 			}
 		}
-		region_state:DS265 = {
+		region_state:DS89 = {
 			create_pop = {
 				pop_type = clergymen
 				culture = yankee
@@ -1297,7 +1297,7 @@
 				size = 120
 			}
 		}
-		region_state:DS266 = {
+		region_state:DS90 = {
 			create_pop = {
 				culture = anglo_canadian
 				size = 293434
@@ -1374,7 +1374,7 @@
 				size = 333
 			}
 		}
-		region_state:DS267 = {
+		region_state:DS90 = {
 			create_pop = {
 				culture = anglo_canadian
 				size = 52792
@@ -1420,7 +1420,7 @@
 				size = 600
 			}
 		}
-		region_state:DS268 = {
+		region_state:DS91 = {
 			create_pop = {
 				culture = franco_canadian
 				size = 437760
@@ -1452,7 +1452,7 @@
 		}
 	}
 	s:STATE_NEWFOUNDLAND = {
-		region_state:DS269 = {
+		region_state:DS10 = {
 			create_pop = {
 				culture = inuit
 				size = 7980
@@ -1494,7 +1494,7 @@
 				size = 5000
 			}
 		}
-		region_state:DS270 = {
+		region_state:DS92 = {
 			create_pop = {
 				culture = anglo_canadian
 				size = 3999
@@ -1516,7 +1516,7 @@
 				size = 33440
 			}
 		}
-		region_state:DS271 = {
+		region_state:DS86 = {
 			create_pop = {
 				culture = anglo_canadian
 				size = 6175
@@ -1576,7 +1576,7 @@
 				size = 24000
 			}
 		}
-		region_state:DS272 = {
+		region_state:DS92 = {
 			create_pop = {
 				culture = anglo_canadian
 				size = 3000
@@ -1621,7 +1621,7 @@
 				size = 12000
 			}
 		}
-		region_state:DS273 = {
+		region_state:DS92 = {
 			create_pop = {
 				culture = anglo_canadian
 				size = 11878
@@ -1663,7 +1663,7 @@
 				size = 6500
 			}
 		}
-		region_state:DS274 = {
+		region_state:DS93 = {
 			create_pop = {
 				culture = athabaskan
 				size = 5500
@@ -1671,7 +1671,7 @@
 		}
 	}
 	s:STATE_NORTHWEST_TERRITORIES = {
-		region_state:DS275 = {
+		region_state:DS93 = {
 			create_pop = {
 				culture = athabaskan
 				size = 16000
@@ -1679,7 +1679,7 @@
 		}
 	}
 	s:STATE_NUNAVUT = {
-		region_state:DS276 = {
+		region_state:DS05 = {
 			create_pop = {
 				culture = inuit
 				size = 9584
@@ -1693,7 +1693,7 @@
 		}
 	}
 	s:STATE_BERMUDA = {
-		region_state:DS277 = {
+		region_state:DS07 = {
 			create_pop = {
 				culture = british
 				size = 14848
@@ -1738,7 +1738,7 @@
 				size = 4000
 			}
 		}
-		region_state:DS278 = {
+		region_state:DS82 = {
 			create_pop = {
 				culture = dixie
 				size = 33779
@@ -1839,7 +1839,7 @@
 				size = 11000
 			}
 		}
-		region_state:DS279 = {
+		region_state:DS94 = {
 			create_pop = {
 				culture = mexican
 				size = 27796
@@ -1857,7 +1857,7 @@
 		}
 	}
 	s:STATE_CALIFORNIA = {
-		region_state:DS280 = {
+		region_state:DS95 = {
 			create_pop = {
 				culture = hokan
 				size = 52000
@@ -1875,7 +1875,7 @@
 		}
 	}
 	s:STATE_SONORA = {
-		region_state:DS281 = {
+		region_state:DS94 = {
 			create_pop = {
 				culture = mexican
 				size = 69087
@@ -1887,7 +1887,7 @@
 		}
 	}
 	s:STATE_CHIHUAHUA = {
-		region_state:DS282 = {
+		region_state:DS94 = {
 			create_pop = {
 				culture = mexican
 				size = 139895
@@ -1903,7 +1903,7 @@
 		}
 	}
 	s:STATE_RIO_GRANDE = {
-		region_state:DS283 = {
+		region_state:DS94 = {
 			create_pop = {
 				culture = mexican
 				size = 97199
@@ -1930,7 +1930,7 @@
 		}
 	}
 	s:STATE_VERACRUZ = {
-		region_state:DS535 = {
+		region_state:DS94 = {
 			create_pop = {
 				culture = mexican
 				size = 251061
@@ -1938,7 +1938,7 @@
 		}
 	}
 	s:STATE_DURANGO = {
-		region_state:DS284 = {
+		region_state:DS94 = {
 			create_pop = {
 				culture = mexican
 				size = 136199
@@ -1954,7 +1954,7 @@
 		}
 	}
 	s:STATE_SINALOA = {
-		region_state:DS536 = {
+		region_state:DS94 = {
 			create_pop = {
 				culture = mexican
 				size = 113841
@@ -1970,7 +1970,7 @@
 		}
 	}
 	s:STATE_BAJIO = {
-		region_state:DS537 = {
+		region_state:DS94 = {
 			create_pop = {
 				culture = mexican
 				size = 594909
@@ -1990,7 +1990,7 @@
 		}
 	}
 	s:STATE_YUCATAN = {
-		region_state:DS285 = {
+		region_state:DS96 = {
 			create_pop = {
 				culture = mexican
 				size = 181411
@@ -2041,7 +2041,7 @@
 				size = 10800
 			}
 		}
-		region_state:DS286 = {
+		region_state:DS94 = {
 			create_pop = {
 				culture = mexican
 				size = 580250
@@ -2104,7 +2104,7 @@
 		}
 	}
 	s:STATE_GUERRERO = {
-		region_state:DS287 = {
+		region_state:DS94 = {
 			create_pop = {
 				culture = mexican
 				size = 114874
@@ -2128,7 +2128,7 @@
 		}
 	}
 	s:STATE_OAXACA = {
-		region_state:DS538 = {
+		region_state:DS188 = {
 			create_pop = {
 				culture = mexican
 				size = 143903
@@ -2152,7 +2152,7 @@
 		}
 	}
 	s:STATE_JALISCO = {
-		region_state:DS288 = {
+		region_state:DS94 = {
 			create_pop = {
 				culture = mexican
 				size = 1011710
@@ -2169,7 +2169,7 @@
 		}
 	}
 	s:STATE_ZACATECAS = {
-		region_state:DS289 = {
+		region_state:DS97 = {
 			create_pop = {
 				culture = mexican
 				size = 137347
@@ -2181,7 +2181,7 @@
 		}
 	}
 	s:STATE_CHIAPAS = {
-		region_state:DS290 = {
+		region_state:DS96 = {
 			create_pop = {
 				culture = mexican
 				size = 57846
@@ -2205,7 +2205,7 @@
 		}
 	}
 	s:STATE_BAJA_CALIFORNIA = {
-		region_state:DS291 = {
+		region_state:DS98 = {
 			create_pop = {
 				culture = mexican
 				size = 8264

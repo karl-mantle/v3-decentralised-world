@@ -31,7 +31,7 @@
 				size = 4187
 			}
 		}
-		region_state:DS131 = {
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 522587
@@ -70,7 +70,7 @@
 		}
 	}
 	s:STATE_MOSCOW = {
-		region_state:DS132 = {
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 1220711
@@ -82,7 +82,7 @@
 		}
 	}
 	s:STATE_ORYOL = {
-		region_state:DS136 = {
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 1327590
@@ -98,7 +98,7 @@
 		}
 	}
 	s:STATE_TULA = {
-		region_state:DS518 = {
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 2030596
@@ -110,7 +110,7 @@
 		}
 	}
 	s:STATE_SMOLENSK = {
-		region_state:DS137 = {
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 949892
@@ -130,7 +130,7 @@
 		}
 	}
 	s:STATE_TVER = {
-		region_state:DS145 = {
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 1149142
@@ -142,7 +142,7 @@
 		}
 	}
 	s:STATE_KURSK = {
-		region_state:DS144 = {
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 1511408
@@ -154,7 +154,7 @@
 		}
 	}
 	s:STATE_NOVGOROD = {
-		region_state:DS141 = {
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 801499
@@ -179,7 +179,7 @@
 		}
 	}
 	s:STATE_ROSTOV = {
-		region_state:DS149 = {
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 342016
@@ -213,7 +213,7 @@
 		}
 	}
 	s:STATE_PERM = {
-		region_state:DS150 = {
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 682318
@@ -257,7 +257,7 @@
 		}
 	}
 	s:STATE_LOWER_SILESIA = {
-		region_state:DS155 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				religion = catholic
@@ -303,7 +303,7 @@
 		}
 	}
 	s:STATE_UPPER_SILESIA = {
-		region_state:DS586 = {
+		region_state:DS46 = {
 			create_pop = {
 				culture = north_german
 				religion = catholic
@@ -339,7 +339,7 @@
 		}
 	}
 	s:STATE_WEST_PRUSSIA = {
-		region_state:DS158 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				pop_type = aristocrats
@@ -391,7 +391,7 @@
 		}
 	}
 	s:STATE_EAST_PRUSSIA = {
-		region_state:DS159 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				pop_type = aristocrats
@@ -429,7 +429,7 @@
 		}
 	}
 	s:STATE_POSEN = {
-		region_state:DS160 = {
+		region_state:DS46 = {
 			create_pop = {
 				culture = polish
 				pop_type = aristocrats
@@ -489,7 +489,7 @@
 				size = 3200
 			}
 		}
-		region_state:DS161 = {
+		region_state:DS46 = {
 			create_pop = {
 				culture = ashkenazi
 				pop_type = shopkeepers
@@ -567,7 +567,7 @@
 		}
 	}
 	s:STATE_EAST_GALICIA = {
-		region_state:DS162 = {
+		region_state:DS41 = {
 			create_pop = {
 				culture = polish
 				size = 20000
@@ -664,7 +664,7 @@
 				size = 6399
 			}
 		}
-		region_state:DS163 = {
+		region_state:DS47 = {
 			create_pop = {
 				culture = hungarian
 				pop_type = aristocrats
@@ -696,7 +696,7 @@
 		}
 	}
 	s:STATE_BEKES = {
-		region_state:DS164 = {
+		region_state:DS48 = {
 			create_pop = {
 				culture = hungarian
 				pop_type = aristocrats
@@ -744,7 +744,7 @@
 		}
 	}
 	s:STATE_TRANSDANUBIA = {
-		region_state:DS165 = {
+		region_state:DS47 = {
 			create_pop = {
 				culture = hungarian
 				pop_type = aristocrats
@@ -793,7 +793,7 @@
 		}
 	}
 	s:STATE_DELVIDEK = {
-		region_state:DS166 = {
+		region_state:DS35 = {
 			create_pop = {
 				culture = south_german
 				size = 157760
@@ -831,7 +831,7 @@
 		}
 	}
 	s:STATE_BANAT = {
-		region_state:DS167 = {
+		region_state:DS48 = {
 			create_pop = {
 				culture = south_german
 				size = 312640
@@ -869,7 +869,7 @@
 		}
 	}
 	s:STATE_SLOVAKIA = {
-		region_state:DS168 = {
+		region_state:DS49 = {
 			create_pop = {
 				culture = hungarian
 				pop_type = aristocrats
@@ -955,7 +955,7 @@
 		}
 	}
 	s:STATE_RUTHENIA = {
-		region_state:DS169 = {
+		region_state:DS41 = {
 			create_pop = {
 				culture = ukrainian
 				size = 102035
@@ -1054,7 +1054,7 @@
 				size = 15558
 			}
 		}
-		region_state:DS170 = {
+		region_state:DS48 = {
 			create_pop = {
 				culture = hungarian
 				religion = protestant
@@ -1094,7 +1094,7 @@
 		}
 	}
 	s:STATE_NORTHERN_TRANSYLVANIA = {
-		region_state:DS171 = {
+		region_state:DS48 = {
 			create_pop = {
 				culture = hungarian
 				religion = protestant
@@ -1134,7 +1134,7 @@
 		}
 	}
 	s:STATE_BUKOVINA = {
-		region_state:DS584 = {
+		region_state:DS41 = {
 			create_pop = {
 				culture = polish
 				size = 20008
@@ -1177,7 +1177,7 @@
 				size = 23371
 			}
 		}
-		region_state:DS172 = {
+		region_state:DS48 = {
 			create_pop = {
 				culture = romanian
 				size = 993242
@@ -1201,7 +1201,7 @@
 				size = 24035
 			}
 		}
-		region_state:DS173 = {
+		region_state:DS48 = {
 			create_pop = {
 				culture = romanian
 				size = 1686151
