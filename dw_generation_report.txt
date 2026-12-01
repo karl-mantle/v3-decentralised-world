@@ -484,7 +484,7 @@ New one-province nations: 188 (tag, state, province, province taken from, tech/l
   YUZ  STATE_FORMOSA                    xE73B31  from DS160  copy CHI
   ZAN  STATE_ZANZIBAR                   xE020B0  from DS68   copy OMA
   ZHI  STATE_ZHILI                      xF54194  from DS154  copy CHI
-  ZIM  STATE_ZAMBEZIA                   xF0ABE1  from MSK    copy POR
+  ZIM  STATE_ZAMBEZIA                   xF0ABE1  from MSK    copy (DS-style)
 Skipped (no free province in capital state): 0
 
 Defined in vanilla but not on the map: 98

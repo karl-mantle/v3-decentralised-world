@@ -62,6 +62,8 @@ HISTORY_GLOBAL_DROP = ("add_journal_entry", "add_contextless_journal_entry", "tr
 TAG_REPLACEMENTS = {"GBR": "ENG"}
 # formables that still spawn as one-province nations like releasables
 FORMABLES_AS_RELEASABLES = {"IRE", "ZIM", "BGL"}
+# new tags that start with DS-style tech and politics instead of copying a vanilla c-tag
+NEW_TAGS_DS_STYLE = {"ZIM"}
 MOD_NAME = "Decentralised World"
 SUPPORTED_VERSION = "1.15.*"
 # -------------------------------------------------------------------------
@@ -353,7 +355,7 @@ for t in sorted(defs):
     if not vo or is_d(vo):   # copy from the biggest vanilla c-tag in the state, if any
         cs = collections.Counter({x["tag"]: len(x["provs"]) for x in states[s]["owners"] if not is_d(x["tag"])})
         vo = cs.most_common(1)[0][0] if cs else None
-    new_parent[t] = (o, vo)
+    new_parent[t] = (o, None if t in NEW_TAGS_DS_STYLE else vo)
     newtags.append(t)
 
 

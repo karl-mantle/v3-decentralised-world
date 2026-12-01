@@ -2792,13 +2792,4 @@
 			}
 		}
 	}
-	s:STATE_ZAMBEZIA = {
-		region_state:ZIM = {
-			create_building = {
-				building = "building_government_administration"
-				add_ownership = { country = { country = "c:ZIM" levels = 1 } }
-				reserves = 1
-			}
-		}
-	}
 }
