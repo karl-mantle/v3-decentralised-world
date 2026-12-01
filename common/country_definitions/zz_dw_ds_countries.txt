@@ -3194,7 +3194,7 @@ DS400 = {
 	color = { 211 67 187 }
 	country_type = decentralized
 	tier = principality
-	cultures = { pashtun }
+	cultures = { pashtun kho }
 	capital = STATE_PASHTUNISTAN
 }
 
@@ -3306,7 +3306,7 @@ DS414 = {
 	color = { 76 186 116 }
 	country_type = decentralized
 	tier = principality
-	cultures = { kashmiri tibetan }
+	cultures = { kashmiri tibetan kho }
 	capital = STATE_KASHMIR
 }
 

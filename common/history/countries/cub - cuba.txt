@@ -1,0 +1,54 @@
+﻿COUNTRIES = {
+	c:CUB ?= {
+		
+		
+		effect_starting_technology_tier_3_tech = yes
+		effect_starting_politics_conservative = yes
+
+		add_technology_researched = atmospheric_engine
+		add_technology_researched = mechanical_tools
+		add_technology_researched = lathe
+		add_technology_researched = railways 
+		
+
+		
+		activate_law = law_type:law_colonial_administration
+		activate_law = law_type:law_autocracy
+		activate_law = law_type:law_state_religion
+		activate_law = law_type:law_slave_trade
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_agrarianism
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_no_police
+		activate_law = law_type:law_subjecthood
+
+		active_law:lawgroup_citizenship ?= { 
+			add_amendment = {
+				type = amendment_racialized_subjecthood
+				sponsor = PREV.ig:ig_armed_forces
+			}
+		}
+
+		ig:ig_landowners ?= {
+			add_ruling_interest_group = yes
+		}
+		ig:ig_armed_forces ?= {
+			add_ruling_interest_group = yes
+		}
+		ig:ig_devout ?= { 
+			set_interest_group_name = ig_catholic_church 
+		}
+		
+		initialise_caciquismo_effect = yes
+
+		if = { 
+			limit = {
+				has_dlc_feature = ip4_content
+			}
+			
+			
+			
+			
+		}
+	}
+}

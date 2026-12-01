@@ -484,6 +484,8 @@ New one-province nations: 185 (tag, state, province, province taken from, tech/l
   ZHI  STATE_ZHILI                      xF54194  from DS454  copy CHI
 Skipped (no free province in capital state): 0
 
+Stripped from vanilla country/global history: add_contextless_journal_entry x6, add_involvement x1, add_journal_entry x59, add_modifier x10, add_radicals x7, add_radicals_in_state x32, add_treasury x6, create_bidirectional_truce x2, trigger_event x15
+
 Colonial land returned to existing d-tags:
   STATE_ALASKA: ALK -> ATB
   STATE_ARAKAN: BIC -> KKI

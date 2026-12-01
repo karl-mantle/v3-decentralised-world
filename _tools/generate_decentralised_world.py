@@ -42,8 +42,13 @@ COLONY_POP_MALUS = 0.05           # vanilla COLONY_SPEED_MALUS_PER_POPULATION_IN
 C_TAG_GOV_ADMIN_LEVEL = 1
 NEW_TAG_POP_SHARE = 0.20          # share of its own cultures' pops in its capital state a new (releasable) tag takes
 NEW_TAG_FALLBACK_POP_SHARE = 0.05 # share of all pops it takes if none of its cultures live there
+# statements stripped from vanilla history to remove the 1836 historical situation
+HISTORY_COUNTRY_DROP = ("add_journal_entry", "trigger_event")
+HISTORY_GLOBAL_DROP = ("add_journal_entry", "add_contextless_journal_entry", "trigger_event",
+                       "add_radicals", "add_radicals_in_state", "add_treasury", "add_modifier",
+                       "add_involvement", "create_bidirectional_truce")
 MOD_NAME = "Decentralised World"
-SUPPORTED_VERSION = "1.12.*"
+SUPPORTED_VERSION = "1.15.*"
 # -------------------------------------------------------------------------
 
 GAME, MOD = sys.argv[1], sys.argv[2]
@@ -399,6 +404,7 @@ write("common/history/pops/100_pops_example.txt", "POPS = {\n}\n")
 
 # ---------------------------------------------------------------- buildings
 had_port = set()
+had_gov = set()      # tags with a vanilla government administration (i.e. they have Bureaucracy)
 for f in sorted(glob.glob(os.path.join(H, "buildings", "*.txt"))):
     src = strip_comments(read(f))
     top = blocks(src)
@@ -410,6 +416,8 @@ for f in sorted(glob.glob(os.path.join(H, "buildings", "*.txt"))):
         out.append("\ts:%s = {" % s)
         for rk, rb in blocks(b):
             t = rk.replace("region_state:", "")
+            if re.search(r'building\s*=\s*"?building_government_administration"?', rb):
+                had_gov.add(t)
             if t not in new_owners[s]:
                 continue
             if is_d(t):
@@ -429,10 +437,16 @@ for f in sorted(glob.glob(os.path.join(H, "buildings", "*.txt"))):
 # basic buildings for every c-tag in its capital province
 out = ["BUILDINGS = {"]
 for t in ctags + newtags:
+    # admin building only where the tag (or a new tag's copy source) had one in vanilla:
+    # it needs Bureaucracy, which many unrecognised nations don't start with
+    gov_src = new_parent[t][1] if t in new_parent else t
+    if gov_src not in had_gov and t not in had_port:
+        continue
     out.append("\ts:%s = {\n\t\tregion_state:%s = {" % (cap_state[t], t))
-    out.append('\t\t\tcreate_building = {\n\t\t\t\tbuilding = "building_government_administration"\n'
-               '\t\t\t\tadd_ownership = { country = { country = "c:%s" levels = %d } }\n'
-               '\t\t\t\treserves = 1\n\t\t\t}' % (t, C_TAG_GOV_ADMIN_LEVEL))
+    if gov_src in had_gov:
+        out.append('\t\t\tcreate_building = {\n\t\t\t\tbuilding = "building_government_administration"\n'
+                   '\t\t\t\tadd_ownership = { country = { country = "c:%s" levels = %d } }\n'
+                   '\t\t\t\treserves = 1\n\t\t\t}' % (t, C_TAG_GOV_ADMIN_LEVEL))
     if t in had_port:
         out.append('\t\t\tcreate_building = {\n\t\t\t\tbuilding = "building_port"\n'
                    '\t\t\t\tadd_ownership = { country = { country = "c:%s" levels = 1 } }\n'
@@ -502,6 +516,45 @@ for d, key in WIPES.items():
     for f in glob.glob(os.path.join(H, d, "*.txt")):
         write("common/history/%s/%s" % (d, os.path.basename(f)), "%s = {\n}\n" % key)
 
+
+def drop_statements(t, keys):
+    """Remove every `key = value` / `key = { ... }` statement whose key is in keys, at any depth."""
+    pat = re.compile(r"(?<![\w:.])(%s)\s*\??=\s*" % "|".join(map(re.escape, keys)))
+    out, i, dropped = [], 0, collections.Counter()
+    while True:
+        m = pat.search(t, i)
+        if not m:
+            out.append(t[i:])
+            break
+        out.append(t[i:m.start()])
+        j = m.end()
+        if t[j] == "{":
+            d, j = 1, j + 1
+            while d:
+                d += {"{": 1, "}": -1}.get(t[j], 0)
+                j += 1
+        else:
+            j = re.compile(r"\S+").match(t, j).end()
+        dropped[m.group(1)] += 1
+        i = j
+    return "".join(out), dropped
+
+
+# 1836 situation: starting journal entries and scripted events in country history, and the
+# historical conditions (radicals, debts, modifiers, truces, involvement) in global history.
+# Identity variables, ideologies, tech and laws stay.
+hist_dropped = collections.Counter()
+for f in glob.glob(os.path.join(H, "countries", "*.txt")):
+    src = strip_comments(read(f))
+    new, dropped = drop_statements(src, HISTORY_COUNTRY_DROP)
+    if dropped:
+        write("common/history/countries/" + os.path.basename(f), new.lstrip(BOM))
+        hist_dropped.update(dropped)
+for f in glob.glob(os.path.join(H, "global", "*.txt")):
+    new, dropped = drop_statements(strip_comments(read(f)), HISTORY_GLOBAL_DROP)
+    write("common/history/global/" + os.path.basename(f), new.lstrip(BOM))
+    hist_dropped.update(dropped)
+
 write("common/defines/zz_dw_defines.txt",
       "NPops = {\n\tMIN_BASE_COLONIAL_GROWTH = %s\n\tCOLONY_SPEED_MALUS_PER_POPULATION_INCREMENT = %s\n}\n"
       % (COLONY_MIN_BASE_GROWTH, COLONY_POP_MALUS))
@@ -551,6 +604,9 @@ for t in newtags:
 rep.append("Skipped (no free province in capital state): %d" % len(new_skipped))
 for t, s in new_skipped:
     rep.append("  %s  %s" % (t, s))
+rep.append("")
+rep.append("Stripped from vanilla country/global history: " +
+           ", ".join("%s x%d" % kv for kv in sorted(hist_dropped.items())))
 rep.append("")
 rep.append("Colonial land returned to existing d-tags:")
 for (s, t), d in sorted(dest_of.items()):

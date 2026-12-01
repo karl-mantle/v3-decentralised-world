@@ -1,0 +1,1164 @@
+﻿
+GLOBAL = {
+	
+	
+	
+	if = {
+		limit = {
+			OR = {
+				has_dlc_feature = ep1_content
+				has_dlc_feature = ip5_content
+			}
+		}
+		
+		
+	}
+
+	if = {
+		limit = {
+			has_dlc_feature = ip5_content
+		}
+		
+	}
+
+	every_country = {
+		limit = { NOT = { has_law_or_variant = law_type:law_slavery_banned } }
+		if = {
+			limit = {
+				has_law_or_variant = law_type:law_colonial_slavery
+			}
+			ig:ig_landowners ?= { add_ideology = ideology_pro_slavery_colonial }
+		}
+		else = {
+			ig:ig_landowners ?= { add_ideology = ideology_pro_slavery }
+		}
+	}
+
+	every_country = {
+		limit = {
+			country_has_monarchy_law = no
+			ig:ig_landowners ?= {
+				has_ideology = ideology:ideology_paternalistic
+			}
+		}
+		ig:ig_landowners ?= {
+			remove_ideology = ideology_paternalistic
+			add_ideology = ideology_republican_paternalistic
+		}
+	}
+
+	every_country = {
+		limit = {
+			has_law = law_type:law_monarchy
+			has_law_or_variant = law_type:law_autocracy
+		}
+		set_variable = king_in_parliament_possible
+	}
+
+	every_country = {
+		limit = {
+			is_historical_spanish_american_colony = yes
+			NOT = {
+				any_overlord_or_above = {
+					c:SPA ?= this
+				}
+			}
+		}
+		
+		if = {
+			limit = {
+				has_dlc_feature = ip4_content
+			}
+			
+			
+		}
+	}
+
+	every_country = { 
+		limit = {
+			OR = {
+				is_in_geographic_region = geographic_region_french_revolution_zone
+				AND = {
+					country_has_monarchy_law = no
+					NOT = {
+						c:BIC ?= this
+					}
+				}
+			}
+		}
+		ig:ig_intelligentsia ?= {
+			remove_ideology = ideology_constitutionalist
+			add_ideology = ideology_republican
+		}
+	}
+
+	every_country = { 
+		limit = {
+			OR = {
+				has_law_or_variant = law_type:law_traditionalism
+				has_law_or_variant = law_type:law_isolationism
+			}
+		}
+		ig:ig_petty_bourgeoisie = {
+			add_ideology = ideology_mercantile
+		}
+	}
+
+	c:HAI ?= {
+		
+		every_scope_state = { 
+			
+			
+			
+		}
+	}
+
+	c:POR ?= {
+		capital = {
+			
+		}
+		every_scope_state = {
+			limit = {
+				is_capital = no
+				is_incorporated = yes
+			}
+			
+		}
+		s:STATE_ALENTEJO = { 
+			random_scope_state = {
+				
+			}
+		}
+	}
+
+	c:SPA ?= {
+		capital = {
+			
+		}
+		every_scope_state = {
+			limit = {
+				state_region = {
+					OR = {
+						is_homeland = cu:basque
+						is_homeland = cu:catalan
+						s:STATE_ARAGON ?= this
+					}
+				}
+			}
+			
+		}
+		every_scope_state = {
+			limit = {
+				NOR = {
+					state_region = {
+						OR = {
+							is_homeland = cu:basque
+							is_homeland = cu:catalan
+							s:STATE_ARAGON ?= this
+						}
+					}
+					is_capital = yes
+				}
+			}
+			
+		}
+		
+	}
+
+	
+	c:SPA ?= { 
+		
+	}
+
+	c:POR ?= { 
+		
+	}
+
+	c:SPC ?= {
+		
+		
+		every_scope_state = {
+			limit = {
+				OR = {
+					state_region = s:STATE_ARAGON
+					state_region = s:STATE_CATALONIA
+					state_region = s:STATE_BASQUE_COUNTRY
+				}
+			}
+			
+			if = {
+				limit = {
+					state_region = s:STATE_ARAGON
+				}
+				
+			}
+			else_if = {
+				limit = {
+					state_region = s:STATE_BASQUE_COUNTRY
+				}
+				
+				
+			}
+		}
+	}
+
+	c:BIC ?= {
+		every_subject_or_below = {
+			limit = {
+				capital = {
+					OR = {
+						is_in_geographic_region = geographic_region_india
+						is_in_geographic_region = geographic_region_burma
+					}
+				}
+			}
+			set_variable = princely_state
+		}
+		
+	}
+
+	c:USA ?= {
+		
+	}
+
+	every_country = {
+		limit = {
+			navy_size >= 1
+		}
+		add_supply_ships = {
+			value = 1
+			add = navy_size
+			if = {
+				limit = {
+					any_scope_building = {
+						is_building_type = building_shipyard
+					}
+				}
+				every_scope_building = {
+					limit = {
+						is_building_type = building_shipyard
+					}
+					add = 10
+				}
+			}
+			multiply = 8
+		}
+	}
+
+	
+	
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+	
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+	every_country = {
+		limit = {
+			OR = {
+				c:PRU ?= this
+				c:AUS ?= this
+				c:RUS ?= this
+			}
+		}
+		every_scope_state = {
+			limit = {
+				state_region = {
+					is_homeland = cu:polish
+				}
+			}
+			set_variable = {
+				name = lingering_plc_resistance
+				days = very_long_modifier_time
+			}
+		}
+	}
+
+	set_global_variable = { name = num_coups value = 0 }
+	set_global_variable = { name = failed_coups value = 0 }
+	set_global_variable = { name = successful_coups value = 0 }
+
+
+
+	
+	every_country = {
+	   limit = { has_law_or_variant = law_type:law_serfdom }
+	   set_variable = serfs_up_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:PRU
+			c:PRU ?= THIS
+		}
+		set_variable = the_berlin_conference_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:EGY
+			c:EGY ?= THIS
+		}
+		set_variable = muhammed_alis_ambition_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			can_form_nation = ITA
+		}
+		set_variable = broken_promises_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			literacy_rate <= 0.2
+		}
+		set_variable = reading_campaign_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:GBR
+			c:GBR ?= THIS
+		}
+		set_variable = we_are_not_amused_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:USA
+			c:USA ?= THIS
+		}
+		set_variable = star_swarmed_banner_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:BIC
+			c:BIC ?= THIS
+		}
+		set_variable = peccavi_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:FIN
+			c:FIN ?= THIS
+		}
+		set_variable = perkeletankki_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:LUX
+			c:LUX ?= THIS
+		}
+		set_variable = luxurious_luxembourg_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:GBR
+			c:GBR ?= THIS
+		}
+		set_variable = anarchy_in_the_uk_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:PAN
+			c:PAN ?= THIS
+		}
+		set_variable = an_empire_under_the_pun_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:BRZ
+			c:BRZ ?= THIS
+		}
+		set_variable = i_didnt_vote_for_pedro_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:USA
+			c:USA ?= THIS
+		}
+		set_variable = go_west_young_man_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:CHI
+			c:CHI ?= THIS
+		}
+		set_variable = the_western_protectorate_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:FRA
+			c:FRA ?= THIS
+		}
+		set_variable = the_paris_commune_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			OR = {
+				c:MAS ?= this
+				c:CON ?= this
+				c:AIT ?= this
+				c:TUG ?= this
+			}
+		}
+		set_variable = barbarys_back_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:LAN
+			c:LAN ?= THIS
+		}
+		set_variable = miners_and_minors_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:TUR
+			c:TUR ?= THIS
+		}
+		set_variable = healthy_man_of_europe_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:AUS
+			c:AUS ?= THIS
+		}
+		set_variable = habsburg_resurgence_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:RUS
+			c:RUS ?= THIS
+		}
+		set_variable = great_game_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:SPA
+			c:SPA ?= THIS
+		}
+		set_variable = bourbon_for_everyone_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:SEQ
+			c:SEQ ?= THIS
+		}
+		set_variable = american_territory_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			exists = c:FRA
+			c:FRA ?= THIS
+		}
+		set_variable = belle_epoque_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			can_form_nation = ITA
+		}
+		set_variable = risorgimento_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			can_form_nation = GER
+		}
+		set_variable = three_hurrahs_ach_possible
+		set_variable = huge_ego_sorry_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			can_form_nation = ETH
+		}
+		set_variable = solomons_quest_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			can_form_nation = SCA
+		}
+		set_variable = i_am_a_scandinavian_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			can_form_nation = GCO
+		}
+		set_variable = grander_colombia_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			c:MEX ?= this
+		}
+		set_variable = manifest_mexico_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			OR = {
+				c:KRA ?= this
+				c:POL ?= this
+			}
+		}
+		set_variable = not_yet_lost_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			is_subject = yes
+		}
+		set_variable = declaration_of_independence_ach_possible
+	}
+
+	
+	every_country = {
+		limit = {
+			c:SPA ?= this
+		}
+		set_variable = full_circle_ach_possible
+	}
+
+	
+
+	set_global_variable = {
+		name = number_of_mega_earthquakes
+		value = 0
+	}
+
+	set_global_variable = {
+		name = number_of_mega_floods
+		value = 0
+	}
+
+	set_global_variable = {
+		name = number_of_mega_eruptions
+		value = 0
+	}
+
+	s:STATE_DISTRICT_OF_COLUMBIA = {
+		set_variable = {
+            name = usa_state_flag_block
+            value = yes
+        }
+
+        set_variable = {
+            name = district_of_columbia
+            value = yes
+        }
+	}
+
+	s:STATE_WEST_VIRGINIA = {
+        set_variable = {
+            name = usa_state_flag_block
+            value = yes
+        }
+	}
+
+	c:UCA ?= {
+		
+	}
+
+	c:PNI ?= {
+		
+		every_scope_state = {
+			
+		}
+	}
+
+	c:PRA ?= {
+		every_scope_state = {
+			limit = {
+				state_region = s:STATE_PARA
+			}
+			
+		}
+	}
+
+	c:RUS ?= {
+		every_scope_state = {
+            limit = {
+                OR = {
+                    state_region = s:STATE_KUBAN
+                    state_region = s:STATE_DAGESTAN
+                    state_region = s:STATE_NORTH_CAUCASUS
+                }
+            }
+            
+            
+            
+            
+			
+        }
+        
+		
+		if = {
+			limit = {
+				OR = {
+					has_dlc_feature = ep1_content 
+					has_dlc_feature = ip5_content 
+				}
+			}
+			
+		}
+	}
+
+	c:ARG ?= {
+		every_scope_state = {
+			limit = {
+				NOR = {
+					state_region = s:STATE_BUENOS_AIRES
+					state_region = s:STATE_SANTA_FE
+				}
+			}
+			
+			
+			
+		}
+	}
+
+	c:URU ?= {
+		
+	}
+
+	c:BOL ?= {
+		
+	}
+
+	c:NPU ?= {
+		
+	}
+
+	c:SPU ?= {
+		
+	}
+
+	c:IQU ?= {
+		
+	}
+
+	c:CHI ?= {
+		random_scope_state = {
+			limit = {
+				state_region = s:STATE_SICHUAN
+			}
+			
+		}
+		random_scope_state = {
+			limit = {
+				state_region = s:STATE_YUNNAN
+			}
+			
+		}
+		random_scope_state = {
+			limit = {
+				state_region = s:STATE_CHONGQING
+			}
+			
+		}
+		
+
+		set_variable = {
+			name = china_warlord_explosion
+			value = 5
+		}
+	}
+
+	s:STATE_LAOS.region_state:DAI = {
+		
+	}
+
+	c:AUS ?= {
+		random_scope_state = {
+			limit = {
+				state_region = s:STATE_AUSTRIA
+			}
+			
+			
+		}
+		every_scope_state = {
+			limit = {
+				state_region = {
+					is_homeland = cu:czech
+				}
+			}
+			
+		}
+		every_scope_state = {
+			limit = {
+				state_region = {
+					is_homeland = cu:polish
+				}
+			}
+			
+		}
+		every_scope_state = {
+			limit = {
+				state_region = {
+					is_homeland = cu:north_italian
+				}
+			}
+			
+		}
+	}
+
+	c:TRS ?= {
+		every_scope_state = {
+			limit = {
+				state_region = {
+					is_homeland = cu:hungarian
+				}
+			}
+			
+		}
+	}
+
+	c:HUN ?= {
+		every_scope_state = {
+			limit = {
+				state_region = {
+					is_homeland = cu:slovak
+				}
+			}
+			
+		}
+		every_scope_state = {
+			limit = {
+				state_region = {
+					is_homeland = cu:serb
+				}
+			}
+			
+		}
+		every_scope_state = {
+			limit = {
+				state_region = {
+					is_homeland = cu:hungarian
+				}
+			}
+			
+		}
+	}
+
+	c:TUR ?= {
+		every_scope_state = {
+			limit = {
+				state_region = {
+					is_homeland = cu:bosniak
+				}
+			}
+			
+		}
+		every_scope_state = {
+			limit = {
+				state_region = {
+					is_homeland = cu:serb
+				}
+			}
+			
+		}
+		every_scope_state = {
+			limit = {
+				state_region = {
+					is_homeland = cu:bulgarian
+				}
+			}
+			
+		}
+	}
+
+	c:BKH ?= {
+		
+	}
+}

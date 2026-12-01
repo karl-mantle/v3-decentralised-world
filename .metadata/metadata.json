@@ -2,7 +2,7 @@
   "name": "Decentralised World",
   "id": "",
   "version": "1.0.0",
-  "supported_game_version": "1.12.*",
+  "supported_game_version": "1.15.*",
   "short_description": "The whole world is decentralised: every centralised nation starts as a single province in its capital, with Frontier Colonisation.",
   "tags": [],
   "relationships": [],

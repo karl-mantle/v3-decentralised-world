@@ -4,15 +4,16 @@
 - Vanilla game: `C:/Program Files (x86)/Steam/steamapps/common/Victoria 3/game`
 - Mod folder (this repo): `C:/Users/Karl Mantle/Documents/Paradox Interactive/Victoria 3/mod/v3-decentralised-world`
 - Game logs (read `error.log` after a launch): `C:/Users/Karl Mantle/Documents/Paradox Interactive/Victoria 3/logs`
-- Target game version: 1.12.*
+- Target game version: 1.15.* (game auto-updates; after a patch, regenerate and check the diff for vanilla changes)
 
 ## Source of truth
 `_tools/generate_decentralised_world.py` generates everything under `common/` and `localization/`, plus `dw_generation_report.txt`.
 **Never hand-edit generated files.** Change the script (settings are at the top), then regenerate:
 
 ```
-python _tools/generate_decentralised_world.py "C:/Program Files (x86)/Steam/steamapps/common/Victoria 3/game" .
+"C:/Users/Karl Mantle/.local/bin/python3.11.exe" _tools/generate_decentralised_world.py "C:/Program Files (x86)/Steam/steamapps/common/Victoria 3/game" .
 ```
+(`python` on PATH is only the Microsoft Store stub; use the uv-managed Python above.)
 
 After regenerating, check the diff of the output and the report.
 
@@ -26,6 +27,7 @@ After regenerating, check the diff of the output and the report.
 - **Releasables become one-province nations too**: every tag not present at start, except formables (anything in `common/country_formation`, majors and minors) and decentralised/dynamic tags. Each takes its capital state's city hub, or the next free province if an existing or new c-tag holds the hub. The province comes from the DS tag or d-tag there, which always keeps at least one province. Tech, laws, tax and pop wealth are copied from the province's vanilla c-tag owner. They take 20% of their own cultures' pops in that state (5% of everyone if none of their cultures live there). Same colonisation package as other c-tags.
 - DS tags copy vanilla decentralised nations (Noongar, Hehe, Maasai): tier-6 tech, principality, traditional politics. Keep them matching vanilla d-tags.
 - Starting diplomacy, treaties, power blocs, armies, lobbies and historical trade are wiped.
+- **No 1836 historical situation**: journal entries and scripted events started from vanilla country/global history are stripped (`HISTORY_*_DROP`), as are the global-history radicals, debts, modifiers, truces and involvement. Generic auto-activating JEs (urbanisation, prestige goods, ideologies) and later tag-specific JEs are left alone. Identity variables, ideologies, tech and laws stay.
 
 ## Terms
 - c-tag = centralised nation (recognised, unrecognised, colonial, company). d-tag = vanilla decentralised nation. DS tag = new decentralised nation made by the generator (one per state remainder). DS tags and d-tags work the same way in-game.
