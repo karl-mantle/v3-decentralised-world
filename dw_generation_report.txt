@@ -80,6 +80,7 @@ C-tag capitals (tag, state, province, own vanilla capital?):
   DHA  STATE_GUJARAT                    x4EB354  
   ECU  STATE_ECUADOR                    x92111D  
   EGY  STATE_LOWER_EGYPT                xC09060  
+  ENG  STATE_HOME_COUNTIES              x7543C8  
   EZO  STATE_HOKKAIDO                   xA011C0  
   FIN  STATE_UUSIMAA                    xCC9AA7  
   FRA  STATE_ILE_DE_FRANCE              x906000  
@@ -88,7 +89,6 @@ C-tag capitals (tag, state, province, own vanilla capital?):
   FTR  STATE_SENEGAL                    x696F38  
   FZN  STATE_LIBYAN_DESERT              xCA4E6B  
   GAR  STATE_AGRA                       xE3A5A5  
-  GBR  STATE_HOME_COUNTIES              x7543C8  
   GJM  STATE_GONDER                     x489309  <- defined capital STATE_AMHARA not owned
   GLD  STATE_SOMALILAND                 x894078  
   GRE  STATE_ATTICA                     xC72C61  
@@ -296,10 +296,10 @@ C-tag capitals (tag, state, province, own vanilla capital?):
   ZAI  STATE_YEMEN                      x49FCAB  
   ZUL  STATE_ZULULAND                   x41C070  
 
-New one-province nations: 185 (tag, state, province, province taken from, tech/laws copied from)
+New one-province nations: 186 (tag, state, province, province taken from, tech/laws copied from)
   AGJ  STATE_PERNAMBUCO                 x0E7CA9  from DS31   copy BRZ
   AHU  STATE_SOUTHERN_ANHUI             x36029B  from DS154  copy CHI
-  ALA  STATE_HIGHLANDS                  xCCBBD1  from DS09   copy GBR
+  ALA  STATE_HIGHLANDS                  xCCBBD1  from DS09   copy ENG
   ALB  STATE_ALBANIA                    xD0A061  from DS34   copy TUR
   ALI  STATE_ALTAI                      xC1B1E8  from DS157  copy CHI
   ALT  STATE_GUATEMALA                  xDEC8D3  from DS96   copy UCA
@@ -313,7 +313,7 @@ New one-province nations: 185 (tag, state, province, province taken from, tech/l
   ASU  STATE_ASTURIAS                   x0F84B8  from DS189  copy SPA
   AYM  STATE_LA_PAZ                     x95A83A  from DS104  copy BOL
   AZB  STATE_AZERBAIJAN                 x6EB08E  from DS121  copy RUS
-  BAH  STATE_BAHAMAS                    x686279  from DS103  copy GBR
+  BAH  STATE_BAHAMAS                    x686279  from DS103  copy ENG
   BEI  STATE_BEIJING                    xB00D9D  from DS154  copy CHI
   BHI  STATE_BAHIA                      x4695F8  from DS31   copy BRZ
   BIH  STATE_BIHAR                      x21B060  from DS137  copy BIC
@@ -332,7 +332,7 @@ New one-province nations: 185 (tag, state, province, province taken from, tech/l
   CHE  STATE_ARKANSAS                   x316588  from DS82   copy USA
   CHV  STATE_CHUVASHIA                  x83DB48  from DS193  copy RUS
   CKC  STATE_KAMCHATKA                  xE14119  from DS185  copy RUS
-  CNW  STATE_WEST_COUNTRY               xE0E040  from DS07   copy GBR
+  CNW  STATE_WEST_COUNTRY               xE0E040  from DS07   copy ENG
   COL  STATE_BRITISH_COLUMBIA           x2142B1  from DS86   copy ORG
   COR  STATE_CORSICA                    xEF4020  from DS25   copy FRA
   COS  STATE_COSTA_RICA                 x32AA32  from DS99   copy UCA
@@ -362,7 +362,7 @@ New one-province nations: 185 (tag, state, province, province taken from, tech/l
   GRG  STATE_GEORGIA                    x13B302  from DS82   copy USA
   GRI  STATE_AMAZONAS                   xC3136F  from DS106  copy PRA
   GRN  STATE_GREENLAND                  x31F2A9  from DS05   copy DEN
-  GUA  STATE_GUATEMALA                  x02073E  from DS96   copy GBR
+  GUA  STATE_GUATEMALA                  x02073E  from DS96   copy ENG
   GUI  STATE_GUIZHOU                    x096C00  from DS154  copy CHI
   HNA  STATE_HUNAN                      x425FDF  from DS154  copy CHI
   HND  STATE_DELHI                      x1DC68F  from DS140  copy BIC
@@ -372,11 +372,12 @@ New one-province nations: 185 (tag, state, province, province taken from, tech/l
   HZJ  STATE_CENTRAL_HIGHLANDS          xAD7935  from DS134  copy KAB
   ICL  STATE_ICELAND                    xB5D7AC  from DS04   copy DEN
   IDS  STATE_PUNJAB                     xA0B0A0  from DS145  copy PAN
+  IRE  STATE_LEINSTER                   xA0E040  from DS10   copy ENG
   IRO  STATE_NEW_YORK                   xE217B5  from DS84   copy USA
   IRQ  STATE_BAGHDAD                    x205060  from DS116  copy TUR
   ISR  STATE_PALESTINE                  xC9CBC0  from DS116  copy EGY
   IUS  STATE_KAZAN                      x1FDAE5  from DS127  copy RUS
-  JAM  STATE_JAMAICA                    x7070B8  from DS103  copy GBR
+  JAM  STATE_JAMAICA                    x7070B8  from DS103  copy ENG
   JAN  STATE_NORTHERN_NORWAY            xD31959  from DS03   copy NOR
   JAV  STATE_WEST_JAVA                  xD70117  from DS174  copy DEI
   KHM  STATE_LAOS                       xF03D75  from SCT    copy SIA
@@ -403,7 +404,7 @@ New one-province nations: 185 (tag, state, province, province taken from, tech/l
   MAZ  STATE_MAZANDARAN                 xE697E6  from DS120  copy PER
   MCH  STATE_SOUTHERN_MANCHURIA         x09233D  from DS159  copy CHI
   MGL  STATE_URGA                       x441F74  from DS157  copy CHI
-  MLT  STATE_MALTA                      x015121  from DS24   copy GBR
+  MLT  STATE_MALTA                      x015121  from DS24   copy ENG
   MNG  STATE_MINAS_GERAIS               xE8109E  from DS114  copy BRZ
   MPH  STATE_LAOS                       xB0EF20  from SCT    copy SIA
   MRD  STATE_TAMBOV                     x41D846  from DS39   copy RUS
@@ -416,7 +417,7 @@ New one-province nations: 185 (tag, state, province, province taken from, tech/l
   NCA  STATE_NORTH_CAUCASUS             x9A6A44  from DS191  copy RUS
   NCR  STATE_NORTH_CAROLINA             xA59977  from DS82   copy USA
   NEN  STATE_MASSACHUSETTS              x211ECF  from DS84   copy USA
-  NEW  STATE_NEWFOUNDLAND               xD1D79F  from DS10   copy GBR
+  NEW  STATE_NEWFOUNDLAND               xD1D79F  from DS10   copy ENG
   NIC  STATE_NICARAGUA                  x9070C0  from DS99   copy UCA
   NNV  STATE_NUNAVUT                    x47FF7E  from DS05   copy HBC
   NZL  STATE_NORTH_ISLAND               xEBB583  from DS183  copy NSW
@@ -440,7 +441,7 @@ New one-province nations: 185 (tag, state, province, province taken from, tech/l
   SC3  STATE_LIMA                       x6BEF27  from DS108  copy NPU
   SC4  STATE_BUENOS_AIRES               x672B93  from DS109  copy ARG
   SCN  STATE_SCANIA                     x2F5177  from DS01   copy SWE
-  SCO  STATE_LOWLANDS                   xA0E080  from DS09   copy GBR
+  SCO  STATE_LOWLANDS                   xA0E080  from DS09   copy ENG
   SCR  STATE_SOUTH_CAROLINA             x6F7B23  from DS83   copy USA
   SHA  STATE_SHANDONG                   x9D1474  from DS154  copy CHI
   SHN  STATE_SHANXI                     xF87F8F  from DS154  copy CHI
@@ -463,7 +464,7 @@ New one-province nations: 185 (tag, state, province, province taken from, tech/l
   TUV  STATE_TUVA                       x587F78  from DS187  copy CHI
   UDM  STATE_VYATKA                     x8BAC4A  from DS39   copy RUS
   UKR  STATE_KIEV                       x8CE323  from DS41   copy RUS
-  ULS  STATE_ULSTER                     x688E79  from DS10   copy GBR
+  ULS  STATE_ULSTER                     x688E79  from DS10   copy ENG
   UOM  STATE_MICHIGAN                   x6486DD  from DS84   copy USA
   URL  STATE_URAL                       x79430B  from DS39   copy RUS
   UTR  STATE_CONGO_ORIENTALE            x485FF5  from MNB    copy (DS-style)
@@ -472,7 +473,7 @@ New one-province nations: 185 (tag, state, province, province taken from, tech/l
   WES  STATE_WESTPHALIA                 xA08061  from DS22   copy PRU
   WLL  STATE_WALLONIA                   x5180A0  from DS17   copy BEL
   WLO  STATE_AMHARA                     xFE53F8  from BRN    copy WLG
-  WLS  STATE_WALES                      x2020C0  from DS08   copy GBR
+  WLS  STATE_WALES                      x2020C0  from DS08   copy ENG
   XIB  STATE_NINGXIA                    x769B1C  from DS154  copy CHI
   XIN  STATE_TIANSHAN                   x5EC106  from DS155  copy CHI
   YAK  STATE_YAKUTSK                    xE77F10  from DS186  copy RUS
@@ -483,6 +484,113 @@ New one-province nations: 185 (tag, state, province, province taken from, tech/l
   ZAN  STATE_ZANZIBAR                   xE020B0  from DS68   copy OMA
   ZHI  STATE_ZHILI                      xF54194  from DS154  copy CHI
 Skipped (no free province in capital state): 0
+
+Defined in vanilla but not on the map: 100
+  major formable (5):
+    FND  Federation of the Andes          STATE_PANAMA
+    GER  Germany                          STATE_BRANDENBURG
+    ITA  Italy                            STATE_LAZIO
+    SCA  Scandinavia                      STATE_SVEALAND
+    YUG  Yugoslavia                       STATE_WESTERN_SERBIA
+  formable (53):
+    AFG  Afghanistan                      STATE_KABUL
+    ALD  Algeria                          STATE_ALGIERS
+    AOT  Aotearoa                         STATE_NORTH_ISLAND
+    ARA  Arabia                           STATE_HEDJAZ
+    AST  Australia                        STATE_NEW_SOUTH_WALES
+    ATL  Antillean Confederation          STATE_SANTO_DOMINGO
+    BGL  Bengal                           STATE_EAST_BENGAL
+    BHT  India                            STATE_DELHI
+    BLH  Baluchistan                      STATE_BALUCHISTAN
+    BYZ  Byzantium                        STATE_EASTERN_THRACE
+    CAN  Canada                           STATE_ONTARIO
+    CAR  Carnatic                         STATE_MADRAS
+    CAU  Transcaucasia                    STATE_GREATER_CAUCASUS
+    CLI  Carolina                         STATE_NORTH_CAROLINA
+    CZH  Czechoslovakia                   STATE_BOHEMIA
+    DRA  Dravida Nadu                     STATE_MADRAS
+    ETH  Ethiopia                         STATE_GONDER
+    FSA  Free States of America           STATE_NEW_YORK
+    GAL  Galicia-Lodomeria                STATE_EAST_GALICIA
+    GBR  Great Britain                    STATE_HOME_COUNTIES
+    GCO  Gran Colombia                    STATE_CUNDINAMARCA
+    GEO  Georgia                          STATE_GREATER_CAUCASUS
+    GUJ  Gujarat                          STATE_GUJARAT
+    HRE  Central Europe                   STATE_AUSTRIA
+    IBE  Iberia                           STATE_NEW_CASTILE
+    IDN  Indonesia                        STATE_WEST_JAVA
+    KAZ  Kazakhstan                       STATE_SEMIRECHE
+    KUK  Danubian State                   STATE_CENTRAL_HUNGARY
+    KYR  Kirgizia                         STATE_KIRGHIZIA
+    LAO  Laos                             STATE_LAOS
+    LBY  Libya                            STATE_TRIPOLI
+    MAL  Mali                             STATE_WESTERN_MALI
+    MGB  Maghreb                          STATE_TUNISIA
+    MHR  Maharashtra                      STATE_BOMBAY
+    NGF  North German Federation          STATE_BRANDENBURG
+    ORI  Orissa                           STATE_ORISSA
+    PAK  Pakistan                         STATE_SINDH
+    PEU  Peru                             STATE_LIMA
+    PLC  Poland-Lithuania                 STATE_WEST_GALICIA
+    PLT  Rio de la Plata                  STATE_BUENOS_AIRES
+    PNS  Polynesia                        STATE_HAWAIIAN_ISLANDS
+    RAJ  Rajputana                        STATE_RAJPUTANA
+    RHN  Confederation of the Rhine       STATE_HESSE
+    ROM  Romania                          STATE_WALLACHIA
+    SGF  South German Federation          STATE_BAVARIA
+    TJI  Tajikistan                       STATE_TAJIKISTAN
+    TRH  Turkestan                        STATE_UZBEKIA
+    TWT  Tawantinsuyu                     STATE_LIMA
+    UNL  United Netherlands               STATE_HOLLAND
+    UZB  Uzbekistan                       STATE_FERGANA
+    WIN  West Indies                      STATE_WEST_INDIES
+    YEM  Yemen                            STATE_YEMEN
+    ZIM  Zimbabwe                         STATE_ZAMBEZIA
+  decentralised (41):
+    BJA  Beja                             STATE_DONGOLA
+    BSS  Bassa                            STATE_LIBERIA
+    BTG  Batonga                          STATE_LOURENCO_MARQUES
+    CCM  O’odham Country                  STATE_CHIHUAHUA
+    CHW  Chewa                            STATE_KAZEMBE
+    CSC  Cascadia                         STATE_BRITISH_COLUMBIA
+    CTF  Council of Three Fires           STATE_MICHIGAN
+    DKT  Dakota                           STATE_MINNESOTA
+    DLY  Daly                             STATE_NORTHERN_TERRITORY
+    DYB  Dyribal                          STATE_QUEENSLAND
+    EQU  Equatoria                        STATE_EQUATORIA
+    GAO  Gao                              STATE_TIMBUKTU
+    GML  Gamilaraay                       STATE_NEW_SOUTH_WALES
+    IBL  Ibibioland                       STATE_NIGER_DELTA
+    JRR  Jarrak                           STATE_WESTERN_AUSTRALIA
+    KKT  Kalkatungu                       STATE_QUEENSLAND
+    KSS  Kissi                            STATE_GUINEA
+    LMW  Lomwe                            STATE_MOCAMBIQUE
+    MCO  Michoacán                        STATE_JALISCO
+    MDI  Mirndi                           STATE_NORTHERN_TERRITORY
+    MKU  Makua                            STATE_MOCAMBIQUE
+    MUI  Muisca                           STATE_CUNDINAMARCA
+    MYI  Mayi                             STATE_QUEENSLAND
+    NBA  Nuba                             STATE_EQUATORIA
+    NGU  Ngarru                           STATE_NORTHERN_TERRITORY
+    NVL  Navajoland                       STATE_ARIZONA
+    NYL  Nyulnyulan                       STATE_WESTERN_AUSTRALIA
+    NYR  Ngayarda                         STATE_WESTERN_AUSTRALIA
+    OAX  Oaxaca                           STATE_OAXACA
+    ORN  Orinoco                          STATE_MIRANDA
+    SAH  Sahrawi                          STATE_WEST_SAHARA
+    SNA  Sena                             STATE_MOCAMBIQUE
+    SRA  Sara                             STATE_UBANGI_SHARI
+    TIR  Tiris                            STATE_MAURITANIA
+    TIV  Tivland                          STATE_NIGERIA
+    TPI  Tupinamba                        STATE_BAHIA
+    ULR  Uluru                            STATE_NORTHERN_TERRITORY
+    UYA  Uyao                             STATE_MOCAMBIQUE
+    WRD  Wardaman                         STATE_NORTHERN_TERRITORY
+    WYU  Wayuu                            STATE_ANTIOQUIA
+    YYT  Yorta Yorta                      STATE_VICTORIA
+  no capital state (1):
+    AFS  Free State                       -
+  (plus 100 dynamic placeholder tags)
 
 Stripped from vanilla country/global history: add_contextless_journal_entry x6, add_involvement x1, add_journal_entry x59, add_modifier x10, add_radicals x7, add_radicals_in_state x32, add_treasury x6, create_bidirectional_truce x2, trigger_event x15
 

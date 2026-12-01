@@ -1349,6 +1349,33 @@
 		activate_law = law_type:law_appointed_bureaucrats
 		activate_law = law_type:law_migration_controls
 	}
+	c:IRE ?= {
+		effect_starting_technology_tier_1_tech = yes
+		add_technology_researched = labor_movement
+		add_technology_researched = joint_stock_companies
+		set_tax_level = medium
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_wealth_voting
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_appointed_bureaucrats
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_protectionism
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_religious_schools
+		activate_law = law_type:law_per_capita_based_taxation
+		activate_law = law_type:law_colonial_resettlement
+		activate_law = law_type:law_poor_laws
+		activate_law = law_type:law_charitable_health_system
+		activate_law = law_type:law_dedicated_police
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_professional_navy
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_anti_strike_laws
+	}
 	c:IRO ?= {
 		set_tax_level = low
 		effect_starting_technology_tier_1_tech = yes
@@ -3647,6 +3674,11 @@
 		activate_law = law_type:law_frontier_colonization
 		add_modifier = { name = dw_frontier_charter }
 	}
+	c:ENG ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
 	c:EZO ?= {
 		add_technology_researched = colonization
 		activate_law = law_type:law_frontier_colonization
@@ -3683,11 +3715,6 @@
 		add_modifier = { name = dw_frontier_charter }
 	}
 	c:GAR ?= {
-		add_technology_researched = colonization
-		activate_law = law_type:law_frontier_colonization
-		add_modifier = { name = dw_frontier_charter }
-	}
-	c:GBR ?= {
 		add_technology_researched = colonization
 		activate_law = law_type:law_frontier_colonization
 		add_modifier = { name = dw_frontier_charter }
@@ -5093,6 +5120,11 @@
 		add_modifier = { name = dw_frontier_charter }
 	}
 	c:IDS ?= {
+		add_technology_researched = colonization
+		activate_law = law_type:law_frontier_colonization
+		add_modifier = { name = dw_frontier_charter }
+	}
+	c:IRE ?= {
 		add_technology_researched = colonization
 		activate_law = law_type:law_frontier_colonization
 		add_modifier = { name = dw_frontier_charter }

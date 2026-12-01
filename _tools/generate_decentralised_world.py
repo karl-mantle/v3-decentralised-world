@@ -58,6 +58,10 @@ HISTORY_COUNTRY_DROP = ("add_journal_entry", "trigger_event")
 HISTORY_GLOBAL_DROP = ("add_journal_entry", "add_contextless_journal_entry", "trigger_event",
                        "add_radicals", "add_radicals_in_state", "add_treasury", "add_modifier",
                        "add_involvement", "create_bidirectional_truce")
+# starting tags swapped for another tag everywhere in vanilla history (land, pops, laws, characters...)
+TAG_REPLACEMENTS = {"GBR": "ENG"}
+# formables that still spawn as one-province nations like releasables
+FORMABLES_AS_RELEASABLES = {"IRE"}
 MOD_NAME = "Decentralised World"
 SUPPORTED_VERSION = "1.15.*"
 # -------------------------------------------------------------------------
@@ -73,12 +77,23 @@ for _d in ("common", "localization"):
     shutil.rmtree(os.path.join(MOD, _d), ignore_errors=True)
 
 
+TAG_RE = re.compile(r"\b(c:|region_state:)(%s)\b" % "|".join(TAG_REPLACEMENTS)) if TAG_REPLACEMENTS else None
+
+
 def read(p):
     with open(p, encoding="utf-8-sig") as f:
-        return f.read()
+        t = f.read()
+    # vanilla history is read with replaced tags (GBR -> ENG), so everything generated uses the new tag
+    if TAG_RE and os.path.normpath(p).startswith(os.path.normpath(H)):
+        t = TAG_RE.sub(lambda m: m.group(1) + TAG_REPLACEMENTS[m.group(2)], t)
+    return t
+
+
+written = set()
 
 
 def write(rel, text, bom=True):
+    written.add(os.path.normpath(rel))
     p = os.path.join(MOD, rel)
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, "w", encoding="utf-8", newline="\n") as f:
@@ -315,7 +330,8 @@ taken = set(cap_prov.values())
 for t in sorted(defs):
     d = defs[t]
     s = d["capital"]
-    if t in owned or t in formables or d["type"] in (None, "decentralized") or s not in new_owners:
+    if (t in owned or t in TAG_REPLACEMENTS or (t in formables and t not in FORMABLES_AS_RELEASABLES)
+            or d["type"] in (None, "decentralized") or s not in new_owners):
         continue
     no = new_owners[s]
     owner_of = {p: o for o, e in no.items() for p in e["provs"]}
@@ -618,6 +634,18 @@ loc += [' dw_frontier_charter: "Frontier Charter"',
         ' dw_frontier_charter_desc: "Our people have been granted broad licence to settle the lands beyond our borders."']
 write("localization/english/dw_l_english.yml", "\n".join(loc) + "\n")
 
+# vanilla history files that mention a replaced tag and weren't generated above: override them
+# with the tag swapped so characters, population, governments etc. carry over (GBR -> ENG)
+replaced_files = []
+if TAG_RE:
+    for f in glob.glob(os.path.join(H, "**", "*.txt"), recursive=True):
+        rel = os.path.join("common", "history", os.path.relpath(f, H))
+        with open(f, encoding="utf-8-sig") as fh:
+            raw = fh.read()
+        if os.path.normpath(rel) not in written and TAG_RE.search(raw):
+            write(rel, read(f))
+            replaced_files.append(rel.replace("\\", "/"))
+
 write(".metadata/metadata.json", """{
   "name": "%s",
   "id": "",
@@ -650,6 +678,28 @@ for t in newtags:
 rep.append("Skipped (no free province in capital state): %d" % len(new_skipped))
 for t, s in new_skipped:
     rep.append("  %s  %s" % (t, s))
+rep.append("")
+on_map = {t for no in new_owners.values() for t in no}
+major = set()
+for f in glob.glob(os.path.join(C, "country_formation", "*.txt")):
+    major.update(k for k, b in blocks(strip_comments(read(f))) if re.search(r"is_major_formation\s*=\s*yes", b))
+missing = collections.defaultdict(list)
+for t in sorted(defs):
+    if t in on_map:
+        continue
+    d = defs[t]
+    why = ("major formable" if t in major else "formable" if t in formables
+           else "dynamic" if d["type"] is None else "decentralised" if d["type"] == "decentralized"
+           else "no capital state" if d["capital"] not in new_owners else "no free province")
+    missing[why].append(t)
+rep.append("Defined in vanilla but not on the map: %d" % sum(len(v) for k, v in missing.items() if k != "dynamic"))
+for why in ("major formable", "formable", "decentralised", "no capital state", "no free province"):
+    if missing[why]:
+        rep.append("  %s (%d):" % (why, len(missing[why])))
+        for t in missing[why]:
+            n = vanilla_loc.get(t, "?")
+            rep.append("    %s  %-32s %s" % (t, n, defs[t]["capital"] or "-"))
+rep.append("  (plus %d dynamic placeholder tags)" % len(missing["dynamic"]))
 rep.append("")
 rep.append("Stripped from vanilla country/global history: " +
            ", ".join("%s x%d" % kv for kv in sorted(hist_dropped.items())))

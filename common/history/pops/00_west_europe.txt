@@ -236,7 +236,7 @@
 		}
 	}
 	s:STATE_HOME_COUNTIES = {
-		region_state:GBR = {
+		region_state:ENG = {
 			create_pop = {
 				culture = british
 				size = 531519
@@ -623,11 +623,11 @@
 			create_pop = {
 				culture = irish
 				pop_type = soldiers
-				size = 30000
+				size = 24000
 			}
 			create_pop = {
 				culture = irish
-				size = 1647581
+				size = 1318065
 			}
 			create_pop = {
 				culture = british
@@ -636,7 +636,7 @@
 			create_pop = {
 				culture = irish
 				religion = protestant
-				size = 68994
+				size = 55195
 			}
 			create_pop = {
 				culture = british
@@ -649,12 +649,33 @@
 			create_pop = {
 				culture = irish
 				religion = protestant
-				size = 8007
+				size = 6406
 			}
 			create_pop = {
 				culture = british
 				religion = jewish
 				size = 237
+			}
+		}
+		region_state:IRE = {
+			create_pop = {
+				culture = irish
+				pop_type = soldiers
+				size = 6000
+			}
+			create_pop = {
+				culture = irish
+				size = 329516
+			}
+			create_pop = {
+				culture = irish
+				religion = protestant
+				size = 13799
+			}
+			create_pop = {
+				culture = irish
+				religion = protestant
+				size = 1601
 			}
 		}
 	}

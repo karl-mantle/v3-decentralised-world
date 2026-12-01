@@ -662,8 +662,8 @@ GLOBAL = {
 	
 	every_country = {
 		limit = {
-			exists = c:GBR
-			c:GBR ?= THIS
+			exists = c:ENG
+			c:ENG ?= THIS
 		}
 		set_variable = we_are_not_amused_ach_possible
 	}
@@ -707,8 +707,8 @@ GLOBAL = {
 	
 	every_country = {
 		limit = {
-			exists = c:GBR
-			c:GBR ?= THIS
+			exists = c:ENG
+			c:ENG ?= THIS
 		}
 		set_variable = anarchy_in_the_uk_ach_possible
 	}
