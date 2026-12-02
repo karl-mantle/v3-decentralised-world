@@ -11,6 +11,7 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:byelorussian
+		add_claim = c:BYE
 	}
 	s:STATE_LOUISIANA = {
 		create_state = {
@@ -26,6 +27,8 @@
 		add_homeland = cu:afro_american
 		add_homeland = cu:cajun
 		add_homeland = cu:afro_antillean
+		add_claim = c:ASA
+		add_claim = c:LOU
 	}
 	s:STATE_NEW_YORK = {
 		create_state = {
@@ -39,6 +42,12 @@
 
 		add_homeland = cu:yankee
 		add_homeland = cu:iroquoian
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:IRO
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_VIRGINIA = {
 		create_state = {
@@ -51,6 +60,13 @@
 		}
 
 		add_homeland = cu:dixie
+		add_claim = c:CSA
+		add_claim = c:DES
+		add_claim = c:FLR
+		add_claim = c:GRG
+		add_claim = c:NCR
+		add_claim = c:SCR
+		add_claim = c:USA
 	}
 	s:STATE_LOWER_EGYPT = {
 		create_state = {
@@ -63,6 +79,7 @@
 		}
 
 		add_homeland = cu:misri
+		add_claim = c:EGY
 	}
 	s:STATE_HOME_COUNTIES = {
 		create_state = {
@@ -75,6 +92,9 @@
 		}
 
 		add_homeland = cu:british
+		add_claim = c:CNW
+		add_claim = c:COL
+		add_claim = c:ENG
 	}
 	s:STATE_LANCASHIRE = {
 		create_state = {
@@ -83,6 +103,9 @@
 		}
 
 		add_homeland = cu:british
+		add_claim = c:CNW
+		add_claim = c:COL
+		add_claim = c:ENG
 	}
 	s:STATE_PROVENCE = {
 		create_state = {
@@ -92,6 +115,7 @@
 
 		add_homeland = cu:french
 		add_homeland = cu:occitan
+		add_claim = c:OCC
 	}
 	s:STATE_NORMANDY = {
 		create_state = {
@@ -100,6 +124,8 @@
 		}
 
 		add_homeland = cu:french
+		add_claim = c:FRA
+		add_claim = c:PRC
 	}
 	s:STATE_LOWER_ANDALUSIA = {
 		create_state = {
@@ -112,6 +138,13 @@
 		}
 
 		add_homeland = cu:spanish
+		add_claim = c:ANL
+		add_claim = c:CAS
+		add_claim = c:SC1
+		add_claim = c:SC2
+		add_claim = c:SC3
+		add_claim = c:SC4
+		add_claim = c:SPA
 	}
 	s:STATE_HOLLAND = {
 		create_state = {
@@ -124,6 +157,8 @@
 		}
 
 		add_homeland = cu:dutch
+		add_claim = c:LIM
+		add_claim = c:NET
 	}
 	s:STATE_BALUCHISTAN = {
 		create_state = {
@@ -147,9 +182,13 @@
 			owned_provinces = { xF9577D }
 		}
 
-		add_claim = c:BIC
 		add_homeland = cu:baluchi
 		add_homeland = cu:pashtun
+		add_claim = c:KAL
+		add_claim = c:KHR
+		add_claim = c:KPR
+		add_claim = c:LBL
+		add_claim = c:MAK
 	}
 	s:STATE_EAST_BENGAL = {
 		create_state = {
@@ -162,6 +201,7 @@
 		}
 
 		add_homeland = cu:bengali
+		add_claim = c:BGL
 	}
 	s:STATE_DOBRUDJA = {
 		create_state = {
@@ -172,6 +212,7 @@
 		add_homeland = cu:bulgarian
 		add_homeland = cu:romanian
 		add_homeland = cu:turkish
+		add_claim = c:BUL
 	}
 	s:STATE_BASRA = {
 		create_state = {
@@ -181,6 +222,11 @@
 
 		add_homeland = cu:mashriqi
 		add_homeland = cu:bedouin
+		add_claim = c:EOT
+		add_claim = c:IRQ
+		add_claim = c:LEB
+		add_claim = c:PAL
+		add_claim = c:SYR
 	}
 	s:STATE_EASTERN_THRACE = {
 		create_state = {
@@ -194,6 +240,7 @@
 
 		add_homeland = cu:greek
 		add_homeland = cu:turkish
+		add_claim = c:TUR
 	}
 	s:STATE_MEKONG = {
 		create_state = {
@@ -221,6 +268,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_SUZHOU = {
 		create_state = {
@@ -229,6 +288,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_ROSTOV = {
 		create_state = {
@@ -242,6 +313,10 @@
 
 		add_homeland = cu:ukrainian
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_VENETIA = {
 		create_state = {
@@ -254,6 +329,10 @@
 		}
 
 		add_homeland = cu:north_italian
+		add_claim = c:LOM
+		add_claim = c:RSM
+		add_claim = c:TRE
+		add_claim = c:VEN
 	}
 	s:STATE_POMERANIA = {
 		create_state = {
@@ -266,6 +345,11 @@
 		}
 
 		add_homeland = cu:north_german
+		add_claim = c:DZG
+		add_claim = c:POM
+		add_claim = c:PRU
+		add_claim = c:RHE
+		add_claim = c:WES
 	}
 	s:STATE_INGRIA = {
 		create_state = {
@@ -282,6 +366,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_ALASKA = {
 		create_state = {
@@ -293,10 +381,10 @@
 			owned_provinces = { x014D28 x02D229 x0481C2 x051CA7 x055B65 x05AA2F x093B34 x0A94C6 x0AF925 x0C6194 x0CD360 x0EFCC4 x10FB9E x11966B x12A4C3 x12B6BA x13A14F x15B407 x1608A2 x17211C x187903 x19A941 x1A3FD2 x1ACBF6 x1AF72A x1BB4AE x1C1D5C x1C913E x1EA9EC x1F8C10 x1F91CD x1F9404 x1FD8CA x20542B x22FF97 x234E0D x23D48A x23DD75 x24370A x24BE2A x253FF9 x26FFD5 x27049B x2833EA x28B754 x2AD37E x2BABD1 x2C6A78 x2CF213 x2ECA46 x2FAD9F x2FDB96 x305FA1 x32B588 x338931 x34B2EB x363D7D x3A610F x3A820B x3E24C2 x3F3355 x3F5233 x4178F3 x428625 x4303A0 x43BD4A x4439B6 x45AD0B x4611B7 x46B363 x480772 x482346 x4882E2 x4892C6 x49B6A7 x4ACA7D x4B9FCF x4BD9C0 x4BF073 x4E2DE8 x500225 x503546 x50E9C9 x5252F1 x525437 x530023 x53460F x54420B x5493CE x54CCD1 x556A9C x5691E1 x578EC0 x586777 x597D5B x5BCBEF x5C16DA x5C1B94 x5C2504 x5C9007 x5D47CB x5D85E6 x5E40F0 x5FEBC5 x60097A x60FD80 x60FF15 x61044C x621713 x62BAA1 x63763A x63A92C x65F4A4 x66FD83 x6849EB x686709 x68C2CF x69404C x6A2079 x6AC829 x6D881E x6E9306 x6F0069 x6F0EE2 x6F939A x727644 x73119D x747BC4 x757B4E x75E9F3 x779C7E x77EABF x78DB78 x79EDDF x7A5194 x7A9E4A x7B0564 x7B4B44 x7BA13E x7BEC33 x7BFA16 x7CBA6B x7CF944 x7E592E x7EA5BE x7EDDFF x7F2642 x829FA5 x82A904 x82AFA4 x83CBFA x845384 x845ADE x873584 x88609E x89EE66 x8A9C85 x8C4397 x8FE2A1 x907257 x9168F2 x92CFCD x93D9AF x94668A x949950 x960E69 x97C429 x980CEE x9B4806 x9BE9C7 x9C23A8 x9E2117 x9E3090 x9EC0CD xA0B9B8 xA11D55 xA1D683 xA25F8D xA3D3A6 xA6C859 xA924A2 xA99FCF xAA098D xAA6FE9 xAB9CFD xADA9EE xAF2FDB xB06F38 xB171E7 xB2529E xB2B25D xB2DD8C xB43459 xB47BD1 xB48393 xB542BF xB60FE3 xB6FB53 xB7F9F9 xB840EC xB85DF0 xB8D69A xB94969 xB95C03 xBBE899 xBBEFB1 xBC6EEB xBD645E xBDDFD3 xBE50E0 xBE7EF2 xBED6A4 xBF19E4 xBF25ED xBFCBCE xC00000 xC06675 xC12EDD xC2B7E3 xC43B66 xC5F076 xC68367 xC69FDD xC71793 xC7D17E xC90E0E xC91FE0 xCBAB01 xCC907A xCCB18D xCCE598 xCDD6E6 xCDDE8C xCDEC4F xD051DB xD065F1 xD34196 xD43DAE xD67098 xD6791C xD89E7C xD93A7E xD9F1D6 xDB358C xDB754C xE13BE7 xE22E41 xE2E073 xE335C5 xE412C4 xE4F7C8 xE5C832 xE5CA6A xE66B32 xE7BB84 xE8B145 xE99351 xEC0F84 xEC7C72 xED1257 xEE840F xEF956E xF0CB3D xF181C1 xF2A65E xF2C82C xF2D85D xF323DB xF3569C xF35E72 xF3698C xF39AB9 xF3DC5C xF423DB xF4A312 xF54742 xF55596 xF61916 xF62433 xF692C4 xF7F983 xF86B0B xF8E85E xF9A1A2 xFEA40C xFEE042 x0017A3 x01014E x021948 x02B436 x03C148 x050A36 x052092 x05DAFE x062126 x064764 x07688A x079E6F x07BEB5 x07C641 x07CE0C x08D187 x0938B7 x0948A5 x0975BC x098E2F x09D5DB x0A1FF9 x0AAB61 x0AEDE7 x0B215E x0B8E9E x0BDD2C x0C1683 x0C2257 x0C2EAC x0C8377 x0C947B x0CFB30 x0D0BF4 x0DD63D x0EFBA2 x0F51A3 x0FA728 x1084B8 x109112 x118711 x125F4D x12848D x12DF58 x134775 x135EA4 x136CAC x145948 x147817 x14BE37 x150B2F x15E299 x164737 x16BF3F x1711CF x175438 x176098 x177B79 x1780AF x18375A x191D87 x192984 x193407 x196F16 x19E72F x1AADF8 x1B00F0 x1B7C13 x1B8BE4 x1B967E x1D760A x1DA1F0 x1DBFB3 x1DCB1D x1E26E1 x1E6BCF x1F1596 x1F2AB3 x1F2BC9 x1F3AE9 x1FC5DB x1FF2FE x1FF6F0 x20427C x206858 x2094F9 x209FA6 x20C17A x20CCD9 x2118D9 x2137C4 x214628 x21F1E2 x220552 x22103F x221290 x2246A1 x2251C7 x226493 x2320E4 x239E2F x242DE2 x2457C5 x253000 x253F33 x257BAE x25A09F x264B7A x278079 x283D3D x288902 x28EC03 x28EC12 x2919A0 x29F3A6 x2A1C97 x2A245E x2A88BE x2A9054 x2B301E x2B83B7 x2BA484 x2BB077 x2BBEDD x2BE1B4 x2BEA43 x2C09FA x2C4A4D x2C67FE x2CEF6D x2D9E6C x2E34E5 x2E8502 x2EF781 x2F56C5 x2FA59B x2FD897 x3050C5 x3080F3 x30B851 x30BF2A x313EB4 x31711B x31861A x32050F x33369E x333DD5 x335E8E x3383E0 x339B2C x33B2D7 x33E102 x33F024 x3489FE x34BBBD x360420 x365308 x3670BC x36D556 x37A238 x37C789 x37E27D x37EB3F x38170E x3828AD x38D5C7 x39275A x3927CD x392CBF x39FF7E x3A766F x3ACB3B x3B07FC x3B2981 x3BD86A x3BFC39 x3C10FA x3C131F x3C4807 x3C7542 x3C9B4E x3DB4D7 x3DC76F x3DCE92 x3DD5D3 x3DEC00 x3E347B x3F01EE x3F4B9B x3F537F x3F7A53 x3F8861 x3FF213 x405DCA x40B2DE x40F546 x41185D x4125BE x4156EE x41A3C7 x41C4B1 x426CC6 x43162E x431843 x43525A x4352E8 x441080 x445E37 x449E10 x44ACBD x458462 x45A8BD x461F1E x46C024 x47DAB9 x483E8A x489832 x48B422 x490E95 x491F76 x49F08A x4A5AAC x4AA500 x4B0B65 x4B17DB x4B6A2E x4B965D x4C153A x4C6183 x4C7F1B x4CD34B x4D40FB x4D61C5 x4DD511 x4DDB14 x4E223C x4F5E4C x4FDC2B x5064B0 x50B90A x50F6C0 x514DDC x51626E x52646B x52B770 x52D2F1 x52DE28 x52F647 x53399C x53D559 x53DDFF x53ECD7 x543A2C x559FE2 x55B895 x55BDBD x55C7D7 x55DF4F x568651 x56AA1D x5701DA x57538A x576151 x577F5A x57DDA0 x58273A x583292 x5944CF x59792F x598AE1 x5993E2 x5A3AC0 x5A76D4 x5AB097 x5B4881 x5BF345 x5C1431 x5C153E x5C257E x5C3A5B x5C61D9 x5C9E7F x5CF8E8 x5D05D1 x5D3DBE x5D63E2 x5E8C2F x5EB7E7 x5EDA62 x5EDB0A x5FCC5F x6023B2 x602C66 x603022 x612D4C x614A0B x6153B9 x615B55 x6191B6 x62CBC5 x62CD2D x62DCD3 x6382DD x63A349 x63D2B4 x641A73 x645235 x648923 x650AF8 x651ABF x657466 x65AFCB x66DDBD x66E939 x6703FD x67FE84 x688A87 x68A4C2 x68E22B x69F4C8 x6A6A6A x6A8756 x6A8F99 x6B1788 x6B643E x6B64B0 x6B7246 x6B7277 x6BA2F0 x6BDCBC x6BEC88 x6BF8A0 x6C2B3F x6CBD13 x6CCC4E x6D2760 x6D4AA5 x6DB0BF x6DD994 x6E9D61 x6F12FB x6F77EF x6F83E3 x6F98D3 x7164EB x718119 x72651D x72A43D x72B56D x73148E x736A5E x73C640 x73CFB5 x743984 x74E20C x7505CE x756618 x758C34 x762DCA x762FBB x764722 x765687 x76D66C x7721EC x781474 x787759 x78D3B9 x790E2B x7990AD x7B73F1 x7B994C x7C1DBC x7C2F94 x7C547D x7C56A7 x7C9D2C x7CBE0B x7CC77F x7D1262 x7D1BF9 x7D2E7D x7DD59E x7E7B8F x7E85A9 x7EA51A x7EBFD2 x7F179D x7F31C7 x7F4063 x7F9405 x805860 x81BDFD x81EBF5 x82B66A x831C37 x8394A1 x8471CE x849EF6 x84B0F6 x84EB43 x857C6C x85F7FB x863BE3 x87179A x871BDC x875118 x878CBF x881E54 x89449F x895877 x8AA630 x8AB034 x8B5AB4 x8C1A14 x8C1AF2 x8C3A89 x8C4339 x8C649B x8C656D x8C7D32 x8C8283 x8CED2A x8CFA62 x8D4313 x8D801C x8E0FC3 x8E111C x8E62F9 x8E6A1D x8EA9A3 x8F553A x8F7436 x8F9677 x8F97A6 x8FE5AB x8FF205 x905042 x90EB0E x910EE4 x916497 x9165B6 x919129 x91D2E4 x91D56A x922E7D x92E894 x93145A x93459C x943D34 x94BEF4 x954256 x9569C3 x962817 x964EE4 x96B11B x96B4F6 x9709C3 x970FD6 x9721EB x97314F x977569 x989C23 x98B340 x98E7C3 x991DD8 x9A0689 x9A1ECB x9A9180 x9ADA02 x9B8D45 x9BC91A x9BF19F x9BF3C8 x9C1A90 x9C1CEF x9CD17E x9D07DD x9D7645 x9DA82C x9E05B5 x9E34D9 x9E71D4 x9E9917 x9F05DF x9F5DFB xA01E46 xA09BF8 xA0C734 xA16724 xA19C08 xA1E2EB xA29A6E xA2ABFA xA2F971 xA38174 xA42148 xA4730D xA48248 xA5A4F0 xA5AA6C xA5C0D6 xA6666F xA68D7B xA6F50B xA7B1F4 xA7B36A xA888D5 xA8A9CA xA8B818 xA97C02 xA98724 xA9C595 xA9DBA9 xA9EBA4 xAA1837 xAA1A65 xAA1CD5 xAAC817 xABDF84 xAC4581 xACEC06 xAD005A xAD5ACC xAD7828 xADC0BA xADC7CF xAE038D xAE1E42 xAE6212 xAF6CAA xAFE705 xB017EA xB03FB7 xB091B4 xB0C6FE xB13372 xB14641 xB16711 xB1928E xB2AFC0 xB2FE95 xB35046 xB35CD6 xB37342 xB62FF6 xB6C546 xB71F67 xB7576C xB75FDB xB7CCF4 xB87E55 xB8BADD xB92E1C xB97CB3 xBA43EF xBA71E6 xBAACF1 xBAF36E xBAF8DF xBBB0CF xBBCFD6 xBBE95B xBC18D0 xBCA55C xBCFE54 xBD23EA xBD3E24 xBD4CC3 xBE3282 xBEF1F0 xBF2C65 xBF87AA xBFD965 xBFDADD xBFF18A xC039B7 xC127C3 xC14112 xC31379 xC3425B xC39386 xC3D539 xC4D870 xC5631B xC58963 xC6746B xC74610 xC77507 xC7C953 xC7D063 xC7E903 xC83CB2 xC86C05 xC887C5 xC9343B xC96779 xC96937 xC97635 xC98575 xCA14D8 xCA3299 xCA5DC8 xCAAAC5 xCB054C xCB2386 xCB79A9 xCB8FBE xCBFADF xCC0B86 xCC2ED1 xCC5FFD xCDD4E0 xCEE90B xCF080C xCF3FED xCF55DB xCF5EF8 xCF9C19 xD01802 xD0B6C2 xD10FEC xD11235 xD11D05 xD14AD9 xD1BB99 xD1C123 xD1EF00 xD27808 xD27C82 xD2F9BB xD30D06 xD334F3 xD3A476 xD3D52A xD3E02B xD4C390 xD4E147 xD4ED47 xD5BE4A xD68306 xD84651 xD84904 xD8FD31 xD91154 xD933E4 xD95C0B xD997BA xD9F480 xDB113E xDB502E xDB87B7 xDBD6A3 xDC03C9 xDD248D xDD4131 xDE84A4 xDF2A67 xE0AEE7 xE0FFCC xE120CF xE13253 xE1A693 xE22284 xE29434 xE2EEB3 xE2FC83 xE35510 xE37E1A xE38EBD xE3B9DD xE3F393 xE440F8 xE47149 xE4D2C0 xE66133 xE665B2 xE6FFCA xE7536B xE79B4F xE7A7A0 xE83340 xE859C7 xE88D0A xE8956A xE98306 xE9B02B xE9B55D xEA2558 xEAA023 xEAAEB2 xEAB445 xEB22CE xEB5425 xEB7797 xEC0332 xEC3DB7 xEC738A xEC87AD xED30D2 xED78CE xEE6D5F xEE75BD xEEA176 xEF0536 xEFA80C xF04A61 xF0F89B xF20258 xF34270 xF38808 xF48040 xF49BDC xF4E6EE xF4F758 xF504B3 xF59546 xF5FFDC xF66766 xF76975 xF81433 xF8A372 xF8D55C xF98C57 xF9970B xF9F1F9 xFA8312 xFA9725 xFAB0F8 xFB1C89 xFB564A xFC2D40 xFCA5FD xFD9F16 xFDA67A xFDB4ED xFE1835 xFE76E8 xFECC2E xFF0829 xFFA2D9 xFFEF4A }
 		}
 
-		add_claim = c:ALK
 		add_homeland = cu:inuit
 		add_homeland = cu:salish
 		add_homeland = cu:athabaskan
+		add_claim = c:ALK
 	}
 	s:STATE_WASHINGTON = {
 		create_state = {
@@ -319,6 +407,7 @@
 
 		add_homeland = cu:salish
 		add_homeland = cu:nez_perce
+		add_claim = c:ORG
 	}
 	s:STATE_IDAHO = {
 		create_state = {
@@ -332,7 +421,6 @@
 
 		add_homeland = cu:nez_perce
 		add_homeland = cu:paiute
-		add_claim = c:ORG
 	}
 	s:STATE_COLORADO = {
 		create_state = {
@@ -346,6 +434,7 @@
 
 		add_homeland = cu:siouan
 		add_homeland = cu:paiute
+		add_claim = c:TIS
 	}
 	s:STATE_WYOMING = {
 		create_state = {
@@ -371,7 +460,7 @@
 
 		add_homeland = cu:siouan
 		add_homeland = cu:paiute
-		add_claim = c:USA
+		add_claim = c:TIS
 	}
 	s:STATE_MONTANA = {
 		create_state = {
@@ -394,7 +483,7 @@
 		add_homeland = cu:dakota
 		add_homeland = cu:siouan
 		add_homeland = cu:salish
-		add_claim = c:USA
+		add_claim = c:TIS
 	}
 	s:STATE_NORTH_DAKOTA = {
 		create_state = {
@@ -403,7 +492,7 @@
 		}
 
 		add_homeland = cu:dakota
-		add_claim = c:USA
+		add_claim = c:TIS
 	}
 	s:STATE_SOUTH_DAKOTA = {
 		create_state = {
@@ -412,7 +501,7 @@
 		}
 
 		add_homeland = cu:dakota
-		add_claim = c:USA
+		add_claim = c:TIS
 	}
 	s:STATE_NEBRASKA = {
 		create_state = {
@@ -426,7 +515,7 @@
 
 		add_homeland = cu:dakota
 		add_homeland = cu:caddoan
-		add_claim = c:USA
+		add_claim = c:TIS
 	}
 	s:STATE_KANSAS = {
 		create_state = {
@@ -440,7 +529,7 @@
 
 		add_homeland = cu:siouan
 		add_homeland = cu:caddoan
-		add_claim = c:USA
+		add_claim = c:TIS
 	}
 	s:STATE_OKLAHOMA = {
 		create_state = {
@@ -463,6 +552,9 @@
 		add_homeland = cu:cherokee
 		add_homeland = cu:siouan
 		add_homeland = cu:caddoan
+		add_claim = c:CHE
+		add_claim = c:SEQ
+		add_claim = c:TIS
 	}
 	s:STATE_ARKANSAS = {
 		create_state = {
@@ -477,6 +569,14 @@
 		add_homeland = cu:dixie
 		add_homeland = cu:cherokee
 		add_homeland = cu:cajun
+		add_claim = c:CHE
+		add_claim = c:CSA
+		add_claim = c:DES
+		add_claim = c:FLR
+		add_claim = c:GRG
+		add_claim = c:NCR
+		add_claim = c:SCR
+		add_claim = c:USA
 	}
 	s:STATE_MISSOURI = {
 		create_state = {
@@ -487,6 +587,11 @@
 		add_homeland = cu:dixie
 		add_homeland = cu:yankee
 		add_homeland = cu:cajun
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_IOWA = {
 		create_state = {
@@ -496,6 +601,11 @@
 
 		add_homeland = cu:yankee
 		add_homeland = cu:dakota
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_MINNESOTA = {
 		create_state = {
@@ -510,7 +620,6 @@
 		add_homeland = cu:yankee
 		add_homeland = cu:dakota
 		add_homeland = cu:algonquian
-		add_claim = c:USA
 	}
 	s:STATE_WISCONSIN = {
 		create_state = {
@@ -521,6 +630,11 @@
 		add_homeland = cu:yankee
 		add_homeland = cu:dakota
 		add_homeland = cu:algonquian
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_INDIANA = {
 		create_state = {
@@ -529,6 +643,11 @@
 		}
 
 		add_homeland = cu:yankee
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_MICHIGAN = {
 		create_state = {
@@ -542,6 +661,11 @@
 
 		add_homeland = cu:yankee
 		add_homeland = cu:algonquian
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_OHIO = {
 		create_state = {
@@ -550,6 +674,11 @@
 		}
 
 		add_homeland = cu:yankee
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_KENTUCKY = {
 		create_state = {
@@ -559,6 +688,11 @@
 
 		add_homeland = cu:dixie
 		add_homeland = cu:yankee
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_TENNESSEE = {
 		create_state = {
@@ -569,6 +703,13 @@
 		add_homeland = cu:dixie
 		add_homeland = cu:yankee
 		add_homeland = cu:cherokee
+		add_claim = c:CSA
+		add_claim = c:DES
+		add_claim = c:FLR
+		add_claim = c:GRG
+		add_claim = c:NCR
+		add_claim = c:SCR
+		add_claim = c:USA
 	}
 	s:STATE_MISSISSIPPI = {
 		create_state = {
@@ -578,6 +719,13 @@
 
 		add_homeland = cu:dixie
 		add_homeland = cu:afro_american
+		add_claim = c:CSA
+		add_claim = c:DES
+		add_claim = c:FLR
+		add_claim = c:GRG
+		add_claim = c:NCR
+		add_claim = c:SCR
+		add_claim = c:USA
 	}
 	s:STATE_ALABAMA = {
 		create_state = {
@@ -589,6 +737,13 @@
 		add_homeland = cu:afro_american
 		add_homeland = cu:muskogean
 		add_homeland = cu:cherokee
+		add_claim = c:CSA
+		add_claim = c:DES
+		add_claim = c:FLR
+		add_claim = c:GRG
+		add_claim = c:NCR
+		add_claim = c:SCR
+		add_claim = c:USA
 	}
 	s:STATE_FLORIDA = {
 		create_state = {
@@ -608,10 +763,17 @@
 			owned_provinces = { xE58A3D }
 		}
 
-		add_claim = c:USA
 		add_homeland = cu:dixie
 		add_homeland = cu:afro_american
 		add_homeland = cu:muskogean
+		add_claim = c:CSA
+		add_claim = c:DES
+		add_claim = c:FLR
+		add_claim = c:GRG
+		add_claim = c:MSC
+		add_claim = c:NCR
+		add_claim = c:SCR
+		add_claim = c:USA
 	}
 	s:STATE_GEORGIA = {
 		create_state = {
@@ -630,6 +792,14 @@
 		add_homeland = cu:dixie
 		add_homeland = cu:afro_american
 		add_homeland = cu:cherokee
+		add_claim = c:ASA
+		add_claim = c:CSA
+		add_claim = c:DES
+		add_claim = c:FLR
+		add_claim = c:GRG
+		add_claim = c:NCR
+		add_claim = c:SCR
+		add_claim = c:USA
 	}
 	s:STATE_DISTRICT_OF_COLUMBIA = {
 		create_state = {
@@ -643,6 +813,13 @@
 
 		add_homeland = cu:dixie
 		add_homeland = cu:yankee
+		add_claim = c:CSA
+		add_claim = c:DES
+		add_claim = c:FLR
+		add_claim = c:GRG
+		add_claim = c:NCR
+		add_claim = c:SCR
+		add_claim = c:USA
 	}
 	s:STATE_WEST_VIRGINIA = {
 		create_state = {
@@ -652,6 +829,13 @@
 
 		add_homeland = cu:dixie
 		add_homeland = cu:yankee
+		add_claim = c:CSA
+		add_claim = c:DES
+		add_claim = c:FLR
+		add_claim = c:GRG
+		add_claim = c:NCR
+		add_claim = c:SCR
+		add_claim = c:USA
 	}
 	s:STATE_MARYLAND = {
 		create_state = {
@@ -661,6 +845,13 @@
 
 		add_homeland = cu:dixie
 		add_homeland = cu:yankee
+		add_claim = c:CSA
+		add_claim = c:DES
+		add_claim = c:FLR
+		add_claim = c:GRG
+		add_claim = c:NCR
+		add_claim = c:SCR
+		add_claim = c:USA
 	}
 	s:STATE_DELAWARE = {
 		create_state = {
@@ -670,6 +861,13 @@
 
 		add_homeland = cu:dixie
 		add_homeland = cu:yankee
+		add_claim = c:CSA
+		add_claim = c:DES
+		add_claim = c:FLR
+		add_claim = c:GRG
+		add_claim = c:NCR
+		add_claim = c:SCR
+		add_claim = c:USA
 	}
 	s:STATE_PENNSYLVANIA = {
 		create_state = {
@@ -678,6 +876,11 @@
 		}
 
 		add_homeland = cu:yankee
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_NEW_JERSEY = {
 		create_state = {
@@ -686,6 +889,11 @@
 		}
 
 		add_homeland = cu:yankee
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_ILLINOIS = {
 		create_state = {
@@ -694,6 +902,11 @@
 		}
 
 		add_homeland = cu:yankee
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_CONNECTICUT = {
 		create_state = {
@@ -702,6 +915,11 @@
 		}
 
 		add_homeland = cu:yankee
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_RHODE_ISLAND = {
 		create_state = {
@@ -710,6 +928,11 @@
 		}
 
 		add_homeland = cu:yankee
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_MASSACHUSETTS = {
 		create_state = {
@@ -722,6 +945,11 @@
 		}
 
 		add_homeland = cu:yankee
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_VERMONT = {
 		create_state = {
@@ -730,6 +958,11 @@
 		}
 
 		add_homeland = cu:yankee
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_NEW_HAMPSHIRE = {
 		create_state = {
@@ -738,6 +971,11 @@
 		}
 
 		add_homeland = cu:yankee
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_MAINE = {
 		create_state = {
@@ -746,6 +984,11 @@
 		}
 
 		add_homeland = cu:yankee
+		add_claim = c:CAL
+		add_claim = c:DES
+		add_claim = c:NEN
+		add_claim = c:UOM
+		add_claim = c:USA
 	}
 	s:STATE_NORTH_CAROLINA = {
 		create_state = {
@@ -759,6 +1002,13 @@
 
 		add_homeland = cu:dixie
 		add_homeland = cu:cherokee
+		add_claim = c:CSA
+		add_claim = c:DES
+		add_claim = c:FLR
+		add_claim = c:GRG
+		add_claim = c:NCR
+		add_claim = c:SCR
+		add_claim = c:USA
 	}
 	s:STATE_TEXAS = {
 		create_state = {
@@ -778,7 +1028,12 @@
 		add_homeland = cu:afro_american
 		add_homeland = cu:mexican
 		add_homeland = cu:comanche
-		add_claim = c:MEX
+		add_claim = c:CSA
+		add_claim = c:DES
+		add_claim = c:FLR
+		add_claim = c:GRG
+		add_claim = c:NCR
+		add_claim = c:SCR
 		add_claim = c:TEX
 	}
 	s:STATE_YUKON_TERRITORY = {
@@ -793,7 +1048,6 @@
 
 		add_homeland = cu:anglo_canadian
 		add_homeland = cu:athabaskan
-		add_claim = c:HBC
 	}
 	s:STATE_NORTHWEST_TERRITORIES = {
 		create_state = {
@@ -816,6 +1070,10 @@
 
 		add_homeland = cu:inuit
 		add_homeland = cu:anglo_canadian
+		add_claim = c:FER
+		add_claim = c:GRN
+		add_claim = c:NNV
+		add_claim = c:SIB
 	}
 	s:STATE_BRITISH_COLUMBIA = {
 		create_state = {
@@ -834,7 +1092,7 @@
 		add_homeland = cu:anglo_canadian
 		add_homeland = cu:athabaskan
 		add_homeland = cu:salish
-		add_claim = c:ORG
+		add_claim = c:COL
 	}
 	s:STATE_ALBERTA = {
 		create_state = {
@@ -854,7 +1112,7 @@
 		add_homeland = cu:metis
 		add_homeland = cu:anglo_canadian
 		add_homeland = cu:athabaskan
-		add_claim = c:HBC
+		add_claim = c:MTC
 	}
 	s:STATE_SASKATCHEWAN = {
 		create_state = {
@@ -870,7 +1128,7 @@
 		add_homeland = cu:metis
 		add_homeland = cu:anglo_canadian
 		add_homeland = cu:athabaskan
-		add_claim = c:HBC
+		add_claim = c:MTC
 	}
 	s:STATE_MANITOBA = {
 		create_state = {
@@ -892,6 +1150,8 @@
 
 		add_homeland = cu:metis
 		add_homeland = cu:anglo_canadian
+		add_claim = c:HBC
+		add_claim = c:MTC
 	}
 	s:STATE_ONTARIO = {
 		create_state = {
@@ -906,6 +1166,9 @@
 		add_homeland = cu:anglo_canadian
 		add_homeland = cu:iroquoian
 		add_homeland = cu:algonquian
+		add_claim = c:HBC
+		add_claim = c:NEW
+		add_claim = c:ONT
 	}
 	s:STATE_QUEBEC = {
 		create_state = {
@@ -918,6 +1181,7 @@
 		}
 
 		add_homeland = cu:franco_canadian
+		add_claim = c:QUE
 	}
 	s:STATE_NEWFOUNDLAND = {
 		create_state = {
@@ -930,6 +1194,9 @@
 		}
 
 		add_homeland = cu:anglo_canadian
+		add_claim = c:IRE
+		add_claim = c:NEW
+		add_claim = c:ULS
 	}
 	s:STATE_GUATEMALA = {
 		create_state = {
@@ -947,6 +1214,9 @@
 
 		add_homeland = cu:mayan
 		add_homeland = cu:central_american
+		add_claim = c:ALT
+		add_claim = c:GUA
+		add_claim = c:MAY
 	}
 	s:STATE_HONDURAS = {
 		create_state = {
@@ -959,6 +1229,14 @@
 		}
 
 		add_homeland = cu:central_american
+		add_claim = c:ALT
+		add_claim = c:COS
+		add_claim = c:ELS
+		add_claim = c:GUA
+		add_claim = c:HON
+		add_claim = c:NIC
+		add_claim = c:PNM
+		add_claim = c:UCA
 	}
 	s:STATE_NICARAGUA = {
 		create_state = {
@@ -976,6 +1254,15 @@
 
 		add_homeland = cu:central_american
 		add_homeland = cu:miskito
+		add_claim = c:ALT
+		add_claim = c:COS
+		add_claim = c:ELS
+		add_claim = c:GUA
+		add_claim = c:HON
+		add_claim = c:MKT
+		add_claim = c:NIC
+		add_claim = c:PNM
+		add_claim = c:UCA
 	}
 	s:STATE_COSTA_RICA = {
 		create_state = {
@@ -988,6 +1275,14 @@
 		}
 
 		add_homeland = cu:central_american
+		add_claim = c:ALT
+		add_claim = c:COS
+		add_claim = c:ELS
+		add_claim = c:GUA
+		add_claim = c:HON
+		add_claim = c:NIC
+		add_claim = c:PNM
+		add_claim = c:UCA
 	}
 	s:STATE_PANAMA = {
 		create_state = {
@@ -1001,6 +1296,13 @@
 
 		add_homeland = cu:central_american
 		add_homeland = cu:afro_caribeno
+		add_claim = c:ALT
+		add_claim = c:COS
+		add_claim = c:ELS
+		add_claim = c:GUA
+		add_claim = c:HON
+		add_claim = c:NIC
+		add_claim = c:PNM
 	}
 	s:STATE_WESTERN_CUBA = {
 		create_state = {
@@ -1013,6 +1315,8 @@
 		}
 
 		add_homeland = cu:caribeno
+		add_claim = c:CUB
+		add_claim = c:DOM
 	}
 	s:STATE_EASTERN_CUBA = {
 		create_state = {
@@ -1021,6 +1325,7 @@
 		}
 
 		add_homeland = cu:caribeno
+		add_claim = c:DOM
 	}
 	s:STATE_CENTRAL_CUBA = {
 		create_state = {
@@ -1029,6 +1334,7 @@
 		}
 
 		add_homeland = cu:caribeno
+		add_claim = c:DOM
 	}
 	s:STATE_URUGUAY = {
 		create_state = {
@@ -1041,6 +1347,7 @@
 		}
 
 		add_homeland = cu:platinean
+		add_claim = c:URU
 	}
 	s:STATE_ECUADOR = {
 		create_state = {
@@ -1054,6 +1361,7 @@
 
 		add_homeland = cu:north_andean
 		add_homeland = cu:quechua
+		add_claim = c:ECU
 	}
 	s:STATE_SANTO_DOMINGO = {
 		create_state = {
@@ -1067,6 +1375,7 @@
 
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:caribeno
+		add_claim = c:DOM
 	}
 	s:STATE_HAITI = {
 		create_state = {
@@ -1079,6 +1388,8 @@
 		}
 
 		add_homeland = cu:afro_antillean
+		add_claim = c:HAI
+		add_claim = c:LOU
 	}
 	s:STATE_GOTLAND = {
 		create_state = {
@@ -1087,6 +1398,8 @@
 		}
 
 		add_homeland = cu:swedish
+		add_claim = c:SCN
+		add_claim = c:SWE
 	}
 	s:STATE_GOTALAND = {
 		create_state = {
@@ -1095,6 +1408,8 @@
 		}
 
 		add_homeland = cu:swedish
+		add_claim = c:SCN
+		add_claim = c:SWE
 	}
 	s:STATE_SCANIA = {
 		create_state = {
@@ -1107,6 +1422,8 @@
 		}
 
 		add_homeland = cu:swedish
+		add_claim = c:SCN
+		add_claim = c:SWE
 	}
 	s:STATE_NORRLAND = {
 		create_state = {
@@ -1116,6 +1433,8 @@
 
 		add_homeland = cu:swedish
 		add_homeland = cu:sami
+		add_claim = c:SCN
+		add_claim = c:SWE
 	}
 	s:STATE_SVEALAND = {
 		create_state = {
@@ -1128,6 +1447,8 @@
 		}
 
 		add_homeland = cu:swedish
+		add_claim = c:SCN
+		add_claim = c:SWE
 	}
 	s:STATE_SICILY = {
 		create_state = {
@@ -1136,6 +1457,7 @@
 		}
 
 		add_homeland = cu:south_italian
+		add_claim = c:SIC
 	}
 	s:STATE_IONIAN_ISLANDS = {
 		create_state = {
@@ -1148,7 +1470,9 @@
 		}
 
 		add_homeland = cu:greek
-		add_claim = c:GRE
+		add_claim = c:CRE
+		add_claim = c:CYP
+		add_claim = c:ION
 	}
 	s:STATE_PELOPONNESE = {
 		create_state = {
@@ -1157,6 +1481,9 @@
 		}
 
 		add_homeland = cu:greek
+		add_claim = c:CRE
+		add_claim = c:CYP
+		add_claim = c:GRE
 	}
 	s:STATE_ALBANIA = {
 		create_state = {
@@ -1169,6 +1496,7 @@
 		}
 
 		add_homeland = cu:albanian
+		add_claim = c:ALB
 	}
 	s:STATE_BOSNIA = {
 		create_state = {
@@ -1183,6 +1511,8 @@
 		add_homeland = cu:bosniak
 		add_homeland = cu:serb
 		add_homeland = cu:croat
+		add_claim = c:BNT
+		add_claim = c:BOS
 	}
 	s:STATE_SOUTHERN_TRANSYLVANIA = {
 		create_state = {
@@ -1197,6 +1527,7 @@
 		add_homeland = cu:hungarian
 		add_homeland = cu:szekely
 		add_homeland = cu:romanian
+		add_claim = c:TRS
 	}
 	s:STATE_HAWAIIAN_ISLANDS = {
 		create_state = {
@@ -1209,6 +1540,7 @@
 		}
 
 		add_homeland = cu:hawaiian
+		add_claim = c:HAW
 	}
 	s:STATE_NORTHERN_TRANSYLVANIA = {
 		create_state = {
@@ -1219,6 +1551,7 @@
 		add_homeland = cu:hungarian
 		add_homeland = cu:szekely
 		add_homeland = cu:romanian
+		add_claim = c:TRS
 	}
 	s:STATE_BUKOVINA = {
 		create_state = {
@@ -1228,6 +1561,8 @@
 
 		add_homeland = cu:ukrainian
 		add_homeland = cu:romanian
+		add_claim = c:DON
+		add_claim = c:UKR
 	}
 	s:STATE_MOLDAVIA = {
 		create_state = {
@@ -1240,6 +1575,7 @@
 		}
 
 		add_homeland = cu:romanian
+		add_claim = c:MOL
 	}
 	s:STATE_WALLACHIA = {
 		create_state = {
@@ -1252,6 +1588,7 @@
 		}
 
 		add_homeland = cu:romanian
+		add_claim = c:WAL
 	}
 	s:STATE_GALICIA = {
 		create_state = {
@@ -1265,6 +1602,7 @@
 
 		add_homeland = cu:spanish
 		add_homeland = cu:galician
+		add_claim = c:GLI
 	}
 	s:STATE_ASTURIAS = {
 		create_state = {
@@ -1278,6 +1616,8 @@
 
 		add_homeland = cu:spanish
 		add_homeland = cu:asturleonese
+		add_claim = c:ASU
+		add_claim = c:LEO
 	}
 	s:STATE_OLD_CASTILE = {
 		create_state = {
@@ -1286,6 +1626,13 @@
 		}
 
 		add_homeland = cu:spanish
+		add_claim = c:ANL
+		add_claim = c:CAS
+		add_claim = c:SC1
+		add_claim = c:SC2
+		add_claim = c:SC3
+		add_claim = c:SC4
+		add_claim = c:SPA
 	}
 	s:STATE_ARAGON = {
 		create_state = {
@@ -1299,6 +1646,15 @@
 
 		add_homeland = cu:spanish
 		add_homeland = cu:aragonese
+		add_claim = c:ANL
+		add_claim = c:ARN
+		add_claim = c:CAS
+		add_claim = c:SC1
+		add_claim = c:SC2
+		add_claim = c:SC3
+		add_claim = c:SC4
+		add_claim = c:SPA
+		add_claim = c:SPC
 	}
 	s:STATE_BASQUE_COUNTRY = {
 		create_state = {
@@ -1316,6 +1672,8 @@
 
 		add_homeland = cu:spanish
 		add_homeland = cu:basque
+		add_claim = c:NAV
+		add_claim = c:SPC
 	}
 	s:STATE_CATALONIA = {
 		create_state = {
@@ -1329,6 +1687,7 @@
 
 		add_homeland = cu:spanish
 		add_homeland = cu:catalan
+		add_claim = c:CAT
 	}
 	s:STATE_BALEARIC_ISLANDS = {
 		create_state = {
@@ -1338,6 +1697,7 @@
 
 		add_homeland = cu:spanish
 		add_homeland = cu:catalan
+		add_claim = c:CAT
 	}
 	s:STATE_NEW_SOUTH_WALES = {
 		create_state = {
@@ -1373,9 +1733,10 @@
 			owned_provinces = { xAEFFEB xCF4030 xFDDBE1 x33409C x51E0D0 x53F27D x7E02ED xEDA242 x254626 xD060D0 x91A2E2 xC1F3AD xE8CAF7 x3354DD x6C0833 x234F3B x54F665 xE7D61A x6FB312 xA6D562 x628CE9 x6576A8 x045603 x467A72 x740B78 x83B57F x4FF662 xD65CBB xF22CA8 x0EA2A3 xD2EE80 x0E3317 x26EEF1 xA39D9A xD74DB9 xFD1F91 x276C93 x3D22B3 x821BC4 xEF1DE2 x37807C x5CAC91 x2BD326 xBEA265 xCFB449 x68E6E2 xCB67EC x799B34 x45975E x027214 x4866D3 xCEDA26 x11FF8C x8B56F5 }
 		}
 
-		add_claim = c:NSW
 		add_homeland = cu:australian
 		add_homeland = cu:aborigine
+		add_claim = c:NSW
+		add_claim = c:NZL
 	}
 	s:STATE_VICTORIA = {
 		create_state = {
@@ -1391,9 +1752,10 @@
 			owned_provinces = { x3127E5 x1BC4A6 x904030 }
 		}
 
-		add_claim = c:NSW
 		add_homeland = cu:australian
 		add_homeland = cu:aborigine
+		add_claim = c:NSW
+		add_claim = c:NZL
 	}
 	s:STATE_TASMANIA = {
 		create_state = {
@@ -1407,6 +1769,8 @@
 
 		add_homeland = cu:australian
 		add_homeland = cu:aborigine
+		add_claim = c:NZL
+		add_claim = c:TAS
 	}
 	s:STATE_QUEENSLAND = {
 		create_state = {
@@ -1446,9 +1810,10 @@
 			owned_provinces = { x692E65 x607AEA x5060D0 xD0E0D0 x7C9922 }
 		}
 
-		add_claim = c:NSW
 		add_homeland = cu:australian
 		add_homeland = cu:aborigine
+		add_claim = c:NSW
+		add_claim = c:NZL
 	}
 	s:STATE_SOUTH_AUSTRALIA = {
 		create_state = {
@@ -1488,9 +1853,10 @@
 			owned_provinces = { xD0A0D0 xE5B909 xC58F87 xD67B75 xC7963D x45A37A }
 		}
 
-		add_claim = c:SAS
 		add_homeland = cu:australian
 		add_homeland = cu:aborigine
+		add_claim = c:KAU
+		add_claim = c:SAS
 	}
 	s:STATE_WESTERN_AUSTRALIA = {
 		create_state = {
@@ -1532,6 +1898,7 @@
 
 		add_homeland = cu:australian
 		add_homeland = cu:aborigine
+		add_claim = c:NZL
 		add_claim = c:WAS
 	}
 	s:STATE_NORTHERN_TERRITORY = {
@@ -1576,9 +1943,10 @@
 			owned_provinces = { x22DF3C x01BF32 }
 		}
 
-		add_claim = c:NSW
 		add_homeland = cu:australian
 		add_homeland = cu:aborigine
+		add_claim = c:NSW
+		add_claim = c:NZL
 	}
 	s:STATE_NORTH_ISLAND = {
 		create_state = {
@@ -1600,7 +1968,7 @@
 
 		add_homeland = cu:australian
 		add_homeland = cu:maori
-		add_claim = c:WAS
+		add_claim = c:NZL
 		add_claim = c:UNT
 	}
 	s:STATE_SOUTH_ISLAND = {
@@ -1615,8 +1983,6 @@
 
 		add_homeland = cu:australian
 		add_homeland = cu:maori
-		add_claim = c:NSW
-		add_claim = c:UNT
 	}
 	s:STATE_EAST_MICRONESIA = {
 		create_state = {
@@ -1649,6 +2015,8 @@
 		}
 
 		add_homeland = cu:javan
+		add_claim = c:DEI
+		add_claim = c:JAV
 	}
 	s:STATE_EAST_JAVA = {
 		create_state = {
@@ -1657,6 +2025,7 @@
 		}
 
 		add_homeland = cu:javan
+		add_claim = c:JAV
 	}
 	s:STATE_CENTRAL_JAVA = {
 		create_state = {
@@ -1673,6 +2042,9 @@
 		}
 
 		add_homeland = cu:javan
+		add_claim = c:JAV
+		add_claim = c:SRK
+		add_claim = c:YOG
 	}
 	s:STATE_CEYLON = {
 		create_state = {
@@ -1694,6 +2066,9 @@
 
 		add_homeland = cu:tamil
 		add_homeland = cu:sinhala
+		add_claim = c:BCE
+		add_claim = c:CEY
+		add_claim = c:MLD
 	}
 	s:STATE_URGA = {
 		create_state = {
@@ -1706,6 +2081,8 @@
 		}
 
 		add_homeland = cu:mongol
+		add_claim = c:ALI
+		add_claim = c:MGL
 	}
 	s:STATE_ULIASTAI = {
 		create_state = {
@@ -1714,6 +2091,8 @@
 		}
 
 		add_homeland = cu:mongol
+		add_claim = c:ALI
+		add_claim = c:MGL
 	}
 	s:STATE_OMAN = {
 		create_state = {
@@ -1726,6 +2105,9 @@
 		}
 
 		add_homeland = cu:bedouin
+		add_claim = c:EOT
+		add_claim = c:OMA
+		add_claim = c:SUD
 	}
 	s:STATE_ABU_DHABI = {
 		create_state = {
@@ -1742,6 +2124,11 @@
 		}
 
 		add_homeland = cu:bedouin
+		add_claim = c:ABU
+		add_claim = c:BHN
+		add_claim = c:EOT
+		add_claim = c:OMA
+		add_claim = c:SUD
 	}
 	s:STATE_YEMEN = {
 		create_state = {
@@ -1767,6 +2154,10 @@
 
 		add_homeland = cu:bedouin
 		add_homeland = cu:yemenite
+		add_claim = c:KAT
+		add_claim = c:LAH
+		add_claim = c:MAH
+		add_claim = c:ZAI
 	}
 	s:STATE_HEDJAZ = {
 		create_state = {
@@ -1780,6 +2171,12 @@
 
 		add_homeland = cu:bedouin
 		add_homeland = cu:mashriqi
+		add_claim = c:EOT
+		add_claim = c:HDJ
+		add_claim = c:IRQ
+		add_claim = c:LEB
+		add_claim = c:PAL
+		add_claim = c:SYR
 	}
 	s:STATE_TUNISIA = {
 		create_state = {
@@ -1793,6 +2190,8 @@
 
 		add_homeland = cu:maghrebi
 		add_homeland = cu:berber
+		add_claim = c:CYR
+		add_claim = c:TUN
 	}
 	s:STATE_GUINEA = {
 		create_state = {
@@ -1820,6 +2219,7 @@
 		add_homeland = cu:mande
 		add_homeland = cu:dyula
 		add_homeland = cu:kissi
+		add_claim = c:FTJ
 	}
 	s:STATE_GOLD_COAST = {
 		create_state = {
@@ -1834,6 +2234,7 @@
 		add_homeland = cu:akan
 		add_homeland = cu:mossi
 		add_homeland = cu:ewe
+		add_claim = c:ASH
 	}
 	s:STATE_TOGO = {
 		create_state = {
@@ -1849,6 +2250,7 @@
 		add_homeland = cu:akan
 		add_homeland = cu:fon
 		add_homeland = cu:mossi
+		add_claim = c:ASH
 	}
 	s:STATE_DAHOMEY = {
 		create_state = {
@@ -1865,6 +2267,7 @@
 		add_homeland = cu:fulbe
 		add_homeland = cu:akan
 		add_homeland = cu:songhai
+		add_claim = c:DAH
 	}
 	s:STATE_GABON = {
 		create_state = {
@@ -1944,6 +2347,7 @@
 		add_homeland = cu:north_italian
 		add_homeland = cu:french
 		add_homeland = cu:francoprovencal
+		add_claim = c:SAV
 	}
 	s:STATE_LIBERIA = {
 		create_state = {
@@ -1989,6 +2393,13 @@
 		}
 
 		add_homeland = cu:north_italian
+		add_claim = c:LOM
+		add_claim = c:LUC
+		add_claim = c:MOD
+		add_claim = c:PAR
+		add_claim = c:RSM
+		add_claim = c:TRE
+		add_claim = c:VEN
 	}
 	s:STATE_TUSCANY = {
 		create_state = {
@@ -2001,6 +2412,11 @@
 		}
 
 		add_homeland = cu:north_italian
+		add_claim = c:LOM
+		add_claim = c:RSM
+		add_claim = c:TRE
+		add_claim = c:TUS
+		add_claim = c:VEN
 	}
 	s:STATE_ROMAGNA = {
 		create_state = {
@@ -2009,6 +2425,11 @@
 		}
 
 		add_homeland = cu:north_italian
+		add_claim = c:LOM
+		add_claim = c:PAP
+		add_claim = c:RSM
+		add_claim = c:TRE
+		add_claim = c:VEN
 	}
 	s:STATE_LAZIO = {
 		create_state = {
@@ -2021,6 +2442,7 @@
 		}
 
 		add_homeland = cu:south_italian
+		add_claim = c:PAP
 	}
 	s:STATE_NEVADA = {
 		create_state = {
@@ -2040,7 +2462,6 @@
 			owned_provinces = { x104080 xC98675 x90C000 x5BB5D7 xE8DCD0 x078B25 x77EF15 xA8531A xCAFA82 xF88E91 xA13A4D xE857ED x585CA2 xE5287A xF9F480 x2F5740 }
 		}
 
-		add_claim = c:MEX
 		add_homeland = cu:navajo
 		add_homeland = cu:apache
 		add_homeland = cu:pueblo
@@ -2072,8 +2493,11 @@
 		add_homeland = cu:pueblo
 		add_homeland = cu:comanche
 		add_homeland = cu:apache
-		add_claim = c:TEX
+		add_claim = c:CAL
 		add_claim = c:MEX
+		add_claim = c:PUE
+		add_claim = c:RIO
+		add_claim = c:YUC
 	}
 	s:STATE_CALIFORNIA = {
 		create_state = {
@@ -2086,6 +2510,7 @@
 		}
 
 		add_homeland = cu:hokan
+		add_claim = c:CAL
 	}
 	s:STATE_SONORA = {
 		create_state = {
@@ -2095,6 +2520,10 @@
 
 		add_homeland = cu:mexican
 		add_homeland = cu:oodham
+		add_claim = c:CAL
+		add_claim = c:MEX
+		add_claim = c:RIO
+		add_claim = c:YUC
 	}
 	s:STATE_CHIHUAHUA = {
 		create_state = {
@@ -2105,6 +2534,10 @@
 		add_homeland = cu:mexican
 		add_homeland = cu:oodham
 		add_homeland = cu:apache
+		add_claim = c:CAL
+		add_claim = c:MEX
+		add_claim = c:RIO
+		add_claim = c:YUC
 	}
 	s:STATE_RIO_GRANDE = {
 		create_state = {
@@ -2117,6 +2550,10 @@
 		}
 
 		add_homeland = cu:mexican
+		add_claim = c:CAL
+		add_claim = c:MEX
+		add_claim = c:RIO
+		add_claim = c:YUC
 	}
 	s:STATE_DURANGO = {
 		create_state = {
@@ -2125,6 +2562,10 @@
 		}
 
 		add_homeland = cu:mexican
+		add_claim = c:CAL
+		add_claim = c:MEX
+		add_claim = c:RIO
+		add_claim = c:YUC
 	}
 	s:STATE_SINALOA = {
 		create_state = {
@@ -2133,6 +2574,10 @@
 		}
 
 		add_homeland = cu:mexican
+		add_claim = c:CAL
+		add_claim = c:MEX
+		add_claim = c:RIO
+		add_claim = c:YUC
 	}
 	s:STATE_BAJIO = {
 		create_state = {
@@ -2142,6 +2587,10 @@
 
 		add_homeland = cu:nahua
 		add_homeland = cu:mexican
+		add_claim = c:CAL
+		add_claim = c:MEX
+		add_claim = c:RIO
+		add_claim = c:YUC
 	}
 	s:STATE_YUCATAN = {
 		create_state = {
@@ -2159,6 +2608,8 @@
 
 		add_homeland = cu:mexican
 		add_homeland = cu:mayan
+		add_claim = c:MAY
+		add_claim = c:YUC
 	}
 	s:STATE_MEXICO = {
 		create_state = {
@@ -2182,6 +2633,12 @@
 		add_homeland = cu:nahua
 		add_homeland = cu:zapotec
 		add_homeland = cu:mixtec
+		add_claim = c:CAL
+		add_claim = c:MEX
+		add_claim = c:NAH
+		add_claim = c:RIO
+		add_claim = c:SC1
+		add_claim = c:YUC
 	}
 	s:STATE_VERACRUZ = {
 		create_state = {
@@ -2191,6 +2648,10 @@
 
 		add_homeland = cu:mexican
 		add_homeland = cu:nahua
+		add_claim = c:CAL
+		add_claim = c:MEX
+		add_claim = c:RIO
+		add_claim = c:YUC
 	}
 	s:STATE_GUERRERO = {
 		create_state = {
@@ -2201,6 +2662,10 @@
 		add_homeland = cu:mexican
 		add_homeland = cu:nahua
 		add_homeland = cu:zapotec
+		add_claim = c:CAL
+		add_claim = c:MEX
+		add_claim = c:RIO
+		add_claim = c:YUC
 	}
 	s:STATE_OAXACA = {
 		create_state = {
@@ -2211,6 +2676,7 @@
 		add_homeland = cu:mexican
 		add_homeland = cu:zapotec
 		add_homeland = cu:mixtec
+		add_claim = c:NAH
 	}
 	s:STATE_JALISCO = {
 		create_state = {
@@ -2219,6 +2685,10 @@
 		}
 
 		add_homeland = cu:mexican
+		add_claim = c:CAL
+		add_claim = c:MEX
+		add_claim = c:RIO
+		add_claim = c:YUC
 	}
 	s:STATE_ZACATECAS = {
 		create_state = {
@@ -2228,6 +2698,7 @@
 
 		add_homeland = cu:mexican
 		add_homeland = cu:nahua
+		add_claim = c:NAH
 	}
 	s:STATE_GUAYANA = {
 		create_state = {
@@ -2238,6 +2709,8 @@
 		add_homeland = cu:amazonian
 		add_homeland = cu:afro_antillean
 		add_homeland = cu:afro_caribbean
+		add_claim = c:BAH
+		add_claim = c:JAM
 	}
 	s:STATE_ZULIA = {
 		create_state = {
@@ -2249,6 +2722,7 @@
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:guajiro
 		add_homeland = cu:cariban
+		add_claim = c:VNZ
 	}
 	s:STATE_MIRANDA = {
 		create_state = {
@@ -2263,6 +2737,7 @@
 		add_homeland = cu:north_andean
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:cariban
+		add_claim = c:VNZ
 	}
 	s:STATE_BOLIVAR = {
 		create_state = {
@@ -2274,6 +2749,7 @@
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:amazonian
 		add_homeland = cu:cariban
+		add_claim = c:VNZ
 	}
 	s:STATE_ANTIOQUIA = {
 		create_state = {
@@ -2285,6 +2761,7 @@
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:guajiro
 		add_homeland = cu:cariban
+		add_claim = c:CLM
 	}
 	s:STATE_GUAVIARE = {
 		create_state = {
@@ -2295,6 +2772,7 @@
 		add_homeland = cu:north_andean
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:amazonian
+		add_claim = c:AMZ
 	}
 	s:STATE_CUNDINAMARCA = {
 		create_state = {
@@ -2313,6 +2791,8 @@
 		add_homeland = cu:north_andean
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:muisca
+		add_claim = c:CLM
+		add_claim = c:SC2
 	}
 	s:STATE_CAUCA = {
 		create_state = {
@@ -2323,6 +2803,7 @@
 		add_homeland = cu:north_andean
 		add_homeland = cu:afro_caribeno
 		add_homeland = cu:quechua
+		add_claim = c:CLM
 	}
 	s:STATE_PASTAZA = {
 		create_state = {
@@ -2331,6 +2812,7 @@
 		}
 
 		add_homeland = cu:amazonian
+		add_claim = c:AMZ
 	}
 	s:STATE_CAJAMARCA = {
 		create_state = {
@@ -2357,6 +2839,9 @@
 
 		add_homeland = cu:south_andean
 		add_homeland = cu:quechua
+		add_claim = c:NPU
+		add_claim = c:PBC
+		add_claim = c:SC3
 	}
 	s:STATE_ICA = {
 		create_state = {
@@ -2374,6 +2859,8 @@
 
 		add_homeland = cu:south_andean
 		add_homeland = cu:quechua
+		add_claim = c:IQU
+		add_claim = c:SPU
 	}
 	s:STATE_AREQUIPA = {
 		create_state = {
@@ -2399,7 +2886,8 @@
 		add_homeland = cu:amazonic
 		add_homeland = cu:amazonian
 		add_homeland = cu:afro_brazilian
-		add_claim = c:BRZ
+		add_claim = c:AGJ
+		add_claim = c:PRA
 	}
 	s:STATE_MARANHAO = {
 		create_state = {
@@ -2412,6 +2900,7 @@
 		add_homeland = cu:nordestino
 		add_homeland = cu:afro_brazilian
 		add_homeland = cu:tupinamba
+		add_claim = c:AGJ
 	}
 	s:STATE_AMAZONAS = {
 		create_state = {
@@ -2428,7 +2917,8 @@
 		}
 
 		add_homeland = cu:amazonian
-		add_claim = c:BRZ
+		add_claim = c:AMZ
+		add_claim = c:GRI
 	}
 	s:STATE_ACRE = {
 		create_state = {
@@ -2437,6 +2927,7 @@
 		}
 
 		add_homeland = cu:amazonian
+		add_claim = c:AMZ
 	}
 	s:STATE_GOIAS = {
 		create_state = {
@@ -2448,7 +2939,7 @@
 		add_homeland = cu:nordestino
 		add_homeland = cu:afro_brazilian
 		add_homeland = cu:tupinamba
-		add_claim = c:BRZ
+		add_claim = c:AGJ
 	}
 	s:STATE_MATO_GROSSO = {
 		create_state = {
@@ -2460,6 +2951,8 @@
 		add_homeland = cu:paulista
 		add_homeland = cu:amazonian
 		add_homeland = cu:guarani
+		add_claim = c:GRI
+		add_claim = c:PRG
 	}
 	s:STATE_RIO_GRANDE_DO_SUL = {
 		create_state = {
@@ -2475,7 +2968,8 @@
 		add_homeland = cu:sulista
 		add_homeland = cu:afro_brazilian
 		add_homeland = cu:guarani
-		add_claim = c:BRZ
+		add_claim = c:CTR
+		add_claim = c:PNI
 	}
 	s:STATE_PARANA = {
 		create_state = {
@@ -2487,6 +2981,7 @@
 		add_homeland = cu:paulista
 		add_homeland = cu:sulista
 		add_homeland = cu:guarani
+		add_claim = c:AGJ
 	}
 	s:STATE_SANTA_CATARINA = {
 		create_state = {
@@ -2501,6 +2996,7 @@
 		add_homeland = cu:brazilian
 		add_homeland = cu:sulista
 		add_homeland = cu:guarani
+		add_claim = c:CTR
 	}
 	s:STATE_SAO_PAULO = {
 		create_state = {
@@ -2515,6 +3011,7 @@
 		add_homeland = cu:brazilian
 		add_homeland = cu:paulista
 		add_homeland = cu:afro_brazilian
+		add_claim = c:PAU
 	}
 	s:STATE_MINAS_GERAIS = {
 		create_state = {
@@ -2528,6 +3025,8 @@
 
 		add_homeland = cu:brazilian
 		add_homeland = cu:afro_brazilian
+		add_claim = c:BRZ
+		add_claim = c:MNG
 	}
 	s:STATE_RIO_DE_JANEIRO = {
 		create_state = {
@@ -2541,6 +3040,8 @@
 
 		add_homeland = cu:brazilian
 		add_homeland = cu:afro_brazilian
+		add_claim = c:AGJ
+		add_claim = c:BRZ
 	}
 	s:STATE_BAHIA = {
 		create_state = {
@@ -2556,6 +3057,8 @@
 		add_homeland = cu:nordestino
 		add_homeland = cu:afro_brazilian
 		add_homeland = cu:tupinamba
+		add_claim = c:AGJ
+		add_claim = c:BHI
 	}
 	s:STATE_RIO_GRANDE_DO_NORTE = {
 		create_state = {
@@ -2567,6 +3070,7 @@
 		add_homeland = cu:nordestino
 		add_homeland = cu:afro_brazilian
 		add_homeland = cu:tupinamba
+		add_claim = c:AGJ
 	}
 	s:STATE_CEARA = {
 		create_state = {
@@ -2578,6 +3082,7 @@
 		add_homeland = cu:nordestino
 		add_homeland = cu:afro_brazilian
 		add_homeland = cu:tupinamba
+		add_claim = c:AGJ
 	}
 	s:STATE_PIAUI = {
 		create_state = {
@@ -2589,6 +3094,7 @@
 		add_homeland = cu:nordestino
 		add_homeland = cu:afro_brazilian
 		add_homeland = cu:tupinamba
+		add_claim = c:AGJ
 	}
 	s:STATE_PERNAMBUCO = {
 		create_state = {
@@ -2607,6 +3113,8 @@
 		add_homeland = cu:brazilian
 		add_homeland = cu:nordestino
 		add_homeland = cu:afro_brazilian
+		add_claim = c:AGJ
+		add_claim = c:EQT
 	}
 	s:STATE_PARAIBA = {
 		create_state = {
@@ -2617,6 +3125,7 @@
 		add_homeland = cu:brazilian
 		add_homeland = cu:nordestino
 		add_homeland = cu:afro_brazilian
+		add_claim = c:AGJ
 	}
 	s:STATE_ALTO_PARAGUAY = {
 		create_state = {
@@ -2639,6 +3148,7 @@
 
 		add_homeland = cu:platinean
 		add_homeland = cu:guarani
+		add_claim = c:PRG
 	}
 	s:STATE_BUENOS_AIRES = {
 		create_state = {
@@ -2661,6 +3171,7 @@
 		add_homeland = cu:platinean
 		add_homeland = cu:patagonian
 		add_claim = c:ARG
+		add_claim = c:SC4
 	}
 	s:STATE_PATAGONIA = {
 		create_state = {
@@ -2673,7 +3184,6 @@
 		}
 
 		add_homeland = cu:patagonian
-		add_claim = c:ARG
 	}
 	s:STATE_RIO_NEGRO = {
 		create_state = {
@@ -2687,7 +3197,6 @@
 
 		add_homeland = cu:platinean
 		add_homeland = cu:patagonian
-		add_claim = c:ARG
 	}
 	s:STATE_LA_PAMPA = {
 		create_state = {
@@ -2697,6 +3206,7 @@
 
 		add_homeland = cu:platinean
 		add_homeland = cu:patagonian
+		add_claim = c:ARG
 	}
 	s:STATE_SANTA_FE = {
 		create_state = {
@@ -2709,6 +3219,7 @@
 		}
 
 		add_homeland = cu:platinean
+		add_claim = c:ARG
 	}
 	s:STATE_CORRIENTES = {
 		create_state = {
@@ -2719,6 +3230,7 @@
 		add_homeland = cu:platinean
 		add_homeland = cu:sulista
 		add_homeland = cu:guarani
+		add_claim = c:ARG
 	}
 	s:STATE_TUCUMAN = {
 		create_state = {
@@ -2727,6 +3239,7 @@
 		}
 
 		add_homeland = cu:platinean
+		add_claim = c:ARG
 	}
 	s:STATE_CHACO = {
 		create_state = {
@@ -2740,6 +3253,7 @@
 
 		add_homeland = cu:platinean
 		add_homeland = cu:guarani
+		add_claim = c:ARG
 	}
 	s:STATE_JUJUY = {
 		create_state = {
@@ -2748,7 +3262,6 @@
 		}
 
 		add_homeland = cu:platinean
-		add_claim = c:ARG
 	}
 	s:STATE_SANTA_CRUZ = {
 		create_state = {
@@ -2782,6 +3295,9 @@
 		add_homeland = cu:aimara
 		add_homeland = cu:quechua
 		add_homeland = cu:amazonian
+		add_claim = c:AYM
+		add_claim = c:BOL
+		add_claim = c:PBC
 	}
 	s:STATE_POTOSI = {
 		create_state = {
@@ -2791,6 +3307,7 @@
 
 		add_homeland = cu:south_andean
 		add_homeland = cu:aimara
+		add_claim = c:AYM
 	}
 	s:STATE_SANTIAGO = {
 		create_state = {
@@ -2803,6 +3320,8 @@
 		}
 
 		add_homeland = cu:south_andean
+		add_claim = c:CHL
+		add_claim = c:PBC
 	}
 	s:STATE_LOS_RIOS = {
 		create_state = {
@@ -2812,6 +3331,8 @@
 
 		add_homeland = cu:south_andean
 		add_homeland = cu:patagonian
+		add_claim = c:CHL
+		add_claim = c:PBC
 	}
 	s:STATE_ARAUCANIA = {
 		create_state = {
@@ -2825,6 +3346,7 @@
 
 		add_homeland = cu:patagonian
 		add_claim = c:CHL
+		add_claim = c:PBC
 	}
 	s:STATE_SOUTH_ATLANTIC_ISLANDS = {
 		create_state = {
@@ -2833,6 +3355,9 @@
 		}
 
 		add_homeland = cu:british
+		add_claim = c:CNW
+		add_claim = c:COL
+		add_claim = c:ENG
 	}
 	s:STATE_ICELAND = {
 		create_state = {
@@ -2845,6 +3370,7 @@
 		}
 
 		add_homeland = cu:icelandic
+		add_claim = c:ICL
 	}
 	s:STATE_GREENLAND = {
 		create_state = {
@@ -2857,6 +3383,10 @@
 		}
 
 		add_homeland = cu:inuit
+		add_claim = c:FER
+		add_claim = c:GRN
+		add_claim = c:NNV
+		add_claim = c:SIB
 	}
 	s:STATE_WEST_SAHARA = {
 		create_state = {
@@ -2875,7 +3405,6 @@
 		add_homeland = cu:berber
 		add_homeland = cu:bidan
 		add_homeland = cu:haratin
-		add_claim = c:MOR
 	}
 	s:STATE_MARRAKECH = {
 		create_state = {
@@ -2885,6 +3414,8 @@
 
 		add_homeland = cu:maghrebi
 		add_homeland = cu:berber
+		add_claim = c:CYR
+		add_claim = c:MOR
 	}
 	s:STATE_FEZ = {
 		create_state = {
@@ -2898,6 +3429,8 @@
 
 		add_homeland = cu:maghrebi
 		add_homeland = cu:berber
+		add_claim = c:CYR
+		add_claim = c:MOR
 	}
 	s:STATE_AL_RIF = {
 		create_state = {
@@ -2907,6 +3440,8 @@
 
 		add_homeland = cu:maghrebi
 		add_homeland = cu:berber
+		add_claim = c:CYR
+		add_claim = c:MOR
 	}
 	s:STATE_INNER_MOROCCO = {
 		create_state = {
@@ -2934,6 +3469,8 @@
 
 		add_homeland = cu:maghrebi
 		add_homeland = cu:berber
+		add_claim = c:CYR
+		add_claim = c:MAS
 	}
 	s:STATE_SAHARA = {
 		create_state = {
@@ -2988,6 +3525,7 @@
 
 		add_homeland = cu:tuareg
 		add_homeland = cu:berber
+		add_claim = c:TUG
 	}
 	s:STATE_ALGIERS = {
 		create_state = {
@@ -2997,6 +3535,7 @@
 
 		add_homeland = cu:maghrebi
 		add_homeland = cu:berber
+		add_claim = c:MAS
 	}
 	s:STATE_CONSTANTINE = {
 		create_state = {
@@ -3014,6 +3553,8 @@
 
 		add_homeland = cu:maghrebi
 		add_homeland = cu:berber
+		add_claim = c:AIT
+		add_claim = c:CON
 	}
 	s:STATE_TRIPOLI = {
 		create_state = {
@@ -3032,8 +3573,9 @@
 		add_homeland = cu:maghrebi
 		add_homeland = cu:bedouin
 		add_homeland = cu:berber
+		add_claim = c:EOT
+		add_claim = c:SUD
 		add_claim = c:TRI
-		add_claim = c:FZN
 	}
 	s:STATE_LIBYAN_DESERT = {
 		create_state = {
@@ -3056,8 +3598,9 @@
 		add_homeland = cu:teda
 		add_homeland = cu:tuareg
 		add_homeland = cu:bedouin
-		add_claim = c:TRI
+		add_claim = c:EOT
 		add_claim = c:FZN
+		add_claim = c:SUD
 	}
 	s:STATE_LIBYA = {
 		create_state = {
@@ -3080,6 +3623,7 @@
 		add_homeland = cu:maghrebi
 		add_homeland = cu:bedouin
 		add_homeland = cu:teda
+		add_claim = c:CYR
 		add_claim = c:TRI
 	}
 	s:STATE_UPPER_EGYPT = {
@@ -3091,6 +3635,7 @@
 		add_homeland = cu:misri
 		add_homeland = cu:bedouin
 		add_homeland = cu:beja
+		add_claim = c:EGY
 	}
 	s:STATE_EGYPTIAN_DESERT = {
 		create_state = {
@@ -3100,6 +3645,7 @@
 
 		add_homeland = cu:misri
 		add_homeland = cu:bedouin
+		add_claim = c:EGY
 	}
 	s:STATE_MIDDLE_EGYPT = {
 		create_state = {
@@ -3108,6 +3654,7 @@
 		}
 
 		add_homeland = cu:misri
+		add_claim = c:EGY
 	}
 	s:STATE_MATRUH = {
 		create_state = {
@@ -3118,6 +3665,7 @@
 		add_homeland = cu:misri
 		add_homeland = cu:bedouin
 		add_homeland = cu:berber
+		add_claim = c:EGY
 	}
 	s:STATE_SINAI = {
 		create_state = {
@@ -3126,6 +3674,8 @@
 		}
 
 		add_homeland = cu:misri
+		add_claim = c:EOT
+		add_claim = c:SUD
 	}
 	s:STATE_DONGOLA = {
 		create_state = {
@@ -3136,6 +3686,8 @@
 		add_homeland = cu:bedouin
 		add_homeland = cu:sudanese
 		add_homeland = cu:beja
+		add_claim = c:EOT
+		add_claim = c:SUD
 	}
 	s:STATE_KORDOFAN = {
 		create_state = {
@@ -3147,6 +3699,7 @@
 		add_homeland = cu:sudanese
 		add_homeland = cu:dinka
 		add_homeland = cu:nuba
+		add_claim = c:SUD
 	}
 	s:STATE_DARFUR = {
 		create_state = {
@@ -3160,6 +3713,7 @@
 
 		add_homeland = cu:fur
 		add_homeland = cu:dinka
+		add_claim = c:DFR
 	}
 	s:STATE_BLUE_NILE = {
 		create_state = {
@@ -3176,6 +3730,7 @@
 		add_homeland = cu:dinka
 		add_homeland = cu:nuer
 		add_homeland = cu:nuba
+		add_claim = c:SUD
 	}
 	s:STATE_NEW_BRUNSWICK = {
 		create_state = {
@@ -3193,6 +3748,9 @@
 
 		add_homeland = cu:anglo_canadian
 		add_homeland = cu:franco_canadian
+		add_claim = c:NBS
+		add_claim = c:NEW
+		add_claim = c:NVS
 	}
 	s:STATE_NORTH_ANGOLA = {
 		create_state = {
@@ -3202,6 +3760,7 @@
 
 		add_homeland = cu:bakongo
 		add_homeland = cu:kavango_bantu
+		add_claim = c:KON
 	}
 	s:STATE_SOUTH_ANGOLA = {
 		create_state = {
@@ -3217,7 +3776,6 @@
 			owned_provinces = { x006BF0 x2DAC68 x933C39 x7A69EF x962E67 x9EDE02 x3C4D7A x32FB24 x8DAA24 x688ED0 x6D0491 }
 		}
 
-		add_claim = c:POR
 		add_homeland = cu:ovimbundu
 		add_homeland = cu:kavango_bantu
 	}
@@ -3249,6 +3807,7 @@
 			owned_provinces = { xD690E0 xD0E090 x60E0B0 }
 		}
 
+		add_claim = c:LOU
 	}
 	s:STATE_LOURENCO_MARQUES = {
 		create_state = {
@@ -3263,6 +3822,7 @@
 		add_homeland = cu:tonga
 		add_homeland = cu:nguni
 		add_homeland = cu:shona
+		add_claim = c:GZA
 	}
 	s:STATE_MOCAMBIQUE = {
 		create_state = {
@@ -3284,6 +3844,8 @@
 		add_homeland = cu:yao
 		add_homeland = cu:lomwe
 		add_homeland = cu:lacustrine_bantu
+		add_claim = c:AGC
+		add_claim = c:TGI
 	}
 	s:STATE_ZAMBEZIA = {
 		create_state = {
@@ -3306,6 +3868,7 @@
 		add_homeland = cu:sena
 		add_homeland = cu:shona
 		add_homeland = cu:lacustrine_bantu
+		add_claim = c:ZIM
 	}
 	s:STATE_EASTERN_CAPE = {
 		create_state = {
@@ -3313,9 +3876,11 @@
 			owned_provinces = { x91C345 x6E36BF x1A6FE4 x3160D0 xFC7DA6 x641309 xA25B89 x23F468 x3DB9B6 xCE073B xC84364 x3073EF xD8C05A x1CB5AB x7F00DE x527410 xB060CF x708ADB x2A2EAD xFBBD05 x7CEA40 xE60DC5 x2282A0 xFEA452 x7524D4 x37E0C8 x678D6E x706050 x910230 xCA8474 x8B9EB1 xA3B602 x9DBF3E xC57FEF xAEA56B x30E0CF xB0DFD0 xA66043 }
 		}
 
-		add_claim = c:SAF
 		add_homeland = cu:xhosa
 		add_homeland = cu:khoisan
+		add_claim = c:CNW
+		add_claim = c:COL
+		add_claim = c:SAF
 	}
 	s:STATE_CAPE_COLONY = {
 		create_state = {
@@ -3355,6 +3920,7 @@
 		add_homeland = cu:sotho
 		add_homeland = cu:khoisan
 		add_homeland = cu:tswana
+		add_claim = c:WBL
 	}
 	s:STATE_WALES = {
 		create_state = {
@@ -3368,6 +3934,7 @@
 
 		add_homeland = cu:british
 		add_homeland = cu:welsh
+		add_claim = c:WLS
 	}
 	s:STATE_YORKSHIRE = {
 		create_state = {
@@ -3376,6 +3943,9 @@
 		}
 
 		add_homeland = cu:british
+		add_claim = c:CNW
+		add_claim = c:COL
+		add_claim = c:ENG
 	}
 	s:STATE_HIGHLANDS = {
 		create_state = {
@@ -3389,6 +3959,9 @@
 
 		add_homeland = cu:scottish
 		add_homeland = cu:scottish_gaelic
+		add_claim = c:ALA
+		add_claim = c:SCO
+		add_claim = c:ULS
 	}
 	s:STATE_MIDLANDS = {
 		create_state = {
@@ -3397,6 +3970,9 @@
 		}
 
 		add_homeland = cu:british
+		add_claim = c:CNW
+		add_claim = c:COL
+		add_claim = c:ENG
 	}
 	s:STATE_EAST_ANGLIA = {
 		create_state = {
@@ -3405,6 +3981,9 @@
 		}
 
 		add_homeland = cu:british
+		add_claim = c:CNW
+		add_claim = c:COL
+		add_claim = c:ENG
 	}
 	s:STATE_WEST_COUNTRY = {
 		create_state = {
@@ -3417,6 +3996,9 @@
 		}
 
 		add_homeland = cu:british
+		add_claim = c:CNW
+		add_claim = c:COL
+		add_claim = c:ENG
 	}
 	s:STATE_LOWLANDS = {
 		create_state = {
@@ -3430,6 +4012,8 @@
 
 		add_homeland = cu:scottish
 		add_homeland = cu:scottish_gaelic
+		add_claim = c:SCO
+		add_claim = c:ULS
 	}
 	s:STATE_ULSTER = {
 		create_state = {
@@ -3444,6 +4028,8 @@
 		add_homeland = cu:irish
 		add_homeland = cu:british
 		add_homeland = cu:scottish
+		add_claim = c:IRE
+		add_claim = c:ULS
 	}
 	s:STATE_MUNSTER = {
 		create_state = {
@@ -3452,6 +4038,8 @@
 		}
 
 		add_homeland = cu:irish
+		add_claim = c:IRE
+		add_claim = c:ULS
 	}
 	s:STATE_LEINSTER = {
 		create_state = {
@@ -3464,6 +4052,8 @@
 		}
 
 		add_homeland = cu:irish
+		add_claim = c:IRE
+		add_claim = c:ULS
 	}
 	s:STATE_LANGUEDOC = {
 		create_state = {
@@ -3477,6 +4067,7 @@
 
 		add_homeland = cu:french
 		add_homeland = cu:occitan
+		add_claim = c:OCC
 	}
 	s:STATE_RHONE = {
 		create_state = {
@@ -3487,6 +4078,7 @@
 		add_homeland = cu:french
 		add_homeland = cu:occitan
 		add_homeland = cu:francoprovencal
+		add_claim = c:SAV
 	}
 	s:STATE_FRENCH_LOW_COUNTRIES = {
 		create_state = {
@@ -3496,6 +4088,8 @@
 
 		add_homeland = cu:french
 		add_homeland = cu:flemish
+		add_claim = c:FRA
+		add_claim = c:PRC
 	}
 	s:STATE_PICARDY = {
 		create_state = {
@@ -3504,6 +4098,8 @@
 		}
 
 		add_homeland = cu:french
+		add_claim = c:FRA
+		add_claim = c:PRC
 	}
 	s:STATE_ALSACE_LORRAINE = {
 		create_state = {
@@ -3522,6 +4118,8 @@
 		}
 
 		add_homeland = cu:french
+		add_claim = c:FRA
+		add_claim = c:PRC
 	}
 	s:STATE_GUYENNE = {
 		create_state = {
@@ -3531,6 +4129,7 @@
 
 		add_homeland = cu:french
 		add_homeland = cu:occitan
+		add_claim = c:OCC
 	}
 	s:STATE_AUVERGNE_LIMOUSIN = {
 		create_state = {
@@ -3540,6 +4139,7 @@
 
 		add_homeland = cu:french
 		add_homeland = cu:occitan
+		add_claim = c:OCC
 	}
 	s:STATE_BRITTANY = {
 		create_state = {
@@ -3553,6 +4153,7 @@
 
 		add_homeland = cu:french
 		add_homeland = cu:breton
+		add_claim = c:BRI
 	}
 	s:STATE_BURGUNDY = {
 		create_state = {
@@ -3561,6 +4162,8 @@
 		}
 
 		add_homeland = cu:french
+		add_claim = c:FRA
+		add_claim = c:PRC
 	}
 	s:STATE_CHAMPAGNE = {
 		create_state = {
@@ -3569,6 +4172,8 @@
 		}
 
 		add_homeland = cu:french
+		add_claim = c:FRA
+		add_claim = c:PRC
 	}
 	s:STATE_FRANCHE_COMTE = {
 		create_state = {
@@ -3577,6 +4182,8 @@
 		}
 
 		add_homeland = cu:french
+		add_claim = c:FRA
+		add_claim = c:PRC
 	}
 	s:STATE_LORRAINE = {
 		create_state = {
@@ -3585,6 +4192,8 @@
 		}
 
 		add_homeland = cu:french
+		add_claim = c:FRA
+		add_claim = c:PRC
 	}
 	s:STATE_AQUITAINE = {
 		create_state = {
@@ -3594,6 +4203,7 @@
 
 		add_homeland = cu:french
 		add_homeland = cu:occitan
+		add_claim = c:OCC
 	}
 	s:STATE_MAINE_ANJOU = {
 		create_state = {
@@ -3602,6 +4212,8 @@
 		}
 
 		add_homeland = cu:french
+		add_claim = c:FRA
+		add_claim = c:PRC
 	}
 	s:STATE_ORLEANS = {
 		create_state = {
@@ -3610,6 +4222,8 @@
 		}
 
 		add_homeland = cu:french
+		add_claim = c:FRA
+		add_claim = c:PRC
 	}
 	s:STATE_ILE_DE_FRANCE = {
 		create_state = {
@@ -3626,6 +4240,8 @@
 		}
 
 		add_homeland = cu:french
+		add_claim = c:FRA
+		add_claim = c:PRC
 	}
 	s:STATE_ELBE = {
 		create_state = {
@@ -3642,6 +4258,13 @@
 		}
 
 		add_homeland = cu:north_german
+		add_claim = c:BRE
+		add_claim = c:DZG
+		add_claim = c:HAM
+		add_claim = c:HAN
+		add_claim = c:POM
+		add_claim = c:RHE
+		add_claim = c:WES
 	}
 	s:STATE_BEIRA = {
 		create_state = {
@@ -3650,6 +4273,7 @@
 		}
 
 		add_homeland = cu:portuguese
+		add_claim = c:POR
 	}
 	s:STATE_ESTREMADURA = {
 		create_state = {
@@ -3662,6 +4286,7 @@
 		}
 
 		add_homeland = cu:portuguese
+		add_claim = c:POR
 	}
 	s:STATE_ALENTEJO = {
 		create_state = {
@@ -3670,6 +4295,7 @@
 		}
 
 		add_homeland = cu:portuguese
+		add_claim = c:POR
 	}
 	s:STATE_MADEIRA = {
 		create_state = {
@@ -3678,6 +4304,7 @@
 		}
 
 		add_homeland = cu:portuguese
+		add_claim = c:POR
 	}
 	s:STATE_CAPE_VERDE = {
 		create_state = {
@@ -3686,6 +4313,7 @@
 		}
 
 		add_homeland = cu:afro_brazilian
+		add_claim = c:AGJ
 	}
 	s:STATE_AZORES = {
 		create_state = {
@@ -3694,6 +4322,7 @@
 		}
 
 		add_homeland = cu:portuguese
+		add_claim = c:POR
 	}
 	s:STATE_CANARY_ISLANDS = {
 		create_state = {
@@ -3702,6 +4331,13 @@
 		}
 
 		add_homeland = cu:spanish
+		add_claim = c:ANL
+		add_claim = c:CAS
+		add_claim = c:SC1
+		add_claim = c:SC2
+		add_claim = c:SC3
+		add_claim = c:SC4
+		add_claim = c:SPA
 	}
 	s:STATE_UPPER_ANDALUSIA = {
 		create_state = {
@@ -3710,6 +4346,13 @@
 		}
 
 		add_homeland = cu:spanish
+		add_claim = c:ANL
+		add_claim = c:CAS
+		add_claim = c:SC1
+		add_claim = c:SC2
+		add_claim = c:SC3
+		add_claim = c:SC4
+		add_claim = c:SPA
 	}
 	s:STATE_EXTREMADURA = {
 		create_state = {
@@ -3719,6 +4362,13 @@
 
 		add_homeland = cu:spanish
 		add_homeland = cu:asturleonese
+		add_claim = c:ANL
+		add_claim = c:CAS
+		add_claim = c:SC1
+		add_claim = c:SC2
+		add_claim = c:SC3
+		add_claim = c:SC4
+		add_claim = c:SPA
 	}
 	s:STATE_VALENCIA = {
 		create_state = {
@@ -3728,6 +4378,7 @@
 
 		add_homeland = cu:catalan
 		add_homeland = cu:spanish
+		add_claim = c:CAT
 	}
 	s:STATE_NEW_CASTILE = {
 		create_state = {
@@ -3744,6 +4395,13 @@
 		}
 
 		add_homeland = cu:spanish
+		add_claim = c:ANL
+		add_claim = c:CAS
+		add_claim = c:SC1
+		add_claim = c:SC2
+		add_claim = c:SC3
+		add_claim = c:SC4
+		add_claim = c:SPA
 	}
 	s:STATE_MURCIA = {
 		create_state = {
@@ -3752,6 +4410,13 @@
 		}
 
 		add_homeland = cu:spanish
+		add_claim = c:ANL
+		add_claim = c:CAS
+		add_claim = c:SC1
+		add_claim = c:SC2
+		add_claim = c:SC3
+		add_claim = c:SC4
+		add_claim = c:SPA
 	}
 	s:STATE_LEON = {
 		create_state = {
@@ -3765,6 +4430,8 @@
 
 		add_homeland = cu:spanish
 		add_homeland = cu:asturleonese
+		add_claim = c:ASU
+		add_claim = c:LEO
 	}
 	s:STATE_ENTRE_DOURO_E_MINHO = {
 		create_state = {
@@ -3773,6 +4440,7 @@
 		}
 
 		add_homeland = cu:portuguese
+		add_claim = c:POR
 	}
 	s:STATE_WALLONIA = {
 		create_state = {
@@ -3789,7 +4457,9 @@
 		}
 
 		add_homeland = cu:wallonian
-		add_claim = c:NET
+		add_claim = c:BEL
+		add_claim = c:LUX
+		add_claim = c:WLL
 	}
 	s:STATE_FLANDERS = {
 		create_state = {
@@ -3806,7 +4476,8 @@
 		}
 
 		add_homeland = cu:flemish
-		add_claim = c:NET
+		add_claim = c:BEL
+		add_claim = c:FLA
 	}
 	s:STATE_FRIESLAND = {
 		create_state = {
@@ -3815,6 +4486,8 @@
 		}
 
 		add_homeland = cu:dutch
+		add_claim = c:LIM
+		add_claim = c:NET
 	}
 	s:STATE_GELRE = {
 		create_state = {
@@ -3827,6 +4500,7 @@
 		}
 
 		add_homeland = cu:dutch
+		add_claim = c:LIM
 		add_claim = c:NET
 	}
 	s:STATE_JUTLAND = {
@@ -3836,6 +4510,8 @@
 		}
 
 		add_homeland = cu:danish
+		add_claim = c:DEN
+		add_claim = c:GRN
 	}
 	s:STATE_ZEALAND = {
 		create_state = {
@@ -3848,6 +4524,8 @@
 		}
 
 		add_homeland = cu:danish
+		add_claim = c:DEN
+		add_claim = c:GRN
 	}
 	s:STATE_WESTERN_NORWAY = {
 		create_state = {
@@ -3856,6 +4534,8 @@
 		}
 
 		add_homeland = cu:norwegian
+		add_claim = c:JAN
+		add_claim = c:NOR
 	}
 	s:STATE_NORTHERN_NORWAY = {
 		create_state = {
@@ -3873,6 +4553,9 @@
 
 		add_homeland = cu:norwegian
 		add_homeland = cu:sami
+		add_claim = c:JAN
+		add_claim = c:NOR
+		add_claim = c:SMI
 	}
 	s:STATE_EASTERN_NORWAY = {
 		create_state = {
@@ -3885,6 +4568,8 @@
 		}
 
 		add_homeland = cu:norwegian
+		add_claim = c:JAN
+		add_claim = c:NOR
 	}
 	s:STATE_EAST_SWITZERLAND = {
 		create_state = {
@@ -3893,6 +4578,7 @@
 		}
 
 		add_homeland = cu:alemannic
+		add_claim = c:SWI
 	}
 	s:STATE_WEST_SWITZERLAND = {
 		create_state = {
@@ -3906,6 +4592,7 @@
 
 		add_homeland = cu:alemannic
 		add_homeland = cu:francoprovencal
+		add_claim = c:SWI
 	}
 	s:STATE_PUERTO_RICO = {
 		create_state = {
@@ -3919,6 +4606,8 @@
 
 		add_homeland = cu:caribeno
 		add_homeland = cu:afro_caribeno
+		add_claim = c:DOM
+		add_claim = c:PCO
 	}
 	s:STATE_BAHAMAS = {
 		create_state = {
@@ -3932,6 +4621,8 @@
 
 		add_homeland = cu:afro_antillean
 		add_homeland = cu:afro_caribbean
+		add_claim = c:BAH
+		add_claim = c:JAM
 	}
 	s:STATE_BERMUDA = {
 		create_state = {
@@ -3940,6 +4631,9 @@
 		}
 
 		add_homeland = cu:afro_caribbean
+		add_claim = c:CNW
+		add_claim = c:COL
+		add_claim = c:ENG
 	}
 	s:STATE_WEST_INDIES = {
 		create_state = {
@@ -3949,6 +4643,8 @@
 
 		add_homeland = cu:afro_antillean
 		add_homeland = cu:afro_caribbean
+		add_claim = c:BAH
+		add_claim = c:JAM
 	}
 	s:STATE_JAMAICA = {
 		create_state = {
@@ -3961,6 +4657,8 @@
 		}
 
 		add_homeland = cu:afro_caribbean
+		add_claim = c:BAH
+		add_claim = c:JAM
 	}
 	s:STATE_ORISSA = {
 		create_state = {
@@ -3981,6 +4679,10 @@
 		}
 
 		add_homeland = cu:oriya
+		add_claim = c:HND
+		add_claim = c:MYB
+		add_claim = c:NAR
+		add_claim = c:PTN
 	}
 	s:STATE_SINDH = {
 		create_state = {
@@ -3996,8 +4698,10 @@
 			owned_provinces = { x6E9D54 }
 		}
 
-		add_claim = c:BIC
 		add_homeland = cu:sindi
+		add_claim = c:IDS
+		add_claim = c:KPR
+		add_claim = c:SIN
 	}
 	s:STATE_RAJPUTANA = {
 		create_state = {
@@ -4034,6 +4738,13 @@
 		}
 
 		add_homeland = cu:rajput
+		add_claim = c:ALW
+		add_claim = c:BIK
+		add_claim = c:JAI
+		add_claim = c:JAS
+		add_claim = c:JOD
+		add_claim = c:KOT
+		add_claim = c:MEW
 	}
 	s:STATE_CIRCARS = {
 		create_state = {
@@ -4046,6 +4757,7 @@
 		}
 
 		add_homeland = cu:telegu
+		add_claim = c:JEY
 	}
 	s:STATE_PUNJAB = {
 		create_state = {
@@ -4065,8 +4777,10 @@
 			owned_provinces = { xA0B0A0 }
 		}
 
-		add_claim = c:BIC
 		add_homeland = cu:panjabi
+		add_claim = c:BHW
+		add_claim = c:IDS
+		add_claim = c:PAN
 	}
 	s:STATE_CENTRAL_PROVINCES = {
 		create_state = {
@@ -4088,6 +4802,9 @@
 		add_homeland = cu:deccani
 		add_homeland = cu:bageli
 		add_homeland = cu:bundeli
+		add_claim = c:BAS
+		add_claim = c:HND
+		add_claim = c:NAG
 	}
 	s:STATE_MYSORE = {
 		create_state = {
@@ -4101,6 +4818,7 @@
 
 		add_homeland = cu:kannada
 		add_homeland = cu:deccani
+		add_claim = c:MYS
 	}
 	s:STATE_TRAVANCORE = {
 		create_state = {
@@ -4117,6 +4835,8 @@
 		}
 
 		add_homeland = cu:malayalam
+		add_claim = c:COC
+		add_claim = c:TRA
 	}
 	s:STATE_MADRAS = {
 		create_state = {
@@ -4130,6 +4850,8 @@
 
 		add_homeland = cu:tamil
 		add_homeland = cu:kannada
+		add_claim = c:HND
+		add_claim = c:PUD
 	}
 	s:STATE_KASHMIR = {
 		create_state = {
@@ -4145,11 +4867,11 @@
 			owned_provinces = { x24EF26 x3FDA5A x808216 x874936 x964219 xA875F3 xD107A3 xF469BC xFD692B x2FF385 x5A0252 xF8D822 x00161D x504561 x150D2C xF48515 x1F1AF7 x963360 x37C3E4 xD71AAB xCDB7DB xB0FE2D x07D342 xF28F90 x15F552 x2969A3 xB4AA65 xD25436 x43B99F x9666D9 xAA60FC x72F7C2 xB637A4 x56684E xCCD333 xC49B8C x2B6E7C x2D5D46 x5990A7 xEDCC3E x21F020 xA09736 x6AA44A x2DDFDB x18CED8 }
 		}
 
-		add_claim = c:BIC
-		add_claim = c:KAS
 		add_homeland = cu:kashmiri
 		add_homeland = cu:tibetan
 		add_homeland = cu:kho
+		add_claim = c:KAS
+		add_claim = c:LAD
 	}
 	s:STATE_HYDERABAD = {
 		create_state = {
@@ -4165,6 +4887,7 @@
 		add_homeland = cu:deccani
 		add_homeland = cu:marathi
 		add_homeland = cu:kannada
+		add_claim = c:HYD
 	}
 	s:STATE_GUJARAT = {
 		create_state = {
@@ -4206,6 +4929,15 @@
 
 		add_homeland = cu:gujarati
 		add_homeland = cu:sindi
+		add_claim = c:BER
+		add_claim = c:BHV
+		add_claim = c:DHA
+		add_claim = c:HND
+		add_claim = c:IDA
+		add_claim = c:JUN
+		add_claim = c:KUT
+		add_claim = c:NAW
+		add_claim = c:PLP
 	}
 	s:STATE_MALWA = {
 		create_state = {
@@ -4227,6 +4959,9 @@
 
 		add_homeland = cu:marathi
 		add_homeland = cu:bundeli
+		add_claim = c:BHO
+		add_claim = c:GWA
+		add_claim = c:IND
 	}
 	s:STATE_BOMBAY = {
 		create_state = {
@@ -4245,6 +4980,9 @@
 		add_homeland = cu:marathi
 		add_homeland = cu:kannada
 		add_homeland = cu:deccani
+		add_claim = c:HND
+		add_claim = c:KHP
+		add_claim = c:SAT
 	}
 	s:STATE_BIHAR = {
 		create_state = {
@@ -4257,6 +4995,8 @@
 		}
 
 		add_homeland = cu:bihari
+		add_claim = c:BIH
+		add_claim = c:HND
 	}
 	s:STATE_WEST_BENGAL = {
 		create_state = {
@@ -4273,6 +5013,9 @@
 		}
 
 		add_homeland = cu:bengali
+		add_claim = c:BGL
+		add_claim = c:BIC
+		add_claim = c:COO
 	}
 	s:STATE_ASSAM = {
 		create_state = {
@@ -4304,11 +5047,12 @@
 			owned_provinces = { x344BF5 xF71958 x9700B9 xCC2DA0 x6030DF xCB0893 xB03121 xA17DC4 xB238B2 }
 		}
 
-		add_claim = c:BIC
 		add_homeland = cu:assamese
 		add_homeland = cu:bengali
 		add_homeland = cu:manipuri
 		add_homeland = cu:naga
+		add_claim = c:ASM
+		add_claim = c:MNP
 	}
 	s:STATE_AWADH = {
 		create_state = {
@@ -4321,6 +5065,7 @@
 		}
 
 		add_homeland = cu:avadhi
+		add_claim = c:AWA
 	}
 	s:STATE_DELHI = {
 		create_state = {
@@ -4337,6 +5082,8 @@
 		}
 
 		add_homeland = cu:hindustani
+		add_claim = c:HND
+		add_claim = c:MUG
 	}
 	s:STATE_TENASSERIM = {
 		create_state = {
@@ -4348,6 +5095,7 @@
 		add_homeland = cu:karen
 		add_homeland = cu:thai
 		add_homeland = cu:malay
+		add_claim = c:KRN
 	}
 	s:STATE_KACHIN = {
 		create_state = {
@@ -4362,6 +5110,9 @@
 		add_homeland = cu:burmese
 		add_homeland = cu:kachin
 		add_homeland = cu:shan
+		add_claim = c:ARK
+		add_claim = c:BUR
+		add_claim = c:KHN
 	}
 	s:STATE_SHAN_STATES = {
 		create_state = {
@@ -4375,6 +5126,7 @@
 
 		add_homeland = cu:kachin
 		add_homeland = cu:shan
+		add_claim = c:SHS
 	}
 	s:STATE_MANDALAY = {
 		create_state = {
@@ -4392,6 +5144,8 @@
 
 		add_homeland = cu:burmese
 		add_homeland = cu:kachin
+		add_claim = c:ARK
+		add_claim = c:BUR
 	}
 	s:STATE_PEGU = {
 		create_state = {
@@ -4410,6 +5164,10 @@
 		add_homeland = cu:karen
 		add_homeland = cu:mon
 		add_homeland = cu:burmese
+		add_claim = c:ARK
+		add_claim = c:BUR
+		add_claim = c:HTH
+		add_claim = c:KRN
 	}
 	s:STATE_NORTH_SUMATRA = {
 		create_state = {
@@ -4431,6 +5189,9 @@
 
 		add_homeland = cu:sumatran
 		add_homeland = cu:batak
+		add_claim = c:JMB
+		add_claim = c:SAK
+		add_claim = c:TOB
 	}
 	s:STATE_SOUTH_SUMATRA = {
 		create_state = {
@@ -4452,6 +5213,8 @@
 		}
 
 		add_homeland = cu:sumatran
+		add_claim = c:ACE
+		add_claim = c:SAK
 	}
 	s:STATE_WESTERN_NEW_GUINEA = {
 		create_state = {
@@ -4472,6 +5235,7 @@
 		}
 
 		add_homeland = cu:moluccan
+		add_claim = c:TID
 	}
 	s:STATE_CELEBES = {
 		create_state = {
@@ -4488,7 +5252,8 @@
 		}
 
 		add_homeland = cu:moluccan
-		add_claim = c:DEI
+		add_claim = c:BTN
+		add_claim = c:TID
 	}
 	s:STATE_WEST_BORNEO = {
 		create_state = {
@@ -4518,6 +5283,11 @@
 
 		add_homeland = cu:bornean
 		add_homeland = cu:dayak
+		add_claim = c:KLT
+		add_claim = c:LAN
+		add_claim = c:PON
+		add_claim = c:SMB
+		add_claim = c:STG
 	}
 	s:STATE_EAST_BORNEO = {
 		create_state = {
@@ -4539,6 +5309,10 @@
 
 		add_homeland = cu:bornean
 		add_homeland = cu:dayak
+		add_claim = c:BLG
+		add_claim = c:BNJ
+		add_claim = c:KLT
+		add_claim = c:KTI
 	}
 	s:STATE_SUNDA_ISLANDS = {
 		create_state = {
@@ -4552,6 +5326,7 @@
 
 		add_homeland = cu:moluccan
 		add_homeland = cu:balinese
+		add_claim = c:BAL
 	}
 	s:STATE_MALAYA = {
 		create_state = {
@@ -4572,6 +5347,9 @@
 		}
 
 		add_homeland = cu:malay
+		add_claim = c:JOH
+		add_claim = c:PRK
+		add_claim = c:SEL
 	}
 	s:STATE_NORTH_BORNEO = {
 		create_state = {
@@ -4585,6 +5363,8 @@
 
 		add_homeland = cu:bornean
 		add_homeland = cu:dayak
+		add_claim = c:BRU
+		add_claim = c:KLT
 	}
 	s:STATE_MINDANAO = {
 		create_state = {
@@ -4604,13 +5384,12 @@
 			owned_provinces = { xCAFE73 xF0014A x7B364D x99D030 x355FBE x678557 xE90347 xE804B7 }
 		}
 
-		add_claim = c:PHI
-		add_claim = c:MGD
-		add_claim = c:SUL
 		add_homeland = cu:filipino_mestizo
 		add_homeland = cu:visayan
 		add_homeland = cu:lumad
 		add_homeland = cu:moro
+		add_claim = c:MGD
+		add_claim = c:SUL
 	}
 	s:STATE_LUZON = {
 		create_state = {
@@ -4625,6 +5404,7 @@
 		add_homeland = cu:filipino_mestizo
 		add_homeland = cu:tagalog
 		add_homeland = cu:ilocano
+		add_claim = c:PHI
 	}
 	s:STATE_VISAYAS = {
 		create_state = {
@@ -4634,6 +5414,7 @@
 
 		add_homeland = cu:filipino_mestizo
 		add_homeland = cu:visayan
+		add_claim = c:PHI
 	}
 	s:STATE_ATTICA = {
 		create_state = {
@@ -4646,6 +5427,9 @@
 		}
 
 		add_homeland = cu:greek
+		add_claim = c:CRE
+		add_claim = c:CYP
+		add_claim = c:GRE
 	}
 	s:STATE_SKOPIA = {
 		create_state = {
@@ -4657,6 +5441,7 @@
 		add_homeland = cu:bulgarian
 		add_homeland = cu:turkish
 		add_homeland = cu:albanian
+		add_claim = c:BUL
 	}
 	s:STATE_MACEDONIA = {
 		create_state = {
@@ -4666,6 +5451,8 @@
 
 		add_homeland = cu:greek
 		add_homeland = cu:turkish
+		add_claim = c:CRE
+		add_claim = c:CYP
 	}
 	s:STATE_THESSALIA = {
 		create_state = {
@@ -4674,7 +5461,8 @@
 		}
 
 		add_homeland = cu:greek
-		add_claim = c:GRE
+		add_claim = c:CRE
+		add_claim = c:CYP
 	}
 	s:STATE_WESTERN_THRACE = {
 		create_state = {
@@ -4685,6 +5473,8 @@
 		add_homeland = cu:greek
 		add_homeland = cu:turkish
 		add_homeland = cu:bulgarian
+		add_claim = c:CRE
+		add_claim = c:CYP
 	}
 	s:STATE_NORTHERN_THRACE = {
 		create_state = {
@@ -4694,6 +5484,7 @@
 
 		add_homeland = cu:turkish
 		add_homeland = cu:bulgarian
+		add_claim = c:BUL
 	}
 	s:STATE_BULGARIA = {
 		create_state = {
@@ -4707,6 +5498,7 @@
 
 		add_homeland = cu:turkish
 		add_homeland = cu:bulgarian
+		add_claim = c:BUL
 	}
 	s:STATE_SOUTH_MADAGASCAR = {
 		create_state = {
@@ -4715,6 +5507,7 @@
 		}
 
 		add_homeland = cu:malagasy
+		add_claim = c:MAD
 	}
 	s:STATE_NORTH_MADAGASCAR = {
 		create_state = {
@@ -4727,6 +5520,7 @@
 		}
 
 		add_homeland = cu:malagasy
+		add_claim = c:MAD
 	}
 	s:STATE_OROMIA = {
 		create_state = {
@@ -4753,6 +5547,9 @@
 		add_homeland = cu:oromo
 		add_homeland = cu:amhara
 		add_homeland = cu:somali
+		add_claim = c:ARS
+		add_claim = c:HAR
+		add_claim = c:SHW
 	}
 	s:STATE_AMHARA = {
 		create_state = {
@@ -4799,6 +5596,12 @@
 		add_homeland = cu:oromo
 		add_homeland = cu:amhara
 		add_homeland = cu:sidama
+		add_claim = c:HDY
+		add_claim = c:KFA
+		add_claim = c:SDM
+		add_claim = c:WLG
+		add_claim = c:WLO
+		add_claim = c:WLT
 	}
 	s:STATE_GONDER = {
 		create_state = {
@@ -4830,6 +5633,12 @@
 		add_homeland = cu:amhara
 		add_homeland = cu:tigray
 		add_homeland = cu:afar
+		add_claim = c:AWS
+		add_claim = c:BGM
+		add_claim = c:GJM
+		add_claim = c:QWR
+		add_claim = c:TGR
+		add_claim = c:WLO
 	}
 	s:STATE_KAZEMBE = {
 		create_state = {
@@ -4885,6 +5694,11 @@
 		}
 
 		add_homeland = cu:somali
+		add_claim = c:GLD
+		add_claim = c:HOB
+		add_claim = c:ISQ
+		add_claim = c:MJT
+		add_claim = c:WSG
 	}
 	s:STATE_NAMAQUALAND = {
 		create_state = {
@@ -4978,6 +5792,10 @@
 		add_homeland = cu:lacustrine_bantu
 		add_homeland = cu:swahili
 		add_homeland = cu:maasai
+		add_claim = c:MBS
+		add_claim = c:UTR
+		add_claim = c:WTU
+		add_claim = c:ZAN
 	}
 	s:STATE_RIFT_VALLEY = {
 		create_state = {
@@ -5012,6 +5830,8 @@
 		add_homeland = cu:bedouin
 		add_homeland = cu:fur
 		add_homeland = cu:equatorial_bantu
+		add_claim = c:EOT
+		add_claim = c:SUD
 	}
 	s:STATE_WADDAI = {
 		create_state = {
@@ -5031,6 +5851,8 @@
 		add_homeland = cu:sara
 		add_homeland = cu:baguirmi
 		add_homeland = cu:equatorial_bantu
+		add_claim = c:BGI
+		add_claim = c:WAD
 	}
 	s:STATE_LINDI = {
 		create_state = {
@@ -5065,6 +5887,7 @@
 		add_homeland = cu:lacustrine_bantu
 		add_homeland = cu:swahili
 		add_homeland = cu:sukuma
+		add_claim = c:ZAN
 	}
 	s:STATE_TANGANYIKA = {
 		create_state = {
@@ -5103,6 +5926,9 @@
 		add_homeland = cu:sukuma
 		add_homeland = cu:maasai
 		add_homeland = cu:luo
+		add_claim = c:BRD
+		add_claim = c:KRG
+		add_claim = c:RWD
 	}
 	s:STATE_MAURITANIA = {
 		create_state = {
@@ -5161,6 +5987,7 @@
 		add_homeland = cu:fulbe
 		add_homeland = cu:mande
 		add_homeland = cu:senufo
+		add_claim = c:MSN
 	}
 	s:STATE_WESTERN_MALI = {
 		create_state = {
@@ -5179,6 +6006,8 @@
 		add_homeland = cu:bambara
 		add_homeland = cu:fulbe
 		add_homeland = cu:mande
+		add_claim = c:KRT
+		add_claim = c:SGU
 	}
 	s:STATE_TIMBUKTU = {
 		create_state = {
@@ -5230,6 +6059,8 @@
 		add_homeland = cu:yoruba
 		add_homeland = cu:equatorial_bantu
 		add_homeland = cu:songhai
+		add_claim = c:BRG
+		add_claim = c:SOK
 	}
 	s:STATE_BENIN = {
 		create_state = {
@@ -5246,6 +6077,7 @@
 		add_homeland = cu:ibo
 		add_homeland = cu:edo
 		add_homeland = cu:fulbe
+		add_claim = c:BEN
 	}
 	s:STATE_YORUBA_STATES = {
 		create_state = {
@@ -5259,6 +6091,7 @@
 
 		add_homeland = cu:yoruba
 		add_homeland = cu:fon
+		add_claim = c:OYO
 	}
 	s:STATE_NIGER_DELTA = {
 		create_state = {
@@ -5287,6 +6120,7 @@
 		add_homeland = cu:tuareg
 		add_homeland = cu:dyula
 		add_homeland = cu:songhai
+		add_claim = c:HAU
 	}
 	s:STATE_NIGER = {
 		create_state = {
@@ -5322,6 +6156,7 @@
 
 		add_homeland = cu:kanuri
 		add_homeland = cu:fulbe
+		add_claim = c:BOR
 	}
 	s:STATE_NIGERIA = {
 		create_state = {
@@ -5342,6 +6177,7 @@
 
 		add_homeland = cu:hausa
 		add_homeland = cu:fulbe
+		add_claim = c:SOK
 	}
 	s:STATE_KATANGA = {
 		create_state = {
@@ -5390,6 +6226,7 @@
 		add_homeland = cu:azande
 		add_homeland = cu:luba
 		add_homeland = cu:fluvian_bantu
+		add_claim = c:UTR
 	}
 	s:STATE_KASAI = {
 		create_state = {
@@ -5421,6 +6258,7 @@
 		add_homeland = cu:bakongo
 		add_homeland = cu:lunda
 		add_homeland = cu:fluvian_bantu
+		add_claim = c:KON
 	}
 	s:STATE_EQUATEUR = {
 		create_state = {
@@ -5460,6 +6298,9 @@
 		add_homeland = cu:baganda
 		add_homeland = cu:lacustrine_bantu
 		add_homeland = cu:luo
+		add_claim = c:ANK
+		add_claim = c:BNY
+		add_claim = c:BUG
 	}
 	s:STATE_EQUATORIA = {
 		create_state = {
@@ -5635,6 +6476,7 @@
 		add_homeland = cu:wolof
 		add_homeland = cu:mande
 		add_homeland = cu:dyula
+		add_claim = c:FTR
 	}
 	s:STATE_SIERRA_LEONE = {
 		create_state = {
@@ -5654,6 +6496,9 @@
 		add_homeland = cu:akan
 		add_homeland = cu:kissi
 		add_homeland = cu:fulbe
+		add_claim = c:BAH
+		add_claim = c:JAM
+		add_claim = c:SIL
 	}
 	s:STATE_ZULULAND = {
 		create_state = {
@@ -5675,6 +6520,9 @@
 
 		add_homeland = cu:sotho
 		add_homeland = cu:zulu
+		add_claim = c:BST
+		add_claim = c:NAL
+		add_claim = c:ZUL
 	}
 	s:STATE_VRYSTAAT = {
 		create_state = {
@@ -5694,6 +6542,9 @@
 		add_homeland = cu:sotho
 		add_homeland = cu:nguni
 		add_homeland = cu:boer
+		add_claim = c:BST
+		add_claim = c:ORA
+		add_claim = c:PHL
 	}
 	s:STATE_TRANSVAAL = {
 		create_state = {
@@ -5726,6 +6577,9 @@
 		add_homeland = cu:tswana
 		add_homeland = cu:zulu
 		add_homeland = cu:boer
+		add_claim = c:SWZ
+		add_claim = c:TRN
+		add_claim = c:ZIM
 	}
 	s:STATE_EASTERN_NEW_GUINEA = {
 		create_state = {
@@ -5794,6 +6648,7 @@
 		}
 
 		add_homeland = cu:polynesian
+		add_claim = c:PLY
 	}
 	s:STATE_TONGA = {
 		create_state = {
@@ -5814,6 +6669,10 @@
 		}
 
 		add_homeland = cu:bedouin
+		add_claim = c:EOT
+		add_claim = c:JAB
+		add_claim = c:NEJ
+		add_claim = c:SUD
 	}
 	s:STATE_NEJD = {
 		create_state = {
@@ -5826,6 +6685,9 @@
 		}
 
 		add_homeland = cu:bedouin
+		add_claim = c:EOT
+		add_claim = c:NEJ
+		add_claim = c:SUD
 	}
 	s:STATE_TRANSJORDAN = {
 		create_state = {
@@ -5839,7 +6701,11 @@
 
 		add_homeland = cu:mashriqi
 		add_homeland = cu:bedouin
-		add_claim = c:TUR
+		add_claim = c:EOT
+		add_claim = c:IRQ
+		add_claim = c:LEB
+		add_claim = c:PAL
+		add_claim = c:SYR
 	}
 	s:STATE_PALESTINE = {
 		create_state = {
@@ -5856,7 +6722,12 @@
 		}
 
 		add_homeland = cu:mashriqi
-		add_claim = c:TUR
+		add_claim = c:EOT
+		add_claim = c:IRQ
+		add_claim = c:ISR
+		add_claim = c:LEB
+		add_claim = c:PAL
+		add_claim = c:SYR
 	}
 	s:STATE_LEBANON = {
 		create_state = {
@@ -5869,7 +6740,11 @@
 		}
 
 		add_homeland = cu:mashriqi
-		add_claim = c:TUR
+		add_claim = c:EOT
+		add_claim = c:IRQ
+		add_claim = c:LEB
+		add_claim = c:PAL
+		add_claim = c:SYR
 	}
 	s:STATE_SYRIA = {
 		create_state = {
@@ -5882,7 +6757,11 @@
 		}
 
 		add_homeland = cu:mashriqi
-		add_claim = c:TUR
+		add_claim = c:EOT
+		add_claim = c:IRQ
+		add_claim = c:LEB
+		add_claim = c:PAL
+		add_claim = c:SYR
 	}
 	s:STATE_ALEPPO = {
 		create_state = {
@@ -5893,7 +6772,11 @@
 		add_homeland = cu:mashriqi
 		add_homeland = cu:turkish
 		add_homeland = cu:kurdish
-		add_claim = c:TUR
+		add_claim = c:EOT
+		add_claim = c:IRQ
+		add_claim = c:LEB
+		add_claim = c:PAL
+		add_claim = c:SYR
 	}
 	s:STATE_BAGHDAD = {
 		create_state = {
@@ -5907,6 +6790,11 @@
 
 		add_homeland = cu:mashriqi
 		add_homeland = cu:bedouin
+		add_claim = c:EOT
+		add_claim = c:IRQ
+		add_claim = c:LEB
+		add_claim = c:PAL
+		add_claim = c:SYR
 	}
 	s:STATE_MOSUL = {
 		create_state = {
@@ -5926,6 +6814,8 @@
 		add_homeland = cu:turkish
 		add_homeland = cu:kurdish
 		add_homeland = cu:assyrian
+		add_claim = c:ASS
+		add_claim = c:KUR
 	}
 	s:STATE_LARISTAN = {
 		create_state = {
@@ -5935,6 +6825,7 @@
 
 		add_homeland = cu:persian
 		add_homeland = cu:bedouin
+		add_claim = c:PER
 	}
 	s:STATE_KERMAN = {
 		create_state = {
@@ -5943,6 +6834,7 @@
 		}
 
 		add_homeland = cu:persian
+		add_claim = c:PER
 	}
 	s:STATE_SISTAN = {
 		create_state = {
@@ -5950,9 +6842,12 @@
 			owned_provinces = { x01F020 x0FC204 x10F3F4 x20531A x20A19F x243D68 x24B920 x258E35 x26DEEC x2F10E8 x321257 x4131A0 x4430D6 x47F50F x4B4B04 x4CEB3F x51274D x6C7630 x6E3249 x75B934 x838A84 x89A8C6 x91E7E0 x945FA2 x9CBF51 x9D6744 xA81990 xB33E22 xB6CF46 xB7864D xC68B25 xC74971 xC982BC xCACC49 xCC1B0F xD547B8 xEC93DC xFEEC0B xFF026E x2EB9D4 x2F2582 x3FE8A6 x5D9506 x29CD3D xA9F721 }
 		}
 
-		add_claim = c:PER
 		add_homeland = cu:persian
 		add_homeland = cu:baluchi
+		add_claim = c:KHR
+		add_claim = c:KPR
+		add_claim = c:LBL
+		add_claim = c:MAK
 	}
 	s:STATE_KHORASAN = {
 		create_state = {
@@ -5963,6 +6858,7 @@
 		add_homeland = cu:persian
 		add_homeland = cu:turkmen
 		add_homeland = cu:kurdish
+		add_claim = c:PER
 	}
 	s:STATE_KHUZESTAN = {
 		create_state = {
@@ -5977,6 +6873,12 @@
 		add_homeland = cu:persian
 		add_homeland = cu:mashriqi
 		add_homeland = cu:luri
+		add_claim = c:ARB
+		add_claim = c:EOT
+		add_claim = c:IRQ
+		add_claim = c:LEB
+		add_claim = c:PAL
+		add_claim = c:SYR
 	}
 	s:STATE_FARS = {
 		create_state = {
@@ -5986,6 +6888,7 @@
 
 		add_homeland = cu:persian
 		add_homeland = cu:luri
+		add_claim = c:PER
 	}
 	s:STATE_ISFAHAN = {
 		create_state = {
@@ -5994,6 +6897,7 @@
 		}
 
 		add_homeland = cu:persian
+		add_claim = c:PER
 	}
 	s:STATE_MAZANDARAN = {
 		create_state = {
@@ -6008,6 +6912,7 @@
 		add_homeland = cu:mazanderani
 		add_homeland = cu:persian
 		add_homeland = cu:turkmen
+		add_claim = c:MAZ
 	}
 	s:STATE_IRAKAJEMI = {
 		create_state = {
@@ -6020,6 +6925,7 @@
 		}
 
 		add_homeland = cu:persian
+		add_claim = c:PER
 	}
 	s:STATE_SEMNAN = {
 		create_state = {
@@ -6028,6 +6934,7 @@
 		}
 
 		add_homeland = cu:persian
+		add_claim = c:PER
 	}
 	s:STATE_TABRIZ = {
 		create_state = {
@@ -6038,6 +6945,7 @@
 		add_homeland = cu:persian
 		add_homeland = cu:armenian
 		add_homeland = cu:azerbaijani
+		add_claim = c:AZB
 	}
 	s:STATE_URMIA = {
 		create_state = {
@@ -6050,6 +6958,7 @@
 		add_homeland = cu:azerbaijani
 		add_homeland = cu:armenian
 		add_homeland = cu:assyrian
+		add_claim = c:KUR
 	}
 	s:STATE_PERSIAN_KURDISTAN = {
 		create_state = {
@@ -6059,6 +6968,7 @@
 
 		add_homeland = cu:persian
 		add_homeland = cu:kurdish
+		add_claim = c:KUR
 	}
 	s:STATE_LURISTAN = {
 		create_state = {
@@ -6072,6 +6982,7 @@
 
 		add_homeland = cu:persian
 		add_homeland = cu:luri
+		add_claim = c:LUR
 	}
 	s:STATE_ARMENIA = {
 		create_state = {
@@ -6085,7 +6996,7 @@
 
 		add_homeland = cu:armenian
 		add_homeland = cu:azerbaijani
-		add_claim = c:PER
+		add_claim = c:ARM
 	}
 	s:STATE_AZERBAIJAN = {
 		create_state = {
@@ -6098,7 +7009,7 @@
 		}
 
 		add_homeland = cu:azerbaijani
-		add_claim = c:PER
+		add_claim = c:AZB
 	}
 	s:STATE_ELIZAVETPOL = {
 		create_state = {
@@ -6108,7 +7019,7 @@
 
 		add_homeland = cu:armenian
 		add_homeland = cu:azerbaijani
-		add_claim = c:PER
+		add_claim = c:AZB
 	}
 	s:STATE_GREATER_CAUCASUS = {
 		create_state = {
@@ -6131,6 +7042,9 @@
 		add_homeland = cu:georgian
 		add_homeland = cu:armenian
 		add_homeland = cu:abkhazian
+		add_claim = c:ABK
+		add_claim = c:MNL
+		add_claim = c:SVN
 	}
 	s:STATE_MONTENEGRO = {
 		create_state = {
@@ -6144,6 +7058,7 @@
 
 		add_homeland = cu:serb
 		add_homeland = cu:albanian
+		add_claim = c:BNT
 		add_claim = c:MON
 	}
 	s:STATE_WESTERN_SERBIA = {
@@ -6157,6 +7072,7 @@
 		}
 
 		add_homeland = cu:serb
+		add_claim = c:BNT
 		add_claim = c:SER
 	}
 	s:STATE_EASTERN_SERBIA = {
@@ -6166,6 +7082,7 @@
 		}
 
 		add_homeland = cu:serb
+		add_claim = c:BNT
 		add_claim = c:SER
 	}
 	s:STATE_KOSOVO = {
@@ -6176,6 +7093,7 @@
 
 		add_homeland = cu:serb
 		add_homeland = cu:albanian
+		add_claim = c:ALB
 	}
 	s:STATE_HUDAVENDIGAR = {
 		create_state = {
@@ -6185,6 +7103,7 @@
 
 		add_homeland = cu:turkish
 		add_homeland = cu:greek
+		add_claim = c:TUR
 	}
 	s:STATE_AYDIN = {
 		create_state = {
@@ -6194,6 +7113,7 @@
 
 		add_homeland = cu:turkish
 		add_homeland = cu:greek
+		add_claim = c:TUR
 	}
 	s:STATE_KONYA = {
 		create_state = {
@@ -6202,6 +7122,7 @@
 		}
 
 		add_homeland = cu:turkish
+		add_claim = c:TUR
 	}
 	s:STATE_KASTAMONU = {
 		create_state = {
@@ -6210,6 +7131,7 @@
 		}
 
 		add_homeland = cu:turkish
+		add_claim = c:TUR
 	}
 	s:STATE_CYPRUS = {
 		create_state = {
@@ -6223,6 +7145,8 @@
 
 		add_homeland = cu:turkish
 		add_homeland = cu:greek
+		add_claim = c:CRE
+		add_claim = c:CYP
 	}
 	s:STATE_TRABZON = {
 		create_state = {
@@ -6233,6 +7157,7 @@
 		add_homeland = cu:turkish
 		add_homeland = cu:armenian
 		add_homeland = cu:greek
+		add_claim = c:TUR
 	}
 	s:STATE_ERZURUM = {
 		create_state = {
@@ -6243,6 +7168,7 @@
 		add_homeland = cu:turkish
 		add_homeland = cu:armenian
 		add_homeland = cu:kurdish
+		add_claim = c:KUR
 	}
 	s:STATE_KARS = {
 		create_state = {
@@ -6254,6 +7180,7 @@
 		add_homeland = cu:armenian
 		add_homeland = cu:kurdish
 		add_homeland = cu:georgian
+		add_claim = c:TUR
 	}
 	s:STATE_CRETE = {
 		create_state = {
@@ -6267,6 +7194,8 @@
 
 		add_homeland = cu:turkish
 		add_homeland = cu:greek
+		add_claim = c:CRE
+		add_claim = c:CYP
 	}
 	s:STATE_WEST_AEGEAN_ISLANDS = {
 		create_state = {
@@ -6275,6 +7204,9 @@
 		}
 
 		add_homeland = cu:greek
+		add_claim = c:CRE
+		add_claim = c:CYP
+		add_claim = c:GRE
 	}
 	s:STATE_EAST_AEGEAN_ISLANDS = {
 		create_state = {
@@ -6284,6 +7216,8 @@
 
 		add_homeland = cu:turkish
 		add_homeland = cu:greek
+		add_claim = c:CRE
+		add_claim = c:CYP
 	}
 	s:STATE_ANKARA = {
 		create_state = {
@@ -6292,6 +7226,7 @@
 		}
 
 		add_homeland = cu:turkish
+		add_claim = c:TUR
 	}
 	s:STATE_KANDAHAR = {
 		create_state = {
@@ -6306,6 +7241,9 @@
 		add_homeland = cu:pashtun
 		add_homeland = cu:tajik
 		add_homeland = cu:hazara
+		add_claim = c:DIR
+		add_claim = c:KAN
+		add_claim = c:SWT
 	}
 	s:STATE_KABUL = {
 		create_state = {
@@ -6324,6 +7262,10 @@
 		add_homeland = cu:pashtun
 		add_homeland = cu:tajik
 		add_homeland = cu:hazara
+		add_claim = c:DIR
+		add_claim = c:KAB
+		add_claim = c:KAF
+		add_claim = c:SWT
 	}
 	s:STATE_HERAT = {
 		create_state = {
@@ -6335,9 +7277,9 @@
 			owned_provinces = { x052B79 x05AA3A x083D75 x138C13 x16930C x1822B5 x3D1F65 x40F060 x472ED3 x53CA4A x58040A x737EB6 x7E8E00 x7FF5A4 x87FE9C x8C8BDF x8D8CED x93A749 x959C8A xA868B0 xA8DB52 xB850EC xC446C2 xC7AE53 xC83DD2 xD8BDAE xE9D45F xED5D50 xFCBB4D xA31731 xEBA4E2 }
 		}
 
-		add_claim = c:PER
 		add_homeland = cu:pashtun
 		add_homeland = cu:persian
+		add_claim = c:HER
 	}
 	s:STATE_NORTHERN_BALUCHISTAN = {
 		create_state = {
@@ -6347,6 +7289,9 @@
 
 		add_homeland = cu:baluchi
 		add_homeland = cu:pashtun
+		add_claim = c:KHR
+		add_claim = c:KPR
+		add_claim = c:LBL
 	}
 	s:STATE_BALKH = {
 		create_state = {
@@ -6367,6 +7312,8 @@
 		add_homeland = cu:tajik
 		add_homeland = cu:hazara
 		add_homeland = cu:turkmen
+		add_claim = c:KUN
+		add_claim = c:MAI
 	}
 	s:STATE_QUETTA = {
 		create_state = {
@@ -6374,8 +7321,11 @@
 			owned_provinces = { x1DDD4D x3C3D7F x454FE3 x4AAAC0 x5E7221 x6EA076 x7CA0E0 x8BB146 xB8655C xC13040 xDB0F57 x6F000D x1910AD x34A39B }
 		}
 
-		add_claim = c:BIC
 		add_homeland = cu:pashtun
+		add_claim = c:DIR
+		add_claim = c:KAB
+		add_claim = c:KAN
+		add_claim = c:SWT
 	}
 	s:STATE_CENTRAL_HIGHLANDS = {
 		create_state = {
@@ -6390,6 +7340,7 @@
 		add_homeland = cu:pashtun
 		add_homeland = cu:hazara
 		add_homeland = cu:tajik
+		add_claim = c:HZJ
 	}
 	s:STATE_PASHTUNISTAN = {
 		create_state = {
@@ -6409,9 +7360,12 @@
 			owned_provinces = { x7436D6 }
 		}
 
-		add_claim = c:BIC
 		add_homeland = cu:pashtun
 		add_homeland = cu:kho
+		add_claim = c:CHT
+		add_claim = c:DIR
+		add_claim = c:KAB
+		add_claim = c:SWT
 	}
 	s:STATE_DIYARBAKIR = {
 		create_state = {
@@ -6424,6 +7378,7 @@
 		add_homeland = cu:kurdish
 		add_homeland = cu:mashriqi
 		add_homeland = cu:assyrian
+		add_claim = c:KUR
 	}
 	s:STATE_BANGKOK = {
 		create_state = {
@@ -6436,6 +7391,7 @@
 		}
 
 		add_homeland = cu:thai
+		add_claim = c:SIA
 	}
 	s:STATE_TONKIN = {
 		create_state = {
@@ -6462,6 +7418,7 @@
 		}
 
 		add_homeland = cu:vietnamese
+		add_claim = c:DAI
 	}
 	s:STATE_LAOS = {
 		create_state = {
@@ -6495,6 +7452,11 @@
 
 		add_homeland = cu:lao
 		add_homeland = cu:khmu
+		add_claim = c:CHP
+		add_claim = c:KHM
+		add_claim = c:LUA
+		add_claim = c:MPH
+		add_claim = c:VIE
 	}
 	s:STATE_CHIANG_MAI = {
 		create_state = {
@@ -6508,6 +7470,7 @@
 
 		add_homeland = cu:thai
 		add_homeland = cu:shan
+		add_claim = c:CMI
 	}
 	s:STATE_NAKHON_RATCHASIMA = {
 		create_state = {
@@ -6517,6 +7480,8 @@
 
 		add_homeland = cu:thai
 		add_homeland = cu:lao
+		add_claim = c:MPH
+		add_claim = c:VIE
 	}
 	s:STATE_SEOUL = {
 		create_state = {
@@ -6529,6 +7494,7 @@
 		}
 
 		add_homeland = cu:korean
+		add_claim = c:KOR
 	}
 	s:STATE_BUSAN = {
 		create_state = {
@@ -6537,6 +7503,7 @@
 		}
 
 		add_homeland = cu:korean
+		add_claim = c:KOR
 	}
 	s:STATE_YANGHO = {
 		create_state = {
@@ -6545,6 +7512,7 @@
 		}
 
 		add_homeland = cu:korean
+		add_claim = c:KOR
 	}
 	s:STATE_SARIWON = {
 		create_state = {
@@ -6553,6 +7521,7 @@
 		}
 
 		add_homeland = cu:korean
+		add_claim = c:KOR
 	}
 	s:STATE_PYONGYANG = {
 		create_state = {
@@ -6561,6 +7530,7 @@
 		}
 
 		add_homeland = cu:korean
+		add_claim = c:KOR
 	}
 	s:STATE_SAKHALIN = {
 		create_state = {
@@ -6582,9 +7552,7 @@
 
 		add_homeland = cu:evenki
 		add_homeland = cu:ainu
-		add_claim = c:RUS
-		add_claim = c:JAP
-		add_claim = c:CHI
+		add_claim = c:EZO
 	}
 	s:STATE_HOKKAIDO = {
 		create_state = {
@@ -6599,6 +7567,7 @@
 		set_variable = { name = daimyo_chain_id value = 0 }
 		add_homeland = cu:japanese
 		add_homeland = cu:ainu
+		add_claim = c:EZO
 		add_claim = c:JAP
 	}
 	s:STATE_TOHOKU = {
@@ -6609,6 +7578,7 @@
 
 		set_variable = { name = daimyo_chain_id value = 0 }
 		add_homeland = cu:japanese
+		add_claim = c:JAP
 	}
 	s:STATE_KANTO = {
 		create_state = {
@@ -6618,6 +7588,7 @@
 
 		set_variable = { name = daimyo_chain_id value = 0 }
 		add_homeland = cu:japanese
+		add_claim = c:JAP
 	}
 	s:STATE_TOKAI = {
 		create_state = {
@@ -6627,6 +7598,7 @@
 
 		set_variable = { name = daimyo_chain_id value = 0 }
 		add_homeland = cu:japanese
+		add_claim = c:JAP
 	}
 	s:STATE_HOKUSHINETSU = {
 		create_state = {
@@ -6636,6 +7608,7 @@
 
 		set_variable = { name = daimyo_chain_id value = 0 }
 		add_homeland = cu:japanese
+		add_claim = c:JAP
 	}
 	s:STATE_KANSAI = {
 		create_state = {
@@ -6645,6 +7618,7 @@
 
 		set_variable = { name = daimyo_chain_id value = 0 }
 		add_homeland = cu:japanese
+		add_claim = c:JAP
 	}
 	s:STATE_KYOTO = {
 		create_state = {
@@ -6658,6 +7632,7 @@
 
 		set_variable = { name = daimyo_chain_id value = 0 }
 		add_homeland = cu:japanese
+		add_claim = c:JAP
 	}
 	s:STATE_KYUSHU = {
 		create_state = {
@@ -6667,6 +7642,7 @@
 
 		set_variable = { name = daimyo_chain_id value = 0 }
 		add_homeland = cu:japanese
+		add_claim = c:JAP
 	}
 	s:STATE_RYUKYU_ISLANDS = {
 		create_state = {
@@ -6689,6 +7665,7 @@
 
 		set_variable = { name = daimyo_chain_id value = 0 }
 		add_homeland = cu:japanese
+		add_claim = c:JAP
 	}
 	s:STATE_SHIKOKU = {
 		create_state = {
@@ -6698,6 +7675,7 @@
 
 		set_variable = { name = daimyo_chain_id value = 0 }
 		add_homeland = cu:japanese
+		add_claim = c:JAP
 	}
 	s:STATE_LHASA = {
 		create_state = {
@@ -6710,6 +7688,8 @@
 		}
 
 		add_homeland = cu:tibetan
+		add_claim = c:TIB
+		add_claim = c:XIB
 	}
 	s:STATE_NGARI = {
 		create_state = {
@@ -6718,6 +7698,8 @@
 		}
 
 		add_homeland = cu:tibetan
+		add_claim = c:TIB
+		add_claim = c:XIB
 	}
 	s:STATE_HIMALAYAS = {
 		create_state = {
@@ -6731,6 +7713,7 @@
 
 		add_homeland = cu:tibetan
 		add_homeland = cu:nepali
+		add_claim = c:NEP
 	}
 	s:STATE_DZUNGARIA = {
 		create_state = {
@@ -6740,6 +7723,18 @@
 
 		add_homeland = cu:uighur
 		add_homeland = cu:mongol
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_TIANSHAN = {
 		create_state = {
@@ -6752,6 +7747,7 @@
 		}
 
 		add_homeland = cu:uighur
+		add_claim = c:XIN
 	}
 	s:STATE_SICHUAN = {
 		create_state = {
@@ -6766,6 +7762,18 @@
 		add_homeland = cu:han
 		add_homeland = cu:tibetan
 		add_homeland = cu:yi
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_YUNNAN = {
 		create_state = {
@@ -6780,6 +7788,19 @@
 		add_homeland = cu:han
 		add_homeland = cu:yi
 		add_homeland = cu:zhuang
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:YUN
+		add_claim = c:ZHI
 	}
 	s:STATE_GUIZHOU = {
 		create_state = {
@@ -6794,6 +7815,18 @@
 		add_homeland = cu:han
 		add_homeland = cu:yi
 		add_homeland = cu:zhuang
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_SHAOZHOU = {
 		create_state = {
@@ -6804,6 +7837,8 @@
 		add_homeland = cu:yue
 		add_homeland = cu:han
 		add_homeland = cu:hakka
+		add_claim = c:GNG
+		add_claim = c:YUE
 	}
 	s:STATE_ALXA = {
 		create_state = {
@@ -6812,6 +7847,8 @@
 		}
 
 		add_homeland = cu:mongol
+		add_claim = c:ALI
+		add_claim = c:MGL
 	}
 	s:STATE_HINGGAN = {
 		create_state = {
@@ -6820,6 +7857,8 @@
 		}
 
 		add_homeland = cu:mongol
+		add_claim = c:ALI
+		add_claim = c:MGL
 	}
 	s:STATE_GUANGXI = {
 		create_state = {
@@ -6834,6 +7873,18 @@
 		add_homeland = cu:yue
 		add_homeland = cu:han
 		add_homeland = cu:zhuang
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_BEIJING = {
 		create_state = {
@@ -6850,6 +7901,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_SHENGJING = {
 		create_state = {
@@ -6859,6 +7922,18 @@
 
 		add_homeland = cu:han
 		add_homeland = cu:manchu
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_OUTER_MANCHURIA = {
 		create_state = {
@@ -6868,6 +7943,9 @@
 
 		add_homeland = cu:manchu
 		add_homeland = cu:evenki
+		add_claim = c:FER
+		add_claim = c:SIB
+		add_claim = c:TNS
 	}
 	s:STATE_SOUTHERN_MANCHURIA = {
 		create_state = {
@@ -6880,6 +7958,8 @@
 		}
 
 		add_homeland = cu:manchu
+		add_claim = c:CHI
+		add_claim = c:MCH
 	}
 	s:STATE_NORTHERN_MANCHURIA = {
 		create_state = {
@@ -6888,6 +7968,8 @@
 		}
 
 		add_homeland = cu:manchu
+		add_claim = c:CHI
+		add_claim = c:MCH
 	}
 	s:STATE_SHANXI = {
 		create_state = {
@@ -6900,6 +7982,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_NINGXIA = {
 		create_state = {
@@ -6912,6 +8006,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_GANSU = {
 		create_state = {
@@ -6921,6 +8027,18 @@
 
 		add_homeland = cu:han
 		add_homeland = cu:mongol
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_XIAN = {
 		create_state = {
@@ -6930,6 +8048,18 @@
 
 		add_homeland = cu:han
 		add_homeland = cu:mongol
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_QINGHAI = {
 		create_state = {
@@ -6939,6 +8069,7 @@
 
 		add_homeland = cu:mongol
 		add_homeland = cu:tibetan
+		add_claim = c:XIB
 	}
 	s:STATE_CHONGQING = {
 		create_state = {
@@ -6947,6 +8078,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_GUANGDONG = {
 		create_state = {
@@ -6966,6 +8109,9 @@
 		add_homeland = cu:min
 		add_homeland = cu:han
 		add_homeland = cu:miao
+		add_claim = c:GNG
+		add_claim = c:QIA
+		add_claim = c:YUE
 	}
 	s:STATE_FUJIAN = {
 		create_state = {
@@ -6976,6 +8122,7 @@
 		add_homeland = cu:han
 		add_homeland = cu:min
 		add_homeland = cu:hakka
+		add_claim = c:FRS
 	}
 	s:STATE_ZHEJIANG = {
 		create_state = {
@@ -6984,6 +8131,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_NANJING = {
 		create_state = {
@@ -6996,6 +8155,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_JIANGSU = {
 		create_state = {
@@ -7004,6 +8175,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_HENAN = {
 		create_state = {
@@ -7012,6 +8195,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_ZHILI = {
 		create_state = {
@@ -7024,6 +8219,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_JIANGXI = {
 		create_state = {
@@ -7033,6 +8240,18 @@
 
 		add_homeland = cu:han
 		add_homeland = cu:hakka
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_SOUTHERN_ANHUI = {
 		create_state = {
@@ -7045,6 +8264,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_NORTHERN_ANHUI = {
 		create_state = {
@@ -7053,6 +8284,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_WESTERN_HUBEI = {
 		create_state = {
@@ -7061,6 +8304,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_EASTERN_HUBEI = {
 		create_state = {
@@ -7069,6 +8324,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_HUNAN = {
 		create_state = {
@@ -7081,6 +8348,18 @@
 		}
 
 		add_homeland = cu:han
+		add_claim = c:AHU
+		add_claim = c:BEI
+		add_claim = c:CHI
+		add_claim = c:GNG
+		add_claim = c:GUI
+		add_claim = c:HNA
+		add_claim = c:SHA
+		add_claim = c:SHN
+		add_claim = c:SIH
+		add_claim = c:TPG
+		add_claim = c:XIB
+		add_claim = c:ZHI
 	}
 	s:STATE_FORMOSA = {
 		create_state = {
@@ -7099,6 +8378,8 @@
 		add_homeland = cu:han
 		add_homeland = cu:min
 		add_homeland = cu:yuanzhumin
+		add_claim = c:FRS
+		add_claim = c:YUZ
 	}
 	s:STATE_UUSIMAA = {
 		create_state = {
@@ -7112,7 +8393,7 @@
 
 		add_homeland = cu:finnish
 		add_homeland = cu:swedish
-		add_claim = c:SWE
+		add_claim = c:FIN
 	}
 	s:STATE_ALAND = {
 		create_state = {
@@ -7121,7 +8402,8 @@
 		}
 
 		add_homeland = cu:swedish
-		add_claim = c:SWE
+		add_claim = c:FIN
+		add_claim = c:SCN
 	}
 	s:STATE_WEST_KARELIA = {
 		create_state = {
@@ -7130,7 +8412,7 @@
 		}
 
 		add_homeland = cu:finnish
-		add_claim = c:SWE
+		add_claim = c:FIN
 	}
 	s:STATE_OSTROBOTHNIA = {
 		create_state = {
@@ -7140,7 +8422,7 @@
 
 		add_homeland = cu:finnish
 		add_homeland = cu:swedish
-		add_claim = c:SWE
+		add_claim = c:FIN
 	}
 	s:STATE_KUOPIO = {
 		create_state = {
@@ -7149,6 +8431,7 @@
 		}
 
 		add_homeland = cu:finnish
+		add_claim = c:FIN
 	}
 	s:STATE_OULU = {
 		create_state = {
@@ -7159,7 +8442,7 @@
 		add_homeland = cu:finnish
 		add_homeland = cu:sami
 		add_homeland = cu:swedish
-		add_claim = c:SWE
+		add_claim = c:FIN
 	}
 	s:STATE_TALINN = {
 		create_state = {
@@ -7173,6 +8456,8 @@
 
 		add_homeland = cu:east_german
 		add_homeland = cu:estonian
+		add_claim = c:EST
+		add_claim = c:UBD
 	}
 	s:STATE_TARTU = {
 		create_state = {
@@ -7182,6 +8467,8 @@
 
 		add_homeland = cu:east_german
 		add_homeland = cu:estonian
+		add_claim = c:EST
+		add_claim = c:UBD
 	}
 	s:STATE_RIGA = {
 		create_state = {
@@ -7199,6 +8486,8 @@
 
 		add_homeland = cu:east_german
 		add_homeland = cu:latvian
+		add_claim = c:LAT
+		add_claim = c:UBD
 	}
 	s:STATE_COURLAND = {
 		create_state = {
@@ -7208,6 +8497,8 @@
 
 		add_homeland = cu:east_german
 		add_homeland = cu:latvian
+		add_claim = c:LAT
+		add_claim = c:UBD
 	}
 	s:STATE_LITHUANIA = {
 		create_state = {
@@ -7220,6 +8511,7 @@
 		}
 
 		add_homeland = cu:lithuanian
+		add_claim = c:LIT
 	}
 	s:STATE_VILNIUS = {
 		create_state = {
@@ -7228,6 +8520,7 @@
 		}
 
 		add_homeland = cu:lithuanian
+		add_claim = c:LIT
 	}
 	s:STATE_NENETSIA = {
 		create_state = {
@@ -7237,6 +8530,8 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:ugrian
+		add_claim = c:KNT
+		add_claim = c:PRM
 	}
 	s:STATE_EAST_KARELIA = {
 		create_state = {
@@ -7251,6 +8546,11 @@
 		add_homeland = cu:russian
 		add_homeland = cu:karelian
 		add_homeland = cu:finnish
+		add_claim = c:DON
+		add_claim = c:KRL
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_KOLA = {
 		create_state = {
@@ -7261,6 +8561,10 @@
 		add_homeland = cu:russian
 		add_homeland = cu:sami
 		add_homeland = cu:finnish
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_ARKHANGELSK = {
 		create_state = {
@@ -7270,6 +8574,10 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:ugrian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_SARATOV = {
 		create_state = {
@@ -7280,6 +8588,10 @@
 		add_homeland = cu:east_german
 		add_homeland = cu:russian
 		add_homeland = cu:tatar
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_KHIVA = {
 		create_state = {
@@ -7297,6 +8609,7 @@
 
 		add_homeland = cu:uzbek
 		add_homeland = cu:kazak
+		add_claim = c:KHI
 	}
 	s:STATE_UZBEKIA = {
 		create_state = {
@@ -7310,6 +8623,7 @@
 
 		add_homeland = cu:uzbek
 		add_homeland = cu:kazak
+		add_claim = c:BUK
 	}
 	s:STATE_TAJIKISTAN = {
 		create_state = {
@@ -7328,6 +8642,7 @@
 
 		add_homeland = cu:uzbek
 		add_homeland = cu:kirgiz
+		add_claim = c:KOK
 	}
 	s:STATE_URALSK = {
 		create_state = {
@@ -7348,6 +8663,8 @@
 		}
 
 		add_homeland = cu:kazak
+		add_claim = c:BKH
+		add_claim = c:KZH
 	}
 	s:STATE_TURKMENIA = {
 		create_state = {
@@ -7365,6 +8682,7 @@
 
 		add_homeland = cu:uzbek
 		add_homeland = cu:turkmen
+		add_claim = c:TRC
 	}
 	s:STATE_SEMIRECHE = {
 		create_state = {
@@ -7378,6 +8696,7 @@
 
 		add_homeland = cu:kazak
 		add_homeland = cu:kirgiz
+		add_claim = c:OZH
 	}
 	s:STATE_JETISY = {
 		create_state = {
@@ -7397,6 +8716,7 @@
 
 		add_homeland = cu:kazak
 		add_homeland = cu:uzbek
+		add_claim = c:OZH
 	}
 	s:STATE_KAMCHATKA = {
 		create_state = {
@@ -7414,6 +8734,8 @@
 
 		add_homeland = cu:inuit
 		add_homeland = cu:chukchi
+		add_claim = c:CKC
+		add_claim = c:KMC
 	}
 	s:STATE_OKHOTSK = {
 		create_state = {
@@ -7423,6 +8745,9 @@
 
 		add_homeland = cu:evenki
 		add_homeland = cu:russian
+		add_claim = c:FER
+		add_claim = c:SIB
+		add_claim = c:TNS
 	}
 	s:STATE_YAKUTSK = {
 		create_state = {
@@ -7436,6 +8761,8 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:yakut
+		add_claim = c:SIB
+		add_claim = c:YAK
 	}
 	s:STATE_TRANS_BAIKAL = {
 		create_state = {
@@ -7449,6 +8776,11 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:buryat
+		add_claim = c:DON
+		add_claim = c:FER
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_IRKUTSK = {
 		create_state = {
@@ -7458,6 +8790,10 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:buryat
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_TOMSK = {
 		create_state = {
@@ -7471,6 +8807,11 @@
 
 		add_homeland = cu:evenki
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:SIB
+		add_claim = c:URL
 	}
 	s:STATE_TUVA = {
 		create_state = {
@@ -7483,6 +8824,7 @@
 		}
 
 		add_homeland = cu:tuvan
+		add_claim = c:TUV
 	}
 	s:STATE_TOBOLSK = {
 		create_state = {
@@ -7493,6 +8835,10 @@
 		add_homeland = cu:russian
 		add_homeland = cu:evenki
 		add_homeland = cu:ugrian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_UPPER_YENISEYSK = {
 		create_state = {
@@ -7506,6 +8852,9 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:evenki
+		add_claim = c:FER
+		add_claim = c:SIB
+		add_claim = c:TNS
 	}
 	s:STATE_OB = {
 		create_state = {
@@ -7514,6 +8863,8 @@
 		}
 
 		add_homeland = cu:ugrian
+		add_claim = c:KNT
+		add_claim = c:PRM
 	}
 	s:STATE_URAL = {
 		create_state = {
@@ -7527,6 +8878,10 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:ugrian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_SAMARA = {
 		create_state = {
@@ -7536,6 +8891,10 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:tatar
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_KAZAN = {
 		create_state = {
@@ -7553,6 +8912,8 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:tatar
+		add_claim = c:IUS
+		add_claim = c:TAR
 	}
 	s:STATE_PERM = {
 		create_state = {
@@ -7566,6 +8927,11 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:ugrian
+		add_claim = c:DON
+		add_claim = c:PRM
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_VOLOGDA = {
 		create_state = {
@@ -7574,6 +8940,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_NOVGOROD = {
 		create_state = {
@@ -7582,6 +8952,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_MOSCOW = {
 		create_state = {
@@ -7590,6 +8964,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_DAGESTAN = {
 		create_state = {
@@ -7607,8 +8985,8 @@
 
 		add_homeland = cu:dagestani
 		add_homeland = cu:caucasian_turk
-		add_claim = c:CHC
-		add_claim = c:RUS
+		add_claim = c:DAG
+		add_claim = c:TKI
 	}
 	s:STATE_KUBAN = {
 		create_state = {
@@ -7622,7 +9000,6 @@
 
 		add_homeland = cu:circassian
 		add_claim = c:CIR
-		add_claim = c:RUS
 	}
 	s:STATE_STAVROPOL = {
 		create_state = {
@@ -7631,7 +9008,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
 		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_ASTRAKHAN = {
 		create_state = {
@@ -7640,6 +9020,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_CRIMEA = {
 		create_state = {
@@ -7654,6 +9038,7 @@
 		add_homeland = cu:crimean_tatar
 		add_homeland = cu:russian
 		add_homeland = cu:ukrainian
+		add_claim = c:CRI
 	}
 	s:STATE_KHARKOV = {
 		create_state = {
@@ -7663,6 +9048,8 @@
 
 		add_homeland = cu:ukrainian
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:UKR
 	}
 	s:STATE_KURSK = {
 		create_state = {
@@ -7672,6 +9059,10 @@
 
 		add_homeland = cu:ukrainian
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_TVER = {
 		create_state = {
@@ -7680,6 +9071,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_CHERSON = {
 		create_state = {
@@ -7688,6 +9083,8 @@
 		}
 
 		add_homeland = cu:ukrainian
+		add_claim = c:DON
+		add_claim = c:UKR
 	}
 	s:STATE_BESSARABIA = {
 		create_state = {
@@ -7697,7 +9094,6 @@
 
 		add_homeland = cu:romanian
 		add_homeland = cu:ukrainian
-		add_claim = c:MOL
 	}
 	s:STATE_ORYOL = {
 		create_state = {
@@ -7706,6 +9102,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_TULA = {
 		create_state = {
@@ -7714,6 +9114,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_SMOLENSK = {
 		create_state = {
@@ -7722,6 +9126,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_MOGILEV = {
 		create_state = {
@@ -7731,6 +9139,7 @@
 
 		add_homeland = cu:byelorussian
 		add_homeland = cu:russian
+		add_claim = c:BYE
 	}
 	s:STATE_CAMPANIA = {
 		create_state = {
@@ -7743,6 +9152,7 @@
 		}
 
 		add_homeland = cu:south_italian
+		add_claim = c:SIC
 	}
 	s:STATE_ABRUZZO = {
 		create_state = {
@@ -7751,6 +9161,7 @@
 		}
 
 		add_homeland = cu:south_italian
+		add_claim = c:SIC
 	}
 	s:STATE_CALABRIA = {
 		create_state = {
@@ -7759,6 +9170,7 @@
 		}
 
 		add_homeland = cu:south_italian
+		add_claim = c:SIC
 	}
 	s:STATE_APULIA = {
 		create_state = {
@@ -7767,6 +9179,7 @@
 		}
 
 		add_homeland = cu:south_italian
+		add_claim = c:SIC
 	}
 	s:STATE_WEST_GALICIA = {
 		create_state = {
@@ -7779,6 +9192,7 @@
 		}
 
 		add_homeland = cu:polish
+		add_claim = c:KRA
 	}
 	s:STATE_EAST_GALICIA = {
 		create_state = {
@@ -7788,6 +9202,8 @@
 
 		add_homeland = cu:polish
 		add_homeland = cu:ukrainian
+		add_claim = c:DON
+		add_claim = c:UKR
 	}
 	s:STATE_SLOVAKIA = {
 		create_state = {
@@ -7801,6 +9217,7 @@
 
 		add_homeland = cu:slovak
 		add_homeland = cu:hungarian
+		add_claim = c:SLV
 	}
 	s:STATE_RUTHENIA = {
 		create_state = {
@@ -7811,6 +9228,8 @@
 		add_homeland = cu:ukrainian
 		add_homeland = cu:slovak
 		add_homeland = cu:hungarian
+		add_claim = c:DON
+		add_claim = c:UKR
 	}
 	s:STATE_DALMATIA = {
 		create_state = {
@@ -7833,6 +9252,7 @@
 
 		add_homeland = cu:croat
 		add_homeland = cu:serb
+		add_claim = c:CRO
 	}
 	s:STATE_SLAVONIA = {
 		create_state = {
@@ -7842,6 +9262,7 @@
 
 		add_homeland = cu:croat
 		add_homeland = cu:serb
+		add_claim = c:CRO
 	}
 	s:STATE_BEKES = {
 		create_state = {
@@ -7859,6 +9280,7 @@
 		}
 
 		add_homeland = cu:hungarian
+		add_claim = c:HUN
 	}
 	s:STATE_ISTRIA = {
 		create_state = {
@@ -7873,6 +9295,8 @@
 		add_homeland = cu:croat
 		add_homeland = cu:slovene
 		add_homeland = cu:north_italian
+		add_claim = c:SLO
+		add_claim = c:TRE
 	}
 	s:STATE_LOMBARDY = {
 		create_state = {
@@ -7889,6 +9313,10 @@
 		}
 
 		add_homeland = cu:north_italian
+		add_claim = c:LOM
+		add_claim = c:RSM
+		add_claim = c:TRE
+		add_claim = c:VEN
 	}
 	s:STATE_BOHEMIA = {
 		create_state = {
@@ -7902,6 +9330,7 @@
 
 		add_homeland = cu:czech
 		add_homeland = cu:south_german
+		add_claim = c:BOH
 	}
 	s:STATE_MORAVIA = {
 		create_state = {
@@ -7911,6 +9340,7 @@
 
 		add_homeland = cu:czech
 		add_homeland = cu:south_german
+		add_claim = c:BOH
 	}
 	s:STATE_CENTRAL_HUNGARY = {
 		create_state = {
@@ -7923,6 +9353,7 @@
 		}
 
 		add_homeland = cu:hungarian
+		add_claim = c:HUN
 	}
 	s:STATE_STYRIA = {
 		create_state = {
@@ -7931,6 +9362,8 @@
 		}
 
 		add_homeland = cu:south_german
+		add_claim = c:AUS
+		add_claim = c:BNT
 	}
 	s:STATE_TYROL = {
 		create_state = {
@@ -7939,6 +9372,8 @@
 		}
 
 		add_homeland = cu:south_german
+		add_claim = c:AUS
+		add_claim = c:BNT
 	}
 	s:STATE_AUSTRIA = {
 		create_state = {
@@ -7951,6 +9386,8 @@
 		}
 
 		add_homeland = cu:south_german
+		add_claim = c:AUS
+		add_claim = c:BNT
 	}
 	s:STATE_SOUTH_TYROL = {
 		create_state = {
@@ -7960,6 +9397,10 @@
 
 		add_homeland = cu:south_german
 		add_homeland = cu:north_italian
+		add_claim = c:LOM
+		add_claim = c:RSM
+		add_claim = c:TRE
+		add_claim = c:VEN
 	}
 	s:STATE_SLOVENIA = {
 		create_state = {
@@ -7973,6 +9414,7 @@
 
 		add_homeland = cu:south_german
 		add_homeland = cu:slovene
+		add_claim = c:SLO
 	}
 	s:STATE_DELVIDEK = {
 		create_state = {
@@ -7986,7 +9428,7 @@
 
 		add_homeland = cu:hungarian
 		add_homeland = cu:serb
-		add_claim = c:SER
+		add_claim = c:BNT
 	}
 	s:STATE_POSEN = {
 		create_state = {
@@ -8016,6 +9458,13 @@
 		}
 
 		add_homeland = cu:north_german
+		add_claim = c:DZG
+		add_claim = c:LIP
+		add_claim = c:POM
+		add_claim = c:PRU
+		add_claim = c:RHE
+		add_claim = c:SCM
+		add_claim = c:WES
 	}
 	s:STATE_ANHALT = {
 		create_state = {
@@ -8028,6 +9477,12 @@
 		}
 
 		add_homeland = cu:north_german
+		add_claim = c:ANH
+		add_claim = c:DZG
+		add_claim = c:POM
+		add_claim = c:PRU
+		add_claim = c:RHE
+		add_claim = c:WES
 	}
 	s:STATE_WEST_PRUSSIA = {
 		create_state = {
@@ -8041,6 +9496,11 @@
 
 		add_homeland = cu:north_german
 		add_homeland = cu:polish
+		add_claim = c:DZG
+		add_claim = c:POM
+		add_claim = c:PRU
+		add_claim = c:RHE
+		add_claim = c:WES
 	}
 	s:STATE_EAST_PRUSSIA = {
 		create_state = {
@@ -8051,6 +9511,11 @@
 		add_homeland = cu:north_german
 		add_homeland = cu:polish
 		add_homeland = cu:lithuanian
+		add_claim = c:DZG
+		add_claim = c:POM
+		add_claim = c:PRU
+		add_claim = c:RHE
+		add_claim = c:WES
 	}
 	s:STATE_RHINELAND = {
 		create_state = {
@@ -8059,6 +9524,11 @@
 		}
 
 		add_homeland = cu:north_german
+		add_claim = c:DZG
+		add_claim = c:POM
+		add_claim = c:PRU
+		add_claim = c:RHE
+		add_claim = c:WES
 	}
 	s:STATE_NORTH_RHINE = {
 		create_state = {
@@ -8071,6 +9541,11 @@
 		}
 
 		add_homeland = cu:north_german
+		add_claim = c:DZG
+		add_claim = c:POM
+		add_claim = c:PRU
+		add_claim = c:RHE
+		add_claim = c:WES
 	}
 	s:STATE_RUHR = {
 		create_state = {
@@ -8079,6 +9554,11 @@
 		}
 
 		add_homeland = cu:north_german
+		add_claim = c:DZG
+		add_claim = c:POM
+		add_claim = c:PRU
+		add_claim = c:RHE
+		add_claim = c:WES
 	}
 	s:STATE_LOWER_SILESIA = {
 		create_state = {
@@ -8088,6 +9568,11 @@
 
 		add_homeland = cu:north_german
 		add_homeland = cu:sorb
+		add_claim = c:DZG
+		add_claim = c:POM
+		add_claim = c:PRU
+		add_claim = c:RHE
+		add_claim = c:WES
 	}
 	s:STATE_UPPER_SILESIA = {
 		create_state = {
@@ -8109,6 +9594,11 @@
 		}
 
 		add_homeland = cu:north_german
+		add_claim = c:DZG
+		add_claim = c:POM
+		add_claim = c:PRU
+		add_claim = c:RHE
+		add_claim = c:WES
 	}
 	s:STATE_SCHLESWIG_HOLSTEIN = {
 		create_state = {
@@ -8130,6 +9620,13 @@
 
 		add_homeland = cu:danish
 		add_homeland = cu:north_german
+		add_claim = c:DZG
+		add_claim = c:HOL
+		add_claim = c:LUB
+		add_claim = c:POM
+		add_claim = c:RHE
+		add_claim = c:SCH
+		add_claim = c:WES
 	}
 	s:STATE_WURTTEMBERG = {
 		create_state = {
@@ -8147,6 +9644,9 @@
 
 		add_homeland = cu:south_german
 		add_homeland = cu:alemannic
+		add_claim = c:BNT
+		add_claim = c:HOH
+		add_claim = c:WUR
 	}
 	s:STATE_BADEN = {
 		create_state = {
@@ -8160,6 +9660,8 @@
 
 		add_homeland = cu:south_german
 		add_homeland = cu:alemannic
+		add_claim = c:BAD
+		add_claim = c:BNT
 	}
 	s:STATE_HANNOVER = {
 		create_state = {
@@ -8176,6 +9678,12 @@
 		}
 
 		add_homeland = cu:north_german
+		add_claim = c:DZG
+		add_claim = c:HAN
+		add_claim = c:OLD
+		add_claim = c:POM
+		add_claim = c:RHE
+		add_claim = c:WES
 	}
 	s:STATE_BAVARIA = {
 		create_state = {
@@ -8192,6 +9700,9 @@
 		}
 
 		add_homeland = cu:south_german
+		add_claim = c:BAV
+		add_claim = c:BNT
+		add_claim = c:EDE
 	}
 	s:STATE_FRANCONIA = {
 		create_state = {
@@ -8200,6 +9711,8 @@
 		}
 
 		add_homeland = cu:south_german
+		add_claim = c:BAV
+		add_claim = c:BNT
 	}
 	s:STATE_SAXONY = {
 		create_state = {
@@ -8233,6 +9746,16 @@
 
 		add_homeland = cu:north_german
 		add_homeland = cu:sorb
+		add_claim = c:COB
+		add_claim = c:DZG
+		add_claim = c:MEI
+		add_claim = c:POM
+		add_claim = c:RHE
+		add_claim = c:SAX
+		add_claim = c:SCW
+		add_claim = c:SRB
+		add_claim = c:WEI
+		add_claim = c:WES
 	}
 	s:STATE_BRUNSWICK = {
 		create_state = {
@@ -8245,6 +9768,13 @@
 		}
 
 		add_homeland = cu:north_german
+		add_claim = c:BRA
+		add_claim = c:DZG
+		add_claim = c:HAN
+		add_claim = c:POM
+		add_claim = c:PRU
+		add_claim = c:RHE
+		add_claim = c:WES
 	}
 	s:STATE_HESSE = {
 		create_state = {
@@ -8273,6 +9803,15 @@
 		}
 
 		add_homeland = cu:north_german
+		add_claim = c:DZG
+		add_claim = c:FRM
+		add_claim = c:HEK
+		add_claim = c:HES
+		add_claim = c:NAS
+		add_claim = c:POM
+		add_claim = c:RHE
+		add_claim = c:WES
+		add_claim = c:WLD
 	}
 	s:STATE_PIEDMONT = {
 		create_state = {
@@ -8285,6 +9824,11 @@
 		}
 
 		add_homeland = cu:north_italian
+		add_claim = c:LOM
+		add_claim = c:RSM
+		add_claim = c:SAR
+		add_claim = c:TRE
+		add_claim = c:VEN
 	}
 	s:STATE_SARDINIA = {
 		create_state = {
@@ -8302,6 +9846,7 @@
 
 		add_homeland = cu:south_andean
 		add_homeland = cu:aimara
+		add_claim = c:AYM
 	}
 	s:STATE_ANTOFAGASTA = {
 		create_state = {
@@ -8311,7 +9856,7 @@
 
 		add_homeland = cu:south_andean
 		add_homeland = cu:aimara
-		add_claim = c:CHL
+		add_claim = c:AYM
 	}
 	s:STATE_BREST = {
 		create_state = {
@@ -8320,6 +9865,7 @@
 		}
 
 		add_homeland = cu:byelorussian
+		add_claim = c:BYE
 	}
 	s:STATE_GREATER_POLAND = {
 		create_state = {
@@ -8332,6 +9878,7 @@
 		}
 
 		add_homeland = cu:polish
+		add_claim = c:POL
 	}
 	s:STATE_LESSER_POLAND = {
 		create_state = {
@@ -8340,6 +9887,7 @@
 		}
 
 		add_homeland = cu:polish
+		add_claim = c:POL
 	}
 	s:STATE_MAZOVIA = {
 		create_state = {
@@ -8348,6 +9896,7 @@
 		}
 
 		add_homeland = cu:polish
+		add_claim = c:POL
 	}
 	s:STATE_VOLHYNIA = {
 		create_state = {
@@ -8356,6 +9905,8 @@
 		}
 
 		add_homeland = cu:ukrainian
+		add_claim = c:DON
+		add_claim = c:UKR
 	}
 	s:STATE_KIEV = {
 		create_state = {
@@ -8368,6 +9919,8 @@
 		}
 
 		add_homeland = cu:ukrainian
+		add_claim = c:DON
+		add_claim = c:UKR
 	}
 	s:STATE_MECKLENBURG = {
 		create_state = {
@@ -8384,6 +9937,12 @@
 		}
 
 		add_homeland = cu:north_german
+		add_claim = c:DZG
+		add_claim = c:MEC
+		add_claim = c:MST
+		add_claim = c:POM
+		add_claim = c:RHE
+		add_claim = c:WES
 	}
 	s:STATE_MALTA = {
 		create_state = {
@@ -8396,6 +9955,7 @@
 		}
 
 		add_homeland = cu:maltese
+		add_claim = c:MLT
 	}
 	s:STATE_UMBRIA = {
 		create_state = {
@@ -8404,6 +9964,7 @@
 		}
 
 		add_homeland = cu:south_italian
+		add_claim = c:PAP
 	}
 	s:STATE_BANAT = {
 		create_state = {
@@ -8426,6 +9987,7 @@
 		}
 
 		add_homeland = cu:corsican
+		add_claim = c:COR
 	}
 	s:STATE_UTAH = {
 		create_state = {
@@ -8441,8 +10003,8 @@
 			owned_provinces = { xF3B4BA }
 		}
 
-		add_claim = c:MEX
 		add_homeland = cu:paiute
+		add_claim = c:DES
 	}
 	s:STATE_SOUTH_CAROLINA = {
 		create_state = {
@@ -8457,6 +10019,8 @@
 		add_homeland = cu:dixie
 		add_homeland = cu:afro_american
 		add_homeland = cu:cherokee
+		add_claim = c:ASA
+		add_claim = c:SCR
 	}
 	s:STATE_CHIAPAS = {
 		create_state = {
@@ -8466,7 +10030,7 @@
 
 		add_homeland = cu:mexican
 		add_homeland = cu:mayan
-		add_claim = c:MEX
+		add_claim = c:MAY
 	}
 	s:STATE_SAN_SALVADOR = {
 		create_state = {
@@ -8483,6 +10047,14 @@
 		}
 
 		add_homeland = cu:central_american
+		add_claim = c:ALT
+		add_claim = c:COS
+		add_claim = c:ELS
+		add_claim = c:GUA
+		add_claim = c:HON
+		add_claim = c:NIC
+		add_claim = c:PNM
+		add_claim = c:UCA
 	}
 	s:STATE_ADANA = {
 		create_state = {
@@ -8504,6 +10076,11 @@
 		add_homeland = cu:mashriqi
 		add_homeland = cu:kurdish
 		add_homeland = cu:assyrian
+		add_claim = c:EOT
+		add_claim = c:IRQ
+		add_claim = c:LEB
+		add_claim = c:PAL
+		add_claim = c:SYR
 	}
 	s:STATE_BAJA_CALIFORNIA = {
 		create_state = {
@@ -8521,6 +10098,8 @@
 		}
 
 		add_homeland = cu:irish
+		add_claim = c:IRE
+		add_claim = c:ULS
 	}
 	s:STATE_FERGANA = {
 		create_state = {
@@ -8535,6 +10114,7 @@
 		add_homeland = cu:kirgiz
 		add_homeland = cu:uzbek
 		add_homeland = cu:tajik
+		add_claim = c:KOK
 	}
 	s:STATE_MERZ = {
 		create_state = {
@@ -8543,6 +10123,7 @@
 		}
 
 		add_homeland = cu:turkmen
+		add_claim = c:TRC
 	}
 	s:STATE_SYRDARYA = {
 		create_state = {
@@ -8556,6 +10137,9 @@
 
 		add_homeland = cu:kazak
 		add_homeland = cu:uzbek
+		add_claim = c:KZH
+		add_claim = c:OZH
+		add_claim = c:UZH
 	}
 	s:STATE_AKTOBE = {
 		create_state = {
@@ -8564,6 +10148,7 @@
 		}
 
 		add_homeland = cu:kazak
+		add_claim = c:KZH
 	}
 	s:STATE_KALMYKIA = {
 		create_state = {
@@ -8576,6 +10161,7 @@
 		}
 
 		add_homeland = cu:kalmyk
+		add_claim = c:KLM
 	}
 	s:STATE_NORTH_CAUCASUS = {
 		create_state = {
@@ -8591,11 +10177,11 @@
 			owned_provinces = { x9A6A44 }
 		}
 
-		add_claim = c:CHC
-		add_claim = c:RUS
 		add_homeland = cu:ossetian
 		add_homeland = cu:caucasian_turk
 		add_homeland = cu:chechen
+		add_claim = c:CHC
+		add_claim = c:NCA
 	}
 	s:STATE_TAURIDA = {
 		create_state = {
@@ -8605,6 +10191,8 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:ukrainian
+		add_claim = c:DON
+		add_claim = c:UKR
 	}
 	s:STATE_CHERNIHIV = {
 		create_state = {
@@ -8614,6 +10202,8 @@
 
 		add_homeland = cu:ukrainian
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:UKR
 	}
 	s:STATE_TAMBOV = {
 		create_state = {
@@ -8627,6 +10217,11 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:mordvin
+		add_claim = c:DON
+		add_claim = c:MRD
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_RYAZAN = {
 		create_state = {
@@ -8635,6 +10230,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_VITEBSK = {
 		create_state = {
@@ -8643,6 +10242,7 @@
 		}
 
 		add_homeland = cu:byelorussian
+		add_claim = c:BYE
 	}
 	s:STATE_PSKOV = {
 		create_state = {
@@ -8651,6 +10251,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_YAROSLAVL = {
 		create_state = {
@@ -8659,6 +10263,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_KOSTROMA = {
 		create_state = {
@@ -8667,6 +10275,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_NIZHNY_NOVGOROD = {
 		create_state = {
@@ -8675,6 +10287,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_CHUVASHIA = {
 		create_state = {
@@ -8693,6 +10309,9 @@
 		add_homeland = cu:russian
 		add_homeland = cu:chuvash
 		add_homeland = cu:mari
+		add_claim = c:CHV
+		add_claim = c:IUS
+		add_claim = c:MRI
 	}
 	s:STATE_VYATKA = {
 		create_state = {
@@ -8706,6 +10325,11 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:udmurt
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:UDM
+		add_claim = c:URL
 	}
 	s:STATE_UFA = {
 		create_state = {
@@ -8719,6 +10343,9 @@
 
 		add_homeland = cu:bashkir
 		add_homeland = cu:russian
+		add_claim = c:BKR
+		add_claim = c:IUS
+		add_claim = c:TAR
 	}
 	s:STATE_SURGUT = {
 		create_state = {
@@ -8732,6 +10359,8 @@
 
 		add_homeland = cu:ugrian
 		add_homeland = cu:russian
+		add_claim = c:KNT
+		add_claim = c:PRM
 	}
 	s:STATE_KRASNOYARSK = {
 		create_state = {
@@ -8740,6 +10369,10 @@
 		}
 
 		add_homeland = cu:russian
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_ALTAI = {
 		create_state = {
@@ -8753,6 +10386,8 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:mongol
+		add_claim = c:ALI
+		add_claim = c:MGL
 	}
 	s:STATE_BURYATIA = {
 		create_state = {
@@ -8766,6 +10401,8 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:buryat
+		add_claim = c:BRY
+		add_claim = c:SIB
 	}
 	s:STATE_KOLYMA = {
 		create_state = {
@@ -8775,6 +10412,8 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:yakut
+		add_claim = c:SIB
+		add_claim = c:YAK
 	}
 	s:STATE_AMUR = {
 		create_state = {
@@ -8783,6 +10422,9 @@
 		}
 
 		add_homeland = cu:evenki
+		add_claim = c:FER
+		add_claim = c:SIB
+		add_claim = c:TNS
 	}
 	s:STATE_CHELYABINSK = {
 		create_state = {
@@ -8792,6 +10434,10 @@
 
 		add_homeland = cu:russian
 		add_homeland = cu:bashkir
+		add_claim = c:DON
+		add_claim = c:RSR
+		add_claim = c:RUS
+		add_claim = c:URL
 	}
 	s:STATE_KURNOOL = {
 		create_state = {
@@ -8806,6 +10452,7 @@
 		add_homeland = cu:telegu
 		add_homeland = cu:kannada
 		add_homeland = cu:deccani
+		add_claim = c:KNO
 	}
 	s:STATE_BUNDELKHAND = {
 		create_state = {
@@ -8832,6 +10479,10 @@
 		add_homeland = cu:bundeli
 		add_homeland = cu:bageli
 		add_homeland = cu:chhattisgarhi
+		add_claim = c:BAG
+		add_claim = c:BUN
+		add_claim = c:JHN
+		add_claim = c:SUR
 	}
 	s:STATE_AGRA = {
 		create_state = {
@@ -8845,6 +10496,7 @@
 
 		add_homeland = cu:hindustani
 		add_homeland = cu:pathan
+		add_claim = c:GAR
 	}
 	s:STATE_ARAKAN = {
 		create_state = {
@@ -8856,9 +10508,9 @@
 			owned_provinces = { xE85BF0 }
 		}
 
-		add_claim = c:BIC
 		add_homeland = cu:burmese
 		add_homeland = cu:lushai
+		add_claim = c:ARK
 	}
 	s:STATE_HILL_PUNJAB = {
 		create_state = {
@@ -8870,9 +10522,11 @@
 			owned_provinces = { x5A5F96 xDB91D3 xE60F80 xF4C868 x0003C6 x607020 x45AF2E xDEFFE6 x251424 x280F05 x3264B7 x572FB9 x59BBCE x8FF69F x96E54B xA07020 xA98EF8 xD52082 xE0C455 xE31B4E xF202E0 x66C9D9 x0C25D9 x394B7F }
 		}
 
-		add_claim = c:BIC
 		add_homeland = cu:pahari
 		add_homeland = cu:panjabi
+		add_claim = c:IDS
+		add_claim = c:PAN
+		add_claim = c:PTA
 	}
 	s:STATE_EASTERN_HIMALAYAS = {
 		create_state = {
@@ -8889,5 +10543,9 @@
 		}
 
 		add_homeland = cu:tibetan
+		add_claim = c:BHU
+		add_claim = c:SIK
+		add_claim = c:TIB
+		add_claim = c:XIB
 	}
 }

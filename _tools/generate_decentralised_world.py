@@ -50,6 +50,8 @@ COLONY_SPEED_MULT = 1.0           # +100% colony growth speed
 # one-province c-tag only ever gets the minimum base growth.
 COLONY_MIN_BASE_GROWTH = 0.01     # vanilla MIN_BASE_COLONIAL_GROWTH = 0.005
 COLONY_POP_MALUS = 0.05           # vanilla COLONY_SPEED_MALUS_PER_POPULATION_INCREMENT = 0.25
+COLONY_MAX_GROWTH = 0.04          # vanilla MAX_COLONIAL_GROWTH = 0.02 (per colony per day)
+COLONIAL_AFFAIRS_COST_MULT = -1.0 # c-tags pay no bureaucracy for the Colonial Affairs institution
 C_TAG_GOV_ADMIN_LEVEL = 1
 NEW_TAG_POP_SHARE = 0.20          # share of its own cultures' pops in its capital state a new (releasable) tag takes
 NEW_TAG_FALLBACK_POP_SHARE = 0.05 # share of all pops it takes if none of its cultures live there
@@ -359,9 +361,26 @@ for t in sorted(defs):
     newtags.append(t)
 
 
+# ---------------------------------------------------------------- claims
+# Vanilla claims are dropped. Each c-tag claims the states of its "historical extent" whose
+# majority culture is one of its primary cultures: for a starting tag, the states it owned in
+# vanilla; for a new (releasable) tag, every state where its culture is the majority.
+# Every c-tag also claims its own capital state.
+majority = {s: c.most_common(1)[0][0] for s, c in state_culture_pops.items() if c}
+claims = collections.defaultdict(set)      # state -> tags
+for t in ctags + newtags:
+    cults = set(defs.get(t, {}).get("cultures", []))
+    extent = owned[t].keys() if t in owned else majority.keys()
+    for s in extent:
+        if s in states and majority.get(s) in cults:
+            claims[s].add(t)
+    claims[cap_state[t]].add(t)
+
 # ---------------------------------------------------------------- states file
 out = ["STATES = {"]
 for s, v in states.items():
+    v["extra"] = [l for l in v["extra"] if not l.strip().startswith("add_claim")]
+    v["extra"] += ["\t\tadd_claim = c:%s" % t for t in sorted(claims.get(s, ()))]
     out.append("\ts:%s = {" % s)
     for t, e in new_owners[s].items():
         out.append("\t\tcreate_state = {")
@@ -555,8 +574,9 @@ write("common/history/population/zz_dw_ds_population.txt", "\n".join(out) + "\n"
 
 write("common/static_modifiers/zz_dw_static_modifiers.txt",
       "dw_frontier_charter = {\n\ticon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds\n"
-      "\tstate_colony_growth_creation_factor = %s\n\tstate_colony_growth_speed_mult = %s\n}\n"
-      % (COLONY_CREATION_FACTOR, COLONY_SPEED_MULT))
+      "\tstate_colony_growth_creation_factor = %s\n\tstate_colony_growth_speed_mult = %s\n"
+      "\tcountry_institution_cost_institution_colonial_affairs_mult = %s\n}\n"
+      % (COLONY_CREATION_FACTOR, COLONY_SPEED_MULT, COLONIAL_AFFAIRS_COST_MULT))
 
 # ---------------------------------------------------------------- wipes
 WIPES = {
@@ -608,8 +628,9 @@ for f in glob.glob(os.path.join(H, "global", "*.txt")):
     hist_dropped.update(dropped)
 
 write("common/defines/zz_dw_defines.txt",
-      "NPops = {\n\tMIN_BASE_COLONIAL_GROWTH = %s\n\tCOLONY_SPEED_MALUS_PER_POPULATION_INCREMENT = %s\n}\n"
-      % (COLONY_MIN_BASE_GROWTH, COLONY_POP_MALUS))
+      "NPops = {\n\tMIN_BASE_COLONIAL_GROWTH = %s\n\tCOLONY_SPEED_MALUS_PER_POPULATION_INCREMENT = %s\n"
+      "\tMAX_COLONIAL_GROWTH = %s\n}\n"
+      % (COLONY_MIN_BASE_GROWTH, COLONY_POP_MALUS, COLONY_MAX_GROWTH))
 
 # ---------------------------------------------------------------- localisation
 vanilla_loc = {}
