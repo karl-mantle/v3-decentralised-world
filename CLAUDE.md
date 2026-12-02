@@ -36,3 +36,9 @@ After regenerating, check the diff of the output and the report.
 
 ## Colonisation tuning
 Goal: every c-tag, including European ones like GBR, should actually expand. Vanilla colonial growth is per 1000 incorporated pops (tiny for a one-province c-tag, so it sits at `MIN_BASE_COLONIAL_GROWTH`), and colonies slow down a lot in populous states (`COLONY_SPEED_MALUS_PER_POPULATION_INCREMENT`). The knobs are `COLONY_*` in the script settings: the `dw_frontier_charter` modifier plus `common/defines/zz_dw_defines.txt`. These values were picked by hand, so expect to tune them after playtests.
+
+Playtest (observer, 1836-1895, commit 06dc25d): colonisation works. 289 of 355 surviving c-tags grew past 5 provinces, DS land fell from 31k to 8k provinces, and leftovers are mostly Arctic, Canada and Russia. Europe stays a crowded patchwork of small c-tags (England 9 provinces, France 16). **That is accepted as intended**, so don't add Europe-specific boosts unless asked.
+
+## Checking a playtest
+- Logs rotate (`error.1-5.log`), so after a long run the startup errors are gone. Ask for a short launch to check startup.
+- Autosaves (`save games/autosave.v3`) are plain text. Parse them line by line: `provinces=` (province -> `state=`), `country_manager=` (entry id -> `definition="TAG"`) and `states=` (entry id -> `country=`, `region=`). Database entries sit at column 0, and their nested `counters` blocks also have column-0 keys, so don't rely on brace or `\n}` matching.
