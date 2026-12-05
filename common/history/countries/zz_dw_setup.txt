@@ -2203,21 +2203,17 @@
 		activate_law = law_type:law_anti_strike_laws
 	}
 	c:NZL ?= {
-		effect_starting_technology_tier_2_tech = yes
-		activate_law = law_type:law_colonial_administration
-		activate_law = law_type:law_autocracy
+		effect_starting_technology_tier_4_tech = yes
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_oligarchy
 		activate_law = law_type:law_religious_schools
 		activate_law = law_type:law_freedom_of_conscience
-		activate_law = law_type:law_women_own_property
-		activate_law = law_type:law_per_capita_based_taxation
-		activate_law = law_type:law_appointed_bureaucrats
-		activate_law = law_type:law_censorship
-		activate_law = law_type:law_racial_segregation
+		activate_law = law_type:law_hereditary_bureaucrats
+		activate_law = law_type:law_right_of_assembly
+		activate_law = law_type:law_national_supremacy
 		activate_law = law_type:law_mercantilism
-		activate_law = law_type:law_interventionism
-		activate_law = law_type:law_frontier_colonization
+		activate_law = law_type:law_land_based_taxation
 		activate_law = law_type:law_homesteading
-		activate_law = law_type:law_anti_strike_laws
 	}
 	c:OCC ?= {
 		effect_starting_technology_tier_1_tech = yes
@@ -6686,6 +6682,121 @@
 		effect_native_conscription_5 = yes
 	}
 	c:DS195 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS196 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS197 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS198 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS199 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS200 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS201 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS202 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS203 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS204 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS205 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS206 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS207 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS208 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS209 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS210 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS211 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS212 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS213 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS214 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS215 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS216 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS217 ?= {
+		effect_starting_technology_tier_6_tech = yes
+		effect_starting_politics_traditional = yes
+		effect_native_conscription_5 = yes
+	}
+	c:DS218 ?= {
 		effect_starting_technology_tier_6_tech = yes
 		effect_starting_politics_traditional = yes
 		effect_native_conscription_5 = yes

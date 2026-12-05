@@ -45,7 +45,7 @@
 				size = 4400
 			}
 		}
-		region_state:DS171 = {
+		region_state:DS192 = {
 			create_pop = {
 				culture = malay
 				size = 319680
@@ -141,7 +141,7 @@
 				size = 20039
 			}
 		}
-		region_state:DS172 = {
+		region_state:DS193 = {
 			create_pop = {
 				culture = dayak
 				size = 60000
@@ -303,7 +303,7 @@
 				size = 420
 			}
 		}
-		region_state:DS173 = {
+		region_state:DS194 = {
 			create_pop = {
 				culture = bornean
 				size = 20480
@@ -575,7 +575,7 @@
 				size = 14000
 			}
 		}
-		region_state:DS173 = {
+		region_state:DS194 = {
 			create_pop = {
 				culture = bornean
 				size = 86074
@@ -685,7 +685,7 @@
 				size = 4721
 			}
 		}
-		region_state:DS174 = {
+		region_state:DS195 = {
 			create_pop = {
 				culture = javan
 				size = 2196480
@@ -729,7 +729,7 @@
 		}
 	}
 	s:STATE_EAST_JAVA = {
-		region_state:DS174 = {
+		region_state:DS195 = {
 			create_pop = {
 				culture = javan
 				size = 1873792
@@ -798,7 +798,7 @@
 				size = 682
 			}
 		}
-		region_state:DS174 = {
+		region_state:DS195 = {
 			create_pop = {
 				culture = javan
 				size = 1772712
@@ -911,7 +911,7 @@
 				size = 201
 			}
 		}
-		region_state:DS175 = {
+		region_state:DS196 = {
 			create_pop = {
 				culture = sumatran
 				size = 130123
@@ -1024,7 +1024,7 @@
 		}
 	}
 	s:STATE_SOUTH_SUMATRA = {
-		region_state:DS175 = {
+		region_state:DS196 = {
 			create_pop = {
 				culture = sumatran
 				size = 90122
@@ -1083,7 +1083,7 @@
 				size = 2800
 			}
 		}
-		region_state:DS175 = {
+		region_state:DS196 = {
 			create_pop = {
 				culture = sumatran
 				size = 204797
@@ -1162,7 +1162,7 @@
 		}
 	}
 	s:STATE_WESTERN_NEW_GUINEA = {
-		region_state:PPU = {
+		region_state:DS197 = {
 			create_pop = {
 				culture = melanesian
 				size = 351996
@@ -1204,7 +1204,7 @@
 				size = 2416
 			}
 		}
-		region_state:DS176 = {
+		region_state:DS198 = {
 			create_pop = {
 				culture = moluccan
 				size = 96808
@@ -1255,7 +1255,24 @@
 		}
 	}
 	s:STATE_CELEBES = {
-		region_state:SLW = {
+		region_state:BTN = {
+			create_pop = {
+				culture = moluccan
+				size = 3936
+			}
+			create_pop = {
+				culture = moluccan
+				religion = animist
+				size = 5702
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = moluccan
+				religion = animist
+				size = 1676
+			}
+		}
+		region_state:DS198 = {
 			create_pop = {
 				culture = moluccan
 				size = 101200
@@ -1289,25 +1306,6 @@
 				culture = dutch
 				size = 270
 			}
-		}
-		region_state:BTN = {
-			create_pop = {
-				culture = moluccan
-				size = 3936
-			}
-			create_pop = {
-				culture = moluccan
-				religion = animist
-				size = 5702
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = moluccan
-				religion = animist
-				size = 1676
-			}
-		}
-		region_state:DS176 = {
 			create_pop = {
 				culture = moluccan
 				size = 15742
@@ -1341,7 +1339,7 @@
 		}
 	}
 	s:STATE_EASTERN_NEW_GUINEA = {
-		region_state:PPU = {
+		region_state:DS197 = {
 			create_pop = {
 				culture = melanesian
 				size = 400102
@@ -1374,7 +1372,7 @@
 				size = 11199
 			}
 		}
-		region_state:DS176 = {
+		region_state:DS198 = {
 			create_pop = {
 				culture = balinese
 				religion = hindu
@@ -1475,20 +1473,6 @@
 				size = 240
 			}
 		}
-		region_state:MND = {
-			create_pop = {
-				culture = lumad
-				size = 451311
-			}
-			create_pop = {
-				culture = moro
-				size = 50123
-			}
-			create_pop = {
-				culture = visayan
-				size = 4801
-			}
-		}
 		region_state:MGD = {
 			create_pop = {
 				culture = moro
@@ -1513,7 +1497,7 @@
 				size = 4001
 			}
 		}
-		region_state:DS177 = {
+		region_state:DS199 = {
 			create_pop = {
 				culture = spanish
 				size = 12
@@ -1556,6 +1540,18 @@
 			create_pop = {
 				culture = bornean
 				size = 16003
+			}
+			create_pop = {
+				culture = lumad
+				size = 451311
+			}
+			create_pop = {
+				culture = moro
+				size = 50123
+			}
+			create_pop = {
+				culture = visayan
+				size = 4801
 			}
 			create_pop = {
 				culture = moro
@@ -1614,7 +1610,7 @@
 				size = 23590
 			}
 		}
-		region_state:DS178 = {
+		region_state:DS200 = {
 			create_pop = {
 				culture = spanish
 				size = 754
@@ -1662,7 +1658,7 @@
 		}
 	}
 	s:STATE_VISAYAS = {
-		region_state:DS179 = {
+		region_state:DS201 = {
 			create_pop = {
 				culture = spanish
 				size = 475
@@ -1687,7 +1683,7 @@
 		}
 	}
 	s:STATE_EAST_MICRONESIA = {
-		region_state:MCR = {
+		region_state:DS202 = {
 			create_pop = {
 				culture = micronesian
 				size = 23840
@@ -1703,7 +1699,7 @@
 		}
 	}
 	s:STATE_WEST_MICRONESIA = {
-		region_state:MCR = {
+		region_state:DS202 = {
 			create_pop = {
 				culture = micronesian
 				size = 23840
@@ -1753,7 +1749,7 @@
 		}
 	}
 	s:STATE_SOLOMON_ISLANDS = {
-		region_state:BLA = {
+		region_state:DS197 = {
 			create_pop = {
 				culture = melanesian
 				size = 52400
@@ -1761,7 +1757,7 @@
 		}
 	}
 	s:STATE_NAURU = {
-		region_state:NRU = {
+		region_state:DS197 = {
 			create_pop = {
 				culture = melanesian
 				size = 1251
@@ -1769,7 +1765,7 @@
 		}
 	}
 	s:STATE_FIJI = {
-		region_state:FJI = {
+		region_state:DS197 = {
 			create_pop = {
 				culture = melanesian
 				size = 82000
@@ -1777,7 +1773,7 @@
 		}
 	}
 	s:STATE_VANUATU = {
-		region_state:VNT = {
+		region_state:DS197 = {
 			create_pop = {
 				culture = melanesian
 				size = 92000
@@ -1785,7 +1781,7 @@
 		}
 	}
 	s:STATE_KANAK = {
-		region_state:KNK = {
+		region_state:DS197 = {
 			create_pop = {
 				culture = melanesian
 				size = 56004
@@ -1793,7 +1789,7 @@
 		}
 	}
 	s:STATE_BOUGAINVILLE = {
-		region_state:HLA = {
+		region_state:DS197 = {
 			create_pop = {
 				culture = melanesian
 				size = 48000
@@ -1817,7 +1813,7 @@
 				size = 80
 			}
 		}
-		region_state:DS180 = {
+		region_state:DS203 = {
 			create_pop = {
 				culture = polynesian
 				size = 135203
@@ -1835,7 +1831,7 @@
 		}
 	}
 	s:STATE_TONGA = {
-		region_state:TNG = {
+		region_state:DS203 = {
 			create_pop = {
 				culture = polynesian
 				size = 40000

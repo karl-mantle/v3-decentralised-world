@@ -447,6 +447,22 @@ DS56 = {
 }
 
 DS57 = {
+	color = { 70 67 150 }
+	country_type = decentralized
+	tier = principality
+	cultures = { tuareg }
+	capital = STATE_NIGER
+}
+
+DS58 = {
+	color = { 165 97 127 }
+	country_type = decentralized
+	tier = principality
+	cultures = { bidan }
+	capital = STATE_MAURITANIA
+}
+
+DS59 = {
 	color = { 160 69 58 }
 	country_type = decentralized
 	tier = principality
@@ -454,111 +470,159 @@ DS57 = {
 	capital = STATE_EASTERN_MALI
 }
 
-DS58 = {
-	color = { 165 97 127 }
-	country_type = decentralized
-	tier = principality
-	cultures = { fulbe }
-	capital = STATE_GUINEA
-}
-
-DS59 = {
-	color = { 87 175 173 }
-	country_type = decentralized
-	tier = principality
-	cultures = { songhai }
-	capital = STATE_TIMBUKTU
-}
-
 DS60 = {
 	color = { 207 209 123 }
 	country_type = decentralized
 	tier = principality
-	cultures = { kru }
-	capital = STATE_LIBERIA
+	cultures = { fulbe }
+	capital = STATE_WESTERN_MALI
 }
 
 DS61 = {
 	color = { 170 204 130 }
 	country_type = decentralized
 	tier = principality
-	cultures = { hausa }
-	capital = STATE_EAST_HAUSALAND
+	cultures = { songhai }
+	capital = STATE_TIMBUKTU
 }
 
 DS62 = {
 	color = { 77 196 64 }
 	country_type = decentralized
 	tier = principality
-	cultures = { edo }
-	capital = STATE_BENIN
+	cultures = { teda }
+	capital = STATE_CHAD
 }
 
 DS63 = {
 	color = { 140 209 216 }
 	country_type = decentralized
 	tier = principality
-	cultures = { yoruba }
-	capital = STATE_YORUBA_STATES
+	cultures = { akan }
+	capital = STATE_GOLD_COAST
 }
 
 DS64 = {
-	color = { 227 194 96 }
+	color = { 77 88 175 }
 	country_type = decentralized
 	tier = principality
-	cultures = { equatorial_bantu }
-	capital = STATE_NORTH_CAMEROON
+	cultures = { kru }
+	capital = STATE_LIBERIA
 }
 
 DS65 = {
 	color = { 141 165 102 }
 	country_type = decentralized
 	tier = principality
-	cultures = { kanuri }
-	capital = STATE_BORNU
+	cultures = { wolof }
+	capital = STATE_SENEGAL
 }
 
 DS66 = {
 	color = { 183 58 144 }
 	country_type = decentralized
 	tier = principality
-	cultures = { akan }
-	capital = STATE_GOLD_COAST
+	cultures = { kissi }
+	capital = STATE_SIERRA_LEONE
 }
 
 DS67 = {
 	color = { 209 117 133 }
 	country_type = decentralized
 	tier = principality
-	cultures = { fon }
-	capital = STATE_DAHOMEY
+	cultures = { mossi }
+	capital = STATE_VOLTA
 }
 
 DS68 = {
 	color = { 65 138 142 }
 	country_type = decentralized
 	tier = principality
-	cultures = { lacustrine_bantu }
-	capital = STATE_ZANZIBAR
+	cultures = { hausa }
+	capital = STATE_EAST_HAUSALAND
 }
 
 DS69 = {
 	color = { 219 170 85 }
 	country_type = decentralized
 	tier = principality
-	cultures = { ruanda }
-	capital = STATE_TANGANYIKA
+	cultures = { edo }
+	capital = STATE_BENIN
 }
 
 DS70 = {
 	color = { 114 131 216 }
 	country_type = decentralized
 	tier = principality
-	cultures = { swahili }
-	capital = STATE_KENYA
+	cultures = { yoruba }
+	capital = STATE_YORUBA_STATES
 }
 
 DS71 = {
+	color = { 140 96 81 }
+	country_type = decentralized
+	tier = principality
+	cultures = { ibo }
+	capital = STATE_NIGER_DELTA
+}
+
+DS72 = {
+	color = { 227 194 96 }
+	country_type = decentralized
+	tier = principality
+	cultures = { equatorial_bantu }
+	capital = STATE_SOUTH_CAMEROON
+}
+
+DS73 = {
+	color = { 140 47 64 }
+	country_type = decentralized
+	tier = principality
+	cultures = { kanuri }
+	capital = STATE_BORNU
+}
+
+DS74 = {
+	color = { 204 219 107 }
+	country_type = decentralized
+	tier = principality
+	cultures = { mande }
+	capital = STATE_GUINEA
+}
+
+DS75 = {
+	color = { 140 214 139 }
+	country_type = decentralized
+	tier = principality
+	cultures = { fon }
+	capital = STATE_DAHOMEY
+}
+
+DS76 = {
+	color = { 104 170 147 }
+	country_type = decentralized
+	tier = principality
+	cultures = { lacustrine_bantu }
+	capital = STATE_ZANZIBAR
+}
+
+DS77 = {
+	color = { 168 112 216 }
+	country_type = decentralized
+	tier = principality
+	cultures = { ruanda }
+	capital = STATE_TANGANYIKA
+}
+
+DS78 = {
+	color = { 160 198 121 }
+	country_type = decentralized
+	tier = principality
+	cultures = { nilotic }
+	capital = STATE_RIFT_VALLEY
+}
+
+DS79 = {
 	color = { 56 153 122 }
 	country_type = decentralized
 	tier = principality
@@ -566,71 +630,143 @@ DS71 = {
 	capital = STATE_AMHARA
 }
 
-DS72 = {
-	color = { 141 187 221 }
+DS80 = {
+	color = { 93 139 226 }
 	country_type = decentralized
 	tier = principality
 	cultures = { amhara }
 	capital = STATE_GONDER
 }
 
-DS73 = {
-	color = { 140 47 64 }
+DS81 = {
+	color = { 106 142 85 }
 	country_type = decentralized
 	tier = principality
 	cultures = { somali }
 	capital = STATE_SOMALILAND
 }
 
-DS74 = {
-	color = { 204 219 107 }
+DS82 = {
+	color = { 155 74 60 }
 	country_type = decentralized
 	tier = principality
 	cultures = { malagasy }
 	capital = STATE_NORTH_MADAGASCAR
 }
 
-DS75 = {
-	color = { 140 214 139 }
+DS83 = {
+	color = { 88 91 150 }
 	country_type = decentralized
 	tier = principality
 	cultures = { baganda }
 	capital = STATE_UGANDA
 }
 
-DS76 = {
-	color = { 104 170 147 }
+DS84 = {
+	color = { 108 85 142 }
+	country_type = decentralized
+	tier = principality
+	cultures = { azande }
+	capital = STATE_EQUATORIA
+}
+
+DS85 = {
+	color = { 138 219 166 }
+	country_type = decentralized
+	tier = principality
+	cultures = { makua }
+	capital = STATE_MOCAMBIQUE
+}
+
+DS86 = {
+	color = { 216 80 141 }
 	country_type = decentralized
 	tier = principality
 	cultures = { bakongo }
-	capital = STATE_NORTH_ANGOLA
+	capital = STATE_BAS_CONGO
 }
 
-DS77 = {
-	color = { 168 112 216 }
+DS87 = {
+	color = { 160 117 96 }
+	country_type = decentralized
+	tier = principality
+	cultures = { fluvian_bantu }
+	capital = STATE_KASAI
+}
+
+DS88 = {
+	color = { 66 201 158 }
+	country_type = decentralized
+	tier = principality
+	cultures = { mongo }
+	capital = STATE_EQUATEUR
+}
+
+DS89 = {
+	color = { 96 190 219 }
+	country_type = decentralized
+	tier = principality
+	cultures = { ovimbundu }
+	capital = STATE_SOUTH_ANGOLA
+}
+
+DS90 = {
+	color = { 100 201 142 }
+	country_type = decentralized
+	tier = principality
+	cultures = { lunda }
+	capital = STATE_KATANGA
+}
+
+DS91 = {
+	color = { 138 165 69 }
+	country_type = decentralized
+	tier = principality
+	cultures = { shona }
+	capital = STATE_ZAMBEZIA
+}
+
+DS92 = {
+	color = { 57 186 126 }
+	country_type = decentralized
+	tier = principality
+	cultures = { khoisan }
+	capital = STATE_CAPE_COLONY
+}
+
+DS93 = {
+	color = { 114 52 150 }
+	country_type = decentralized
+	tier = principality
+	cultures = { herero }
+	capital = STATE_HEREROLAND
+}
+
+DS94 = {
+	color = { 173 84 81 }
 	country_type = decentralized
 	tier = principality
 	cultures = { zulu }
 	capital = STATE_ZULULAND
 }
 
-DS78 = {
-	color = { 160 198 121 }
+DS95 = {
+	color = { 47 69 147 }
 	country_type = decentralized
 	tier = principality
 	cultures = { sotho }
-	capital = STATE_VRYSTAAT
-}
-
-DS79 = {
-	color = { 188 75 122 }
-	country_type = decentralized
-	tier = principality
-	cultures = { nguni }
 	capital = STATE_TRANSVAAL
 }
 
-DS80 = {
+DS96 = {
+	color = { 211 105 91 }
+	country_type = decentralized
+	tier = principality
+	cultures = { xhosa }
+	capital = STATE_EASTERN_CAPE
+}
+
+DS97 = {
 	color = { 192 123 31 }
 	country_type = decentralized
 	tier = principality
@@ -638,15 +774,15 @@ DS80 = {
 	capital = STATE_NORTHERN_CAPE
 }
 
-DS81 = {
-	color = { 106 142 85 }
+DS98 = {
+	color = { 91 191 101 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tonga }
 	capital = STATE_LOURENCO_MARQUES
 }
 
-DS82 = {
+DS99 = {
 	color = { 204 154 91 }
 	country_type = decentralized
 	tier = principality
@@ -654,15 +790,15 @@ DS82 = {
 	capital = STATE_NORTH_CAROLINA
 }
 
-DS83 = {
-	color = { 88 91 150 }
+DS100 = {
+	color = { 85 178 93 }
 	country_type = decentralized
 	tier = principality
 	cultures = { afro_american }
 	capital = STATE_SOUTH_CAROLINA
 }
 
-DS84 = {
+DS101 = {
 	color = { 135 206 235 }
 	country_type = decentralized
 	tier = principality
@@ -670,23 +806,55 @@ DS84 = {
 	capital = STATE_NEW_YORK
 }
 
-DS85 = {
-	color = { 138 219 166 }
+DS102 = {
+	color = { 96 108 64 }
 	country_type = decentralized
 	tier = principality
-	cultures = { nez_perce }
-	capital = STATE_WASHINGTON
-}
-
-DS86 = {
-	color = { 216 80 141 }
-	country_type = decentralized
-	tier = principality
-	cultures = { salish }
+	cultures = { athabaskan }
 	capital = STATE_BRITISH_COLUMBIA
 }
 
-DS87 = {
+DS103 = {
+	color = { 168 100 118 }
+	country_type = decentralized
+	tier = principality
+	cultures = { nez_perce }
+	capital = STATE_IDAHO
+}
+
+DS104 = {
+	color = { 75 163 130 }
+	country_type = decentralized
+	tier = principality
+	cultures = { salish }
+	capital = STATE_OREGON
+}
+
+DS105 = {
+	color = { 168 150 92 }
+	country_type = decentralized
+	tier = principality
+	cultures = { siouan }
+	capital = STATE_MONTANA
+}
+
+DS106 = {
+	color = { 68 52 163 }
+	country_type = decentralized
+	tier = principality
+	cultures = { dakota }
+	capital = STATE_SOUTH_DAKOTA
+}
+
+DS107 = {
+	color = { 199 99 216 }
+	country_type = decentralized
+	tier = principality
+	cultures = { caddoan }
+	capital = STATE_NEBRASKA
+}
+
+DS108 = {
 	color = { 105 145 40 }
 	country_type = decentralized
 	tier = principality
@@ -694,31 +862,31 @@ DS87 = {
 	capital = STATE_OKLAHOMA
 }
 
-DS88 = {
-	color = { 66 201 158 }
+DS109 = {
+	color = { 92 150 78 }
 	country_type = decentralized
 	tier = principality
-	cultures = { algonquian }
-	capital = STATE_MINNESOTA
+	cultures = { paiute }
+	capital = STATE_NEVADA
 }
 
-DS89 = {
-	color = { 96 190 219 }
+DS110 = {
+	color = { 94 118 165 }
 	country_type = decentralized
 	tier = principality
 	cultures = { hawaiian }
 	capital = STATE_HAWAIIAN_ISLANDS
 }
 
-DS90 = {
-	color = { 100 201 142 }
+DS111 = {
+	color = { 219 175 81 }
 	country_type = decentralized
 	tier = principality
 	cultures = { anglo_canadian }
 	capital = STATE_ONTARIO
 }
 
-DS91 = {
+DS112 = {
 	color = { 87 120 181 }
 	country_type = decentralized
 	tier = principality
@@ -726,7 +894,15 @@ DS91 = {
 	capital = STATE_QUEBEC
 }
 
-DS92 = {
+DS113 = {
+	color = { 61 170 123 }
+	country_type = decentralized
+	tier = principality
+	cultures = { cree }
+	capital = STATE_SASKATCHEWAN
+}
+
+DS114 = {
 	color = { 200 111 62 }
 	country_type = decentralized
 	tier = principality
@@ -734,135 +910,135 @@ DS92 = {
 	capital = STATE_MANITOBA
 }
 
-DS93 = {
-	color = { 96 108 64 }
+DS115 = {
+	color = { 198 95 98 }
 	country_type = decentralized
 	tier = principality
-	cultures = { athabaskan }
-	capital = STATE_NORTHWEST_TERRITORIES
+	cultures = { navajo }
+	capital = STATE_ARIZONA
 }
 
-DS94 = {
-	color = { 173 84 81 }
+DS116 = {
+	color = { 82 155 120 }
 	country_type = decentralized
 	tier = principality
 	cultures = { mexican }
 	capital = STATE_JALISCO
 }
 
-DS95 = {
-	color = { 47 69 147 }
+DS117 = {
+	color = { 142 105 82 }
 	country_type = decentralized
 	tier = principality
 	cultures = { hokan }
 	capital = STATE_CALIFORNIA
 }
 
-DS96 = {
-	color = { 211 105 91 }
+DS118 = {
+	color = { 142 181 81 }
 	country_type = decentralized
 	tier = principality
 	cultures = { mayan }
 	capital = STATE_YUCATAN
 }
 
-DS97 = {
-	color = { 127 196 102 }
+DS119 = {
+	color = { 201 117 68 }
 	country_type = decentralized
 	tier = principality
 	cultures = { nahua }
 	capital = STATE_ZACATECAS
 }
 
-DS98 = {
-	color = { 91 191 101 }
+DS120 = {
+	color = { 140 158 50 }
 	country_type = decentralized
 	tier = principality
 	cultures = { oodham }
 	capital = STATE_BAJA_CALIFORNIA
 }
 
-DS99 = {
-	color = { 93 142 65 }
+DS121 = {
+	color = { 193 188 91 }
 	country_type = decentralized
 	tier = principality
 	cultures = { central_american }
 	capital = STATE_SAN_SALVADOR
 }
 
-DS100 = {
-	color = { 85 178 93 }
+DS122 = {
+	color = { 130 109 168 }
 	country_type = decentralized
 	tier = principality
 	cultures = { afro_antillean }
 	capital = STATE_HAITI
 }
 
-DS101 = {
-	color = { 72 160 100 }
+DS123 = {
+	color = { 204 149 108 }
 	country_type = decentralized
 	tier = principality
 	cultures = { caribeno }
 	capital = STATE_SANTO_DOMINGO
 }
 
-DS102 = {
-	color = { 104 170 107 }
+DS124 = {
+	color = { 121 150 78 }
 	country_type = decentralized
 	tier = principality
 	cultures = { afro_caribeno }
 	capital = STATE_WESTERN_CUBA
 }
 
-DS103 = {
-	color = { 168 100 118 }
+DS125 = {
+	color = { 94 84 140 }
 	country_type = decentralized
 	tier = principality
 	cultures = { afro_caribbean }
 	capital = STATE_JAMAICA
 }
 
-DS104 = {
-	color = { 75 163 130 }
+DS126 = {
+	color = { 102 204 175 }
 	country_type = decentralized
 	tier = principality
 	cultures = { quechua }
 	capital = STATE_ECUADOR
 }
 
-DS105 = {
-	color = { 168 150 92 }
+DS127 = {
+	color = { 161 117 183 }
 	country_type = decentralized
 	tier = principality
 	cultures = { north_andean }
 	capital = STATE_CUNDINAMARCA
 }
 
-DS106 = {
-	color = { 68 52 163 }
+DS128 = {
+	color = { 168 118 53 }
 	country_type = decentralized
 	tier = principality
 	cultures = { amazonian }
 	capital = STATE_GUAVIARE
 }
 
-DS107 = {
-	color = { 199 99 216 }
+DS129 = {
+	color = { 173 93 145 }
 	country_type = decentralized
 	tier = principality
 	cultures = { aimara }
 	capital = STATE_POTOSI
 }
 
-DS108 = {
-	color = { 75 140 119 }
+DS130 = {
+	color = { 92 168 170 }
 	country_type = decentralized
 	tier = principality
 	cultures = { south_andean }
 	capital = STATE_SANTIAGO
 }
 
-DS109 = {
+DS131 = {
 	color = { 88 99 133 }
 	country_type = decentralized
 	tier = principality
@@ -870,15 +1046,7 @@ DS109 = {
 	capital = STATE_BUENOS_AIRES
 }
 
-DS110 = {
-	color = { 94 118 165 }
-	country_type = decentralized
-	tier = principality
-	cultures = { patagonian }
-	capital = STATE_RIO_NEGRO
-}
-
-DS111 = {
+DS132 = {
 	color = { 194 109 46 }
 	country_type = decentralized
 	tier = principality
@@ -886,71 +1054,79 @@ DS111 = {
 	capital = STATE_MATO_GROSSO
 }
 
-DS112 = {
-	color = { 146 82 183 }
+DS133 = {
+	color = { 158 91 138 }
+	country_type = decentralized
+	tier = principality
+	cultures = { patagonian }
+	capital = STATE_PATAGONIA
+}
+
+DS134 = {
+	color = { 125 209 170 }
 	country_type = decentralized
 	tier = principality
 	cultures = { sulista }
 	capital = STATE_RIO_GRANDE_DO_SUL
 }
 
-DS113 = {
-	color = { 61 170 123 }
+DS135 = {
+	color = { 179 216 114 }
 	country_type = decentralized
 	tier = principality
 	cultures = { paulista }
 	capital = STATE_SAO_PAULO
 }
 
-DS114 = {
-	color = { 115 179 209 }
+DS136 = {
+	color = { 93 145 98 }
 	country_type = decentralized
 	tier = principality
 	cultures = { brazilian }
 	capital = STATE_MINAS_GERAIS
 }
 
-DS115 = {
-	color = { 198 95 98 }
+DS137 = {
+	color = { 193 151 122 }
 	country_type = decentralized
 	tier = principality
 	cultures = { yemenite }
 	capital = STATE_YEMEN
 }
 
-DS116 = {
-	color = { 82 155 120 }
+DS138 = {
+	color = { 112 224 201 }
 	country_type = decentralized
 	tier = principality
 	cultures = { mashriqi }
 	capital = STATE_SYRIA
 }
 
-DS117 = {
-	color = { 142 105 82 }
+DS139 = {
+	color = { 87 186 131 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kurdish }
 	capital = STATE_ERZURUM
 }
 
-DS118 = {
-	color = { 142 181 81 }
+DS140 = {
+	color = { 159 160 91 }
 	country_type = decentralized
 	tier = principality
 	cultures = { persian }
 	capital = STATE_IRAKAJEMI
 }
 
-DS119 = {
-	color = { 201 117 68 }
+DS141 = {
+	color = { 164 77 193 }
 	country_type = decentralized
 	tier = principality
 	cultures = { baluchi }
 	capital = STATE_BALUCHISTAN
 }
 
-DS120 = {
+DS142 = {
 	color = { 158 68 137 }
 	country_type = decentralized
 	tier = principality
@@ -958,15 +1134,15 @@ DS120 = {
 	capital = STATE_MAZANDARAN
 }
 
-DS121 = {
-	color = { 193 188 91 }
+DS143 = {
+	color = { 145 211 124 }
 	country_type = decentralized
 	tier = principality
 	cultures = { azerbaijani }
 	capital = STATE_TABRIZ
 }
 
-DS122 = {
+DS144 = {
 	color = { 89 85 201 }
 	country_type = decentralized
 	tier = principality
@@ -974,7 +1150,7 @@ DS122 = {
 	capital = STATE_LURISTAN
 }
 
-DS123 = {
+DS145 = {
 	color = { 200 70 40 }
 	country_type = decentralized
 	tier = principality
@@ -982,7 +1158,7 @@ DS123 = {
 	capital = STATE_DAGESTAN
 }
 
-DS124 = {
+DS146 = {
 	color = { 62 86 55 }
 	country_type = decentralized
 	tier = principality
@@ -990,87 +1166,87 @@ DS124 = {
 	capital = STATE_KUBAN
 }
 
-DS125 = {
-	color = { 94 84 140 }
+DS147 = {
+	color = { 101 160 151 }
 	country_type = decentralized
 	tier = principality
 	cultures = { armenian }
 	capital = STATE_ARMENIA
 }
 
-DS126 = {
-	color = { 102 204 175 }
+DS148 = {
+	color = { 99 152 206 }
 	country_type = decentralized
 	tier = principality
 	cultures = { georgian }
 	capital = STATE_GREATER_CAUCASUS
 }
 
-DS127 = {
-	color = { 161 117 183 }
+DS149 = {
+	color = { 216 69 138 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tatar }
 	capital = STATE_KAZAN
 }
 
-DS128 = {
-	color = { 168 118 53 }
+DS150 = {
+	color = { 150 70 118 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kazak }
 	capital = STATE_SYRDARYA
 }
 
-DS129 = {
-	color = { 173 93 145 }
+DS151 = {
+	color = { 161 99 165 }
 	country_type = decentralized
 	tier = principality
 	cultures = { uzbek }
 	capital = STATE_UZBEKIA
 }
 
-DS130 = {
-	color = { 92 168 170 }
+DS152 = {
+	color = { 179 80 201 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tajik }
 	capital = STATE_TAJIKISTAN
 }
 
-DS131 = {
-	color = { 154 53 163 }
+DS153 = {
+	color = { 124 87 155 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kirgiz }
 	capital = STATE_KIRGHIZIA
 }
 
-DS132 = {
-	color = { 124 150 88 }
+DS154 = {
+	color = { 145 66 72 }
 	country_type = decentralized
 	tier = principality
 	cultures = { turkmen }
 	capital = STATE_TURKMENIA
 }
 
-DS133 = {
-	color = { 158 91 138 }
+DS155 = {
+	color = { 111 219 135 }
 	country_type = decentralized
 	tier = principality
 	cultures = { pashtun }
 	capital = STATE_PASHTUNISTAN
 }
 
-DS134 = {
-	color = { 125 209 170 }
+DS156 = {
+	color = { 142 81 173 }
 	country_type = decentralized
 	tier = principality
 	cultures = { hazara }
 	capital = STATE_CENTRAL_HIGHLANDS
 }
 
-DS135 = {
+DS157 = {
 	color = { 132 121 86 }
 	country_type = decentralized
 	tier = principality
@@ -1078,151 +1254,151 @@ DS135 = {
 	capital = STATE_LHASA
 }
 
-DS136 = {
-	color = { 93 145 98 }
+DS158 = {
+	color = { 89 140 107 }
 	country_type = decentralized
 	tier = principality
 	cultures = { nepali }
 	capital = STATE_HIMALAYAS
 }
 
-DS137 = {
-	color = { 193 151 122 }
+DS159 = {
+	color = { 118 162 191 }
 	country_type = decentralized
 	tier = principality
 	cultures = { bihari }
 	capital = STATE_BIHAR
 }
 
-DS138 = {
-	color = { 112 224 201 }
+DS160 = {
+	color = { 95 84 173 }
 	country_type = decentralized
 	tier = principality
 	cultures = { bengali }
 	capital = STATE_EAST_BENGAL
 }
 
-DS139 = {
-	color = { 87 186 131 }
+DS161 = {
+	color = { 165 145 107 }
 	country_type = decentralized
 	tier = principality
 	cultures = { assamese }
 	capital = STATE_ASSAM
 }
 
-DS140 = {
-	color = { 159 160 91 }
+DS162 = {
+	color = { 193 66 60 }
 	country_type = decentralized
 	tier = principality
 	cultures = { hindustani }
 	capital = STATE_AGRA
 }
 
-DS141 = {
-	color = { 164 77 193 }
+DS163 = {
+	color = { 91 204 104 }
 	country_type = decentralized
 	tier = principality
 	cultures = { avadhi }
 	capital = STATE_AWADH
 }
 
-DS142 = {
-	color = { 158 60 100 }
+DS164 = {
+	color = { 117 60 196 }
 	country_type = decentralized
 	tier = principality
 	cultures = { gujarati }
 	capital = STATE_GUJARAT
 }
 
-DS143 = {
-	color = { 145 211 124 }
+DS165 = {
+	color = { 196 102 62 }
 	country_type = decentralized
 	tier = principality
 	cultures = { rajput }
 	capital = STATE_RAJPUTANA
 }
 
-DS144 = {
-	color = { 165 161 71 }
+DS166 = {
+	color = { 135 162 219 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kashmiri }
 	capital = STATE_KASHMIR
 }
 
-DS145 = {
-	color = { 214 93 66 }
+DS167 = {
+	color = { 98 129 173 }
 	country_type = decentralized
 	tier = principality
 	cultures = { panjabi }
 	capital = STATE_PUNJAB
 }
 
-DS146 = {
-	color = { 104 165 108 }
+DS168 = {
+	color = { 100 160 173 }
 	country_type = decentralized
 	tier = principality
 	cultures = { marathi }
 	capital = STATE_BOMBAY
 }
 
-DS147 = {
-	color = { 101 160 151 }
+DS169 = {
+	color = { 139 145 90 }
 	country_type = decentralized
 	tier = principality
 	cultures = { sindi }
 	capital = STATE_SINDH
 }
 
-DS148 = {
-	color = { 99 152 206 }
+DS170 = {
+	color = { 96 196 152 }
 	country_type = decentralized
 	tier = principality
 	cultures = { sinhala }
 	capital = STATE_CEYLON
 }
 
-DS149 = {
-	color = { 216 69 138 }
+DS171 = {
+	color = { 211 216 108 }
 	country_type = decentralized
 	tier = principality
 	cultures = { oriya }
 	capital = STATE_ORISSA
 }
 
-DS150 = {
-	color = { 150 70 118 }
+DS172 = {
+	color = { 108 68 181 }
 	country_type = decentralized
 	tier = principality
 	cultures = { telegu }
 	capital = STATE_HYDERABAD
 }
 
-DS151 = {
-	color = { 161 99 165 }
+DS173 = {
+	color = { 86 149 188 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kannada }
 	capital = STATE_MYSORE
 }
 
-DS152 = {
-	color = { 179 80 201 }
+DS174 = {
+	color = { 84 116 147 }
 	country_type = decentralized
 	tier = principality
 	cultures = { malayalam }
 	capital = STATE_TRAVANCORE
 }
 
-DS153 = {
-	color = { 124 87 155 }
+DS175 = {
+	color = { 153 175 63 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tamil }
 	capital = STATE_MADRAS
 }
 
-DS154 = {
+DS176 = {
 	color = { 190 80 48 }
 	country_type = decentralized
 	tier = principality
@@ -1230,7 +1406,7 @@ DS154 = {
 	capital = STATE_SOUTHERN_ANHUI
 }
 
-DS155 = {
+DS177 = {
 	color = { 84 92 109 }
 	country_type = decentralized
 	tier = principality
@@ -1238,15 +1414,15 @@ DS155 = {
 	capital = STATE_TIANSHAN
 }
 
-DS156 = {
-	color = { 142 81 173 }
+DS178 = {
+	color = { 90 72 191 }
 	country_type = decentralized
 	tier = principality
 	cultures = { yue }
 	capital = STATE_GUANGDONG
 }
 
-DS157 = {
+DS179 = {
 	color = { 74 125 155 }
 	country_type = decentralized
 	tier = principality
@@ -1254,15 +1430,15 @@ DS157 = {
 	capital = STATE_HINGGAN
 }
 
-DS158 = {
-	color = { 89 140 107 }
+DS180 = {
+	color = { 95 160 77 }
 	country_type = decentralized
 	tier = principality
 	cultures = { evenki }
 	capital = STATE_AMUR
 }
 
-DS159 = {
+DS181 = {
 	color = { 233 207 84 }
 	country_type = decentralized
 	tier = principality
@@ -1270,223 +1446,223 @@ DS159 = {
 	capital = STATE_SOUTHERN_MANCHURIA
 }
 
-DS160 = {
-	color = { 95 84 173 }
+DS182 = {
+	color = { 76 184 196 }
 	country_type = decentralized
 	tier = principality
 	cultures = { min }
 	capital = STATE_FUJIAN
 }
 
-DS161 = {
-	color = { 165 145 107 }
+DS183 = {
+	color = { 58 170 67 }
 	country_type = decentralized
 	tier = principality
 	cultures = { khmer }
 	capital = STATE_CAMBODIA
 }
 
-DS162 = {
-	color = { 193 66 60 }
+DS184 = {
+	color = { 79 188 221 }
 	country_type = decentralized
 	tier = principality
 	cultures = { thai }
 	capital = STATE_BANGKOK
 }
 
-DS163 = {
-	color = { 91 204 104 }
+DS185 = {
+	color = { 183 75 154 }
 	country_type = decentralized
 	tier = principality
 	cultures = { vietnamese }
 	capital = STATE_ANNAM
 }
 
-DS164 = {
-	color = { 117 60 196 }
+DS186 = {
+	color = { 63 204 178 }
 	country_type = decentralized
 	tier = principality
 	cultures = { lao }
 	capital = STATE_NAKHON_RATCHASIMA
 }
 
-DS165 = {
-	color = { 196 102 62 }
+DS187 = {
+	color = { 76 181 142 }
 	country_type = decentralized
 	tier = principality
 	cultures = { karen }
 	capital = STATE_TENASSERIM
 }
 
-DS166 = {
-	color = { 135 162 219 }
+DS188 = {
+	color = { 219 74 202 }
 	country_type = decentralized
 	tier = principality
 	cultures = { burmese }
 	capital = STATE_PEGU
 }
 
-DS167 = {
-	color = { 98 129 173 }
+DS189 = {
+	color = { 135 197 219 }
 	country_type = decentralized
 	tier = principality
 	cultures = { shan }
 	capital = STATE_SHAN_STATES
 }
 
-DS168 = {
-	color = { 100 160 173 }
-	country_type = decentralized
-	tier = principality
-	cultures = { ainu }
-	capital = STATE_SAKHALIN
-}
-
-DS169 = {
-	color = { 139 145 90 }
+DS190 = {
+	color = { 123 160 80 }
 	country_type = decentralized
 	tier = principality
 	cultures = { japanese }
 	capital = STATE_KANTO
 }
 
-DS170 = {
-	color = { 96 196 152 }
+DS191 = {
+	color = { 152 69 158 }
 	country_type = decentralized
 	tier = principality
 	cultures = { korean }
 	capital = STATE_YANGHO
 }
 
-DS171 = {
-	color = { 211 216 108 }
+DS192 = {
+	color = { 51 60 165 }
 	country_type = decentralized
 	tier = principality
 	cultures = { malay }
 	capital = STATE_MALAYA
 }
 
-DS172 = {
-	color = { 108 68 181 }
+DS193 = {
+	color = { 72 186 87 }
 	country_type = decentralized
 	tier = principality
 	cultures = { dayak }
 	capital = STATE_NORTH_BORNEO
 }
 
-DS173 = {
-	color = { 86 149 188 }
+DS194 = {
+	color = { 183 108 99 }
 	country_type = decentralized
 	tier = principality
 	cultures = { bornean }
 	capital = STATE_EAST_BORNEO
 }
 
-DS174 = {
-	color = { 84 116 147 }
+DS195 = {
+	color = { 193 72 206 }
 	country_type = decentralized
 	tier = principality
 	cultures = { javan }
 	capital = STATE_WEST_JAVA
 }
 
-DS175 = {
-	color = { 153 175 63 }
+DS196 = {
+	color = { 127 82 191 }
 	country_type = decentralized
 	tier = principality
 	cultures = { sumatran }
 	capital = STATE_NORTH_SUMATRA
 }
 
-DS176 = {
-	color = { 183 58 104 }
+DS197 = {
+	color = { 209 89 117 }
+	country_type = decentralized
+	tier = principality
+	cultures = { melanesian }
+	capital = STATE_WESTERN_NEW_GUINEA
+}
+
+DS198 = {
+	color = { 144 158 221 }
 	country_type = decentralized
 	tier = principality
 	cultures = { moluccan }
 	capital = STATE_SUNDA_ISLANDS
 }
 
-DS177 = {
-	color = { 73 107 147 }
+DS199 = {
+	color = { 121 97 216 }
 	country_type = decentralized
 	tier = principality
-	cultures = { moro }
+	cultures = { lumad }
 	capital = STATE_MINDANAO
 }
 
-DS178 = {
-	color = { 90 72 191 }
+DS200 = {
+	color = { 163 156 65 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tagalog }
 	capital = STATE_LUZON
 }
 
-DS179 = {
-	color = { 150 75 97 }
+DS201 = {
+	color = { 116 178 193 }
 	country_type = decentralized
 	tier = principality
 	cultures = { visayan }
 	capital = STATE_VISAYAS
 }
 
-DS180 = {
-	color = { 95 160 77 }
+DS202 = {
+	color = { 178 98 80 }
+	country_type = decentralized
+	tier = principality
+	cultures = { micronesian }
+	capital = STATE_WEST_MICRONESIA
+}
+
+DS203 = {
+	color = { 130 104 186 }
 	country_type = decentralized
 	tier = principality
 	cultures = { polynesian }
 	capital = STATE_TAHITI
 }
 
-DS181 = {
-	color = { 82 56 160 }
-	country_type = decentralized
-	tier = principality
-	cultures = { australian }
-	capital = STATE_NEW_SOUTH_WALES
-}
-
-DS182 = {
-	color = { 76 184 196 }
+DS204 = {
+	color = { 178 71 121 }
 	country_type = decentralized
 	tier = principality
 	cultures = { aborigine }
 	capital = STATE_SOUTH_AUSTRALIA
 }
 
-DS183 = {
-	color = { 58 170 67 }
+DS205 = {
+	color = { 84 173 79 }
 	country_type = decentralized
 	tier = principality
 	cultures = { maori }
 	capital = STATE_NORTH_ISLAND
 }
 
-DS184 = {
-	color = { 79 188 221 }
+DS206 = {
+	color = { 100 91 147 }
 	country_type = decentralized
 	tier = principality
 	cultures = { ugrian }
 	capital = STATE_NENETSIA
 }
 
-DS185 = {
-	color = { 183 75 154 }
+DS207 = {
+	color = { 72 142 126 }
 	country_type = decentralized
 	tier = principality
 	cultures = { chukchi }
 	capital = STATE_KAMCHATKA
 }
 
-DS186 = {
-	color = { 63 204 178 }
+DS208 = {
+	color = { 118 193 187 }
 	country_type = decentralized
 	tier = principality
 	cultures = { yakut }
 	capital = STATE_YAKUTSK
 }
 
-DS187 = {
+DS209 = {
 	color = { 140 185 206 }
 	country_type = decentralized
 	tier = principality
@@ -1494,23 +1670,23 @@ DS187 = {
 	capital = STATE_TUVA
 }
 
-DS188 = {
-	color = { 219 74 202 }
+DS210 = {
+	color = { 110 173 76 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tarascan }
 	capital = STATE_OAXACA
 }
 
-DS189 = {
-	color = { 135 197 219 }
+DS211 = {
+	color = { 186 137 117 }
 	country_type = decentralized
 	tier = principality
 	cultures = { asturleonese }
 	capital = STATE_LEON
 }
 
-DS190 = {
+DS212 = {
 	color = { 250 182 3 }
 	country_type = decentralized
 	tier = principality
@@ -1518,7 +1694,7 @@ DS190 = {
 	capital = STATE_KALMYKIA
 }
 
-DS191 = {
+DS213 = {
 	color = { 12 61 45 }
 	country_type = decentralized
 	tier = principality
@@ -1526,7 +1702,7 @@ DS191 = {
 	capital = STATE_NORTH_CAUCASUS
 }
 
-DS192 = {
+DS214 = {
 	color = { 203 198 52 }
 	country_type = decentralized
 	tier = principality
@@ -1534,7 +1710,7 @@ DS192 = {
 	capital = STATE_BURYATIA
 }
 
-DS193 = {
+DS215 = {
 	color = { 249 125 4 }
 	country_type = decentralized
 	tier = principality
@@ -1542,16 +1718,24 @@ DS193 = {
 	capital = STATE_CHUVASHIA
 }
 
-DS194 = {
-	color = { 183 108 99 }
+DS216 = {
+	color = { 151 136 216 }
 	country_type = decentralized
 	tier = principality
 	cultures = { bundeli }
 	capital = STATE_BUNDELKHAND
 }
 
-DS195 = {
-	color = { 193 72 206 }
+DS217 = {
+	color = { 109 163 73 }
+	country_type = decentralized
+	tier = principality
+	cultures = { australian }
+	capital = STATE_TASMANIA
+}
+
+DS218 = {
+	color = { 90 181 59 }
 	country_type = decentralized
 	tier = principality
 	cultures = { ryukyuan }

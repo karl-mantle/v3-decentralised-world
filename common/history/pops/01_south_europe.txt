@@ -357,7 +357,7 @@
 		}
 	}
 	s:STATE_ASTURIAS = {
-		region_state:DS189 = {
+		region_state:DS211 = {
 			create_pop = {
 				culture = asturleonese
 				size = 291550
@@ -565,7 +565,7 @@
 		}
 	}
 	s:STATE_LEON = {
-		region_state:DS189 = {
+		region_state:DS211 = {
 			create_pop = {
 				culture = spanish
 				size = 260024

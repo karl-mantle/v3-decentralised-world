@@ -145,7 +145,7 @@
 		}
 	}
 	s:STATE_TUVA = {
-		region_state:DS187 = {
+		region_state:DS209 = {
 			create_pop = {
 				culture = tuvan
 				size = 34968
@@ -183,7 +183,7 @@
 		}
 	}
 	s:STATE_UPPER_YENISEYSK = {
-		region_state:DS158 = {
+		region_state:DS180 = {
 			create_pop = {
 				culture = russian
 				size = 18000
@@ -201,7 +201,7 @@
 		}
 	}
 	s:STATE_BURYATIA = {
-		region_state:DS192 = {
+		region_state:DS214 = {
 			create_pop = {
 				culture = russian
 				size = 75555
@@ -251,7 +251,7 @@
 		}
 	}
 	s:STATE_OB = {
-		region_state:DS184 = {
+		region_state:DS206 = {
 			create_pop = {
 				culture = ugrian
 				size = 4980
@@ -267,7 +267,7 @@
 		}
 	}
 	s:STATE_SURGUT = {
-		region_state:DS184 = {
+		region_state:DS206 = {
 			create_pop = {
 				culture = ugrian
 				size = 6883
@@ -289,7 +289,7 @@
 		}
 	}
 	s:STATE_KAMCHATKA = {
-		region_state:DS185 = {
+		region_state:DS207 = {
 			create_pop = {
 				culture = russian
 				size = 2003
@@ -317,7 +317,7 @@
 		}
 	}
 	s:STATE_OKHOTSK = {
-		region_state:DS158 = {
+		region_state:DS180 = {
 			create_pop = {
 				culture = evenki
 				size = 5800
@@ -334,7 +334,7 @@
 		}
 	}
 	s:STATE_YAKUTSK = {
-		region_state:DS186 = {
+		region_state:DS208 = {
 			create_pop = {
 				culture = yakut
 				size = 74244
@@ -366,7 +366,7 @@
 		}
 	}
 	s:STATE_KOLYMA = {
-		region_state:DS186 = {
+		region_state:DS208 = {
 			create_pop = {
 				culture = yakut
 				size = 21490
@@ -417,7 +417,7 @@
 		}
 	}
 	s:STATE_OUTER_MANCHURIA = {
-		region_state:DS158 = {
+		region_state:DS180 = {
 			create_pop = {
 				culture = evenki
 				size = 67800
@@ -429,7 +429,7 @@
 		}
 	}
 	s:STATE_AMUR = {
-		region_state:DS158 = {
+		region_state:DS180 = {
 			create_pop = {
 				culture = evenki
 				size = 81123

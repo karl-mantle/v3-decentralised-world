@@ -18,43 +18,7 @@
 				size = 26
 			}
 		}
-		region_state:KLN = {
-			create_pop = {
-				culture = aborigine
-				size = 1650
-			}
-		}
-		region_state:KRI = {
-			create_pop = {
-				culture = aborigine
-				size = 650
-			}
-		}
-		region_state:WDJ = {
-			create_pop = {
-				culture = aborigine
-				size = 42321
-			}
-		}
-		region_state:KNC = {
-			create_pop = {
-				culture = aborigine
-				size = 1431
-			}
-		}
-		region_state:YUR = {
-			create_pop = {
-				culture = aborigine
-				size = 341
-			}
-		}
-		region_state:PAA = {
-			create_pop = {
-				culture = aborigine
-				size = 4290
-			}
-		}
-		region_state:DS181 = {
+		region_state:DS204 = {
 			create_pop = {
 				culture = aborigine
 				size = 22205
@@ -71,22 +35,34 @@
 				culture = scottish
 				size = 102
 			}
+			create_pop = {
+				culture = aborigine
+				size = 1650
+			}
+			create_pop = {
+				culture = aborigine
+				size = 650
+			}
+			create_pop = {
+				culture = aborigine
+				size = 42321
+			}
+			create_pop = {
+				culture = aborigine
+				size = 1431
+			}
+			create_pop = {
+				culture = aborigine
+				size = 341
+			}
+			create_pop = {
+				culture = aborigine
+				size = 4290
+			}
 		}
 	}
 	s:STATE_VICTORIA = {
-		region_state:KLN = {
-			create_pop = {
-				culture = aborigine
-				size = 16697
-			}
-		}
-		region_state:KRI = {
-			create_pop = {
-				culture = aborigine
-				size = 10781
-			}
-		}
-		region_state:DS181 = {
+		region_state:DS204 = {
 			create_pop = {
 				culture = aborigine
 				size = 21783
@@ -103,6 +79,14 @@
 				culture = scottish
 				size = 52
 			}
+			create_pop = {
+				culture = aborigine
+				size = 16697
+			}
+			create_pop = {
+				culture = aborigine
+				size = 10781
+			}
 		}
 	}
 	s:STATE_TASMANIA = {
@@ -116,7 +100,7 @@
 				size = 8240
 			}
 		}
-		region_state:DS181 = {
+		region_state:DS217 = {
 			create_pop = {
 				culture = aborigine
 				size = 160
@@ -128,55 +112,7 @@
 		}
 	}
 	s:STATE_QUEENSLAND = {
-		region_state:ARR = {
-			create_pop = {
-				culture = aborigine
-				size = 3340
-			}
-		}
-		region_state:KNC = {
-			create_pop = {
-				culture = aborigine
-				size = 5200
-			}
-		}
-		region_state:PMA = {
-			create_pop = {
-				culture = aborigine
-				size = 25710
-			}
-		}
-		region_state:WKB = {
-			create_pop = {
-				culture = aborigine
-				size = 13400
-			}
-		}
-		region_state:MRA = {
-			create_pop = {
-				culture = aborigine
-				size = 20315
-			}
-		}
-		region_state:GRW = {
-			create_pop = {
-				culture = aborigine
-				size = 2750
-			}
-		}
-		region_state:PAA = {
-			create_pop = {
-				culture = aborigine
-				size = 2000
-			}
-		}
-		region_state:WDJ = {
-			create_pop = {
-				culture = aborigine
-				size = 4800
-			}
-		}
-		region_state:DS181 = {
+		region_state:DS204 = {
 			create_pop = {
 				culture = aborigine
 				size = 3746
@@ -192,6 +128,38 @@
 			create_pop = {
 				culture = scottish
 				size = 34
+			}
+			create_pop = {
+				culture = aborigine
+				size = 3340
+			}
+			create_pop = {
+				culture = aborigine
+				size = 5200
+			}
+			create_pop = {
+				culture = aborigine
+				size = 25710
+			}
+			create_pop = {
+				culture = aborigine
+				size = 13400
+			}
+			create_pop = {
+				culture = aborigine
+				size = 20315
+			}
+			create_pop = {
+				culture = aborigine
+				size = 2750
+			}
+			create_pop = {
+				culture = aborigine
+				size = 2000
+			}
+			create_pop = {
+				culture = aborigine
+				size = 4800
 			}
 		}
 	}
@@ -224,43 +192,7 @@
 				size = 10200
 			}
 		}
-		region_state:MRN = {
-			create_pop = {
-				culture = aborigine
-				size = 2500
-			}
-		}
-		region_state:WTI = {
-			create_pop = {
-				culture = aborigine
-				size = 12500
-			}
-		}
-		region_state:KNC = {
-			create_pop = {
-				culture = aborigine
-				size = 1512
-			}
-		}
-		region_state:YUR = {
-			create_pop = {
-				culture = aborigine
-				size = 10425
-			}
-		}
-		region_state:PAA = {
-			create_pop = {
-				culture = aborigine
-				size = 3790
-			}
-		}
-		region_state:KLN = {
-			create_pop = {
-				culture = aborigine
-				size = 8609
-			}
-		}
-		region_state:DS182 = {
+		region_state:DS204 = {
 			create_pop = {
 				culture = australian
 				size = 5174
@@ -285,6 +217,30 @@
 				culture = aborigine
 				size = 40800
 			}
+			create_pop = {
+				culture = aborigine
+				size = 12500
+			}
+			create_pop = {
+				culture = aborigine
+				size = 1512
+			}
+			create_pop = {
+				culture = aborigine
+				size = 10425
+			}
+			create_pop = {
+				culture = aborigine
+				size = 3790
+			}
+			create_pop = {
+				culture = aborigine
+				size = 2500
+			}
+			create_pop = {
+				culture = aborigine
+				size = 8609
+			}
 		}
 	}
 	s:STATE_WESTERN_AUSTRALIA = {
@@ -306,49 +262,7 @@
 				size = 97
 			}
 		}
-		region_state:NNG = {
-			create_pop = {
-				culture = aborigine
-				size = 21100
-			}
-		}
-		region_state:MRN = {
-			create_pop = {
-				culture = aborigine
-				size = 10000
-			}
-		}
-		region_state:WTI = {
-			create_pop = {
-				culture = aborigine
-				size = 12500
-			}
-		}
-		region_state:KTU = {
-			create_pop = {
-				culture = aborigine
-				size = 10500
-			}
-		}
-		region_state:KYN = {
-			create_pop = {
-				culture = aborigine
-				size = 13500
-			}
-		}
-		region_state:NYP = {
-			create_pop = {
-				culture = aborigine
-				size = 7500
-			}
-		}
-		region_state:WRR = {
-			create_pop = {
-				culture = aborigine
-				size = 20300
-			}
-		}
-		region_state:DS181 = {
+		region_state:DS204 = {
 			create_pop = {
 				culture = aborigine
 				size = 3211
@@ -365,64 +279,38 @@
 				culture = scottish
 				size = 387
 			}
+			create_pop = {
+				culture = aborigine
+				size = 21100
+			}
+			create_pop = {
+				culture = aborigine
+				size = 12500
+			}
+			create_pop = {
+				culture = aborigine
+				size = 10500
+			}
+			create_pop = {
+				culture = aborigine
+				size = 13500
+			}
+			create_pop = {
+				culture = aborigine
+				size = 20300
+			}
+			create_pop = {
+				culture = aborigine
+				size = 7500
+			}
+			create_pop = {
+				culture = aborigine
+				size = 10000
+			}
 		}
 	}
 	s:STATE_NORTHERN_TERRITORY = {
-		region_state:KNC = {
-			create_pop = {
-				culture = aborigine
-				size = 2500
-			}
-		}
-		region_state:WTI = {
-			create_pop = {
-				culture = aborigine
-				size = 2804
-			}
-		}
-		region_state:NYP = {
-			create_pop = {
-				culture = aborigine
-				size = 3000
-			}
-		}
-		region_state:GRW = {
-			create_pop = {
-				culture = aborigine
-				size = 14000
-			}
-		}
-		region_state:ARH = {
-			create_pop = {
-				culture = aborigine
-				size = 36430
-			}
-		}
-		region_state:YGU = {
-			create_pop = {
-				culture = aborigine
-				size = 10200
-			}
-		}
-		region_state:LRR = {
-			create_pop = {
-				culture = aborigine
-				size = 15600
-			}
-		}
-		region_state:WRR = {
-			create_pop = {
-				culture = aborigine
-				size = 2800
-			}
-		}
-		region_state:ARR = {
-			create_pop = {
-				culture = aborigine
-				size = 11500
-			}
-		}
-		region_state:DS181 = {
+		region_state:DS204 = {
 			create_pop = {
 				culture = aborigine
 				size = 2165
@@ -430,6 +318,42 @@
 			create_pop = {
 				culture = australian
 				size = 3600
+			}
+			create_pop = {
+				culture = aborigine
+				size = 2500
+			}
+			create_pop = {
+				culture = aborigine
+				size = 2804
+			}
+			create_pop = {
+				culture = aborigine
+				size = 3000
+			}
+			create_pop = {
+				culture = aborigine
+				size = 14000
+			}
+			create_pop = {
+				culture = aborigine
+				size = 36430
+			}
+			create_pop = {
+				culture = aborigine
+				size = 10200
+			}
+			create_pop = {
+				culture = aborigine
+				size = 15600
+			}
+			create_pop = {
+				culture = aborigine
+				size = 2800
+			}
+			create_pop = {
+				culture = aborigine
+				size = 11500
 			}
 		}
 	}
@@ -445,13 +369,7 @@
 				size = 5000
 			}
 		}
-		region_state:NTO = {
-			create_pop = {
-				culture = maori
-				size = 32000
-			}
-		}
-		region_state:DS183 = {
+		region_state:DS205 = {
 			create_pop = {
 				culture = maori
 				religion = protestant
@@ -469,6 +387,10 @@
 				culture = australian
 				size = 803
 			}
+			create_pop = {
+				culture = maori
+				size = 32000
+			}
 		}
 		region_state:NZL = {
 			create_pop = {
@@ -478,7 +400,7 @@
 		}
 	}
 	s:STATE_SOUTH_ISLAND = {
-		region_state:NTO = {
+		region_state:DS205 = {
 			create_pop = {
 				culture = australian
 				size = 428
@@ -487,8 +409,6 @@
 				culture = maori
 				size = 12000
 			}
-		}
-		region_state:NTU = {
 			create_pop = {
 				culture = maori
 				size = 64000

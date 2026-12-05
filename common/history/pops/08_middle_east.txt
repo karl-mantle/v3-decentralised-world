@@ -337,7 +337,7 @@
 				size = 980
 			}
 		}
-		region_state:DS115 = {
+		region_state:DS137 = {
 			create_pop = {
 				pop_type = slaves
 				culture = sudanese
@@ -471,7 +471,7 @@
 				size = 60
 			}
 		}
-		region_state:DS116 = {
+		region_state:DS138 = {
 			create_pop = {
 				culture = bedouin
 				religion = sunni
@@ -607,7 +607,7 @@
 		}
 	}
 	s:STATE_TRANSJORDAN = {
-		region_state:DS116 = {
+		region_state:DS138 = {
 			create_pop = {
 				culture = bedouin
 				religion = sunni
@@ -673,7 +673,7 @@
 		}
 	}
 	s:STATE_PALESTINE = {
-		region_state:DS116 = {
+		region_state:DS138 = {
 			create_pop = {
 				culture = mashriqi
 				religion = sunni
@@ -750,7 +750,7 @@
 		}
 	}
 	s:STATE_LEBANON = {
-		region_state:DS116 = {
+		region_state:DS138 = {
 			create_pop = {
 				culture = mashriqi
 				religion = sunni
@@ -834,7 +834,7 @@
 		}
 	}
 	s:STATE_SYRIA = {
-		region_state:DS116 = {
+		region_state:DS138 = {
 			create_pop = {
 				culture = mashriqi
 				religion = shiite
@@ -899,7 +899,7 @@
 		}
 	}
 	s:STATE_ALEPPO = {
-		region_state:DS116 = {
+		region_state:DS138 = {
 			create_pop = {
 				culture = mashriqi
 				religion = sunni
@@ -961,7 +961,7 @@
 		}
 	}
 	s:STATE_BAGHDAD = {
-		region_state:DS116 = {
+		region_state:DS138 = {
 			create_pop = {
 				culture = mashriqi
 				religion = sunni
@@ -1025,7 +1025,7 @@
 		}
 	}
 	s:STATE_MOSUL = {
-		region_state:DS117 = {
+		region_state:DS139 = {
 			create_pop = {
 				culture = kurdish
 				size = 162403
@@ -1083,7 +1083,7 @@
 		}
 	}
 	s:STATE_DEIR_EZ_ZOR = {
-		region_state:DS116 = {
+		region_state:DS138 = {
 			create_pop = {
 				culture = mashriqi
 				religion = sunni
@@ -1115,7 +1115,7 @@
 		}
 	}
 	s:STATE_BASRA = {
-		region_state:DS116 = {
+		region_state:DS138 = {
 			create_pop = {
 				culture = mashriqi
 				size = 272000
@@ -1160,7 +1160,7 @@
 		}
 	}
 	s:STATE_FARS = {
-		region_state:DS118 = {
+		region_state:DS140 = {
 			create_pop = {
 				culture = persian
 				size = 400054
@@ -1191,7 +1191,7 @@
 		}
 	}
 	s:STATE_LARISTAN = {
-		region_state:DS118 = {
+		region_state:DS140 = {
 			create_pop = {
 				culture = bedouin
 				size = 10270
@@ -1253,7 +1253,7 @@
 		}
 	}
 	s:STATE_SISTAN = {
-		region_state:DS119 = {
+		region_state:DS141 = {
 			create_pop = {
 				culture = baluchi
 				size = 101002
@@ -1320,7 +1320,7 @@
 		}
 	}
 	s:STATE_KHORASAN = {
-		region_state:DS118 = {
+		region_state:DS140 = {
 			create_pop = {
 				culture = persian
 				size = 610733
@@ -1394,7 +1394,7 @@
 				size = 251
 			}
 		}
-		region_state:DS116 = {
+		region_state:DS138 = {
 			create_pop = {
 				culture = mashriqi
 				size = 313598
@@ -1428,7 +1428,7 @@
 		}
 	}
 	s:STATE_ISFAHAN = {
-		region_state:DS118 = {
+		region_state:DS140 = {
 			create_pop = {
 				culture = persian
 				size = 410508
@@ -1473,7 +1473,7 @@
 		}
 	}
 	s:STATE_MAZANDARAN = {
-		region_state:DS120 = {
+		region_state:DS142 = {
 			create_pop = {
 				culture = mazanderani
 				size = 698611
@@ -1549,7 +1549,7 @@
 				size = 1240
 			}
 		}
-		region_state:DS118 = {
+		region_state:DS140 = {
 			create_pop = {
 				culture = persian
 				size = 1124000
@@ -1583,7 +1583,7 @@
 		}
 	}
 	s:STATE_SEMNAN = {
-		region_state:DS118 = {
+		region_state:DS140 = {
 			create_pop = {
 				culture = persian
 				size = 54300
@@ -1605,7 +1605,7 @@
 		}
 	}
 	s:STATE_TABRIZ = {
-		region_state:DS121 = {
+		region_state:DS143 = {
 			create_pop = {
 				culture = azerbaijani
 				size = 730400
@@ -1643,7 +1643,7 @@
 		}
 	}
 	s:STATE_KERMAN = {
-		region_state:DS118 = {
+		region_state:DS140 = {
 			create_pop = {
 				culture = persian
 				size = 204339
@@ -1669,7 +1669,7 @@
 		}
 	}
 	s:STATE_URMIA = {
-		region_state:DS117 = {
+		region_state:DS139 = {
 			create_pop = {
 				culture = kurdish
 				size = 155047
@@ -1707,7 +1707,7 @@
 		}
 	}
 	s:STATE_PERSIAN_KURDISTAN = {
-		region_state:DS117 = {
+		region_state:DS139 = {
 			create_pop = {
 				culture = kurdish
 				size = 322062
@@ -1741,7 +1741,7 @@
 		}
 	}
 	s:STATE_LURISTAN = {
-		region_state:DS122 = {
+		region_state:DS144 = {
 			create_pop = {
 				culture = luri
 				size = 184302
@@ -1933,7 +1933,7 @@
 		}
 	}
 	s:STATE_DIYARBAKIR = {
-		region_state:DS117 = {
+		region_state:DS139 = {
 			create_pop = {
 				culture = kurdish
 				size = 260712
@@ -2072,7 +2072,7 @@
 		}
 	}
 	s:STATE_ERZURUM = {
-		region_state:DS117 = {
+		region_state:DS139 = {
 			create_pop = {
 				culture = turkish
 				size = 150831

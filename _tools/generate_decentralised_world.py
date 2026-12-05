@@ -8,15 +8,13 @@ Usage:
     python3 generate_decentralised_world.py <path to Victoria 3/game> <path to mod folder>
 
 Rules:
-  * Vanilla decentralised tags (d-tags) keep their vanilla land, pops and buildings.
-  * Every other starting tag (c-tag: recognised / unrecognised / colonial / company)
+  * Vanilla 1836 decentralised tags (d-tags) are dissolved: their land and pops join the
+    culture DS tags below.
+  * Every centralised starting tag (c-tag: recognised / unrecognised / colonial / company)
     keeps ONE province in its capital state (city hub preferred), starts with
     Frontier Colonisation and gets a flat colonisation bonus.
   * The rest of every state goes to a new decentralised tag DS01, DS02, ... - one per culture:
     a state's DS land goes to the tag of its majority culture, named after that culture.
-  * In states that already contain a vanilla d-tag, the c-tag land is
-    "colonial" when the owner's primary cultures aren't homeland cultures of the state.
-    Colonial land goes back to the largest d-tag in that state. Core land goes to the DS tag.
   * A c-tag keeps C_TAG_POP_SHARE of its own vanilla pops in its capital state.
     Everything else goes to whoever now owns the land.
   * Starting diplomacy, treaties, power blocs, armies, lobbies, historical trade and
@@ -42,6 +40,10 @@ DS_NAME_OVERRIDES = {
     "oriya": "Odias", "kannada": "Kannadigas", "malayalam": "Malayalis", "javan": "Javanese",
     "mayan": "Maya", "quechua": "Quechua", "aimara": "Aymara", "nez_perce": "Nez Perce",
     "hokan": "Hokan Peoples", "dixie": "Southerners",
+    "ibo": "Igbo", "shona": "Shona", "khoisan": "Khoisan", "nilotic": "Nilotes", "mande": "Mande",
+    "bidan": "Bidan", "herero": "Herero", "lunda": "Lunda", "makua": "Makua", "mongo": "Mongo",
+    "xhosa": "Xhosa", "wolof": "Wolof", "azande": "Azande", "navajo": "Navajo", "tuareg": "Tuareg",
+    "siouan": "Sioux", "dakota": "Dakota",
 }
 COLONY_CREATION_FACTOR = 0.2      # flat bonus (state_colony_growth_creation_factor)
 COLONY_SPEED_MULT = 1.0           # +100% colony growth speed
@@ -227,49 +229,34 @@ for t in ctags:
     cap_prov[t] = next((h for h in hubs if h in mine), mine[0])
 
 # ---------------------------------------------------------------- reallocate land
-def is_core(tag, s):
-    return bool(set(defs.get(tag, {}).get("cultures", [])) & set(states[s]["homeland"]))
-
-
+# c-tags keep their capital province; everything else (including all vanilla d-tag land)
+# goes to "@DS", the state's culture DS tag, resolved below.
 new_owners = {}      # state -> OrderedDict(tag -> dict(provs, state_type))
-dest_of = {}         # (state, ctag) -> destination tag ("@DS" placeholder or d-tag)
 for s, v in states.items():
     no = collections.OrderedDict()
-    dprov = collections.Counter()
-    for o in v["owners"]:
-        if is_d(o["tag"]):
-            dprov[o["tag"]] += len(o["provs"])
-    absorber = dprov.most_common(1)[0][0] if dprov else None
 
-    def add(tag, provs, stype=None):
-        e = no.setdefault(tag, dict(provs=[], state_type=stype))
+    def add(tag, provs):
+        e = no.setdefault(tag, dict(provs=[], state_type=None))
         e["provs"].extend(p for p in provs if p not in e["provs"])
 
     for o in v["owners"]:
         t = o["tag"]
-        if is_d(t):
-            add(t, o["provs"], o["state_type"])
-            continue
         rest = list(o["provs"])
-        if cap_state.get(t) == s and cap_prov[t] in rest:
+        if not is_d(t) and cap_state.get(t) == s and cap_prov[t] in rest:
             add(t, [cap_prov[t]])
             rest.remove(cap_prov[t])
-        dest = absorber if (absorber and not is_core(t, s)) else "@DS"
-        dest_of[(s, t)] = dest
         if rest:
-            add(dest, rest)
+            add("@DS", rest)
     new_owners[s] = no
 
 # DS tags are per culture: each state's DS land goes to the DS tag of the state's majority
-# culture (largest culture among its vanilla non-d-tag pops), one tag per culture worldwide.
+# culture (largest culture among all its vanilla pops), one tag per culture worldwide.
 state_culture_pops = collections.defaultdict(collections.Counter)   # state -> culture -> pops
 for f in glob.glob(os.path.join(H, "pops", "*.txt")):
     top = blocks(strip_comments(read(f)))
     for k, b in blocks(top[0][1]) if top else []:
         s = k.replace("s:", "")
         for rk, rb in blocks(b):
-            if is_d(rk.replace("region_state:", "")):
-                continue
             for pk, pb in blocks(rb):
                 cu = re.search(r"culture\s*=\s*(\w+)", pb)
                 sz = re.search(r"size\s*=\s*(\d+)", pb)
@@ -299,10 +286,8 @@ for s, no in new_owners.items():
 
 
 def resolve(s, t):
-    d = dest_of.get((s, t), "@DS")
-    if d == "@DS":
-        d = ds_tag.get(s)
-    return d
+    """Where a vanilla owner's pops in state s go (other than a c-tag's kept share)."""
+    return ds_tag.get(s)
 
 
 # ---------------------------------------------------------------- new one-province nations
@@ -342,7 +327,7 @@ for t in sorted(defs):
     pick = None
     for p in list(dict.fromkeys(regions.get(s, {}).get("hubs", []) + regions.get(s, {}).get("provinces", []))):
         o = owner_of.get(p)
-        if o and p not in taken and (o in ds_set or is_d(o)) and len(no[o]["provs"]) > 1:
+        if o and p not in taken and o in ds_set and len(no[o]["provs"]) > 1:
             pick = p
             break
     if not pick:
@@ -418,9 +403,6 @@ for f in sorted(glob.glob(os.path.join(H, "pops", "*.txt"))):
         for rk, rb in blocks(b):
             t = rk.replace("region_state:", "")
             pops = [pb for pk, pb in blocks(rb) if pk == "create_pop"]
-            if is_d(t) and t in bucket:
-                bucket[t].extend(pops)
-                continue
             dest = resolve(s, t)
             for pb in pops:
                 if cap_state.get(t) == s and t in bucket:
@@ -438,7 +420,7 @@ for f in sorted(glob.glob(os.path.join(H, "pops", "*.txt"))):
             if cap_state[t] != s:
                 continue
             cults = set(defs[t]["cultures"])
-            donors = [d for d in bucket if d in ds_set or is_d(d)]
+            donors = [d for d in bucket if d in ds_set]
             mine = [(d, i) for d in donors for i, pb in enumerate(bucket[d])
                     if re.search(r"culture\s*=\s*(\w+)", pb).group(1) in cults]
             share = NEW_TAG_POP_SHARE
@@ -489,15 +471,7 @@ for f in sorted(glob.glob(os.path.join(H, "buildings", "*.txt"))):
                 had_gov.add(t)
             if t not in new_owners[s]:
                 continue
-            if is_d(t):
-                # keep d-tag buildings unless they reference another country
-                kept = [cb for ck, cb in blocks(rb) if ck == "create_building"
-                        and not [x for x in re.findall(r"c:(\w+)", cb) if x != t]]
-                if kept:
-                    out.append("\t\tregion_state:%s = {" % t)
-                    out.extend("\t\t\tcreate_building = {%s}" % cb for cb in kept)
-                    out.append("\t\t}")
-            elif cap_state.get(t) == s and re.search(r'building\s*=\s*"?building_port"?', rb):
+            if cap_state.get(t) == s and re.search(r'building\s*=\s*"?building_port"?', rb):
                 had_port.add(t)
         out.append("\t}")
     out.append("}")
@@ -726,11 +700,6 @@ rep.append("  (plus %d dynamic placeholder tags)" % len(missing["dynamic"]))
 rep.append("")
 rep.append("Stripped from vanilla country/global history: " +
            ", ".join("%s x%d" % kv for kv in sorted(hist_dropped.items())))
-rep.append("")
-rep.append("Colonial land returned to existing d-tags:")
-for (s, t), d in sorted(dest_of.items()):
-    if d != "@DS":
-        rep.append("  %s: %s -> %s" % (s, t, d))
 rep.append("")
 rep.append("DS tags (tag, name, culture, capital, states):")
 for t in ds_tags:

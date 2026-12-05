@@ -568,21 +568,6 @@
 		}
 	}
 	s:STATE_INNER_MOROCCO = {
-		region_state:TEK = {
-			create_pop = {
-				culture = berber
-				size = 10109
-			}
-			create_pop = {
-				culture = bidan
-				size = 14612
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = haratin
-				size = 2000
-			}
-		}
 		region_state:DS56 = {
 			create_pop = {
 				culture = berber
@@ -600,6 +585,19 @@
 				pop_type = slaves
 				culture = bambara
 				size = 24000
+			}
+			create_pop = {
+				culture = berber
+				size = 10109
+			}
+			create_pop = {
+				culture = bidan
+				size = 14612
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = haratin
+				size = 2000
 			}
 		}
 	}
@@ -932,12 +930,6 @@
 				size = 2560
 			}
 		}
-		region_state:ZWY = {
-			create_pop = {
-				culture = bedouin
-				size = 10000
-			}
-		}
 		region_state:DS51 = {
 			create_pop = {
 				culture = maghrebi
@@ -982,26 +974,14 @@
 				culture = equatorial_bantu
 				size = 4000
 			}
+			create_pop = {
+				culture = bedouin
+				size = 10000
+			}
 		}
 	}
 	s:STATE_LIBYA = {
-		region_state:TBI = {
-			create_pop = {
-				culture = teda
-				size = 8000
-			}
-		}
-		region_state:ZWY = {
-			create_pop = {
-				culture = bedouin
-				size = 25000
-			}
-			create_pop = {
-				culture = berber
-				size = 5000
-			}
-		}
-		region_state:DS55 = {
+		region_state:DS51 = {
 			create_pop = {
 				culture = bedouin
 				size = 153396
@@ -1023,6 +1003,18 @@
 				culture = equatorial_bantu
 				size = 20000
 			}
+			create_pop = {
+				culture = bedouin
+				size = 25000
+			}
+			create_pop = {
+				culture = berber
+				size = 5000
+			}
+			create_pop = {
+				culture = teda
+				size = 8000
+			}
 		}
 		region_state:CYR = {
 			create_pop = {
@@ -1043,7 +1035,7 @@
 				size = 1200
 			}
 		}
-		region_state:TBI = {
+		region_state:DS51 = {
 			create_pop = {
 				culture = bedouin
 				size = 27200
@@ -1054,25 +1046,25 @@
 				size = 4800
 			}
 			create_pop = {
-				culture = teda
+				culture = bedouin
 				size = 8000
 			}
-		}
-		region_state:AJJ = {
 			create_pop = {
 				culture = tuareg
 				size = 8000
 			}
-		}
-		region_state:ZWY = {
 			create_pop = {
-				culture = bedouin
+				culture = teda
 				size = 8000
 			}
 		}
 	}
 	s:STATE_SAHARA = {
-		region_state:MZB = {
+		region_state:DS56 = {
+			create_pop = {
+				culture = berber
+				size = 12000
+			}
 			create_pop = {
 				culture = berber
 				size = 8000
@@ -1088,20 +1080,6 @@
 				religion = jewish
 				size = 991
 			}
-		}
-		region_state:TUA = {
-			create_pop = {
-				culture = berber
-				size = 12000
-			}
-		}
-		region_state:RGB = {
-			create_pop = {
-				culture = bidan
-				size = 11000
-			}
-		}
-		region_state:TEK = {
 			create_pop = {
 				culture = bidan
 				size = 12021
@@ -1115,8 +1093,10 @@
 				culture = haratin
 				size = 1251
 			}
-		}
-		region_state:CMB = {
+			create_pop = {
+				culture = bidan
+				size = 11000
+			}
 			create_pop = {
 				culture = bedouin
 				size = 10300
@@ -1124,21 +1104,6 @@
 		}
 	}
 	s:STATE_EAST_SAHARA = {
-		region_state:AHG = {
-			create_pop = {
-				culture = tuareg
-				size = 22600
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = tuareg
-				size = 2400
-			}
-			create_pop = {
-				culture = berber
-				size = 4004
-			}
-		}
 		region_state:TUG = {
 			create_pop = {
 				culture = maghrebi
@@ -1153,29 +1118,20 @@
 				size = 78
 			}
 		}
-		region_state:AJJ = {
+		region_state:DS57 = {
 			create_pop = {
 				culture = tuareg
-				size = 10000
+				size = 22600
 			}
-		}
-		region_state:CMB = {
 			create_pop = {
-				culture = bedouin
-				size = 9000
+				pop_type = slaves
+				culture = tuareg
+				size = 2400
 			}
 			create_pop = {
 				culture = berber
-				size = 5000
+				size = 4004
 			}
-		}
-		region_state:ADG = {
-			create_pop = {
-				culture = tuareg
-				size = 8000
-			}
-		}
-		region_state:DS56 = {
 			create_pop = {
 				culture = maghrebi
 				size = 12816
@@ -1188,25 +1144,26 @@
 				culture = sephardic
 				size = 311
 			}
-		}
-	}
-	s:STATE_WEST_SAHARA = {
-		region_state:DLM = {
 			create_pop = {
-				culture = bidan
-				size = 15000
+				culture = bedouin
+				size = 9000
 			}
 			create_pop = {
 				culture = berber
-				size = 2000
+				size = 5000
 			}
 			create_pop = {
-				pop_type = slaves
-				culture = haratin
-				size = 2000
+				culture = tuareg
+				size = 10000
+			}
+			create_pop = {
+				culture = tuareg
+				size = 8000
 			}
 		}
-		region_state:TEK = {
+	}
+	s:STATE_WEST_SAHARA = {
+		region_state:DS58 = {
 			create_pop = {
 				culture = bidan
 				size = 17001
@@ -1220,8 +1177,19 @@
 				culture = haratin
 				size = 3105
 			}
-		}
-		region_state:RGB = {
+			create_pop = {
+				culture = bidan
+				size = 15000
+			}
+			create_pop = {
+				culture = berber
+				size = 2000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = haratin
+				size = 2000
+			}
 			create_pop = {
 				culture = bidan
 				size = 12000
@@ -1234,7 +1202,7 @@
 		}
 	}
 	s:STATE_MAURITANIA = {
-		region_state:OUA = {
+		region_state:DS58 = {
 			create_pop = {
 				culture = bidan
 				size = 52000
@@ -1247,6 +1215,19 @@
 				pop_type = slaves
 				culture = haratin
 				size = 10000
+			}
+			create_pop = {
+				culture = bidan
+				size = 80000
+			}
+			create_pop = {
+				culture = haratin
+				size = 40000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = haratin
+				size = 4000
 			}
 			create_pop = {
 				culture = fulbe
@@ -1275,23 +1256,6 @@
 				culture = haratin
 				size = 4000
 			}
-		}
-		region_state:TRZ = {
-			create_pop = {
-				culture = bidan
-				size = 80000
-			}
-			create_pop = {
-				culture = haratin
-				size = 40000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = haratin
-				size = 4000
-			}
-		}
-		region_state:DLM = {
 			create_pop = {
 				culture = bidan
 				size = 15510
@@ -1305,8 +1269,6 @@
 				culture = haratin
 				size = 5030
 			}
-		}
-		region_state:ADR = {
 			create_pop = {
 				culture = bidan
 				size = 12500
@@ -1316,8 +1278,6 @@
 				culture = haratin
 				size = 3030
 			}
-		}
-		region_state:BRK = {
 			create_pop = {
 				culture = haratin
 				size = 12510
@@ -1325,7 +1285,7 @@
 		}
 	}
 	s:STATE_INNER_MAURITANIA = {
-		region_state:OUA = {
+		region_state:DS58 = {
 			create_pop = {
 				culture = bidan
 				size = 24000
@@ -1344,8 +1304,6 @@
 				culture = mande
 				size = 4400
 			}
-		}
-		region_state:RGB = {
 			create_pop = {
 				culture = bidan
 				size = 8102
@@ -1359,8 +1317,6 @@
 				culture = haratin
 				size = 1300
 			}
-		}
-		region_state:ADR = {
 			create_pop = {
 				culture = bidan
 				size = 9000
@@ -1400,7 +1356,7 @@
 				size = 5000
 			}
 		}
-		region_state:DS57 = {
+		region_state:DS59 = {
 			create_pop = {
 				culture = bambara
 				size = 348086
@@ -1459,7 +1415,7 @@
 				size = 2800
 			}
 		}
-		region_state:DS58 = {
+		region_state:DS60 = {
 			create_pop = {
 				culture = fulbe
 				size = 32003
@@ -1493,7 +1449,7 @@
 		}
 	}
 	s:STATE_TIMBUKTU = {
-		region_state:ADG = {
+		region_state:DS61 = {
 			create_pop = {
 				culture = songhai
 				size = 5000
@@ -1516,60 +1472,6 @@
 				culture = tuareg
 				size = 40396
 			}
-		}
-		region_state:RGB = {
-			create_pop = {
-				culture = bidan
-				size = 9000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = mande
-				size = 1000
-			}
-		}
-		region_state:ADR = {
-			create_pop = {
-				culture = bidan
-				size = 9000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = mande
-				size = 1000
-			}
-		}
-		region_state:ATR = {
-			create_pop = {
-				culture = tuareg
-				size = 9000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = tuareg
-				size = 1000
-			}
-			create_pop = {
-				culture = songhai
-				size = 3000
-			}
-			create_pop = {
-				culture = fulbe
-				size = 2000
-			}
-		}
-		region_state:OUA = {
-			create_pop = {
-				culture = bidan
-				size = 9000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = mande
-				size = 1000
-			}
-		}
-		region_state:DS59 = {
 			create_pop = {
 				culture = songhai
 				size = 149000
@@ -1587,10 +1489,54 @@
 				culture = songhai
 				size = 17000
 			}
+			create_pop = {
+				culture = tuareg
+				size = 9000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = tuareg
+				size = 1000
+			}
+			create_pop = {
+				culture = songhai
+				size = 3000
+			}
+			create_pop = {
+				culture = fulbe
+				size = 2000
+			}
+			create_pop = {
+				culture = bidan
+				size = 9000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = mande
+				size = 1000
+			}
+			create_pop = {
+				culture = bidan
+				size = 9000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = mande
+				size = 1000
+			}
+			create_pop = {
+				culture = bidan
+				size = 9000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = mande
+				size = 1000
+			}
 		}
 	}
 	s:STATE_NIGER = {
-		region_state:AIR = {
+		region_state:DS57 = {
 			create_pop = {
 				culture = tuareg
 				size = 64000
@@ -1613,14 +1559,19 @@
 				culture = fulbe
 				size = 10000
 			}
-		}
-		region_state:TBI = {
 			create_pop = {
 				culture = teda
 				size = 8000
 			}
-		}
-		region_state:DIN = {
+			create_pop = {
+				culture = tuareg
+				size = 9000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = tuareg
+				size = 1000
+			}
 			create_pop = {
 				culture = tuareg
 				size = 9000
@@ -1639,20 +1590,30 @@
 				size = 5000
 			}
 		}
-		region_state:AJJ = {
+	}
+	s:STATE_CHAD = {
+		region_state:DS62 = {
+			create_pop = {
+				culture = bedouin
+				size = 42000
+			}
+			create_pop = {
+				culture = equatorial_bantu
+				size = 49000
+			}
+			create_pop = {
+				culture = fur
+				size = 32060
+			}
 			create_pop = {
 				culture = tuareg
-				size = 9000
+				size = 3000
 			}
 			create_pop = {
 				pop_type = slaves
-				culture = tuareg
-				size = 1000
+				culture = equatorial_bantu
+				size = 8000
 			}
-		}
-	}
-	s:STATE_CHAD = {
-		region_state:TBI = {
 			create_pop = {
 				culture = teda
 				size = 108904
@@ -1687,29 +1648,6 @@
 				pop_type = slaves
 				culture = equatorial_bantu
 				size = 7000
-			}
-		}
-		region_state:DS51 = {
-			create_pop = {
-				culture = bedouin
-				size = 42000
-			}
-			create_pop = {
-				culture = equatorial_bantu
-				size = 49000
-			}
-			create_pop = {
-				culture = fur
-				size = 32060
-			}
-			create_pop = {
-				culture = tuareg
-				size = 3000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = equatorial_bantu
-				size = 8000
 			}
 		}
 	}

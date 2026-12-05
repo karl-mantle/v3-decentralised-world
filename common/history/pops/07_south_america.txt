@@ -23,7 +23,7 @@
 				size = 16886
 			}
 		}
-		region_state:DS104 = {
+		region_state:DS126 = {
 			create_pop = {
 				culture = north_andean
 				size = 265680
@@ -48,7 +48,7 @@
 		}
 	}
 	s:STATE_GUAYANA = {
-		region_state:DS103 = {
+		region_state:DS125 = {
 			create_pop = {
 				culture = afro_caribbean
 				religion = animist
@@ -93,7 +93,7 @@
 		}
 	}
 	s:STATE_ZULIA = {
-		region_state:DS105 = {
+		region_state:DS127 = {
 			create_pop = {
 				culture = north_andean
 				size = 325608
@@ -139,7 +139,7 @@
 				size = 4801
 			}
 		}
-		region_state:DS105 = {
+		region_state:DS127 = {
 			create_pop = {
 				culture = north_andean
 				size = 213526
@@ -161,7 +161,7 @@
 		}
 	}
 	s:STATE_BOLIVAR = {
-		region_state:DS105 = {
+		region_state:DS127 = {
 			create_pop = {
 				culture = north_andean
 				size = 144392
@@ -183,7 +183,7 @@
 		}
 	}
 	s:STATE_ANTIOQUIA = {
-		region_state:DS105 = {
+		region_state:DS127 = {
 			create_pop = {
 				culture = north_andean
 				size = 269804
@@ -209,7 +209,7 @@
 		}
 	}
 	s:STATE_GUAVIARE = {
-		region_state:DS106 = {
+		region_state:DS128 = {
 			create_pop = {
 				culture = amazonian
 				size = 88000
@@ -250,7 +250,7 @@
 				size = 8841
 			}
 		}
-		region_state:DS105 = {
+		region_state:DS127 = {
 			create_pop = {
 				culture = north_andean
 				size = 352181
@@ -292,7 +292,7 @@
 		}
 	}
 	s:STATE_CAUCA = {
-		region_state:DS105 = {
+		region_state:DS127 = {
 			create_pop = {
 				culture = north_andean
 				size = 164400
@@ -317,7 +317,7 @@
 		}
 	}
 	s:STATE_PASTAZA = {
-		region_state:DS106 = {
+		region_state:DS128 = {
 			create_pop = {
 				culture = amazonian
 				size = 40000
@@ -345,7 +345,7 @@
 		}
 	}
 	s:STATE_TARAPACA = {
-		region_state:DS107 = {
+		region_state:DS129 = {
 			create_pop = {
 				culture = south_andean
 				size = 12000
@@ -366,7 +366,7 @@
 		}
 	}
 	s:STATE_ANTOFAGASTA = {
-		region_state:DS107 = {
+		region_state:DS129 = {
 			create_pop = {
 				culture = south_andean
 				size = 43996
@@ -386,7 +386,7 @@
 		}
 	}
 	s:STATE_SANTA_CRUZ = {
-		region_state:DS104 = {
+		region_state:DS126 = {
 			create_pop = {
 				culture = south_andean
 				size = 28200
@@ -428,7 +428,7 @@
 				size = 640
 			}
 		}
-		region_state:DS104 = {
+		region_state:DS126 = {
 			create_pop = {
 				culture = south_andean
 				size = 141307
@@ -464,7 +464,7 @@
 		}
 	}
 	s:STATE_POTOSI = {
-		region_state:DS107 = {
+		region_state:DS129 = {
 			create_pop = {
 				culture = south_andean
 				size = 24000
@@ -480,7 +480,7 @@
 		}
 	}
 	s:STATE_CAJAMARCA = {
-		region_state:DS104 = {
+		region_state:DS126 = {
 			create_pop = {
 				culture = south_andean
 				size = 91804
@@ -528,7 +528,7 @@
 				size = 3200
 			}
 		}
-		region_state:DS108 = {
+		region_state:DS130 = {
 			create_pop = {
 				culture = south_andean
 				size = 188480
@@ -605,7 +605,7 @@
 				size = 11000
 			}
 		}
-		region_state:DS104 = {
+		region_state:DS126 = {
 			create_pop = {
 				culture = south_andean
 				size = 74323
@@ -634,7 +634,7 @@
 		}
 	}
 	s:STATE_AREQUIPA = {
-		region_state:DS104 = {
+		region_state:DS126 = {
 			create_pop = {
 				culture = south_andean
 				size = 48000
@@ -678,7 +678,7 @@
 				size = 1736
 			}
 		}
-		region_state:DS109 = {
+		region_state:DS131 = {
 			create_pop = {
 				culture = platinean
 				size = 76154
@@ -699,7 +699,7 @@
 		}
 	}
 	s:STATE_JUJUY = {
-		region_state:DS104 = {
+		region_state:DS126 = {
 			create_pop = {
 				culture = south_andean
 				size = 4000
@@ -723,7 +723,7 @@
 		}
 	}
 	s:STATE_ALTO_PARAGUAY = {
-		region_state:GNI = {
+		region_state:DS132 = {
 			create_pop = {
 				culture = guarani
 				size = 11000
@@ -768,7 +768,7 @@
 				size = 4802
 			}
 		}
-		region_state:DS109 = {
+		region_state:DS131 = {
 			create_pop = {
 				culture = platinean
 				size = 100611
@@ -822,13 +822,7 @@
 				size = 400
 			}
 		}
-		region_state:PAT = {
-			create_pop = {
-				culture = patagonian
-				size = 28500
-			}
-		}
-		region_state:DS109 = {
+		region_state:DS131 = {
 			create_pop = {
 				culture = platinean
 				size = 157016
@@ -846,12 +840,12 @@
 				culture = patagonian
 				size = 1520
 			}
-		}
-		region_state:SC4 = {
 			create_pop = {
 				culture = patagonian
-				size = 1500
+				size = 28500
 			}
+		}
+		region_state:SC4 = {
 			create_pop = {
 				culture = platinean
 				size = 8264
@@ -869,16 +863,18 @@
 				culture = patagonian
 				size = 80
 			}
+			create_pop = {
+				culture = patagonian
+				size = 1500
+			}
 		}
 	}
 	s:STATE_PATAGONIA = {
-		region_state:THL = {
+		region_state:DS133 = {
 			create_pop = {
 				culture = patagonian
 				size = 25100
 			}
-		}
-		region_state:PAT = {
 			create_pop = {
 				culture = patagonian
 				size = 31100
@@ -890,17 +886,7 @@
 		}
 	}
 	s:STATE_RIO_NEGRO = {
-		region_state:PAT = {
-			create_pop = {
-				culture = patagonian
-				size = 17000
-			}
-			create_pop = {
-				culture = platinean
-				size = 13900
-			}
-		}
-		region_state:DS110 = {
+		region_state:DS133 = {
 			create_pop = {
 				culture = patagonian
 				size = 6880
@@ -918,10 +904,18 @@
 				culture = afro_caribeno
 				size = 20
 			}
+			create_pop = {
+				culture = patagonian
+				size = 17000
+			}
+			create_pop = {
+				culture = platinean
+				size = 13900
+			}
 		}
 	}
 	s:STATE_LA_PAMPA = {
-		region_state:DS109 = {
+		region_state:DS131 = {
 			create_pop = {
 				culture = platinean
 				size = 159740
@@ -942,13 +936,7 @@
 		}
 	}
 	s:STATE_SANTA_FE = {
-		region_state:GNI = {
-			create_pop = {
-				culture = guarani
-				size = 8000
-			}
-		}
-		region_state:DS109 = {
+		region_state:DS131 = {
 			create_pop = {
 				culture = platinean
 				size = 94658
@@ -962,10 +950,14 @@
 				culture = afro_caribeno
 				size = 450
 			}
+			create_pop = {
+				culture = guarani
+				size = 8000
+			}
 		}
 	}
 	s:STATE_CORRIENTES = {
-		region_state:DS109 = {
+		region_state:DS131 = {
 			create_pop = {
 				culture = platinean
 				size = 101462
@@ -990,7 +982,7 @@
 		}
 	}
 	s:STATE_TUCUMAN = {
-		region_state:DS109 = {
+		region_state:DS131 = {
 			create_pop = {
 				culture = platinean
 				size = 76078
@@ -1011,7 +1003,7 @@
 		}
 	}
 	s:STATE_CHACO = {
-		region_state:GNI = {
+		region_state:DS131 = {
 			create_pop = {
 				culture = guarani
 				size = 9000
@@ -1020,8 +1012,6 @@
 				culture = quechua
 				size = 400
 			}
-		}
-		region_state:DS109 = {
 			create_pop = {
 				culture = platinean
 				size = 34804
@@ -1047,7 +1037,7 @@
 				size = 240
 			}
 		}
-		region_state:DS108 = {
+		region_state:DS130 = {
 			create_pop = {
 				culture = south_andean
 				size = 524486
@@ -1059,7 +1049,7 @@
 		}
 	}
 	s:STATE_LOS_RIOS = {
-		region_state:DS108 = {
+		region_state:DS130 = {
 			create_pop = {
 				culture = south_andean
 				size = 204892
@@ -1071,7 +1061,7 @@
 		}
 	}
 	s:STATE_ARAUCANIA = {
-		region_state:THL = {
+		region_state:DS130 = {
 			create_pop = {
 				culture = south_andean
 				size = 52004
@@ -1084,8 +1074,6 @@
 				culture = patagonian
 				size = 28200
 			}
-		}
-		region_state:SLK = {
 			create_pop = {
 				culture = patagonian
 				size = 12000
@@ -1101,7 +1089,7 @@
 		}
 	}
 	s:STATE_ACRE = {
-		region_state:DS106 = {
+		region_state:DS128 = {
 			create_pop = {
 				culture = amazonian
 				size = 16100
@@ -1117,7 +1105,7 @@
 		}
 	}
 	s:STATE_AMAZONAS = {
-		region_state:DS106 = {
+		region_state:DS128 = {
 			create_pop = {
 				culture = amazonian
 				size = 9120
@@ -1195,7 +1183,7 @@
 		}
 	}
 	s:STATE_MATO_GROSSO = {
-		region_state:DS111 = {
+		region_state:DS132 = {
 			create_pop = {
 				culture = guarani
 				size = 20000
@@ -1268,7 +1256,7 @@
 				size = 8000
 			}
 		}
-		region_state:DS112 = {
+		region_state:DS134 = {
 			create_pop = {
 				culture = sulista
 				size = 93345
@@ -1310,7 +1298,7 @@
 		}
 	}
 	s:STATE_SANTA_CATARINA = {
-		region_state:DS112 = {
+		region_state:DS134 = {
 			create_pop = {
 				culture = sulista
 				size = 28466
@@ -1333,7 +1321,7 @@
 		}
 	}
 	s:STATE_SAO_PAULO = {
-		region_state:DS113 = {
+		region_state:DS135 = {
 			create_pop = {
 				culture = paulista
 				size = 138303
@@ -1360,7 +1348,7 @@
 		}
 	}
 	s:STATE_MINAS_GERAIS = {
-		region_state:DS114 = {
+		region_state:DS136 = {
 			create_pop = {
 				culture = brazilian
 				size = 293843

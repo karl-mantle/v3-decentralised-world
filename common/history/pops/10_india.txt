@@ -1,6 +1,6 @@
 ﻿POPS = {
 	s:STATE_BIHAR = {
-		region_state:DS137 = {
+		region_state:DS159 = {
 			create_pop = {
 				culture = bihari
 				size = 7975751
@@ -137,7 +137,7 @@
 				size = 1802
 			}
 		}
-		region_state:DS138 = {
+		region_state:DS160 = {
 			create_pop = {
 				culture = bengali
 				religion = hindu
@@ -213,7 +213,7 @@
 		}
 	}
 	s:STATE_EAST_BENGAL = {
-		region_state:DS138 = {
+		region_state:DS160 = {
 			create_pop = {
 				culture = bengali
 				religion = hindu
@@ -283,44 +283,6 @@
 		}
 	}
 	s:STATE_ASSAM = {
-		region_state:NGA = {
-			create_pop = {
-				culture = assamese
-				size = 341202
-			}
-			create_pop = {
-				culture = manipuri
-				size = 10002
-			}
-			create_pop = {
-				culture = assamese
-				pop_type = slaves
-				size = 51020
-			}
-			create_pop = {
-				culture = bengali
-				size = 80102
-			}
-			create_pop = {
-				culture = bengali
-				religion = hindu
-				size = 70120
-			}
-			create_pop = {
-				culture = british
-				size = 420
-				pop_type = bureaucrats
-			}
-			create_pop = {
-				culture = scottish
-				size = 140
-				pop_type = bureaucrats
-			}
-			create_pop = {
-				culture = naga
-				size = 123919
-			}
-		}
 		region_state:ASM = {
 			create_pop = {
 				culture = assamese
@@ -365,25 +327,47 @@
 				size = 7838
 			}
 		}
-		region_state:TIP = {
+		region_state:DS161 = {
 			create_pop = {
-				culture = lushai
-				size = 45102
+				culture = assamese
+				size = 341202
 			}
-		}
-		region_state:KKI = {
+			create_pop = {
+				culture = manipuri
+				size = 10002
+			}
+			create_pop = {
+				culture = assamese
+				pop_type = slaves
+				size = 51020
+			}
+			create_pop = {
+				culture = bengali
+				size = 80102
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 70120
+			}
+			create_pop = {
+				culture = british
+				size = 420
+				pop_type = bureaucrats
+			}
+			create_pop = {
+				culture = scottish
+				size = 140
+				pop_type = bureaucrats
+			}
 			create_pop = {
 				culture = lushai
 				size = 24591
 			}
-		}
-		region_state:MGH = {
 			create_pop = {
 				culture = naga
-				size = 62201
+				size = 123919
 			}
-		}
-		region_state:DS139 = {
 			create_pop = {
 				culture = manipuri
 				size = 206483
@@ -400,6 +384,14 @@
 			create_pop = {
 				culture = naga
 				size = 31354
+			}
+			create_pop = {
+				culture = naga
+				size = 62201
+			}
+			create_pop = {
+				culture = lushai
+				size = 45102
 			}
 			create_pop = {
 				culture = assamese
@@ -459,7 +451,7 @@
 				size = 1159
 			}
 		}
-		region_state:DS140 = {
+		region_state:DS162 = {
 			create_pop = {
 				culture = hindustani
 				religion = hindu
@@ -627,7 +619,7 @@
 				size = 9241
 			}
 		}
-		region_state:DS141 = {
+		region_state:DS163 = {
 			create_pop = {
 				culture = avadhi
 				religion = hindu
@@ -905,7 +897,7 @@
 				size = 144
 			}
 		}
-		region_state:DS142 = {
+		region_state:DS164 = {
 			create_pop = {
 				culture = gujarati
 				religion = hindu
@@ -1304,7 +1296,7 @@
 				size = 1700
 			}
 		}
-		region_state:DS143 = {
+		region_state:DS165 = {
 			create_pop = {
 				culture = rajput
 				size = 213759
@@ -1450,7 +1442,7 @@
 				size = 1202
 			}
 		}
-		region_state:DS144 = {
+		region_state:DS166 = {
 			create_pop = {
 				culture = kashmiri
 				size = 742402
@@ -1575,7 +1567,7 @@
 				size = 1800
 			}
 		}
-		region_state:DS145 = {
+		region_state:DS167 = {
 			create_pop = {
 				culture = panjabi
 				religion = sunni
@@ -1769,7 +1761,7 @@
 				size = 5014
 			}
 		}
-		region_state:DS146 = {
+		region_state:DS168 = {
 			create_pop = {
 				culture = marathi
 				size = 1302500
@@ -1957,7 +1949,7 @@
 				size = 2400
 			}
 		}
-		region_state:DS147 = {
+		region_state:DS169 = {
 			create_pop = {
 				culture = sindi
 				size = 1249896
@@ -2196,7 +2188,7 @@
 				size = 340
 			}
 		}
-		region_state:DS143 = {
+		region_state:DS165 = {
 			create_pop = {
 				culture = rajput
 				size = 263761
@@ -2480,7 +2472,7 @@
 				size = 460
 			}
 		}
-		region_state:DS148 = {
+		region_state:DS170 = {
 			create_pop = {
 				culture = sinhala
 				size = 543493
@@ -2603,7 +2595,7 @@
 		}
 	}
 	s:STATE_INDIAN_OCEAN_TERRITORY = {
-		region_state:DS100 = {
+		region_state:DS122 = {
 			create_pop = {
 				culture = french
 				size = 29992
@@ -2700,7 +2692,7 @@
 				size = 70
 			}
 		}
-		region_state:DS149 = {
+		region_state:DS171 = {
 			create_pop = {
 				culture = oriya
 				size = 28500
@@ -2786,7 +2778,7 @@
 				religion = animist
 			}
 		}
-		region_state:DS150 = {
+		region_state:DS172 = {
 			create_pop = {
 				culture = telegu
 				size = 2295020
@@ -2898,7 +2890,7 @@
 				size = 8005
 			}
 		}
-		region_state:DS151 = {
+		region_state:DS173 = {
 			create_pop = {
 				culture = kannada
 				size = 2677872
@@ -3011,7 +3003,7 @@
 				size = 4004
 			}
 		}
-		region_state:DS152 = {
+		region_state:DS174 = {
 			create_pop = {
 				culture = malayalam
 				size = 677588
@@ -3098,7 +3090,7 @@
 				size = 1430
 			}
 		}
-		region_state:DS153 = {
+		region_state:DS175 = {
 			create_pop = {
 				culture = tamil
 				size = 182284
@@ -3245,7 +3237,7 @@
 				size = 17879
 			}
 		}
-		region_state:DS150 = {
+		region_state:DS172 = {
 			create_pop = {
 				culture = telegu
 				size = 2431155
@@ -3330,7 +3322,7 @@
 				size = 6240
 			}
 		}
-		region_state:DS146 = {
+		region_state:DS168 = {
 			create_pop = {
 				culture = marathi
 				religion = catholic
@@ -3518,7 +3510,7 @@
 				size = 4240
 			}
 		}
-		region_state:DS150 = {
+		region_state:DS172 = {
 			create_pop = {
 				culture = telegu
 				size = 960075
@@ -3628,7 +3620,7 @@
 				size = 7859
 			}
 		}
-		region_state:DS194 = {
+		region_state:DS216 = {
 			create_pop = {
 				culture = bundeli
 				size = 548262
@@ -3700,7 +3692,7 @@
 				size = 1824
 			}
 		}
-		region_state:DS140 = {
+		region_state:DS162 = {
 			create_pop = {
 				culture = hindustani
 				size = 17962075
@@ -3802,7 +3794,7 @@
 				size = 983
 			}
 		}
-		region_state:DS145 = {
+		region_state:DS167 = {
 			create_pop = {
 				culture = panjabi
 				religion = hindu

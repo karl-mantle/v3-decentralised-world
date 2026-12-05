@@ -707,7 +707,7 @@
 		}
 	}
 	s:STATE_NENETSIA = {
-		region_state:DS184 = {
+		region_state:DS206 = {
 			create_pop = {
 				culture = russian
 				size = 6000
@@ -1152,7 +1152,7 @@
 				size = 4200
 			}
 		}
-		region_state:DS191 = {
+		region_state:DS213 = {
 			create_pop = {
 				culture = russian
 				size = 20500
@@ -1218,7 +1218,7 @@
 		}
 	}
 	s:STATE_ELIZAVETPOL = {
-		region_state:DS121 = {
+		region_state:DS143 = {
 			create_pop = {
 				culture = azerbaijani
 				size = 91660
@@ -1271,7 +1271,7 @@
 		}
 	}
 	s:STATE_KALMYKIA = {
-		region_state:DS190 = {
+		region_state:DS212 = {
 			create_pop = {
 				culture = kalmyk
 				size = 98810
@@ -1395,7 +1395,7 @@
 		}
 	}
 	s:STATE_CHUVASHIA = {
-		region_state:DS193 = {
+		region_state:DS215 = {
 			create_pop = {
 				culture = russian
 				size = 173968
@@ -1457,7 +1457,7 @@
 		}
 	}
 	s:STATE_UFA = {
-		region_state:DS127 = {
+		region_state:DS149 = {
 			create_pop = {
 				culture = bashkir
 				size = 112000
@@ -1495,7 +1495,7 @@
 		}
 	}
 	s:STATE_ALTAI = {
-		region_state:DS157 = {
+		region_state:DS179 = {
 			create_pop = {
 				culture = mongol
 				religion = animist

@@ -6,7 +6,7 @@
 				size = 85641
 			}
 		}
-		region_state:DS99 = {
+		region_state:DS121 = {
 			create_pop = {
 				culture = central_american
 				size = 274050
@@ -20,7 +20,7 @@
 		}
 	}
 	s:STATE_GUATEMALA = {
-		region_state:DS96 = {
+		region_state:DS118 = {
 			create_pop = {
 				culture = central_american
 				size = 105218
@@ -52,7 +52,7 @@
 		}
 	}
 	s:STATE_HONDURAS = {
-		region_state:DS99 = {
+		region_state:DS121 = {
 			create_pop = {
 				culture = central_american
 				size = 308163
@@ -98,7 +98,7 @@
 				size = 200
 			}
 		}
-		region_state:DS99 = {
+		region_state:DS121 = {
 			create_pop = {
 				culture = central_american
 				size = 227200
@@ -142,7 +142,7 @@
 		}
 	}
 	s:STATE_COSTA_RICA = {
-		region_state:DS99 = {
+		region_state:DS121 = {
 			create_pop = {
 				culture = central_american
 				size = 67194
@@ -156,7 +156,7 @@
 		}
 	}
 	s:STATE_PANAMA = {
-		region_state:DS99 = {
+		region_state:DS121 = {
 			create_pop = {
 				culture = central_american
 				size = 70234
@@ -217,7 +217,7 @@
 				size = 42
 			}
 		}
-		region_state:DS100 = {
+		region_state:DS122 = {
 			create_pop = {
 				culture = afro_antillean
 				size = 664659
@@ -249,7 +249,7 @@
 		}
 	}
 	s:STATE_SANTO_DOMINGO = {
-		region_state:DS101 = {
+		region_state:DS123 = {
 			create_pop = {
 				culture = afro_antillean
 				size = 4007
@@ -382,7 +382,7 @@
 				size = 6400
 			}
 		}
-		region_state:DS102 = {
+		region_state:DS124 = {
 			create_pop = {
 				culture = caribeno
 				size = 109322
@@ -403,7 +403,7 @@
 		}
 	}
 	s:STATE_BAHAMAS = {
-		region_state:DS103 = {
+		region_state:DS125 = {
 			create_pop = {
 				culture = british
 				size = 19200
@@ -421,7 +421,7 @@
 		}
 	}
 	s:STATE_WEST_INDIES = {
-		region_state:DS103 = {
+		region_state:DS125 = {
 			create_pop = {
 				culture = french
 				size = 22200
@@ -482,7 +482,7 @@
 		}
 	}
 	s:STATE_JAMAICA = {
-		region_state:DS103 = {
+		region_state:DS125 = {
 			create_pop = {
 				culture = afro_caribbean
 				size = 286877
@@ -535,7 +535,7 @@
 				size = 240
 			}
 		}
-		region_state:DS102 = {
+		region_state:DS124 = {
 			create_pop = {
 				culture = caribeno
 				size = 127690
@@ -572,7 +572,7 @@
 		}
 	}
 	s:STATE_EASTERN_CUBA = {
-		region_state:DS102 = {
+		region_state:DS124 = {
 			create_pop = {
 				culture = caribeno
 				size = 78491
@@ -593,7 +593,7 @@
 		}
 	}
 	s:STATE_CENTRAL_CUBA = {
-		region_state:DS102 = {
+		region_state:DS124 = {
 			create_pop = {
 				culture = caribeno
 				size = 100616
