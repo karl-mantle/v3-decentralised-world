@@ -55,6 +55,15 @@ COLONY_MIN_BASE_GROWTH = 0.01     # vanilla MIN_BASE_COLONIAL_GROWTH = 0.005
 COLONY_POP_MALUS = 0.05           # vanilla COLONY_SPEED_MALUS_PER_POPULATION_INCREMENT = 0.25
 COLONY_MAX_GROWTH = 0.04          # vanilla MAX_COLONIAL_GROWTH = 0.02 (per colony per day)
 COLONIAL_AFFAIRS_COST_MULT = -1.0 # Class 1/2 pay no bureaucracy for the Colonial Affairs institution
+# "Embrace Prosperity" decision (Class 1/2 and countries they release): a one-off boost that
+# fades each year. Year N uses the year-1 values times (1 - PROSPERITY_DECAY) ** (N - 1).
+PROSPERITY_YEARS = 15
+PROSPERITY_DECAY = 0.10
+PROSPERITY_MODIFIERS = {          # year-1 values
+    "state_colony_growth_speed_mult": 1.5,     # +150% colonisation rate
+    "state_standard_of_living_add": 10,        # +10 standard of living
+    "country_minting_add": 1000,               # minting
+}
 GOV_ADMIN_LEVEL = 1               # admin building for Class 1/2 tags that have Bureaucracy
 # statements stripped from vanilla global history to remove the 1836 historical situation
 HISTORY_GLOBAL_DROP = ("add_journal_entry", "add_contextless_journal_entry", "trigger_event",
@@ -436,6 +445,7 @@ def class_block(t, cls):
         lines.append("set_tax_level = %s" % c["tax_level"])
     if cls in (1, 2):
         lines.append("add_modifier = { name = dw_frontier_charter }")
+        lines.append("set_variable = dw_centralised")   # unlocks the dw decisions; passed on to released countries
     return "\tc:%s ?= {\n%s\n\t}" % (t, "\n".join("\t\t" + l for l in lines))
 
 
@@ -460,6 +470,110 @@ write("common/defines/zz_dw_defines.txt",
       "NPops = {\n\tMIN_BASE_COLONIAL_GROWTH = %s\n\tCOLONY_SPEED_MALUS_PER_POPULATION_INCREMENT = %s\n"
       "\tMAX_COLONIAL_GROWTH = %s\n}\n"
       % (COLONY_MIN_BASE_GROWTH, COLONY_POP_MALUS, COLONY_MAX_GROWTH))
+
+# ---------------------------------------------------------------- decisions
+# Prosperity modifiers: one static modifier per year, swapped yearly by the dw_prosperity_step on_action
+prosperity_mods = []
+for n in range(1, PROSPERITY_YEARS + 1):
+    f = (1 - PROSPERITY_DECAY) ** (n - 1)
+    body = "".join("\t%s = %s\n" % (k, round(v * f, 3)) for k, v in PROSPERITY_MODIFIERS.items())
+    prosperity_mods.append("dw_prosperity_%d = {\n\ticon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds\n%s}\n" % (n, body))
+with open(os.path.join(MOD, "common/static_modifiers/zz_dw_static_modifiers.txt"), "a", encoding="utf-8", newline="\n") as fh:
+    fh.write("\n" + "\n".join(prosperity_mods))
+
+write("common/decisions/zz_dw_decisions.txt", """# Embrace Prosperity: once per country, PROSPERITY_YEARS years of fading bonuses
+dw_embrace_prosperity_decision = {
+	is_shown = {
+		has_variable = dw_centralised
+		NOT = { has_variable = dw_prosperity_taken }
+	}
+	possible = {
+		has_variable = dw_centralised
+	}
+	when_taken = {
+		set_variable = dw_prosperity_taken
+		set_variable = { name = dw_prosperity_active years = %(years)d }
+		set_variable = { name = dw_prosperity_year value = 1 }
+		add_modifier = { name = dw_prosperity_1 days = 400 }
+		trigger_event = { on_action = dw_prosperity_step years = 1 }
+	}
+	ai_chance = { value = 1000 }
+}
+
+# While prosperous: incorporate every owned state at once
+dw_incorporate_states_decision = {
+	is_shown = {
+		has_variable = dw_prosperity_active
+	}
+	possible = {
+		any_scope_state = { is_incorporated = no }
+	}
+	when_taken = {
+		every_scope_state = {
+			limit = { is_incorporated = no }
+			set_state_type = incorporated
+		}
+	}
+	ai_chance = { value = 1000 }
+}
+
+# Once per country: claim every state region that is a homeland of our primary cultures
+dw_homeland_claims_decision = {
+	is_shown = {
+		has_variable = dw_centralised
+		NOT = { has_variable = dw_homeland_claims_taken }
+	}
+	possible = {
+		has_variable = dw_centralised
+	}
+	when_taken = {
+		set_variable = dw_homeland_claims_taken
+		every_state = {
+			limit = {
+				is_homeland_of_country_cultures = ROOT
+				NOT = { owner = ROOT }
+			}
+			state_region = { add_claim = ROOT }
+		}
+	}
+	ai_chance = { value = 1000 }
+}
+""" % {"years": PROSPERITY_YEARS})
+
+step = ["dw_prosperity_step = {", "\teffect = {",
+        "\t\tchange_variable = { name = dw_prosperity_year add = 1 }"]
+step += ["\t\tif = { limit = { has_modifier = dw_prosperity_%d } remove_modifier = dw_prosperity_%d }" % (n, n)
+         for n in range(1, PROSPERITY_YEARS + 1)]
+step += ["\t\tif = { limit = { var:dw_prosperity_year = %d } add_modifier = { name = dw_prosperity_%d days = 400 } }" % (n, n)
+         for n in range(2, PROSPERITY_YEARS + 1)]
+step += ["\t\tif = {", "\t\t\tlimit = { var:dw_prosperity_year <= %d }" % PROSPERITY_YEARS,
+         "\t\t\ttrigger_event = { on_action = dw_prosperity_step years = 1 }",
+         "\t\t}", "\t\telse = { remove_variable = dw_prosperity_year }", "\t}", "}"]
+released = "\n".join("%s = {\n\ton_actions = { dw_on_country_released }\n}" % k for k in (
+    "on_country_released_as_independent", "on_country_released_as_own_subject",
+    "on_country_released_as_overlord_subject", "on_country_released_as_company_subject"))
+write("common/on_actions/zz_dw_on_actions.txt", released + """
+
+# Root = releasing country, scope:target = released country.
+# A country released by a centralised (Class 1/2-descended) country gets the dw decisions and,
+# if the releaser has it, the Frontier Charter. It starts with its own unused decisions.
+dw_on_country_released = {
+	effect = {
+		if = {
+			limit = { has_variable = dw_centralised }
+			scope:target ?= { set_variable = dw_centralised }
+		}
+		if = {
+			limit = {
+				has_modifier = dw_frontier_charter
+				scope:target ?= { NOT = { has_modifier = dw_frontier_charter } }
+			}
+			scope:target ?= { add_modifier = { name = dw_frontier_charter } }
+		}
+	}
+}
+
+""" + "\n".join(step) + "\n")
 
 # ---------------------------------------------------------------- wipes
 WIPES = {
@@ -525,6 +639,19 @@ for t in ds_tags:
     loc += [' %s: "%s"' % (t, n), ' %s_ADJ: "%s"' % (t, adj), ' %s_FLAVOR_TEXT: "$DECENTRALIZED_FLAVOR_TEXT$"' % t]
 loc += [' dw_frontier_charter: "Frontier Charter"',
         ' dw_frontier_charter_desc: "Our people have been granted broad licence to settle the lands beyond our borders."']
+loc += [
+    ' dw_embrace_prosperity_decision: "Embrace Prosperity"',
+    ' dw_embrace_prosperity_decision_desc: "Throw open the granaries and the mints. For %d years our nation will grow and settle as never before, though the boom fades a little each year. This can only be done once."' % PROSPERITY_YEARS,
+    ' dw_embrace_prosperity_decision_tooltip: "Grants %d years of Prosperity, weakening by %d%% each year."' % (PROSPERITY_YEARS, round(PROSPERITY_DECAY * 100)),
+    ' dw_incorporate_states_decision: "Incorporate Our Lands"',
+    ' dw_incorporate_states_decision_desc: "While prosperity lasts, we can bring all our unincorporated lands fully into the nation."',
+    ' dw_incorporate_states_decision_tooltip: "All our unincorporated states become incorporated."',
+    ' dw_homeland_claims_decision: "Claim Our Homelands"',
+    ' dw_homeland_claims_decision_desc: "Declare that every homeland of our people belongs within our borders. This can only be done once."',
+    ' dw_homeland_claims_decision_tooltip: "We gain a claim on every state that is a homeland of our primary cultures."',
+]
+loc += [' dw_prosperity_%d: "Prosperity (Year %d)"' % (n, n) for n in range(1, PROSPERITY_YEARS + 1)]
+loc += [' dw_prosperity_%d_desc: "A boom of settlement and wealth, fading with each passing year."' % n for n in range(1, PROSPERITY_YEARS + 1)]
 write("localization/english/dw_l_english.yml", "\n".join(loc) + "\n")
 
 # vanilla history files that mention a replaced tag and weren't generated above: override them

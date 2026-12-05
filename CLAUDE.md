@@ -34,6 +34,12 @@ After regenerating, check the diff of the output and the report.
 - Starting diplomacy, treaties, power blocs, armies, lobbies and historical trade are wiped.
 - **No 1836 historical situation**: global-history journals, events, radicals, debts, modifiers, truces and involvement are stripped (`HISTORY_GLOBAL_DROP`). Generic auto-activating JEs (urbanisation, prestige goods, ideologies) and later tag-specific JEs are left alone.
 
+## Decisions (common/decisions/zz_dw_decisions.txt, on_actions in zz_dw_on_actions.txt)
+- Class 1/2 tags get the `dw_centralised` variable in history. A country released by a `dw_centralised` country gets it too, and also gets `dw_frontier_charter` if the releaser has it. The release on_actions hook in through `on_actions = { dw_on_country_released }`, so vanilla on_actions aren't overridden. Revolutions and secessions don't get it.
+- **Embrace Prosperity** (`dw_centralised`, once per country, AI always takes it): `PROSPERITY_YEARS` (15) yearly static modifiers `dw_prosperity_N`. Year N = year-1 values × 0.9^(N-1) (`PROSPERITY_DECAY`, multiplicative). The year-1 values are in `PROSPERITY_MODIFIERS`: +150% colony speed, +10 SoL, +1000 minting. The `dw_prosperity_step` on_action swaps the modifier each year.
+- **Incorporate Our Lands**: shown while `dw_prosperity_active` (15 years). It incorporates every unincorporated owned state. AI always takes it.
+- **Claim Our Homelands** (`dw_centralised`, once, AI always takes it): claims every state region that has a state with `is_homeland_of_country_cultures = ROOT` and isn't owned by the taker.
+
 ## Colonisation tuning
 Goal: every Class 1/2 country should actually expand. Vanilla colonial growth is per 1000 incorporated pops (tiny for a one-province country, so it sits at `MIN_BASE_COLONIAL_GROWTH`), and colonies slow down a lot in populous states (`COLONY_SPEED_MALUS_PER_POPULATION_INCREMENT`). The knobs are `COLONY_*` in the script settings: the `dw_frontier_charter` modifier (creation factor, +100% speed, and free Colonial Affairs via `COLONIAL_AFFAIRS_COST_MULT = -1`) plus `common/defines/zz_dw_defines.txt` (min base growth 0.01, population malus 0.05, per-colony cap `MAX_COLONIAL_GROWTH` 0.04 instead of 0.02). These values were picked by hand, so expect to tune them after playtests.
 
