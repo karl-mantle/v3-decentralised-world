@@ -1,26 +1,2 @@
 ﻿BUILDINGS = {
-	s:STATE_URAL = {
-	}
-	s:STATE_CHELYABINSK = {
-	}
-	s:STATE_TOMSK = {
-	}
-	s:STATE_TUVA = {
-	}
-	s:STATE_TOBOLSK = {
-	}
-	s:STATE_UPPER_YENISEYSK = {
-	}
-	s:STATE_OB = {
-	}
-	s:STATE_KAMCHATKA = {
-	}
-	s:STATE_OKHOTSK = {
-	}
-	s:STATE_YAKUTSK = {
-	}
-	s:STATE_TRANS_BAIKAL = {
-	}
-	s:STATE_IRKUTSK = {
-	}
 }

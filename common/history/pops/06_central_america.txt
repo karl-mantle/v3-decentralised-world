@@ -1,21 +1,9 @@
 ﻿POPS = {
 	s:STATE_SAN_SALVADOR = {
-		region_state:UCA = {
-			create_pop = {
-				culture = central_american
-				size = 85641
-			}
-		}
 		region_state:DS121 = {
 			create_pop = {
 				culture = central_american
-				size = 274050
-			}
-		}
-		region_state:ELS = {
-			create_pop = {
-				culture = central_american
-				size = 68513
+				size = 428204
 			}
 		}
 	}
@@ -23,7 +11,7 @@
 		region_state:DS118 = {
 			create_pop = {
 				culture = central_american
-				size = 105218
+				size = 164404
 			}
 			create_pop = {
 				culture = mayan
@@ -38,70 +26,24 @@
 				size = 104
 			}
 		}
-		region_state:ALT = {
-			create_pop = {
-				culture = central_american
-				size = 32881
-			}
-		}
-		region_state:GUA = {
-			create_pop = {
-				culture = central_american
-				size = 26305
-			}
-		}
 	}
 	s:STATE_HONDURAS = {
 		region_state:DS121 = {
 			create_pop = {
 				culture = central_american
-				size = 308163
+				size = 385204
 			}
 			create_pop = {
 				culture = miskito
 				size = 3000
 			}
 		}
-		region_state:HON = {
-			create_pop = {
-				culture = central_american
-				size = 77041
-			}
-		}
 	}
 	s:STATE_NICARAGUA = {
-		region_state:MKT = {
-			create_pop = {
-				culture = miskito
-				size = 6000
-			}
-			create_pop = {
-				culture = miskito
-				religion = protestant
-				size = 2000
-			}
-			create_pop = {
-				culture = afro_caribbean
-				size = 4000
-			}
-			create_pop = {
-				culture = afro_caribeno
-				size = 100
-			}
-			create_pop = {
-				culture = british
-				size = 100
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = afro_caribeno
-				size = 200
-			}
-		}
 		region_state:DS121 = {
 			create_pop = {
 				culture = central_american
-				size = 227200
+				size = 284000
 			}
 			create_pop = {
 				culture = miskito
@@ -109,35 +51,29 @@
 			}
 			create_pop = {
 				culture = miskito
-				size = 24000
+				size = 30000
 			}
 			create_pop = {
 				culture = miskito
 				religion = protestant
-				size = 8000
+				size = 10000
 			}
 			create_pop = {
 				culture = afro_caribbean
-				size = 16000
+				size = 20000
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 400
+				size = 500
 			}
 			create_pop = {
 				culture = british
-				size = 400
+				size = 500
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 800
-			}
-		}
-		region_state:NIC = {
-			create_pop = {
-				culture = central_american
-				size = 56800
+				size = 1000
 			}
 		}
 	}
@@ -145,13 +81,7 @@
 		region_state:DS121 = {
 			create_pop = {
 				culture = central_american
-				size = 67194
-			}
-		}
-		region_state:COS = {
-			create_pop = {
-				culture = central_american
-				size = 16798
+				size = 83992
 			}
 		}
 	}
@@ -159,7 +89,7 @@
 		region_state:DS121 = {
 			create_pop = {
 				culture = central_american
-				size = 70234
+				size = 87792
 			}
 			create_pop = {
 				culture = afro_caribeno
@@ -179,72 +109,36 @@
 				size = 4000
 			}
 		}
-		region_state:PNM = {
-			create_pop = {
-				culture = central_american
-				size = 17558
-			}
-		}
 	}
 	s:STATE_HAITI = {
-		region_state:HAI = {
-			create_pop = {
-				culture = afro_antillean
-				size = 166165
-			}
-			create_pop = {
-				culture = afro_antillean
-				size = 1612
-			}
-			create_pop = {
-				culture = afro_caribeno
-				size = 2709
-			}
-			create_pop = {
-				culture = caribeno
-				size = 1024
-			}
-			create_pop = {
-				culture = spanish
-				size = 24
-			}
-			create_pop = {
-				culture = polish
-				size = 78
-			}
-			create_pop = {
-				culture = afro_american
-				size = 42
-			}
-		}
 		region_state:DS122 = {
 			create_pop = {
 				culture = afro_antillean
-				size = 664659
+				size = 830824
 			}
 			create_pop = {
 				culture = afro_antillean
-				size = 6448
+				size = 8060
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 10834
+				size = 13543
 			}
 			create_pop = {
 				culture = caribeno
-				size = 4096
+				size = 5120
 			}
 			create_pop = {
 				culture = spanish
-				size = 97
+				size = 121
 			}
 			create_pop = {
 				culture = polish
-				size = 312
+				size = 390
 			}
 			create_pop = {
 				culture = afro_american
-				size = 170
+				size = 212
 			}
 		}
 	}
@@ -256,41 +150,41 @@
 			}
 			create_pop = {
 				culture = caribeno
-				size = 67301
+				size = 84126
 			}
 			create_pop = {
 				culture = caribeno
 				pop_type = clergymen
-				size = 1600
-			}
-			create_pop = {
-				culture = caribeno
-				pop_type = bureaucrats
-				size = 1600
-			}
-			create_pop = {
-				culture = caribeno
-				pop_type = soldiers
-				size = 8000
-			}
-			create_pop = {
-				culture = caribeno
-				pop_type = clerks
 				size = 2000
 			}
 			create_pop = {
 				culture = caribeno
+				pop_type = bureaucrats
+				size = 2000
+			}
+			create_pop = {
+				culture = caribeno
+				pop_type = soldiers
+				size = 10000
+			}
+			create_pop = {
+				culture = caribeno
+				pop_type = clerks
+				size = 2500
+			}
+			create_pop = {
+				culture = caribeno
 				religion = protestant
-				size = 810
+				size = 1013
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 11917
+				size = 14896
 			}
 			create_pop = {
 				culture = afro_caribeno
 				pop_type = soldiers
-				size = 4000
+				size = 5000
 			}
 			create_pop = {
 				culture = spanish
@@ -321,84 +215,25 @@
 				size = 2154
 			}
 		}
-		region_state:DOM = {
-			create_pop = {
-				culture = caribeno
-				size = 16825
-			}
-			create_pop = {
-				culture = caribeno
-				pop_type = clergymen
-				size = 400
-			}
-			create_pop = {
-				culture = caribeno
-				pop_type = bureaucrats
-				size = 400
-			}
-			create_pop = {
-				culture = caribeno
-				pop_type = soldiers
-				size = 2000
-			}
-			create_pop = {
-				culture = caribeno
-				pop_type = clerks
-				size = 500
-			}
-			create_pop = {
-				culture = caribeno
-				religion = protestant
-				size = 203
-			}
-			create_pop = {
-				culture = afro_caribeno
-				size = 2979
-			}
-			create_pop = {
-				culture = afro_caribeno
-				pop_type = soldiers
-				size = 1000
-			}
-		}
 	}
 	s:STATE_PUERTO_RICO = {
-		region_state:PCO = {
-			create_pop = {
-				culture = caribeno
-				size = 27331
-			}
-			create_pop = {
-				culture = afro_caribeno
-				size = 24022
-			}
-			create_pop = {
-				culture = spanish
-				size = 1181
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = afro_caribeno
-				size = 6400
-			}
-		}
 		region_state:DS124 = {
 			create_pop = {
 				culture = caribeno
-				size = 109322
+				size = 136653
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 96087
+				size = 120109
 			}
 			create_pop = {
 				culture = spanish
-				size = 4723
+				size = 5904
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 25602
+				size = 32002
 			}
 		}
 	}
@@ -410,13 +245,7 @@
 			}
 			create_pop = {
 				culture = afro_caribbean
-				size = 80320
-			}
-		}
-		region_state:BAH = {
-			create_pop = {
-				culture = afro_caribbean
-				size = 20080
+				size = 100400
 			}
 		}
 	}
@@ -485,89 +314,48 @@
 		region_state:DS125 = {
 			create_pop = {
 				culture = afro_caribbean
-				size = 286877
+				size = 358596
 			}
 			create_pop = {
 				culture = british
 				size = 23040
 			}
 		}
-		region_state:JAM = {
-			create_pop = {
-				culture = afro_caribbean
-				size = 71719
-			}
-		}
 	}
 	s:STATE_WESTERN_CUBA = {
-		region_state:CUB = {
-			create_pop = {
-				culture = caribeno
-				size = 31922
-			}
-			create_pop = {
-				culture = afro_caribeno
-				size = 7824
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = afro_caribeno
-				size = 35907
-			}
-			create_pop = {
-				culture = spanish
-				size = 3000
-			}
-			create_pop = {
-				culture = galician
-				size = 1200
-			}
-			create_pop = {
-				culture = catalan
-				size = 400
-			}
-			create_pop = {
-				culture = basque
-				size = 600
-			}
-			create_pop = {
-				culture = han
-				size = 240
-			}
-		}
 		region_state:DS124 = {
 			create_pop = {
 				culture = caribeno
-				size = 127690
+				size = 159612
 			}
 			create_pop = {
 				culture = afro_caribeno
-				size = 31298
+				size = 39122
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 143629
+				size = 179536
 			}
 			create_pop = {
 				culture = spanish
-				size = 12000
+				size = 15000
 			}
 			create_pop = {
 				culture = galician
-				size = 4800
+				size = 6000
 			}
 			create_pop = {
 				culture = catalan
-				size = 1600
+				size = 2000
 			}
 			create_pop = {
 				culture = basque
-				size = 2400
+				size = 3000
 			}
 			create_pop = {
 				culture = han
-				size = 960
+				size = 1200
 			}
 		}
 	}

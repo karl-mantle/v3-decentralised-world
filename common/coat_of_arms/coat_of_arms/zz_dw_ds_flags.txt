@@ -1,0 +1,1089 @@
+﻿DS01 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 223 41 88 }
+}
+
+DS02 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 264 42 56 }
+}
+
+DS03 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 332 49 53 }
+}
+
+DS04 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 131 36 68 }
+}
+
+DS05 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 356 69 55 }
+}
+
+DS06 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 332 64 80 }
+}
+
+DS07 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 14 33 82 }
+}
+
+DS08 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 229 33 68 }
+}
+
+DS09 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 321 40 61 }
+}
+
+DS10 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 308 55 81 }
+}
+
+DS11 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 208 51 61 }
+}
+
+DS12 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 211 26 87 }
+}
+
+DS13 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 12 92 62 }
+}
+
+DS14 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 70 39 89 }
+}
+
+DS15 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 148 40 77 }
+}
+
+DS16 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 189 57 77 }
+}
+
+DS17 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 335 42 80 }
+}
+
+DS18 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 194 75 67 }
+}
+
+DS19 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 99 47 72 }
+}
+
+DS20 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 81 54 60 }
+}
+
+DS21 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 100 47 55 }
+}
+
+DS22 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 216 38 39 }
+}
+
+DS23 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 270 34 46 }
+}
+
+DS24 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 318 60 60 }
+}
+
+DS25 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 119 41 81 }
+}
+
+DS26 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 147 63 74 }
+}
+
+DS27 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 123 42 64 }
+}
+
+DS28 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 323 64 82 }
+}
+
+DS29 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 92 52 66 }
+}
+
+DS30 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 359 37 60 }
+}
+
+DS31 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 314 63 77 }
+}
+
+DS32 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 1 67 71 }
+}
+
+DS33 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 166 50 67 }
+}
+
+DS34 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 249 51 82 }
+}
+
+DS35 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 98 64 64 }
+}
+
+DS36 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 72 45 68 }
+}
+
+DS37 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 89 63 73 }
+}
+
+DS38 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 224 64 88 }
+}
+
+DS39 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 349 69 69 }
+}
+
+DS40 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 98 53 80 }
+}
+
+DS41 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 38 58 79 }
+}
+
+DS42 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 3 68 76 }
+}
+
+DS43 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 146 44 68 }
+}
+
+DS44 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 157 67 60 }
+}
+
+DS45 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 199 67 85 }
+}
+
+DS46 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 252 59 84 }
+}
+
+DS47 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 205 68 66 }
+}
+
+DS48 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 216 44 56 }
+}
+
+DS49 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 212 38 65 }
+}
+
+DS50 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 56 50 89 }
+}
+
+DS51 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 68 46 64 }
+}
+
+DS52 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 346 37 64 }
+}
+
+DS53 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 341 52 64 }
+}
+
+DS54 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 228 46 55 }
+}
+
+DS55 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 218 41 83 }
+}
+
+DS56 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 221 37 85 }
+}
+
+DS57 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 242 55 59 }
+}
+
+DS58 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 334 41 65 }
+}
+
+DS59 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 6 64 63 }
+}
+
+DS60 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 61 41 82 }
+}
+
+DS61 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 88 36 80 }
+}
+
+DS62 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 114 67 77 }
+}
+
+DS63 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 186 35 85 }
+}
+
+DS64 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 233 56 69 }
+}
+
+DS65 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 83 38 65 }
+}
+
+DS66 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 319 68 72 }
+}
+
+DS67 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 350 44 82 }
+}
+
+DS68 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 183 54 56 }
+}
+
+DS69 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 38 61 86 }
+}
+
+DS70 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 230 47 85 }
+}
+
+DS71 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 15 42 55 }
+}
+
+DS72 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 45 58 89 }
+}
+
+DS73 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 349 66 55 }
+}
+
+DS74 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 68 51 86 }
+}
+
+DS75 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 119 35 84 }
+}
+
+DS76 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 159 39 67 }
+}
+
+DS77 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 272 48 85 }
+}
+
+DS78 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 90 39 78 }
+}
+
+DS79 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 161 63 60 }
+}
+
+DS80 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 219 59 89 }
+}
+
+DS81 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 98 40 56 }
+}
+
+DS82 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 9 61 61 }
+}
+
+DS83 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 237 41 59 }
+}
+
+DS84 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 264 40 56 }
+}
+
+DS85 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 141 37 86 }
+}
+
+DS86 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 333 63 85 }
+}
+
+DS87 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 20 40 63 }
+}
+
+DS88 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 161 67 79 }
+}
+
+DS89 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 194 56 86 }
+}
+
+DS90 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 145 50 79 }
+}
+
+DS91 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 77 58 65 }
+}
+
+DS92 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 152 69 73 }
+}
+
+DS93 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 278 65 59 }
+}
+
+DS94 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 2 53 68 }
+}
+
+DS95 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 227 68 58 }
+}
+
+DS96 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 7 57 83 }
+}
+
+DS97 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 34 84 75 }
+}
+
+DS98 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 126 52 75 }
+}
+
+DS99 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 33 55 80 }
+}
+
+DS100 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 125 52 70 }
+}
+
+DS101 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 197 43 92 }
+}
+
+DS102 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 76 41 42 }
+}
+
+DS103 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 344 40 66 }
+}
+
+DS104 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 158 54 64 }
+}
+
+DS105 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 46 45 66 }
+}
+
+DS106 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 249 68 64 }
+}
+
+DS107 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 291 54 85 }
+}
+
+DS108 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 83 72 57 }
+}
+
+DS109 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 108 48 59 }
+}
+
+DS110 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 220 43 65 }
+}
+
+DS111 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 41 63 86 }
+}
+
+DS112 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 219 52 71 }
+}
+
+DS113 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 154 64 67 }
+}
+
+DS114 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 21 69 78 }
+}
+
+DS115 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 358 52 78 }
+}
+
+DS116 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 151 47 61 }
+}
+
+DS117 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 23 42 56 }
+}
+
+DS118 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 83 55 71 }
+}
+
+DS119 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 22 66 79 }
+}
+
+DS120 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 70 68 62 }
+}
+
+DS121 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 57 53 76 }
+}
+
+DS122 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 261 35 66 }
+}
+
+DS123 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 26 47 80 }
+}
+
+DS124 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 84 48 59 }
+}
+
+DS125 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 251 40 55 }
+}
+
+DS126 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 163 50 80 }
+}
+
+DS127 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 280 36 72 }
+}
+
+DS128 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 34 68 66 }
+}
+
+DS129 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 321 46 68 }
+}
+
+DS130 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 182 46 67 }
+}
+
+DS131 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 225 34 52 }
+}
+
+DS132 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 26 76 76 }
+}
+
+DS133 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 318 42 62 }
+}
+
+DS134 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 152 40 82 }
+}
+
+DS135 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 82 47 85 }
+}
+
+DS136 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 126 36 57 }
+}
+
+DS137 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 25 37 76 }
+}
+
+DS138 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 168 50 88 }
+}
+
+DS139 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 147 53 73 }
+}
+
+DS140 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 61 43 63 }
+}
+
+DS141 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 285 60 76 }
+}
+
+DS142 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 314 57 62 }
+}
+
+DS143 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 106 41 83 }
+}
+
+DS144 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 242 58 79 }
+}
+
+DS145 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 11 80 78 }
+}
+
+DS146 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 106 36 34 }
+}
+
+DS147 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 171 37 63 }
+}
+
+DS148 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 210 52 81 }
+}
+
+DS149 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 332 68 85 }
+}
+
+DS150 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 324 53 59 }
+}
+
+DS151 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 296 40 65 }
+}
+
+DS152 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 289 60 79 }
+}
+
+DS153 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 273 44 61 }
+}
+
+DS154 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 355 54 57 }
+}
+
+DS155 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 133 49 86 }
+}
+
+DS156 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 280 53 68 }
+}
+
+DS157 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 46 35 52 }
+}
+
+DS158 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 141 36 55 }
+}
+
+DS159 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 204 38 75 }
+}
+
+DS160 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 247 51 68 }
+}
+
+DS161 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 39 35 65 }
+}
+
+DS162 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 3 69 76 }
+}
+
+DS163 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 127 55 80 }
+}
+
+DS164 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 265 69 77 }
+}
+
+DS165 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 18 68 77 }
+}
+
+DS166 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 221 38 86 }
+}
+
+DS167 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 215 43 68 }
+}
+
+DS168 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 191 42 68 }
+}
+
+DS169 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 67 38 57 }
+}
+
+DS170 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 154 51 77 }
+}
+
+DS171 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 63 50 85 }
+}
+
+DS172 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 261 62 71 }
+}
+
+DS173 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 203 54 74 }
+}
+
+DS174 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 210 43 58 }
+}
+
+DS175 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 72 64 69 }
+}
+
+DS176 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 14 75 75 }
+}
+
+DS177 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 221 23 43 }
+}
+
+DS178 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 249 62 75 }
+}
+
+DS179 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 202 52 61 }
+}
+
+DS180 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 107 52 63 }
+}
+
+DS181 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 50 64 91 }
+}
+
+DS182 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 186 61 77 }
+}
+
+DS183 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 125 66 67 }
+}
+
+DS184 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 194 64 87 }
+}
+
+DS185 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 316 59 72 }
+}
+
+DS186 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 169 69 80 }
+}
+
+DS187 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 158 58 71 }
+}
+
+DS188 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 307 66 86 }
+}
+
+DS189 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 196 38 86 }
+}
+
+DS190 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 88 50 63 }
+}
+
+DS191 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 296 56 62 }
+}
+
+DS192 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 235 69 65 }
+}
+
+DS193 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 128 61 73 }
+}
+
+DS194 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 6 46 72 }
+}
+
+DS195 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 294 65 81 }
+}
+
+DS196 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 265 57 75 }
+}
+
+DS197 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 346 57 82 }
+}
+
+DS198 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 229 35 87 }
+}
+
+DS199 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 252 55 85 }
+}
+
+DS200 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 56 60 64 }
+}
+
+DS201 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 192 40 76 }
+}
+
+DS202 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 11 55 70 }
+}
+
+DS203 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 259 44 73 }
+}
+
+DS204 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 332 60 70 }
+}
+
+DS205 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 117 54 68 }
+}
+
+DS206 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 250 38 58 }
+}
+
+DS207 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 166 49 56 }
+}
+
+DS208 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 175 39 76 }
+}
+
+DS209 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 199 32 81 }
+}
+
+DS210 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 99 56 68 }
+}
+
+DS211 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 17 37 73 }
+}
+
+DS212 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 43 99 98 }
+}
+
+DS213 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 160 80 24 }
+}
+
+DS214 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 58 74 80 }
+}
+
+DS215 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 30 98 98 }
+}
+
+DS216 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 251 37 85 }
+}
+
+DS217 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 96 55 64 }
+}
+
+DS218 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 105 67 71 }
+}

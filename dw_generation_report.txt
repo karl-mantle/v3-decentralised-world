@@ -1,973 +1,231 @@
 Decentralised World - generation report
 
-C-tags (single province): 291
-New DS tags (one per majority culture): 218 (DS01 .. DS218), covering 676 states
+Class 1 (recognised): ENG
+Class 2 (unrecognised): CHI
+Class 3 (decentralised, one per majority culture): 218 (DS01 .. DS218), covering 676 states
 
-C-tag capitals (tag, state, province, own vanilla capital?):
-  ABK  STATE_GREATER_CAUCASUS           x40D001  
-  ABU  STATE_ABU_DHABI                  x65A581  
-  ACE  STATE_ACEH                       x1C8420  
-  AGC  STATE_MOCAMBIQUE                 xA8A6DE  
-  AIT  STATE_CONSTANTINE                x3A0E38  
-  ALK  STATE_ALASKA                     xD82BF2  
-  ALW  STATE_RAJPUTANA                  x82B440  
-  ANH  STATE_ANHALT                     x8A448C  
-  ANK  STATE_UGANDA                     x7183C4  
-  ARB  STATE_KHUZESTAN                  x55D475  
-  ARG  STATE_BUENOS_AIRES               x365A5B  
-  ARS  STATE_OROMIA                     x91C70C  
-  ASH  STATE_GOLD_COAST                 x6A6B14  
-  ASM  STATE_ASSAM                      x3FD07D  
-  AUS  STATE_AUSTRIA                    x316141  
-  AWA  STATE_AWADH                      x7D9692  
-  AWS  STATE_GONDER                     xB93109  
-  BAD  STATE_BADEN                      xE0A2B9  
-  BAG  STATE_BUNDELKHAND                x355332  
-  BAL  STATE_SUNDA_ISLANDS              x5ABA94  
-  BAS  STATE_CENTRAL_PROVINCES          x8ECE82  
-  BAV  STATE_BAVARIA                    xE76994  
-  BCE  STATE_CEYLON                     x23CE5A  
-  BEL  STATE_FLANDERS                   x018061  
-  BEN  STATE_BENIN                      xF1E4DA  
-  BER  STATE_GUJARAT                    x90B589  
-  BGI  STATE_WADDAI                     x9B7EB0  
-  BGM  STATE_GONDER                     xDF2090  <- defined capital STATE_AMHARA not owned
-  BHN  STATE_ABU_DHABI                  x505AE0  
-  BHO  STATE_MALWA                      x51E979  
-  BHU  STATE_EASTERN_HIMALAYAS          xDA7F32  
-  BHV  STATE_GUJARAT                    x697511  
-  BHW  STATE_PUNJAB                     x19E5C0  
-  BIC  STATE_WEST_BENGAL                x89538D  
-  BIK  STATE_RAJPUTANA                  x53A30A  
-  BKH  STATE_URALSK                     x024FEF  
-  BLG  STATE_EAST_BORNEO                xAC440F  
-  BNJ  STATE_EAST_BORNEO                xDB778E  
-  BNY  STATE_UGANDA                     x7CE297  
-  BOL  STATE_LA_PAZ                     xDE2B7D  
-  BOR  STATE_BORNU                      xAEED3D  
-  BRA  STATE_BRUNSWICK                  xA61E6E  
-  BRD  STATE_TANGANYIKA                 x16915A  
-  BRE  STATE_ELBE                       x68BE66  
-  BRG  STATE_HAUSALAND                  xF0DC5B  
-  BRU  STATE_NORTH_BORNEO               x800170  
-  BRZ  STATE_RIO_DE_JANEIRO             x96ACE0  
-  BST  STATE_ZULULAND                   xF06050  
-  BTN  STATE_CELEBES                    xF0B767  
-  BUG  STATE_UGANDA                     xA9859E  
-  BUK  STATE_UZBEKIA                    xD056DC  
-  BUN  STATE_BUNDELKHAND                x5272B3  
-  BUR  STATE_MANDALAY                   x620442  
-  CAM  STATE_CAMBODIA                   xD45279  
-  CHC  STATE_NORTH_CAUCASUS             x019041  
-  CHI  STATE_BEIJING                    x9BB46B  
-  CHL  STATE_SANTIAGO                   x73C0F8  
-  CHP  STATE_LAOS                       xC8AFB5  
-  CHT  STATE_PASHTUNISTAN               xAFD189  
-  CIR  STATE_KUBAN                      x9809B7  
-  CLM  STATE_CUNDINAMARCA               x6E10FF  
-  CMI  STATE_CHIANG_MAI                 xAB195B  
-  COB  STATE_SAXONY                     x66FE0A  
-  COC  STATE_TRAVANCORE                 xE4EB67  
-  CON  STATE_CONSTANTINE                x1AF7B7  
-  COO  STATE_WEST_BENGAL                x13A493  <- defined capital STATE_EAST_BENGAL not owned
-  CRO  STATE_CROATIA                    x71A041  
-  CUB  STATE_WESTERN_CUBA               xFCDEED  
-  DAH  STATE_DAHOMEY                    x01A011  
-  DAI  STATE_ANNAM                      xB070A0  
-  DEI  STATE_WEST_JAVA                  x5CC6B6  
-  DEN  STATE_ZEALAND                    x7F0BF0  
-  DFR  STATE_DARFUR                     x89EB91  
-  DHA  STATE_GUJARAT                    x4EB354  
-  ECU  STATE_ECUADOR                    x92111D  
-  EGY  STATE_LOWER_EGYPT                xC09060  
-  ENG  STATE_HOME_COUNTIES              x7543C8  
-  EZO  STATE_HOKKAIDO                   xA011C0  
-  FIN  STATE_UUSIMAA                    xCC9AA7  
-  FRA  STATE_ILE_DE_FRANCE              x906000  
-  FRM  STATE_HESSE                      x11C0A0  
-  FTJ  STATE_GUINEA                     x366D0F  
-  FTR  STATE_SENEGAL                    x696F38  
-  FZN  STATE_LIBYAN_DESERT              xCA4E6B  
-  GAR  STATE_AGRA                       xE3A5A5  
-  GJM  STATE_GONDER                     x489309  <- defined capital STATE_AMHARA not owned
-  GLD  STATE_SOMALILAND                 x894078  
-  GRE  STATE_ATTICA                     xC72C61  
-  GWA  STATE_MALWA                      xFBDCC9  
-  GZA  STATE_LOURENCO_MARQUES           x040DB6  
-  HAI  STATE_HAITI                      xC6C663  
-  HAM  STATE_ELBE                       x587297  
-  HAN  STATE_HANNOVER                   x694B91  
-  HAR  STATE_OROMIA                     x869C8E  
-  HAU  STATE_OUTER_HAUSALAND            x50D09F  
-  HAW  STATE_HAWAIIAN_ISLANDS           xB5403E  
-  HBC  STATE_MANITOBA                   xED0D09  
-  HDJ  STATE_HEDJAZ                     xE19850  
-  HDY  STATE_AMHARA                     x69B4E9  
-  HEK  STATE_HESSE                      xD04121  
-  HER  STATE_HERAT                      xD74653  
-  HES  STATE_HESSE                      x1141A0  
-  HOH  STATE_WURTTEMBERG                x908060  
-  HOL  STATE_SCHLESWIG_HOLSTEIN         x64824C  
-  HUN  STATE_CENTRAL_HUNGARY            x5C685C  
-  HYD  STATE_HYDERABAD                  x4FCA8A  
-  IDA  STATE_GUJARAT                    x3FFA53  
-  IND  STATE_MALWA                      xB8A7B3  
-  ION  STATE_IONIAN_ISLANDS             x4B79CA  
-  IQU  STATE_ICA                        xDF00B0  
-  ISQ  STATE_SOMALILAND                 x524E91  
-  JAB  STATE_HAIL                       x389704  
-  JAI  STATE_RAJPUTANA                  x604D2F  
-  JAP  STATE_KYOTO                      x705040  
-  JAS  STATE_RAJPUTANA                  x3C6F90  
-  JEY  STATE_CIRCARS                    x7166FA  <- defined capital STATE_ORISSA not owned
-  JHN  STATE_BUNDELKHAND                x52F672  
-  JMB  STATE_NORTH_SUMATRA              xAE71B4  
-  JOD  STATE_RAJPUTANA                  xBD1F80  
-  JOH  STATE_MALAYA                     x76546D  
-  JUN  STATE_GUJARAT                    x30D060  
-  KAB  STATE_KABUL                      xEF9ECA  
-  KAF  STATE_KABUL                      x272245  
-  KAL  STATE_BALUCHISTAN                x954C12  
-  KAN  STATE_KANDAHAR                   xF1FBC5  
-  KAS  STATE_KASHMIR                    x217021  
-  KAT  STATE_YEMEN                      xD6CC22  
-  KAU  STATE_SOUTH_AUSTRALIA            xD53092  
-  KFA  STATE_AMHARA                     xB332F3  
-  KHI  STATE_KHIVA                      xA487BA  
-  KHP  STATE_BOMBAY                     x42ACA6  
-  KNO  STATE_KURNOOL                    x84EE56  
-  KOK  STATE_FERGANA                    x3D854F  
-  KON  STATE_BAS_CONGO                  xF4AA39  
-  KOR  STATE_SEOUL                      xA0E2EE  
-  KOT  STATE_RAJPUTANA                  xE95A9E  
-  KRA  STATE_WEST_GALICIA               x906060  
-  KRG  STATE_TANGANYIKA                 x0E2596  
-  KRT  STATE_WESTERN_MALI               x10FA1F  
-  KTI  STATE_EAST_BORNEO                x4D4D9B  
-  KUN  STATE_BALKH                      x0487A7  
-  KUT  STATE_GUJARAT                    xB05060  
-  KZH  STATE_URALSK                     x77E944  
-  LAD  STATE_KASHMIR                    x6326A6  
-  LAH  STATE_YEMEN                      x319060  
-  LAN  STATE_WEST_BORNEO                x1C7417  
-  LIB  STATE_LIBERIA                    x0075FC  
-  LIP  STATE_WESTPHALIA                 x9F0060  
-  LUA  STATE_LAOS                       x1E6D3C  
-  LUB  STATE_SCHLESWIG_HOLSTEIN         x60809F  
-  LUC  STATE_EMILIA                     xF080A0  
-  LUX  STATE_WALLONIA                   xD001A0  
-  MAD  STATE_NORTH_MADAGASCAR           xBEC58A  
-  MAH  STATE_YEMEN                      x30A3E2  
-  MAI  STATE_BALKH                      xB7ED78  
-  MAK  STATE_BALUCHISTAN                xC070E0  
-  MAS  STATE_ORAN                       xE76FA0  
-  MBS  STATE_KENYA                      x35554F  
-  MEC  STATE_MECKLENBURG                xE080A0  
-  MEI  STATE_SAXONY                     xD0C021  
-  MEW  STATE_RAJPUTANA                  x6E01FB  
-  MEX  STATE_MEXICO                     x0EBDEC  
-  MGD  STATE_MINDANAO                   x4C67A7  
-  MJT  STATE_SOMALILAND                 x326FD1  
-  MKT  STATE_NICARAGUA                  xAD9EE8  
-  MLD  STATE_CEYLON                     x95AAA3  
-  MNL  STATE_GREATER_CAUCASUS           xD1A8AF  
-  MNP  STATE_ASSAM                      x8C53B3  
-  MOD  STATE_EMILIA                     xEF0021  
-  MOL  STATE_MOLDAVIA                   x946A66  
-  MON  STATE_MONTENEGRO                 x8C6292  
-  MOR  STATE_FEZ                        xFAE2BB  
-  MSN  STATE_EASTERN_MALI               x320EE8  
-  MST  STATE_MECKLENBURG                xD9A469  
-  MUG  STATE_DELHI                      xE0EFA0  
-  MYB  STATE_ORISSA                     x22B96B  
-  MYS  STATE_MYSORE                     x102D8B  
-  NAG  STATE_CENTRAL_PROVINCES          xA939B9  
-  NAR  STATE_ORISSA                     xA0A8E0  
-  NAS  STATE_HESSE                      x90C0A0  
-  NAW  STATE_GUJARAT                    x164DBB  
-  NBS  STATE_NEW_BRUNSWICK              x484A09  
-  NEJ  STATE_NEJD                       xEB66C8  
-  NEP  STATE_HIMALAYAS                  x1619ED  
-  NET  STATE_HOLLAND                    x777732  
-  NOR  STATE_EASTERN_NORWAY             xC041E0  
-  NPU  STATE_LIMA                       x928ED8  
-  NSW  STATE_NEW_SOUTH_WALES            xFDFB3F  
-  NVS  STATE_NEW_BRUNSWICK              x6B5822  
-  OLD  STATE_HANNOVER                   xECC3B4  
-  OMA  STATE_OMAN                       x70519F  
-  ONT  STATE_ONTARIO                    xB000C0  
-  ORA  STATE_VRYSTAAT                   xF95B36  
-  ORG  STATE_OREGON                     x87ED27  
-  OYO  STATE_YORUBA_STATES              x352435  
-  OZH  STATE_SEMIRECHE                  x02DF90  
-  PAN  STATE_PUNJAB                     xCD3E9A  
-  PAP  STATE_LAZIO                      xB5726E  
-  PAR  STATE_EMILIA                     x0B3B43  
-  PCO  STATE_PUERTO_RICO                xB07080  
-  PER  STATE_IRAKAJEMI                  xC0F0A0  
-  PHI  STATE_LUZON                      x0D8236  
-  PHL  STATE_VRYSTAAT                   xC5B1AF  
-  PLP  STATE_GUJARAT                    xD31590  
-  PLY  STATE_TAHITI                     x54BB3D  
-  PNI  STATE_RIO_GRANDE_DO_SUL          xC7E5A1  
-  POL  STATE_GREATER_POLAND             xA03316  
-  PON  STATE_WEST_BORNEO                xFFE074  
-  POR  STATE_ESTREMADURA                xD0A080  
-  PRA  STATE_PARA                       xC413AA  
-  PRG  STATE_BAJO_PARAGUAY              xB63BAD  
-  PRK  STATE_MALAYA                     xAA2287  
-  PRU  STATE_BRANDENBURG                xF8D457  
-  PTA  STATE_HILL_PUNJAB                xA0F0A0  
-  PTN  STATE_ORISSA                     xB07FDD  
-  PUD  STATE_MADRAS                     xA02050  
-  QUE  STATE_QUEBEC                     xB9DD91  
-  QWR  STATE_GONDER                     xC19466  
-  RUS  STATE_INGRIA                     xCD164E  
-  RWD  STATE_TANGANYIKA                 x34EFF0  
-  RYU  STATE_RYUKYU_ISLANDS             xF0F061  
-  SAF  STATE_CAPE_COLONY                x826376  
-  SAK  STATE_NORTH_SUMATRA              x87F7B6  
-  SAR  STATE_PIEDMONT                   xA9397D  
-  SAS  STATE_SOUTH_AUSTRALIA            x4064E2  
-  SAT  STATE_BOMBAY                     x3E5505  
-  SAX  STATE_SAXONY                     x169073  
-  SCH  STATE_SCHLESWIG_HOLSTEIN         x00C060  
-  SCM  STATE_WESTPHALIA                 x1BA4F6  
-  SCW  STATE_SAXONY                     x51C021  
-  SDM  STATE_AMHARA                     x10D446  
-  SEL  STATE_MALAYA                     x8E3305  
-  SEQ  STATE_OKLAHOMA                   xD6ADF2  
-  SER  STATE_WESTERN_SERBIA             xF9E78E  
-  SGU  STATE_WESTERN_MALI               xC4B6B4  
-  SHS  STATE_SHAN_STATES                xA125B4  
-  SHW  STATE_OROMIA                     xD6B588  
-  SIA  STATE_BANGKOK                    x10AFE0  
-  SIC  STATE_CAMPANIA                   x214415  
-  SIK  STATE_EASTERN_HIMALAYAS          xE0B0E0  
-  SIL  STATE_SIERRA_LEONE               x6216D1  
-  SIN  STATE_SINDH                      xC7D26A  
-  SMB  STATE_WEST_BORNEO                x6D4CDF  
-  SOK  STATE_HAUSALAND                  xC76E76  
-  SPA  STATE_NEW_CASTILE                xDCD24C  
-  SPC  STATE_BASQUE_COUNTRY             xABE0B3  
-  SPU  STATE_ICA                        x98E058  
-  SRK  STATE_CENTRAL_JAVA               x143969  
-  STG  STATE_WEST_BORNEO                x445D59  
-  SUL  STATE_MINDANAO                   x0180F0  
-  SUR  STATE_BUNDELKHAND                x66337F  
-  SVN  STATE_GREATER_CAUCASUS           xD65AC8  
-  SWE  STATE_SVEALAND                   x9686A5  
-  SWI  STATE_WEST_SWITZERLAND           xED07F7  
-  SWZ  STATE_TRANSVAAL                  xA30505  
-  TAS  STATE_TASMANIA                   x4BBCDF  <- defined capital STATE_VICTORIA not owned
-  TEX  STATE_TEXAS                      x1B9E2A  
-  TGI  STATE_MOCAMBIQUE                 x3D00BC  
-  TGR  STATE_GONDER                     x68239C  <- defined capital STATE_AMHARA not owned
-  TIB  STATE_LHASA                      x06698A  
-  TID  STATE_MOLUCCAS                   xB346EB  
-  TKI  STATE_DAGESTAN                   x72A1AB  
-  TRA  STATE_TRAVANCORE                 x2121D0  
-  TRI  STATE_TRIPOLI                    x84D04D  
-  TRN  STATE_TRANSVAAL                  xCBC63D  
-  TRS  STATE_SOUTHERN_TRANSYLVANIA      xC17759  
-  TUG  STATE_EAST_SAHARA                x17B5D5  
-  TUN  STATE_TUNISIA                    x80D0A0  
-  TUR  STATE_EASTERN_THRACE             xF0A020  
-  TUS  STATE_TUSCANY                    xFAFCD4  
-  UBD  STATE_RIGA                       x00A0A0  
-  UCA  STATE_SAN_SALVADOR               xB0D0C7  
-  UNT  STATE_NORTH_ISLAND               x0A9415  
-  URU  STATE_URUGUAY                    x302DDA  
-  USA  STATE_DISTRICT_OF_COLUMBIA       x700080  
-  UZH  STATE_SYRDARYA                   x78E5EA  <- defined capital STATE_AKMOLINSK not owned
-  VNZ  STATE_MIRANDA                    xB0F080  
-  WAD  STATE_WADDAI                     x736C1E  
-  WAL  STATE_WALLACHIA                  xD11E19  
-  WAS  STATE_WESTERN_AUSTRALIA          x835810  
-  WBL  STATE_NORTHERN_CAPE              x68B5E8  
-  WEI  STATE_SAXONY                     xC00A37  
-  WLD  STATE_HESSE                      x3E794B  
-  WLG  STATE_AMHARA                     x5D4889  
-  WLT  STATE_AMHARA                     xBFDFCF  
-  WSG  STATE_SOMALILAND                 x7D4764  
-  WTU  STATE_KENYA                      x5C1ADA  
-  WUR  STATE_WURTTEMBERG                x118060  
-  YOG  STATE_CENTRAL_JAVA               xD19D2E  
-  ZAI  STATE_YEMEN                      x49FCAB  
-  ZUL  STATE_ZULULAND                   x41C070  
+Class 1/2 tags (tag, class, capital state, province, claims):
+  ENG  class 1  STATE_HOME_COUNTIES          x7543C8  6 claims (defined formation states): EAST_ANGLIA HOME_COUNTIES LANCASHIRE MIDLANDS WEST_COUNTRY YORKSHIRE
+  CHI  class 2  STATE_BEIJING                x9BB46B  31 claims (homelands of manchu, han): BEIJING CHONGQING EASTERN_HUBEI FORMOSA FUJIAN GANSU GUANGDONG GUANGXI GUIZHOU HENAN HUNAN JIANGSU JIANGXI NANJING NINGXIA NORTHERN_ANHUI NORTHERN_MANCHURIA OUTER_MANCHURIA SHANDONG SHANXI SHAOZHOU SHENGJING SICHUAN SOUTHERN_ANHUI SOUTHERN_MANCHURIA SUZHOU WESTERN_HUBEI XIAN YUNNAN ZHEJIANG ZHILI
 
-New one-province nations: 188 (tag, state, province, province taken from, tech/laws copied from)
-  AGJ  STATE_PERNAMBUCO                 x0E7CA9  from DS31   copy BRZ
-  AHU  STATE_SOUTHERN_ANHUI             x36029B  from DS176  copy CHI
-  ALA  STATE_HIGHLANDS                  xCCBBD1  from DS09   copy ENG
-  ALB  STATE_ALBANIA                    xD0A061  from DS34   copy TUR
-  ALI  STATE_ALTAI                      xC1B1E8  from DS179  copy CHI
-  ALT  STATE_GUATEMALA                  xDEC8D3  from DS118  copy UCA
-  AMZ  STATE_AMAZONAS                   xE921FB  from DS128  copy PRA
-  ANL  STATE_LOWER_ANDALUSIA            x4A1438  from DS26   copy SPA
-  ARK  STATE_ARAKAN                     xE85BF0  from DS188  copy BIC
-  ARM  STATE_ARMENIA                    x805000  from DS147  copy RUS
-  ARN  STATE_ARAGON                     x45B331  from DS26   copy SPA
-  ASA  STATE_GEORGIA                    xCD4C42  from DS99   copy USA
-  ASS  STATE_MOSUL                      x6F55BA  from DS139  copy TUR
-  ASU  STATE_ASTURIAS                   x0F84B8  from DS211  copy SPA
-  AYM  STATE_LA_PAZ                     x95A83A  from DS126  copy BOL
-  AZB  STATE_AZERBAIJAN                 x6EB08E  from DS143  copy RUS
-  BAH  STATE_BAHAMAS                    x686279  from DS125  copy ENG
-  BEI  STATE_BEIJING                    xB00D9D  from DS176  copy CHI
-  BGL  STATE_EAST_BENGAL                xD2E951  from DS160  copy BIC
-  BHI  STATE_BAHIA                      x4695F8  from DS31   copy BRZ
-  BIH  STATE_BIHAR                      x21B060  from DS159  copy BIC
-  BKR  STATE_UFA                        xF413F5  from DS149  copy RUS
-  BNT  STATE_DELVIDEK                   x11E021  from DS35   copy HUN
-  BOH  STATE_BOHEMIA                    x81C142  from DS20   copy AUS
-  BOS  STATE_BOSNIA                     x51A0A0  from DS35   copy TUR
-  BRI  STATE_BRITTANY                   x706000  from DS15   copy FRA
-  BRY  STATE_BURYATIA                   xF5017B  from DS214  copy RUS
-  BUL  STATE_BULGARIA                   xC59A98  from DS33   copy TUR
-  BYE  STATE_MINSK                      xA16195  from DS40   copy RUS
-  CAL  STATE_CALIFORNIA                 x5EF8F5  from DS117  copy MEX
-  CAS  STATE_NEW_CASTILE                xB0A000  from DS26   copy SPA
-  CAT  STATE_CATALONIA                  xE0C020  from DS29   copy SPA
-  CEY  STATE_CEYLON                     xA0A0D0  from DS170  copy BCE
-  CHE  STATE_ARKANSAS                   x316588  from DS99   copy USA
-  CHV  STATE_CHUVASHIA                  x83DB48  from DS215  copy RUS
-  CKC  STATE_KAMCHATKA                  xE14119  from DS207  copy RUS
-  CNW  STATE_WEST_COUNTRY               xE0E040  from DS07   copy ENG
-  COL  STATE_BRITISH_COLUMBIA           x2142B1  from DS102  copy ORG
-  COR  STATE_CORSICA                    xEF4020  from DS25   copy FRA
-  COS  STATE_COSTA_RICA                 x32AA32  from DS121  copy UCA
-  CRE  STATE_CRETE                      x0B9BBE  from DS38   copy EGY
-  CRI  STATE_CRIMEA                     x31E0E0  from DS42   copy RUS
-  CSA  STATE_VIRGINIA                   x056BA1  from DS99   copy USA
-  CTR  STATE_SANTA_CATARINA             x8A5C63  from DS134  copy BRZ
-  CYP  STATE_CYPRUS                     x40B020  from DS38   copy TUR
-  CYR  STATE_LIBYA                      xE2D391  from DS51   copy TRI
-  DAG  STATE_DAGESTAN                   x0F3A99  from DS145  copy CHC
-  DES  STATE_UTAH                       xF3B4BA  from DS109  copy MEX
-  DIR  STATE_PASHTUNISTAN               x69B8C7  from DS155  copy KAB
-  DOM  STATE_SANTO_DOMINGO              x7252EC  from DS123  copy HAI
-  DON  STATE_ROSTOV                     x25A8D9  from DS39   copy RUS
-  DZG  STATE_WEST_PRUSSIA               x7CB839  from DS22   copy PRU
-  EDE  STATE_BAVARIA                    xFE59E7  from DS19   copy BAV
-  ELS  STATE_SAN_SALVADOR               x107040  from DS121  copy UCA
-  EOT  STATE_TRANSJORDAN                xC2B483  from DS138  copy EGY
-  EQT  STATE_PERNAMBUCO                 xC0A070  from DS31   copy BRZ
-  EST  STATE_TALINN                     xD737E2  from DS43   copy UBD
-  FER  STATE_TRANS_BAIKAL               x15176F  from DS39   copy RUS
-  FLA  STATE_FLANDERS                   x0141A0  from DS18   copy BEL
-  FLR  STATE_FLORIDA                    xE3533E  from DS99   copy USA
-  FRS  STATE_FORMOSA                    x6DAB21  from DS182  copy CHI
-  GLI  STATE_GALICIA                    xD0E040  from DS27   copy SPA
-  GNG  STATE_GUANGXI                    x37E3AC  from DS176  copy CHI
-  GRG  STATE_GEORGIA                    x13B302  from DS99   copy USA
-  GRI  STATE_AMAZONAS                   xC3136F  from DS128  copy PRA
-  GRN  STATE_GREENLAND                  x31F2A9  from DS05   copy DEN
-  GUA  STATE_GUATEMALA                  x02073E  from DS118  copy ENG
-  GUI  STATE_GUIZHOU                    x096C00  from DS176  copy CHI
-  HNA  STATE_HUNAN                      x425FDF  from DS176  copy CHI
-  HND  STATE_DELHI                      x1DC68F  from DS162  copy BIC
-  HOB  STATE_SOMALILAND                 x58307A  from DS81   copy MJT
-  HON  STATE_HONDURAS                   x964591  from DS121  copy UCA
-  HTH  STATE_PEGU                       xB0B0A0  from DS188  copy BUR
-  HZJ  STATE_CENTRAL_HIGHLANDS          xAD7935  from DS156  copy KAB
-  ICL  STATE_ICELAND                    xB5D7AC  from DS04   copy DEN
-  IDS  STATE_PUNJAB                     xA0B0A0  from DS167  copy PAN
-  IRE  STATE_LEINSTER                   xA0E040  from DS10   copy ENG
-  IRO  STATE_NEW_YORK                   xE217B5  from DS101  copy USA
-  IRQ  STATE_BAGHDAD                    x205060  from DS138  copy TUR
-  ISR  STATE_PALESTINE                  xC9CBC0  from DS138  copy EGY
-  IUS  STATE_KAZAN                      x1FDAE5  from DS149  copy RUS
-  JAM  STATE_JAMAICA                    x7070B8  from DS125  copy ENG
-  JAN  STATE_NORTHERN_NORWAY            xD31959  from DS03   copy NOR
-  JAV  STATE_WEST_JAVA                  xD70117  from DS195  copy DEI
-  KHM  STATE_LAOS                       xF03D75  from DS186  copy SIA
-  KHN  STATE_KACHIN                     x81E012  from DS188  copy BUR
-  KHR  STATE_BALUCHISTAN                xB7B2BD  from DS141  copy OMA
-  KLM  STATE_KALMYKIA                   x1D7F6C  from DS212  copy RUS
-  KLT  STATE_WEST_BORNEO                x4DD36E  from DS194  copy PON
-  KMC  STATE_KAMCHATKA                  x7D2AB5  from DS207  copy RUS
-  KNT  STATE_SURGUT                     xBA1DC9  from DS206  copy RUS
-  KPR  STATE_SINDH                      x6E9D54  from DS169  copy SIN
-  KRL  STATE_EAST_KARELIA               x474459  from DS39   copy RUS
-  KRN  STATE_PEGU                       xB13330  from DS188  copy BUR
-  KUR  STATE_MOSUL                      x07BB1D  from DS139  copy TUR
-  LAT  STATE_RIGA                       xE7C9B1  from DS44   copy UBD
-  LBL  STATE_BALUCHISTAN                xF9577D  from DS141  copy MAK
-  LEB  STATE_LEBANON                    xC7ECCB  from DS138  copy EGY
-  LEO  STATE_LEON                       x38C557  from DS211  copy SPA
-  LIM  STATE_GELRE                      xC0C0A0  from DS16   copy NET
-  LIT  STATE_LITHUANIA                  xCD7291  from DS45   copy RUS
-  LOM  STATE_LOMBARDY                   xD04060  from DS21   copy AUS
-  LOU  STATE_LOUISIANA                  xC1273E  from DS100  copy USA
-  LUR  STATE_LURISTAN                   x38B60D  from DS144  copy PER
-  MAY  STATE_YUCATAN                    xA8DEBE  from DS118  copy MEX
-  MAZ  STATE_MAZANDARAN                 xE697E6  from DS142  copy PER
-  MCH  STATE_SOUTHERN_MANCHURIA         x09233D  from DS181  copy CHI
-  MGL  STATE_URGA                       x441F74  from DS179  copy CHI
-  MLT  STATE_MALTA                      x015121  from DS24   copy ENG
-  MNG  STATE_MINAS_GERAIS               xE8109E  from DS136  copy BRZ
-  MPH  STATE_LAOS                       xB0EF20  from DS186  copy SIA
-  MRD  STATE_TAMBOV                     x41D846  from DS39   copy RUS
-  MRI  STATE_CHUVASHIA                  xD6E65F  from DS215  copy RUS
-  MSC  STATE_FLORIDA                    xE58A3D  from DS99   copy USA
-  MTC  STATE_MANITOBA                   x92E099  from DS114  copy HBC
-  NAH  STATE_MEXICO                     x5A9469  from DS116  copy MEX
-  NAL  STATE_ZULULAND                   x279045  from DS94   copy ZUL
-  NAV  STATE_BASQUE_COUNTRY             x48868C  from DS28   copy SPC
-  NCA  STATE_NORTH_CAUCASUS             x9A6A44  from DS213  copy RUS
-  NCR  STATE_NORTH_CAROLINA             xA59977  from DS99   copy USA
-  NEN  STATE_MASSACHUSETTS              x211ECF  from DS101  copy USA
-  NEW  STATE_NEWFOUNDLAND               xD1D79F  from DS10   copy ENG
-  NIC  STATE_NICARAGUA                  x9070C0  from DS121  copy UCA
-  NNV  STATE_NUNAVUT                    x47FF7E  from DS05   copy HBC
-  NZL  STATE_NORTH_ISLAND               x1000F0  from DS205  copy UNT
-  OCC  STATE_LANGUEDOC                  x1060C0  from DS12   copy FRA
-  PAL  STATE_PALESTINE                  x605060  from DS138  copy EGY
-  PAU  STATE_SAO_PAULO                  x544559  from DS135  copy BRZ
-  PBC  STATE_LA_PAZ                     x23D4CF  from DS126  copy BOL
-  PNM  STATE_PANAMA                     x8A8A20  from DS121  copy CLM
-  POM  STATE_POMERANIA                  x6A53CF  from DS22   copy PRU
-  PRC  STATE_ILE_DE_FRANCE              x12462D  from DS11   copy FRA
-  PRM  STATE_PERM                       xFF1174  from DS39   copy RUS
-  PUE  STATE_NEW_MEXICO                 xDF1965  from DS116  copy MEX
-  QIA  STATE_GUANGDONG                  x2BDE7B  from DS178  copy CHI
-  RHE  STATE_NORTH_RHINE                x9F4072  from DS22   copy PRU
-  RIO  STATE_RIO_GRANDE                 x766F08  from DS116  copy MEX
-  RSM  STATE_LOMBARDY                   x867A90  from DS21   copy AUS
-  RSR  STATE_INGRIA                     xDED975  from DS39   copy RUS
-  SAV  STATE_SAVOY                      x56B04B  from DS13   copy SAR
-  SC1  STATE_MEXICO                     x6BEB21  from DS116  copy MEX
-  SC2  STATE_CUNDINAMARCA               x74FDB3  from DS127  copy CLM
-  SC3  STATE_LIMA                       x6BEF27  from DS130  copy NPU
-  SC4  STATE_BUENOS_AIRES               x672B93  from DS131  copy ARG
-  SCN  STATE_SCANIA                     x2F5177  from DS01   copy SWE
-  SCO  STATE_LOWLANDS                   xA0E080  from DS09   copy ENG
-  SCR  STATE_SOUTH_CAROLINA             x6F7B23  from DS100  copy USA
-  SHA  STATE_SHANDONG                   x9D1474  from DS176  copy CHI
-  SHN  STATE_SHANXI                     xF87F8F  from DS176  copy CHI
-  SIB  STATE_TOMSK                      x875B76  from DS39   copy RUS
-  SIH  STATE_SICHUAN                    x60E0D5  from DS176  copy CHI
-  SLO  STATE_SLOVENIA                   x44F127  from DS36   copy AUS
-  SLV  STATE_SLOVAKIA                   xCA932B  from DS49   copy HUN
-  SMI  STATE_NORTHERN_NORWAY            xE5B868  from DS03   copy NOR
-  SRB  STATE_SAXONY                     x917939  from DS22   copy SAX
-  SUD  STATE_BLUE_NILE                  x058803  from DS53   copy EGY
-  SWT  STATE_PASHTUNISTAN               x7436D6  from DS155  copy KAB
-  SYR  STATE_SYRIA                      x186A43  from DS138  copy EGY
-  TAR  STATE_KAZAN                      x118263  from DS149  copy RUS
-  TIS  STATE_OKLAHOMA                   xEB66DA  from DS108  copy SEQ
-  TNS  STATE_UPPER_YENISEYSK            x337D99  from DS180  copy RUS
-  TOB  STATE_NORTH_SUMATRA              x8A3E15  from DS196  copy DEI
-  TPG  STATE_NANJING                    x8111D0  from DS176  copy CHI
-  TRC  STATE_TURKMENIA                  x3AE9D8  from DS154  copy KHI
-  TRE  STATE_ISTRIA                     x3060BF  from DS36   copy AUS
-  TUV  STATE_TUVA                       x587F78  from DS209  copy CHI
-  UDM  STATE_VYATKA                     x8BAC4A  from DS39   copy RUS
-  UKR  STATE_KIEV                       x8CE323  from DS41   copy RUS
-  ULS  STATE_ULSTER                     x688E79  from DS10   copy ENG
-  UOM  STATE_MICHIGAN                   x6486DD  from DS101  copy USA
-  URL  STATE_URAL                       x79430B  from DS39   copy RUS
-  UTR  STATE_CONGO_ORIENTALE            x485FF5  from DS87   copy (DS-style)
-  VEN  STATE_VENETIA                    x3083C8  from DS21   copy AUS
-  VIE  STATE_LAOS                       x02CE70  from DS186  copy DAI
-  WES  STATE_WESTPHALIA                 xA08061  from DS22   copy PRU
-  WLL  STATE_WALLONIA                   x5180A0  from DS17   copy BEL
-  WLO  STATE_AMHARA                     xFE53F8  from DS79   copy WLG
-  WLS  STATE_WALES                      x2020C0  from DS08   copy ENG
-  XIB  STATE_NINGXIA                    x769B1C  from DS176  copy CHI
-  XIN  STATE_TIANSHAN                   x5EC106  from DS177  copy CHI
-  YAK  STATE_YAKUTSK                    xE77F10  from DS208  copy RUS
-  YUC  STATE_YUCATAN                    xA59F7B  from DS118  copy MEX
-  YUE  STATE_GUANGDONG                  xB031E0  from DS178  copy POR
-  YUN  STATE_YUNNAN                     x78DC66  from DS176  copy CHI
-  YUZ  STATE_FORMOSA                    xE73B31  from DS182  copy CHI
-  ZAN  STATE_ZANZIBAR                   xE020B0  from DS76   copy OMA
-  ZHI  STATE_ZHILI                      xF54194  from DS176  copy CHI
-  ZIM  STATE_ZAMBEZIA                   xF0ABE1  from DS91   copy (DS-style)
-Skipped (no free province in capital state): 0
+Stripped from vanilla global history: add_contextless_journal_entry x6, add_involvement x1, add_journal_entry x1, add_modifier x10, add_radicals x7, add_radicals_in_state x32, add_treasury x6, create_bidirectional_truce x2, trigger_event x3
 
-Defined in vanilla but not on the map: 256
-  major formable (5):
-    FND  Federation of the Andes          STATE_PANAMA
-    GER  Germany                          STATE_BRANDENBURG
-    ITA  Italy                            STATE_LAZIO
-    SCA  Scandinavia                      STATE_SVEALAND
-    YUG  Yugoslavia                       STATE_WESTERN_SERBIA
-  formable (51):
-    AFG  Afghanistan                      STATE_KABUL
-    ALD  Algeria                          STATE_ALGIERS
-    AOT  Aotearoa                         STATE_NORTH_ISLAND
-    ARA  Arabia                           STATE_HEDJAZ
-    AST  Australia                        STATE_NEW_SOUTH_WALES
-    ATL  Antillean Confederation          STATE_SANTO_DOMINGO
-    BHT  India                            STATE_DELHI
-    BLH  Baluchistan                      STATE_BALUCHISTAN
-    BYZ  Byzantium                        STATE_EASTERN_THRACE
-    CAN  Canada                           STATE_ONTARIO
-    CAR  Carnatic                         STATE_MADRAS
-    CAU  Transcaucasia                    STATE_GREATER_CAUCASUS
-    CLI  Carolina                         STATE_NORTH_CAROLINA
-    CZH  Czechoslovakia                   STATE_BOHEMIA
-    DRA  Dravida Nadu                     STATE_MADRAS
-    ETH  Ethiopia                         STATE_GONDER
-    FSA  Free States of America           STATE_NEW_YORK
-    GAL  Galicia-Lodomeria                STATE_EAST_GALICIA
-    GBR  Great Britain                    STATE_HOME_COUNTIES
-    GCO  Gran Colombia                    STATE_CUNDINAMARCA
-    GEO  Georgia                          STATE_GREATER_CAUCASUS
-    GUJ  Gujarat                          STATE_GUJARAT
-    HRE  Central Europe                   STATE_AUSTRIA
-    IBE  Iberia                           STATE_NEW_CASTILE
-    IDN  Indonesia                        STATE_WEST_JAVA
-    KAZ  Kazakhstan                       STATE_SEMIRECHE
-    KUK  Danubian State                   STATE_CENTRAL_HUNGARY
-    KYR  Kirgizia                         STATE_KIRGHIZIA
-    LAO  Laos                             STATE_LAOS
-    LBY  Libya                            STATE_TRIPOLI
-    MAL  Mali                             STATE_WESTERN_MALI
-    MGB  Maghreb                          STATE_TUNISIA
-    MHR  Maharashtra                      STATE_BOMBAY
-    NGF  North German Federation          STATE_BRANDENBURG
-    ORI  Orissa                           STATE_ORISSA
-    PAK  Pakistan                         STATE_SINDH
-    PEU  Peru                             STATE_LIMA
-    PLC  Poland-Lithuania                 STATE_WEST_GALICIA
-    PLT  Rio de la Plata                  STATE_BUENOS_AIRES
-    PNS  Polynesia                        STATE_HAWAIIAN_ISLANDS
-    RAJ  Rajputana                        STATE_RAJPUTANA
-    RHN  Confederation of the Rhine       STATE_HESSE
-    ROM  Romania                          STATE_WALLACHIA
-    SGF  South German Federation          STATE_BAVARIA
-    TJI  Tajikistan                       STATE_TAJIKISTAN
-    TRH  Turkestan                        STATE_UZBEKIA
-    TWT  Tawantinsuyu                     STATE_LIMA
-    UNL  United Netherlands               STATE_HOLLAND
-    UZB  Uzbekistan                       STATE_FERGANA
-    WIN  West Indies                      STATE_WEST_INDIES
-    YEM  Yemen                            STATE_YEMEN
-  decentralised (199):
-    ABS  Absaroka                         STATE_MONTANA
-    ACH  Acholi                           STATE_UGANDA
-    ADG  Kel Adagh                        STATE_TIMBUKTU
-    ADR  Adrar                            STATE_INNER_MAURITANIA
-    AHG  Kel Ahaggar                      STATE_EAST_SAHARA
-    AIN  Ainu Mosir                       STATE_HOKKAIDO
-    AIR  Kel Air                          STATE_NIGER
-    AJJ  Kel Ajjer                        STATE_LIBYAN_DESERT
-    AJR  Ajuran                           STATE_KENYA
-    ANU  Anuak                            STATE_AMHARA
-    APC  Apache                           STATE_NEW_MEXICO
-    ARH  Arnhem                           STATE_NORTHERN_TERRITORY
-    ARP  Arapaho                          STATE_COLORADO
-    ARR  Arrernte                         STATE_NORTHERN_TERRITORY
-    ATB  Athabaska                        STATE_NORTHWEST_TERRITORIES
-    ATR  Kel Ataram                       STATE_TIMBUKTU
-    AUL  Aulihan                          STATE_KENYA
-    AYI  Anyi                             STATE_IVORY_COAST
-    BJA  Beja                             STATE_DONGOLA
-    BLA  Bilua                            STATE_SOLOMON_ISLANDS
-    BLE  Baule                            STATE_WINDWARD_COAST
-    BLF  Niitsitapi                       STATE_ALBERTA
-    BMB  Bemba                            STATE_KAZEMBE
-    BMM  Bamum                            STATE_NORTH_CAMEROON
-    BND  Bundu                            STATE_SENEGAL
-    BNG  Bangala                          STATE_EQUATEUR
-    BNN  Pannakwati                       STATE_IDAHO
-    BOB  Bobangi                          STATE_EQUATEUR
-    BRK  Brakna                           STATE_MAURITANIA
-    BRN  Borana                           STATE_AMHARA
-    BSS  Bassa                            STATE_LIBERIA
-    BTG  Batonga                          STATE_LOURENCO_MARQUES
-    CAY  Cayor                            STATE_SENEGAL
-    CCM  O’odham Country                  STATE_CHIHUAHUA
-    CHK  Chokwe                           STATE_EAST_ANGOLA
-    CHW  Chewa                            STATE_KAZEMBE
-    CMB  Chaamba                          STATE_EAST_SAHARA
-    COM  Comanche                         STATE_TEXAS
-    CSC  Cascadia                         STATE_BRITISH_COLUMBIA
-    CTF  Council of Three Fires           STATE_MICHIGAN
-    DAK  Dar al Kuti                      STATE_UBANGI_SHARI
-    DFT  Dar Fertit                       STATE_EQUATORIA
-    DGR  Degar                            STATE_ANNAM
-    DIN  Kel Dinnik                       STATE_NIGER
-    DIO  Diola                            STATE_SIERRA_LEONE
-    DKT  Dakota                           STATE_MINNESOTA
-    DLA  Duala                            STATE_SOUTH_CAMEROON
-    DLM  Delim                            STATE_WEST_SAHARA
-    DLY  Daly                             STATE_NORTHERN_TERRITORY
-    DNK  Dinka                            STATE_EQUATORIA
-    DYB  Dyribal                          STATE_QUEENSLAND
-    EQU  Equatoria                        STATE_EQUATORIA
-    EWE  Ewe                              STATE_TOGO
-    FJI  Fiji                             STATE_FIJI
-    FNG  Fang                             STATE_GABON
-    GAO  Gao                              STATE_TIMBUKTU
-    GGO  Gogo                             STATE_LINDI
-    GML  Gamilaraay                       STATE_NEW_SOUTH_WALES
-    GNI  Guarani                          STATE_ALTO_PARAGUAY
-    GRW  Garawa                           STATE_NORTHERN_TERRITORY
-    HHE  Hehe                             STATE_LINDI
-    HLA  Halia                            STATE_BOUGAINVILLE
-    HMB  Hemba                            STATE_CONGO_ORIENTALE
-    HRO  Herero                           STATE_HEREROLAND
-    IBL  Ibibioland                       STATE_NIGER_DELTA
-    IBO  Igbo                             STATE_NIGER_DELTA
-    IRC  Iron Confederacy                 STATE_SASKATCHEWAN
-    JLF  Jolof                            STATE_SENEGAL
-    JRR  Jarrak                           STATE_WESTERN_AUSTRALIA
-    KBA  Kuba                             STATE_KASAI
-    KBD  Kabadougou                       STATE_WINDWARD_COAST
-    KBU  Kaabu                            STATE_SENEGAL
-    KKI  Kuki                             STATE_ASSAM
-    KKT  Kalkatungu                       STATE_QUEENSLAND
-    KKY  Kikuyu                           STATE_KENYA
-    KLN  Kulin                            STATE_VICTORIA
-    KLO  Khmer Loeu                       STATE_CAMBODIA
-    KNC  Karna                            STATE_NEW_SOUTH_WALES
-    KNG  Kong                             STATE_IVORY_COAST
-    KNK  Kanak                            STATE_KANAK
-    KRI  Douriango                        STATE_VICTORIA
-    KRU  Kru                              STATE_WINDWARD_COAST
-    KSN  Kasanje                          STATE_EAST_ANGOLA
-    KSS  Kissi                            STATE_GUINEA
-    KTU  Kartu                            STATE_WESTERN_AUSTRALIA
-    KYN  Pilbara                          STATE_WESTERN_AUSTRALIA
-    KZM  Kazembe                          STATE_KAZEMBE
-    LBA  Luba                             STATE_KATANGA
-    LGA  Lega                             STATE_CONGO_ORIENTALE
-    LKT  Lakota                           STATE_SOUTH_DAKOTA
-    LMW  Lomwe                            STATE_MOCAMBIQUE
-    LND  Lunda                            STATE_EAST_ANGOLA
-    LNG  Loango                           STATE_CONGO
-    LRR  Larrakia                         STATE_NORTHERN_TERRITORY
-    LUO  Luo                              STATE_RIFT_VALLEY
-    LZO  Barotse                          STATE_ZAMBIA
-    MCO  Michoacán                        STATE_JALISCO
-    MCR  Micronesia                       STATE_EAST_MICRONESIA
-    MDI  Mirndi                           STATE_NORTHERN_TERRITORY
-    MDK  Mandinka                         STATE_GUINEA
-    MGH  Khasi                            STATE_ASSAM
-    MJK  Mijikenda                        STATE_KENYA
-    MKU  Makua                            STATE_MOCAMBIQUE
-    MNB  Mangbetu                         STATE_CONGO_ORIENTALE
-    MNC  Manica                           STATE_ZAMBEZIA
-    MND  Mindanao                         STATE_MINDANAO
-    MOS  Mossi                            STATE_VOLTA
-    MRA  Mara                             STATE_QUEENSLAND
-    MRN  Mirning                          STATE_WESTERN_AUSTRALIA
-    MRV  Maravi                           STATE_KAZEMBE
-    MSH  Mashona                          STATE_ZAMBEZI
-    MSI  Masai                            STATE_RIFT_VALLEY
-    MSK  Maseko                           STATE_ZAMBEZIA
-    MTB  Ndebele                          STATE_ZAMBEZI
-    MTP  Mutapa                           STATE_ZAMBEZI
-    MUI  Muisca                           STATE_CUNDINAMARCA
-    MYI  Mayi                             STATE_QUEENSLAND
-    MZB  Mzab                             STATE_SAHARA
-    NAM  Nama                             STATE_NAMAQUALAND
-    NBA  Nuba                             STATE_EQUATORIA
-    NGA  Naga                             STATE_ASSAM
-    NGU  Ngarru                           STATE_NORTHERN_TERRITORY
-    NNG  Noongar                          STATE_WESTERN_AUSTRALIA
-    NRU  Nauru                            STATE_NAURU
-    NTO  Ngāti Toa                        STATE_NORTH_ISLAND
-    NTU  Ngāi Tahu                        STATE_SOUTH_ISLAND
-    NUE  Nuer                             STATE_EQUATORIA
-    NVJ  Navajo                           STATE_ARIZONA
-    NVL  Navajoland                       STATE_ARIZONA
-    NYL  Nyulnyulan                       STATE_WESTERN_AUSTRALIA
-    NYM  Unyamwezi                        STATE_TANGANYIKA
-    NYP  Ngumpin-Yapa                     STATE_NORTHERN_TERRITORY
-    NYR  Ngayarda                         STATE_WESTERN_AUSTRALIA
-    NZP  Nimíipuu                         STATE_IDAHO
-    OAX  Oaxaca                           STATE_OAXACA
-    OGD  Ogaden                           STATE_OROMIA
-    OMO  Omo                              STATE_AMHARA
-    ORM  Orma                             STATE_KENYA
-    ORN  Orinoco                          STATE_MIRANDA
-    OUA  Tagant                           STATE_INNER_MAURITANIA
-    OVB  Ovambo                           STATE_HEREROLAND
-    OVM  Ovimbundu                        STATE_SOUTH_ANGOLA
-    PAA  Paakintyi                        STATE_NEW_SOUTH_WALES
-    PAT  Mapuche                          STATE_PATAGONIA
-    PDI  Pedi                             STATE_TRANSVAAL
-    PMA  Pama                             STATE_QUEENSLAND
-    PPU  Papua                            STATE_EASTERN_NEW_GUINEA
-    PWN  Pawnee                           STATE_NEBRASKA
-    RGB  Reguibat                         STATE_WEST_SAHARA
-    SAH  Sahrawi                          STATE_WEST_SAHARA
-    SAN  San                              STATE_BOTSWANA
-    SCT  Sip Song Chau Tai                STATE_TONKIN
-    SKH  Evenki                           STATE_SAKHALIN
-    SKM  Usukuma                          STATE_TANGANYIKA
-    SKY  Sakuye                           STATE_KENYA
-    SLK  Selk’nam                         STATE_ARAUCANIA
-    SLS  Séliš                            STATE_MONTANA
-    SLW  Sulawesi                         STATE_CELEBES
-    SML  Yat’siminoli                     STATE_FLORIDA
-    SNA  Sena                             STATE_MOCAMBIQUE
-    SNG  Sangu                            STATE_LINDI
-    SRA  Sara                             STATE_UBANGI_SHARI
-    SRR  Serer                            STATE_SENEGAL
-    SSU  Susu                             STATE_GUINEA
-    TBI  Tubu                             STATE_CHAD
-    TEK  Tekna                            STATE_INNER_MOROCCO
-    THL  Tehuelche                        STATE_PATAGONIA
-    TIP  Tipperah                         STATE_ASSAM
-    TIR  Tiris                            STATE_MAURITANIA
-    TIV  Tivland                          STATE_NIGERIA
-    TKE  Teke                             STATE_CONGO
-    TMN  Temne                            STATE_SIERRA_LEONE
-    TNG  Tonga                            STATE_TONGA
-    TPI  Tupinamba                        STATE_BAHIA
-    TPS  Toposa                           STATE_EQUATORIA
-    TRK  Turkana                          STATE_RIFT_VALLEY
-    TRM  Turkmenia                        STATE_TURKMENIA
-    TRZ  Trarza                           STATE_MAURITANIA
-    TSW  Tswana                           STATE_BOTSWANA
-    TUA  Tuat                             STATE_SAHARA
-    ULR  Uluru                            STATE_NORTHERN_TERRITORY
-    ULT  Ulta                             STATE_SAKHALIN
-    UTE  Ute                              STATE_UTAH
-    UYA  Uyao                             STATE_MOCAMBIQUE
-    VND  Venda                            STATE_TRANSVAAL
-    VNT  Vanuatu                          STATE_VANUATU
-    WDJ  Wiradjuri                        STATE_NEW_SOUTH_WALES
-    WKB  Waka-Gabi                        STATE_QUEENSLAND
-    WRD  Wardaman                         STATE_NORTHERN_TERRITORY
-    WRR  Worrorra                         STATE_WESTERN_AUSTRALIA
-    WTI  Anangu                           STATE_WESTERN_AUSTRALIA
-    WYU  Wayuu                            STATE_ANTIOQUIA
-    XHO  Xhosa                            STATE_EASTERN_CAPE
-    YGU  Yolngu                           STATE_NORTHERN_TERRITORY
-    YKA  Yaka                             STATE_BAS_CONGO
-    YUR  Yura                             STATE_SOUTH_AUSTRALIA
-    YYT  Yorta Yorta                      STATE_VICTORIA
-    ZND  Azande                           STATE_CONGO_ORIENTALE
-    ZWY  Zuwayya                          STATE_LIBYA
-  no capital state (1):
-    AFS  Free State                       -
-  (plus 100 dynamic placeholder tags)
-
-Stripped from vanilla country/global history: add_contextless_journal_entry x6, add_involvement x1, add_journal_entry x59, add_modifier x10, add_radicals x7, add_radicals_in_state x32, add_treasury x6, create_bidirectional_truce x2, trigger_event x15
-
-DS tags (tag, name, culture, capital, states):
-  DS01  Swedes                   swedish              STATE_SVEALAND  [SVEALAND GOTALAND SCANIA NORRLAND GOTLAND ALAND]
-  DS02  Danes                    danish               STATE_ZEALAND  [JUTLAND ZEALAND]
-  DS03  Norwegians               norwegian            STATE_WESTERN_NORWAY  [WESTERN_NORWAY NORTHERN_NORWAY EASTERN_NORWAY]
-  DS04  Icelanders               icelandic            STATE_ICELAND  [ICELAND]
-  DS05  Inuit                    inuit                STATE_NUNAVUT  [GREENLAND NUNAVUT]
-  DS06  Finns                    finnish              STATE_UUSIMAA  [UUSIMAA OSTROBOTHNIA KUOPIO OULU WEST_KARELIA]
-  DS07  English                  british              STATE_HOME_COUNTIES  [HOME_COUNTIES LANCASHIRE YORKSHIRE MIDLANDS EAST_ANGLIA WEST_COUNTRY BERMUDA SOUTH_ATLANTIC_ISLANDS]
-  DS08  Welsh                    welsh                STATE_WALES  [WALES]
-  DS09  Scots                    scottish             STATE_LOWLANDS  [HIGHLANDS LOWLANDS]
-  DS10  Irish                    irish                STATE_MUNSTER  [ULSTER MUNSTER LEINSTER CONNAUGHT NEWFOUNDLAND]
-  DS11  French                   french               STATE_NORMANDY  [ILE_DE_FRANCE NORMANDY FRENCH_LOW_COUNTRIES PICARDY POITOU BURGUNDY CHAMPAGNE FRANCHE_COMTE LORRAINE ORLEANS MAINE_ANJOU]
-  DS12  Occitans                 occitan              STATE_LANGUEDOC  [PROVENCE LANGUEDOC GUYENNE AUVERGNE_LIMOUSIN AQUITAINE]
-  DS13  Franco-Provençals        francoprovencal      STATE_RHONE  [RHONE SAVOY]
-  DS14  Alemannics               alemannic            STATE_ALSACE_LORRAINE  [ALSACE_LORRAINE EAST_SWITZERLAND WEST_SWITZERLAND]
-  DS15  Bretons                  breton               STATE_BRITTANY  [BRITTANY]
-  DS16  Dutch                    dutch                STATE_HOLLAND  [HOLLAND FRIESLAND GELRE]
-  DS17  Walloons                 wallonian            STATE_WALLONIA  [WALLONIA]
-  DS18  Flemish                  flemish              STATE_FLANDERS  [FLANDERS]
-  DS19  South Germans            south_german         STATE_AUSTRIA  [AUSTRIA STYRIA TYROL WURTTEMBERG BADEN BAVARIA FRANCONIA]
-  DS20  Czechs                   czech                STATE_BOHEMIA  [BOHEMIA MORAVIA]
-  DS21  North Italians           north_italian        STATE_LOMBARDY  [SOUTH_TYROL LOMBARDY PIEDMONT EMILIA TUSCANY ROMAGNA VENETIA]
-  DS22  North Germans            north_german         STATE_SAXONY  [POMERANIA ELBE WESTPHALIA ANHALT RHINELAND NORTH_RHINE BRANDENBURG SCHLESWIG_HOLSTEIN HANNOVER BRUNSWICK SAXONY HESSE MECKLENBURG LOWER_SILESIA WEST_PRUSSIA EAST_PRUSSIA RUHR]
-  DS23  South Italians           south_italian        STATE_CAMPANIA  [SARDINIA UMBRIA CAMPANIA CALABRIA APULIA ABRUZZO LAZIO SICILY]
-  DS24  Maltese                  maltese              STATE_MALTA  [MALTA]
-  DS25  Corsicans                corsican             STATE_CORSICA  [CORSICA]
-  DS26  Spanish                  spanish              STATE_NEW_CASTILE  [NEW_CASTILE OLD_CASTILE ARAGON LOWER_ANDALUSIA UPPER_ANDALUSIA EXTREMADURA MURCIA CANARY_ISLANDS]
-  DS27  Galicians                galician             STATE_GALICIA  [GALICIA]
-  DS28  Basques                  basque               STATE_BASQUE_COUNTRY  [BASQUE_COUNTRY]
-  DS29  Catalans                 catalan              STATE_CATALONIA  [CATALONIA BALEARIC_ISLANDS VALENCIA]
-  DS30  Portuguese               portuguese           STATE_ENTRE_DOURO_E_MINHO  [BEIRA ESTREMADURA ALENTEJO ENTRE_DOURO_E_MINHO AZORES MADEIRA]
-  DS31  Afro-Brazilians          afro_brazilian       STATE_PERNAMBUCO  [CAPE_VERDE PARANA RIO_DE_JANEIRO BAHIA RIO_GRANDE_DO_NORTE PERNAMBUCO MARANHAO PARA PIAUI CEARA PARAIBA GOIAS]
-  DS32  Turks                    turkish              STATE_ANKARA  [EASTERN_THRACE HUDAVENDIGAR AYDIN KONYA KASTAMONU ADANA TRABZON ANKARA KARS]
-  DS33  Bulgarians               bulgarian            STATE_BULGARIA  [DOBRUDJA NORTHERN_THRACE BULGARIA SKOPIA]
-  DS34  Albanians                albanian             STATE_ALBANIA  [ALBANIA KOSOVO]
-  DS35  Serbs                    serb                 STATE_WESTERN_SERBIA  [BOSNIA MONTENEGRO WESTERN_SERBIA EASTERN_SERBIA DELVIDEK]
-  DS36  Slovenes                 slovene              STATE_SLOVENIA  [SLOVENIA ISTRIA]
-  DS37  Croats                   croat                STATE_CROATIA  [DALMATIA CROATIA SLAVONIA]
-  DS38  Greeks                   greek                STATE_THESSALIA  [CRETE WEST_AEGEAN_ISLANDS ATTICA THESSALIA MACEDONIA WESTERN_THRACE IONIAN_ISLANDS PELOPONNESE CYPRUS EAST_AEGEAN_ISLANDS]
-  DS39  Russians                 russian              STATE_TAMBOV  [INGRIA MOSCOW ORYOL SMOLENSK EAST_KARELIA ARKHANGELSK NOVGOROD KURSK TVER VOLOGDA ROSTOV PERM SAMARA SARATOV URAL TOMSK TOBOLSK TULA TRANS_BAIKAL IRKUTSK ASTRAKHAN KOLA TAMBOV RYAZAN PSKOV YAROSLAVL NIZHNY_NOVGOROD VYATKA KRASNOYARSK CHELYABINSK KOSTROMA STAVROPOL]
-  DS40  Byelorussians            byelorussian         STATE_MINSK  [BREST MOGILEV MINSK VITEBSK]
-  DS41  Ukrainians               ukrainian            STATE_KIEV  [VOLHYNIA KIEV KHARKOV CHERSON EAST_GALICIA RUTHENIA TAURIDA CHERNIHIV BUKOVINA]
-  DS42  Crimean Tatars           crimean_tatar        STATE_CRIMEA  [CRIMEA]
-  DS43  Estonians                estonian             STATE_TARTU  [TALINN TARTU]
-  DS44  Latvians                 latvian              STATE_RIGA  [RIGA COURLAND]
-  DS45  Lithuanians              lithuanian           STATE_LITHUANIA  [LITHUANIA VILNIUS]
-  DS46  Poles                    polish               STATE_GREATER_POLAND  [MAZOVIA GREATER_POLAND LESSER_POLAND POSEN WEST_GALICIA UPPER_SILESIA]
-  DS47  Hungarians               hungarian            STATE_TRANSDANUBIA  [CENTRAL_HUNGARY TRANSDANUBIA]
-  DS48  Romanians                romanian             STATE_WALLACHIA  [BEKES BANAT SOUTHERN_TRANSYLVANIA NORTHERN_TRANSYLVANIA MOLDAVIA WALLACHIA BESSARABIA]
-  DS49  Slovaks                  slovak               STATE_SLOVAKIA  [SLOVAKIA]
-  DS50  Misri                    misri                STATE_LOWER_EGYPT  [LOWER_EGYPT UPPER_EGYPT MIDDLE_EGYPT EGYPTIAN_DESERT MATRUH]
-  DS51  Bedouins                 bedouin              STATE_TRIPOLI  [SINAI DONGOLA NEJD OMAN ABU_DHABI HAIL TRIPOLI LIBYA LIBYAN_DESERT]
-  DS52  Tigrayans                tigray               STATE_ERITREA  [ERITREA]
-  DS53  Sudanese                 sudanese             STATE_BLUE_NILE  [KORDOFAN BLUE_NILE]
-  DS54  Fur                      fur                  STATE_DARFUR  [DARFUR]
-  DS55  Maghrebi                 maghrebi             STATE_TUNISIA  [MARRAKECH FEZ AL_RIF ORAN TUNISIA]
-  DS56  Amazighs                 berber               STATE_CONSTANTINE  [INNER_MOROCCO ALGIERS CONSTANTINE SAHARA]
-  DS57  Tuareg                   tuareg               STATE_NIGER  [EAST_SAHARA NIGER]
-  DS58  Bidan                    bidan                STATE_MAURITANIA  [WEST_SAHARA MAURITANIA INNER_MAURITANIA]
-  DS59  Bambaras                 bambara              STATE_EASTERN_MALI  [EASTERN_MALI]
-  DS60  Fulbes                   fulbe                STATE_WESTERN_MALI  [WESTERN_MALI]
-  DS61  Songhai                  songhai              STATE_TIMBUKTU  [TIMBUKTU]
-  DS62  Tubu                     teda                 STATE_CHAD  [CHAD]
-  DS63  Akans                    akan                 STATE_GOLD_COAST  [IVORY_COAST GOLD_COAST TOGO]
-  DS64  Kru                      kru                  STATE_LIBERIA  [WINDWARD_COAST LIBERIA]
-  DS65  Wolof                    wolof                STATE_SENEGAL  [SENEGAL]
-  DS66  Kissi                    kissi                STATE_SIERRA_LEONE  [SIERRA_LEONE]
-  DS67  Mossi                    mossi                STATE_VOLTA  [VOLTA]
-  DS68  Hausas                   hausa                STATE_EAST_HAUSALAND  [HAUSALAND EAST_HAUSALAND]
-  DS69  Edo                      edo                  STATE_BENIN  [BENIN]
-  DS70  Yorubas                  yoruba               STATE_YORUBA_STATES  [YORUBA_STATES]
-  DS71  Igbo                     ibo                  STATE_NIGER_DELTA  [NIGER_DELTA]
-  DS72  Equatorial Bantu         equatorial_bantu     STATE_SOUTH_CAMEROON  [OUTER_HAUSALAND NIGERIA WADDAI NORTH_CAMEROON SOUTH_CAMEROON UBANGI_SHARI GABON]
-  DS73  Kanuri                   kanuri               STATE_BORNU  [BORNU]
-  DS74  Mande                    mande                STATE_GUINEA  [GUINEA]
-  DS75  Fon                      fon                  STATE_DAHOMEY  [DAHOMEY]
-  DS76  Lacustrine Bantu         lacustrine_bantu     STATE_ZANZIBAR  [LINDI ZANZIBAR KENYA KAZEMBE ZAMBIA]
-  DS77  Rwandans                 ruanda               STATE_TANGANYIKA  [TANGANYIKA]
-  DS78  Nilotes                  nilotic              STATE_RIFT_VALLEY  [RIFT_VALLEY]
-  DS79  Oromos                   oromo                STATE_AMHARA  [OROMIA AMHARA]
-  DS80  Amharas                  amhara               STATE_GONDER  [GONDER]
-  DS81  Somali                   somali               STATE_SOMALILAND  [SOMALILAND]
-  DS82  Malagasy                 malagasy             STATE_NORTH_MADAGASCAR  [SOUTH_MADAGASCAR NORTH_MADAGASCAR]
-  DS83  Bagandas                 baganda              STATE_UGANDA  [UGANDA]
-  DS84  Azande                   azande               STATE_EQUATORIA  [EQUATORIA]
-  DS85  Makua                    makua                STATE_MOCAMBIQUE  [MOCAMBIQUE]
-  DS86  Bakongos                 bakongo              STATE_BAS_CONGO  [CONGO BAS_CONGO NORTH_ANGOLA]
-  DS87  Fluvial Bantu            fluvian_bantu        STATE_KASAI  [CONGO_ORIENTALE KASAI]
-  DS88  Mongo                    mongo                STATE_EQUATEUR  [EQUATEUR]
-  DS89  Ovimbundu                ovimbundu            STATE_SOUTH_ANGOLA  [SOUTH_ANGOLA EAST_ANGOLA]
-  DS90  Lunda                    lunda                STATE_KATANGA  [KATANGA]
-  DS91  Shona                    shona                STATE_ZAMBEZIA  [ZAMBEZIA ZAMBEZI]
-  DS92  Khoisan                  khoisan              STATE_CAPE_COLONY  [NAMAQUALAND CAPE_COLONY]
-  DS93  Herero                   herero               STATE_HEREROLAND  [HEREROLAND]
-  DS94  Zulu                     zulu                 STATE_ZULULAND  [ZULULAND]
-  DS95  Sothos                   sotho                STATE_TRANSVAAL  [VRYSTAAT TRANSVAAL]
-  DS96  Xhosa                    xhosa                STATE_EASTERN_CAPE  [EASTERN_CAPE]
-  DS97  Tswanas                  tswana               STATE_NORTHERN_CAPE  [NORTHERN_CAPE BOTSWANA]
-  DS98  Tonga                    tonga                STATE_LOURENCO_MARQUES  [LOURENCO_MARQUES]
-  DS99  Southerners              dixie                STATE_NORTH_CAROLINA  [DISTRICT_OF_COLUMBIA VIRGINIA ARKANSAS TENNESSEE MISSISSIPPI ALABAMA FLORIDA GEORGIA WEST_VIRGINIA MARYLAND NORTH_CAROLINA TEXAS DELAWARE]
-  DS100  Afro-Americans           afro_american        STATE_SOUTH_CAROLINA  [LOUISIANA SOUTH_CAROLINA]
-  DS101  Yankees                  yankee               STATE_NEW_YORK  [NEW_YORK MISSOURI IOWA WISCONSIN INDIANA MICHIGAN OHIO KENTUCKY PENNSYLVANIA NEW_JERSEY ILLINOIS RHODE_ISLAND CONNECTICUT MASSACHUSETTS NEW_HAMPSHIRE VERMONT MAINE]
-  DS102  Athabaskans              athabaskan           STATE_BRITISH_COLUMBIA  [ALASKA BRITISH_COLUMBIA YUKON_TERRITORY NORTHWEST_TERRITORIES]
-  DS103  Nez Perce                nez_perce            STATE_IDAHO  [WASHINGTON IDAHO]
-  DS104  Salish                   salish               STATE_OREGON  [OREGON]
-  DS105  Sioux                    siouan               STATE_MONTANA  [COLORADO WYOMING MONTANA KANSAS ALBERTA]
-  DS106  Dakota                   dakota               STATE_SOUTH_DAKOTA  [NORTH_DAKOTA SOUTH_DAKOTA MINNESOTA]
-  DS107  Caddoans                 caddoan              STATE_NEBRASKA  [NEBRASKA]
-  DS108  Cherokees                cherokee             STATE_OKLAHOMA  [OKLAHOMA]
-  DS109  Paiutes                  paiute               STATE_NEVADA  [UTAH NEVADA]
-  DS110  Hawaiians                hawaiian             STATE_HAWAIIAN_ISLANDS  [HAWAIIAN_ISLANDS]
-  DS111  Anglo-Canadians          anglo_canadian       STATE_ONTARIO  [ONTARIO NEW_BRUNSWICK]
-  DS112  Franco-Canadians         franco_canadian      STATE_QUEBEC  [QUEBEC]
-  DS113  Crees                    cree                 STATE_SASKATCHEWAN  [SASKATCHEWAN]
-  DS114  Métis                    metis                STATE_MANITOBA  [MANITOBA]
-  DS115  Navajo                   navajo               STATE_ARIZONA  [ARIZONA]
-  DS116  Mexicans                 mexican              STATE_JALISCO  [NEW_MEXICO SONORA CHIHUAHUA RIO_GRANDE DURANGO MEXICO GUERRERO JALISCO VERACRUZ SINALOA BAJIO]
-  DS117  Hokan Peoples            hokan                STATE_CALIFORNIA  [CALIFORNIA]
-  DS118  Maya                     mayan                STATE_YUCATAN  [YUCATAN CHIAPAS GUATEMALA]
-  DS119  Nahuas                   nahua                STATE_ZACATECAS  [ZACATECAS]
-  DS120  O’odhams                 oodham               STATE_BAJA_CALIFORNIA  [BAJA_CALIFORNIA]
-  DS121  Central Americans        central_american     STATE_SAN_SALVADOR  [SAN_SALVADOR HONDURAS NICARAGUA COSTA_RICA PANAMA]
-  DS122  Afro-Antilleans          afro_antillean       STATE_HAITI  [HAITI INDIAN_OCEAN_TERRITORY]
-  DS123  Caribeños                caribeno             STATE_SANTO_DOMINGO  [SANTO_DOMINGO]
-  DS124  Afro-Caribeños           afro_caribeno        STATE_WESTERN_CUBA  [PUERTO_RICO WESTERN_CUBA EASTERN_CUBA CENTRAL_CUBA]
-  DS125  Afro-Caribbeans          afro_caribbean       STATE_JAMAICA  [BAHAMAS WEST_INDIES JAMAICA GUAYANA]
-  DS126  Quechua                  quechua              STATE_ECUADOR  [ECUADOR SANTA_CRUZ LA_PAZ CAJAMARCA ICA AREQUIPA JUJUY]
-  DS127  North Andeans            north_andean         STATE_CUNDINAMARCA  [ZULIA MIRANDA BOLIVAR ANTIOQUIA CUNDINAMARCA CAUCA]
-  DS128  Amazonians               amazonian            STATE_GUAVIARE  [GUAVIARE PASTAZA AMAZONAS ACRE]
-  DS129  Aymara                   aimara               STATE_POTOSI  [TARAPACA ANTOFAGASTA POTOSI]
-  DS130  South Andeans            south_andean         STATE_SANTIAGO  [LIMA SANTIAGO LOS_RIOS ARAUCANIA]
-  DS131  Platineans               platinean            STATE_BUENOS_AIRES  [URUGUAY BAJO_PARAGUAY BUENOS_AIRES LA_PAMPA SANTA_FE CORRIENTES TUCUMAN CHACO]
-  DS132  Guarani                  guarani              STATE_MATO_GROSSO  [ALTO_PARAGUAY MATO_GROSSO]
-  DS133  Patagonians              patagonian           STATE_PATAGONIA  [PATAGONIA RIO_NEGRO]
-  DS134  Sulistas                 sulista              STATE_RIO_GRANDE_DO_SUL  [RIO_GRANDE_DO_SUL SANTA_CATARINA]
-  DS135  Paulistas                paulista             STATE_SAO_PAULO  [SAO_PAULO]
-  DS136  Brazilians               brazilian            STATE_MINAS_GERAIS  [MINAS_GERAIS]
-  DS137  Yemenites                yemenite             STATE_YEMEN  [YEMEN]
-  DS138  Mashriqi                 mashriqi             STATE_SYRIA  [HEDJAZ TRANSJORDAN PALESTINE LEBANON SYRIA ALEPPO BAGHDAD DEIR_EZ_ZOR BASRA KHUZESTAN]
-  DS139  Kurds                    kurdish              STATE_ERZURUM  [MOSUL DIYARBAKIR ERZURUM URMIA PERSIAN_KURDISTAN]
-  DS140  Persians                 persian              STATE_IRAKAJEMI  [FARS LARISTAN KHORASAN ISFAHAN IRAKAJEMI KERMAN SEMNAN HERAT]
-  DS141  Baluchi                  baluchi              STATE_BALUCHISTAN  [SISTAN BALUCHISTAN NORTHERN_BALUCHISTAN]
-  DS142  Mazanderani              mazanderani          STATE_MAZANDARAN  [MAZANDARAN]
-  DS143  Azerbaijani              azerbaijani          STATE_TABRIZ  [TABRIZ AZERBAIJAN ELIZAVETPOL]
-  DS144  Luri                     luri                 STATE_LURISTAN  [LURISTAN]
-  DS145  Dagestani                dagestani            STATE_DAGESTAN  [DAGESTAN]
-  DS146  Circassians              circassian           STATE_KUBAN  [KUBAN]
-  DS147  Armenians                armenian             STATE_ARMENIA  [ARMENIA]
-  DS148  Georgians                georgian             STATE_GREATER_CAUCASUS  [GREATER_CAUCASUS]
-  DS149  Tatars                   tatar                STATE_KAZAN  [KAZAN UFA]
-  DS150  Kazakhs                  kazak                STATE_SYRDARYA  [URALSK SEMIRECHE AKMOLINSK JETISY SYRDARYA AKTOBE]
-  DS151  Uzbeks                   uzbek                STATE_UZBEKIA  [KHIVA UZBEKIA FERGANA]
-  DS152  Tajiks                   tajik                STATE_TAJIKISTAN  [TAJIKISTAN BALKH]
-  DS153  Kyrgyz                   kirgiz               STATE_KIRGHIZIA  [KIRGHIZIA]
-  DS154  Turkmens                 turkmen              STATE_TURKMENIA  [TURKMENIA MERZ]
-  DS155  Pashtuns                 pashtun              STATE_PASHTUNISTAN  [PASHTUNISTAN KABUL QUETTA KANDAHAR]
-  DS156  Hazaras                  hazara               STATE_CENTRAL_HIGHLANDS  [CENTRAL_HIGHLANDS]
-  DS157  Tibetans                 tibetan              STATE_LHASA  [LHASA NGARI QINGHAI EASTERN_HIMALAYAS]
-  DS158  Nepali                   nepali               STATE_HIMALAYAS  [HIMALAYAS]
-  DS159  Bihari                   bihari               STATE_BIHAR  [BIHAR]
-  DS160  Bengali                  bengali              STATE_EAST_BENGAL  [WEST_BENGAL EAST_BENGAL]
-  DS161  Assamese                 assamese             STATE_ASSAM  [ASSAM]
-  DS162  Hindustani               hindustani           STATE_AGRA  [DELHI AGRA]
-  DS163  Avadhi                   avadhi               STATE_AWADH  [AWADH]
-  DS164  Gujarati                 gujarati             STATE_GUJARAT  [GUJARAT]
-  DS165  Rajputs                  rajput               STATE_RAJPUTANA  [MALWA RAJPUTANA]
-  DS166  Kashmiri                 kashmiri             STATE_KASHMIR  [KASHMIR]
-  DS167  Punjabi                  panjabi              STATE_PUNJAB  [PUNJAB HILL_PUNJAB]
-  DS168  Marathi                  marathi              STATE_BOMBAY  [CENTRAL_PROVINCES BOMBAY]
-  DS169  Sindi                    sindi                STATE_SINDH  [SINDH]
-  DS170  Sinhalese                sinhala              STATE_CEYLON  [CEYLON]
-  DS171  Odias                    oriya                STATE_ORISSA  [ORISSA]
-  DS172  Telugu                   telegu               STATE_HYDERABAD  [CIRCARS HYDERABAD KURNOOL]
-  DS173  Kannadigas               kannada              STATE_MYSORE  [MYSORE]
-  DS174  Malayalis                malayalam            STATE_TRAVANCORE  [TRAVANCORE]
-  DS175  Tamils                   tamil                STATE_MADRAS  [MADRAS]
-  DS176  Han                      han                  STATE_SOUTHERN_ANHUI  [DZUNGARIA SICHUAN YUNNAN GUIZHOU GUANGXI BEIJING SHANXI NINGXIA GANSU XIAN CHONGQING ZHEJIANG JIANGSU NANJING HENAN ZHILI JIANGXI SOUTHERN_ANHUI NORTHERN_ANHUI WESTERN_HUBEI EASTERN_HUBEI HUNAN SHANDONG SUZHOU SHENGJING]
-  DS177  Uighurs                  uighur               STATE_TIANSHAN  [TIANSHAN]
-  DS178  Yue                      yue                  STATE_GUANGDONG  [SHAOZHOU GUANGDONG]
-  DS179  Mongols                  mongol               STATE_HINGGAN  [ALXA HINGGAN ULIASTAI URGA ALTAI]
-  DS180  Evenki                   evenki               STATE_AMUR  [OUTER_MANCHURIA SAKHALIN UPPER_YENISEYSK OKHOTSK AMUR]
-  DS181  Manchu                   manchu               STATE_SOUTHERN_MANCHURIA  [SOUTHERN_MANCHURIA NORTHERN_MANCHURIA]
-  DS182  Min                      min                  STATE_FUJIAN  [FUJIAN FORMOSA]
-  DS183  Khmers                   khmer                STATE_CAMBODIA  [CAMBODIA]
-  DS184  Thai                     thai                 STATE_BANGKOK  [BANGKOK CHIANG_MAI]
-  DS185  Vietnamese               vietnamese           STATE_ANNAM  [TONKIN ANNAM MEKONG]
-  DS186  Lao                      lao                  STATE_NAKHON_RATCHASIMA  [LAOS NAKHON_RATCHASIMA]
-  DS187  Karens                   karen                STATE_TENASSERIM  [TENASSERIM]
-  DS188  Burmese                  burmese              STATE_PEGU  [KACHIN PEGU ARAKAN MANDALAY]
-  DS189  Shans                    shan                 STATE_SHAN_STATES  [SHAN_STATES]
-  DS190  Japanese                 japanese             STATE_KANTO  [HOKKAIDO TOHOKU KANTO TOKAI KANSAI KYUSHU CHUGOKU SHIKOKU KYOTO HOKUSHINETSU]
-  DS191  Koreans                  korean               STATE_YANGHO  [SEOUL BUSAN SARIWON PYONGYANG YANGHO]
-  DS192  Malay                    malay                STATE_MALAYA  [MALAYA]
-  DS193  Dayaks                   dayak                STATE_NORTH_BORNEO  [NORTH_BORNEO]
-  DS194  Borneans                 bornean              STATE_EAST_BORNEO  [WEST_BORNEO EAST_BORNEO]
-  DS195  Javanese                 javan                STATE_WEST_JAVA  [WEST_JAVA EAST_JAVA CENTRAL_JAVA]
-  DS196  Sumatrans                sumatran             STATE_NORTH_SUMATRA  [NORTH_SUMATRA ACEH SOUTH_SUMATRA]
-  DS197  Melanesians              melanesian           STATE_WESTERN_NEW_GUINEA  [WESTERN_NEW_GUINEA EASTERN_NEW_GUINEA SOLOMON_ISLANDS FIJI VANUATU KANAK BOUGAINVILLE NAURU]
-  DS198  Moluccans                moluccan             STATE_SUNDA_ISLANDS  [MOLUCCAS SUNDA_ISLANDS CELEBES]
-  DS199  Lumads                   lumad                STATE_MINDANAO  [MINDANAO]
-  DS200  Tagalogs                 tagalog              STATE_LUZON  [LUZON]
-  DS201  Visayans                 visayan              STATE_VISAYAS  [VISAYAS]
-  DS202  Micronesians             micronesian          STATE_WEST_MICRONESIA  [WEST_MICRONESIA EAST_MICRONESIA]
-  DS203  Polynesians              polynesian           STATE_TAHITI  [TAHITI TONGA]
-  DS204  Aboriginals              aborigine            STATE_SOUTH_AUSTRALIA  [NEW_SOUTH_WALES VICTORIA QUEENSLAND SOUTH_AUSTRALIA WESTERN_AUSTRALIA NORTHERN_TERRITORY]
-  DS205  Māori                    maori                STATE_NORTH_ISLAND  [NORTH_ISLAND SOUTH_ISLAND]
-  DS206  Ugrians                  ugrian               STATE_NENETSIA  [OB NENETSIA SURGUT]
-  DS207  Chukchi                  chukchi              STATE_KAMCHATKA  [KAMCHATKA]
-  DS208  Yakuts                   yakut                STATE_YAKUTSK  [YAKUTSK KOLYMA]
-  DS209  Tuvans                   tuvan                STATE_TUVA  [TUVA]
-  DS210  Tarascans                tarascan             STATE_OAXACA  [OAXACA]
-  DS211  Asturleonese             asturleonese         STATE_LEON  [ASTURIAS LEON]
-  DS212  Kalmyks                  kalmyk               STATE_KALMYKIA  [KALMYKIA]
-  DS213  Chechens                 chechen              STATE_NORTH_CAUCASUS  [NORTH_CAUCASUS]
-  DS214  Buryats                  buryat               STATE_BURYATIA  [BURYATIA]
-  DS215  Chuvash                  chuvash              STATE_CHUVASHIA  [CHUVASHIA]
-  DS216  Bundeli                  bundeli              STATE_BUNDELKHAND  [BUNDELKHAND]
-  DS217  Australians              australian           STATE_TASMANIA  [TASMANIA]
-  DS218  Ryukyuans                ryukyuan             STATE_RYUKYU_ISLANDS  [RYUKYU_ISLANDS]
+Class 3 tags (tag, name, culture, flag/map colour, capital, states):
+  DS01  Swedes                   swedish              132 158 224  STATE_SVEALAND  [SVEALAND GOTALAND SCANIA NORRLAND GOTLAND ALAND]
+  DS02  Danes                    danish               106 82 142   STATE_ZEALAND  [JUTLAND ZEALAND]
+  DS03  Norwegians               norwegian            135 69 100   STATE_WESTERN_NORWAY  [WESTERN_NORWAY NORTHERN_NORWAY EASTERN_NORWAY]
+  DS04  Icelanders               icelandic            110 173 122  STATE_ICELAND  [ICELAND]
+  DS05  Inuit                    inuit                140 43 49    STATE_NUNAVUT  [GREENLAND NUNAVUT]
+  DS06  Finns                    finnish              204 73 134   STATE_UUSIMAA  [UUSIMAA OSTROBOTHNIA KUOPIO OULU WEST_KARELIA]
+  DS07  English                  british              210 156 140  STATE_HOME_COUNTIES  [HOME_COUNTIES LANCASHIRE YORKSHIRE MIDLANDS EAST_ANGLIA WEST_COUNTRY BERMUDA SOUTH_ATLANTIC_ISLANDS]
+  DS08  Welsh                    welsh                117 127 174  STATE_WALES  [WALES]
+  DS09  Scots                    scottish             155 93 133   STATE_LOWLANDS  [HIGHLANDS LOWLANDS]
+  DS10  Irish                    irish                206 92 191   STATE_MUNSTER  [ULSTER MUNSTER LEINSTER CONNAUGHT NEWFOUNDLAND]
+  DS11  French                   french               76 118 155   STATE_NORMANDY  [ILE_DE_FRANCE NORMANDY FRENCH_LOW_COUNTRIES PICARDY POITOU BURGUNDY CHAMPAGNE FRANCHE_COMTE LORRAINE ORLEANS MAINE_ANJOU]
+  DS12  Occitans                 occitan              164 193 223  STATE_LANGUEDOC  [PROVENCE LANGUEDOC GUYENNE AUVERGNE_LIMOUSIN AQUITAINE]
+  DS13  Franco-Provençals        francoprovencal      158 41 12    STATE_RHONE  [RHONE SAVOY]
+  DS14  Alemannics               alemannic            212 226 138  STATE_ALSACE_LORRAINE  [ALSACE_LORRAINE EAST_SWITZERLAND WEST_SWITZERLAND]
+  DS15  Bretons                  breton               117 196 154  STATE_BRITTANY  [BRITTANY]
+  DS16  Dutch                    dutch                84 179 196   STATE_HOLLAND  [HOLLAND FRIESLAND GELRE]
+  DS17  Walloons                 wallonian            204 118 154  STATE_WALLONIA  [WALLONIA]
+  DS18  Flemish                  flemish              43 141 172   STATE_FLANDERS  [FLANDERS]
+  DS19  South Germans            south_german         127 183 97   STATE_AUSTRIA  [AUSTRIA STYRIA TYROL WURTTEMBERG BADEN BAVARIA FRANCONIA]
+  DS20  Czechs                   czech                124 153 70   STATE_BOHEMIA  [BOHEMIA MORAVIA]
+  DS21  North Italians           north_italian        96 140 74    STATE_LOMBARDY  [SOUTH_TYROL LOMBARDY PIEDMONT EMILIA TUSCANY ROMAGNA VENETIA]
+  DS22  North Germans            north_german         62 77 100    STATE_SAXONY  [POMERANIA ELBE WESTPHALIA ANHALT RHINELAND NORTH_RHINE BRANDENBURG SCHLESWIG_HOLSTEIN HANNOVER BRUNSWICK SAXONY HESSE MECKLENBURG LOWER_SILESIA WEST_PRUSSIA EAST_PRUSSIA RUHR]
+  DS23  South Italians           south_italian        97 77 117    STATE_CAMPANIA  [SARDINIA UMBRIA CAMPANIA CALABRIA APULIA ABRUZZO LAZIO SICILY]
+  DS24  Maltese                  maltese              153 61 126   STATE_MALTA  [MALTA]
+  DS25  Corsicans                corsican             123 206 121  STATE_CORSICA  [CORSICA]
+  DS26  Spanish                  spanish              69 188 123   STATE_NEW_CASTILE  [NEW_CASTILE OLD_CASTILE ARAGON LOWER_ANDALUSIA UPPER_ANDALUSIA EXTREMADURA MURCIA CANARY_ISLANDS]
+  DS27  Galicians                galician             94 163 98    STATE_GALICIA  [GALICIA]
+  DS28  Basques                  basque               209 75 157   STATE_BASQUE_COUNTRY  [BASQUE_COUNTRY]
+  DS29  Catalans                 catalan              121 168 80   STATE_CATALONIA  [CATALONIA BALEARIC_ISLANDS VALENCIA]
+  DS30  Portuguese               portuguese           153 96 97    STATE_ENTRE_DOURO_E_MINHO  [BEIRA ESTREMADURA ALENTEJO ENTRE_DOURO_E_MINHO AZORES MADEIRA]
+  DS31  Afro-Brazilians          afro_brazilian       196 72 167   STATE_PERNAMBUCO  [CAPE_VERDE PARANA RIO_DE_JANEIRO BAHIA RIO_GRANDE_DO_NORTE PERNAMBUCO MARANHAO PARA PIAUI CEARA PARAIBA GOIAS]
+  DS32  Turks                    turkish              181 61 59    STATE_ANKARA  [EASTERN_THRACE HUDAVENDIGAR AYDIN KONYA KASTAMONU ADANA TRABZON ANKARA KARS]
+  DS33  Bulgarians               bulgarian            85 170 150   STATE_BULGARIA  [DOBRUDJA NORTHERN_THRACE BULGARIA SKOPIA]
+  DS34  Albanians                albanian             118 102 209  STATE_ALBANIA  [ALBANIA KOSOVO]
+  DS35  Serbs                    serb                 97 163 58    STATE_WESTERN_SERBIA  [BOSNIA MONTENEGRO WESTERN_SERBIA EASTERN_SERBIA DELVIDEK]
+  DS36  Slovenes                 slovene              159 174 96   STATE_SLOVENIA  [SLOVENIA ISTRIA]
+  DS37  Croats                   croat                129 186 68   STATE_CROATIA  [DALMATIA CROATIA SLAVONIA]
+  DS38  Greeks                   greek                80 119 224   STATE_THESSALIA  [CRETE WEST_AEGEAN_ISLANDS ATTICA THESSALIA MACEDONIA WESTERN_THRACE IONIAN_ISLANDS PELOPONNESE CYPRUS EAST_AEGEAN_ISLANDS]
+  DS39  Russians                 russian              175 54 76    STATE_TAMBOV  [INGRIA MOSCOW ORYOL SMOLENSK EAST_KARELIA ARKHANGELSK NOVGOROD KURSK TVER VOLOGDA ROSTOV PERM SAMARA SARATOV URAL TOMSK TOBOLSK TULA TRANS_BAIKAL IRKUTSK ASTRAKHAN KOLA TAMBOV RYAZAN PSKOV YAROSLAVL NIZHNY_NOVGOROD VYATKA KRASNOYARSK CHELYABINSK KOSTROMA STAVROPOL]
+  DS40  Byelorussians            byelorussian         135 204 95   STATE_MINSK  [BREST MOGILEV MINSK VITEBSK]
+  DS41  Ukrainians               ukrainian            201 158 84   STATE_KIEV  [VOLHYNIA KIEV KHARKOV CHERSON EAST_GALICIA RUTHENIA TAURIDA CHERNIHIV BUKOVINA]
+  DS42  Crimean Tatars           crimean_tatar        193 68 62    STATE_CRIMEA  [CRIMEA]
+  DS43  Estonians                estonian             97 173 130   STATE_TARTU  [TALINN TARTU]
+  DS44  Latvians                 latvian              50 153 113   STATE_RIGA  [RIGA COURLAND]
+  DS45  Lithuanians              lithuanian           71 170 216   STATE_LITHUANIA  [LITHUANIA VILNIUS]
+  DS46  Poles                    polish               113 87 214   STATE_GREATER_POLAND  [MAZOVIA GREATER_POLAND LESSER_POLAND POSEN WEST_GALICIA UPPER_SILESIA]
+  DS47  Hungarians               hungarian            53 120 168   STATE_TRANSDANUBIA  [CENTRAL_HUNGARY TRANSDANUBIA]
+  DS48  Romanians                romanian             79 104 142   STATE_WALLACHIA  [BEKES BANAT SOUTHERN_TRANSYLVANIA NORTHERN_TRANSYLVANIA MOLDAVIA WALLACHIA BESSARABIA]
+  DS49  Slovaks                  slovak               102 131 165  STATE_SLOVAKIA  [SLOVAKIA]
+  DS50  Misri                    misri                226 218 112  STATE_LOWER_EGYPT  [LOWER_EGYPT UPPER_EGYPT MIDDLE_EGYPT EGYPTIAN_DESERT MATRUH]
+  DS51  Bedouins                 bedouin              154 164 89   STATE_TRIPOLI  [SINAI DONGOLA NEJD OMAN ABU_DHABI HAIL TRIPOLI LIBYA LIBYAN_DESERT]
+  DS52  Tigrayans                tigray               163 102 116  STATE_ERITREA  [ERITREA]
+  DS53  Sudanese                 sudanese             162 77 104   STATE_BLUE_NILE  [KORDOFAN BLUE_NILE]
+  DS54  Fur                      fur                  75 88 140    STATE_DARFUR  [DARFUR]
+  DS55  Maghrebi                 maghrebi             124 156 211  STATE_TUNISIA  [MARRAKECH FEZ AL_RIF ORAN TUNISIA]
+  DS56  Amazighs                 berber               136 161 216  STATE_CONSTANTINE  [INNER_MOROCCO ALGIERS CONSTANTINE SAHARA]
+  DS57  Tuareg                   tuareg               70 67 150    STATE_NIGER  [EAST_SAHARA NIGER]
+  DS58  Bidan                    bidan                165 97 127   STATE_MAURITANIA  [WEST_SAHARA MAURITANIA INNER_MAURITANIA]
+  DS59  Bambaras                 bambara              160 69 58    STATE_EASTERN_MALI  [EASTERN_MALI]
+  DS60  Fulbes                   fulbe                207 209 123  STATE_WESTERN_MALI  [WESTERN_MALI]
+  DS61  Songhai                  songhai              170 204 130  STATE_TIMBUKTU  [TIMBUKTU]
+  DS62  Tubu                     teda                 77 196 64    STATE_CHAD  [CHAD]
+  DS63  Akans                    akan                 140 209 216  STATE_GOLD_COAST  [IVORY_COAST GOLD_COAST TOGO]
+  DS64  Kru                      kru                  77 88 175    STATE_LIBERIA  [WINDWARD_COAST LIBERIA]
+  DS65  Wolof                    wolof                141 165 102  STATE_SENEGAL  [SENEGAL]
+  DS66  Kissi                    kissi                183 58 144   STATE_SIERRA_LEONE  [SIERRA_LEONE]
+  DS67  Mossi                    mossi                209 117 133  STATE_VOLTA  [VOLTA]
+  DS68  Hausas                   hausa                65 138 142   STATE_EAST_HAUSALAND  [HAUSALAND EAST_HAUSALAND]
+  DS69  Edo                      edo                  219 170 85   STATE_BENIN  [BENIN]
+  DS70  Yorubas                  yoruba               114 131 216  STATE_YORUBA_STATES  [YORUBA_STATES]
+  DS71  Igbo                     ibo                  140 96 81    STATE_NIGER_DELTA  [NIGER_DELTA]
+  DS72  Equatorial Bantu         equatorial_bantu     227 194 96   STATE_SOUTH_CAMEROON  [OUTER_HAUSALAND NIGERIA WADDAI NORTH_CAMEROON SOUTH_CAMEROON UBANGI_SHARI GABON]
+  DS73  Kanuri                   kanuri               140 47 64    STATE_BORNU  [BORNU]
+  DS74  Mande                    mande                204 219 107  STATE_GUINEA  [GUINEA]
+  DS75  Fon                      fon                  140 214 139  STATE_DAHOMEY  [DAHOMEY]
+  DS76  Lacustrine Bantu         lacustrine_bantu     104 170 147  STATE_ZANZIBAR  [LINDI ZANZIBAR KENYA KAZEMBE ZAMBIA]
+  DS77  Rwandans                 ruanda               168 112 216  STATE_TANGANYIKA  [TANGANYIKA]
+  DS78  Nilotes                  nilotic              160 198 121  STATE_RIFT_VALLEY  [RIFT_VALLEY]
+  DS79  Oromos                   oromo                56 153 122   STATE_AMHARA  [OROMIA AMHARA]
+  DS80  Amharas                  amhara               93 139 226   STATE_GONDER  [GONDER]
+  DS81  Somali                   somali               106 142 85   STATE_SOMALILAND  [SOMALILAND]
+  DS82  Malagasy                 malagasy             155 74 60    STATE_NORTH_MADAGASCAR  [SOUTH_MADAGASCAR NORTH_MADAGASCAR]
+  DS83  Bagandas                 baganda              88 91 150    STATE_UGANDA  [UGANDA]
+  DS84  Azande                   azande               108 85 142   STATE_EQUATORIA  [EQUATORIA]
+  DS85  Makua                    makua                138 219 166  STATE_MOCAMBIQUE  [MOCAMBIQUE]
+  DS86  Bakongos                 bakongo              216 80 141   STATE_BAS_CONGO  [CONGO BAS_CONGO NORTH_ANGOLA]
+  DS87  Fluvial Bantu            fluvian_bantu        160 117 96   STATE_KASAI  [CONGO_ORIENTALE KASAI]
+  DS88  Mongo                    mongo                66 201 158   STATE_EQUATEUR  [EQUATEUR]
+  DS89  Ovimbundu                ovimbundu            96 190 219   STATE_SOUTH_ANGOLA  [SOUTH_ANGOLA EAST_ANGOLA]
+  DS90  Lunda                    lunda                100 201 142  STATE_KATANGA  [KATANGA]
+  DS91  Shona                    shona                138 165 69   STATE_ZAMBEZIA  [ZAMBEZIA ZAMBEZI]
+  DS92  Khoisan                  khoisan              57 186 126   STATE_CAPE_COLONY  [NAMAQUALAND CAPE_COLONY]
+  DS93  Herero                   herero               114 52 150   STATE_HEREROLAND  [HEREROLAND]
+  DS94  Zulu                     zulu                 173 84 81    STATE_ZULULAND  [ZULULAND]
+  DS95  Sothos                   sotho                47 69 147    STATE_TRANSVAAL  [VRYSTAAT TRANSVAAL]
+  DS96  Xhosa                    xhosa                211 105 91   STATE_EASTERN_CAPE  [EASTERN_CAPE]
+  DS97  Tswanas                  tswana               192 123 31   STATE_NORTHERN_CAPE  [NORTHERN_CAPE BOTSWANA]
+  DS98  Tonga                    tonga                91 191 101   STATE_LOURENCO_MARQUES  [LOURENCO_MARQUES]
+  DS99  Southerners              dixie                204 154 91   STATE_NORTH_CAROLINA  [DISTRICT_OF_COLUMBIA VIRGINIA ARKANSAS TENNESSEE MISSISSIPPI ALABAMA FLORIDA GEORGIA WEST_VIRGINIA MARYLAND NORTH_CAROLINA TEXAS DELAWARE]
+  DS100  Afro-Americans           afro_american        85 178 93    STATE_SOUTH_CAROLINA  [LOUISIANA SOUTH_CAROLINA]
+  DS101  Yankees                  yankee               135 206 235  STATE_NEW_YORK  [NEW_YORK MISSOURI IOWA WISCONSIN INDIANA MICHIGAN OHIO KENTUCKY PENNSYLVANIA NEW_JERSEY ILLINOIS RHODE_ISLAND CONNECTICUT MASSACHUSETTS NEW_HAMPSHIRE VERMONT MAINE]
+  DS102  Athabaskans              athabaskan           96 108 64    STATE_BRITISH_COLUMBIA  [ALASKA BRITISH_COLUMBIA YUKON_TERRITORY NORTHWEST_TERRITORIES]
+  DS103  Nez Perce                nez_perce            168 100 118  STATE_IDAHO  [WASHINGTON IDAHO]
+  DS104  Salish                   salish               75 163 130   STATE_OREGON  [OREGON]
+  DS105  Sioux                    siouan               168 150 92   STATE_MONTANA  [COLORADO WYOMING MONTANA KANSAS ALBERTA]
+  DS106  Dakota                   dakota               68 52 163    STATE_SOUTH_DAKOTA  [NORTH_DAKOTA SOUTH_DAKOTA MINNESOTA]
+  DS107  Caddoans                 caddoan              199 99 216   STATE_NEBRASKA  [NEBRASKA]
+  DS108  Cherokees                cherokee             105 145 40   STATE_OKLAHOMA  [OKLAHOMA]
+  DS109  Paiutes                  paiute               92 150 78    STATE_NEVADA  [UTAH NEVADA]
+  DS110  Hawaiians                hawaiian             94 118 165   STATE_HAWAIIAN_ISLANDS  [HAWAIIAN_ISLANDS]
+  DS111  Anglo-Canadians          anglo_canadian       219 175 81   STATE_ONTARIO  [ONTARIO NEW_BRUNSWICK]
+  DS112  Franco-Canadians         franco_canadian      87 120 181   STATE_QUEBEC  [QUEBEC]
+  DS113  Crees                    cree                 61 170 123   STATE_SASKATCHEWAN  [SASKATCHEWAN]
+  DS114  Métis                    metis                200 111 62   STATE_MANITOBA  [MANITOBA]
+  DS115  Navajo                   navajo               198 95 98    STATE_ARIZONA  [ARIZONA]
+  DS116  Mexicans                 mexican              82 155 120   STATE_JALISCO  [NEW_MEXICO SONORA CHIHUAHUA RIO_GRANDE DURANGO MEXICO GUERRERO JALISCO VERACRUZ SINALOA BAJIO]
+  DS117  Hokan Peoples            hokan                142 105 82   STATE_CALIFORNIA  [CALIFORNIA]
+  DS118  Maya                     mayan                142 181 81   STATE_YUCATAN  [YUCATAN CHIAPAS GUATEMALA]
+  DS119  Nahuas                   nahua                201 117 68   STATE_ZACATECAS  [ZACATECAS]
+  DS120  O’odhams                 oodham               140 158 50   STATE_BAJA_CALIFORNIA  [BAJA_CALIFORNIA]
+  DS121  Central Americans        central_american     193 188 91   STATE_SAN_SALVADOR  [SAN_SALVADOR HONDURAS NICARAGUA COSTA_RICA PANAMA]
+  DS122  Afro-Antilleans          afro_antillean       130 109 168  STATE_HAITI  [HAITI INDIAN_OCEAN_TERRITORY]
+  DS123  Caribeños                caribeno             204 149 108  STATE_SANTO_DOMINGO  [SANTO_DOMINGO]
+  DS124  Afro-Caribeños           afro_caribeno        121 150 78   STATE_WESTERN_CUBA  [PUERTO_RICO WESTERN_CUBA EASTERN_CUBA CENTRAL_CUBA]
+  DS125  Afro-Caribbeans          afro_caribbean       94 84 140    STATE_JAMAICA  [BAHAMAS WEST_INDIES JAMAICA GUAYANA]
+  DS126  Quechua                  quechua              102 204 175  STATE_ECUADOR  [ECUADOR SANTA_CRUZ LA_PAZ CAJAMARCA ICA AREQUIPA JUJUY]
+  DS127  North Andeans            north_andean         161 117 183  STATE_CUNDINAMARCA  [ZULIA MIRANDA BOLIVAR ANTIOQUIA CUNDINAMARCA CAUCA]
+  DS128  Amazonians               amazonian            168 118 53   STATE_GUAVIARE  [GUAVIARE PASTAZA AMAZONAS ACRE]
+  DS129  Aymara                   aimara               173 93 145   STATE_POTOSI  [TARAPACA ANTOFAGASTA POTOSI]
+  DS130  South Andeans            south_andean         92 168 170   STATE_SANTIAGO  [LIMA SANTIAGO LOS_RIOS ARAUCANIA]
+  DS131  Platineans               platinean            88 99 133    STATE_BUENOS_AIRES  [URUGUAY BAJO_PARAGUAY BUENOS_AIRES LA_PAMPA SANTA_FE CORRIENTES TUCUMAN CHACO]
+  DS132  Guarani                  guarani              194 109 46   STATE_MATO_GROSSO  [ALTO_PARAGUAY MATO_GROSSO]
+  DS133  Patagonians              patagonian           158 91 138   STATE_PATAGONIA  [PATAGONIA RIO_NEGRO]
+  DS134  Sulistas                 sulista              125 209 170  STATE_RIO_GRANDE_DO_SUL  [RIO_GRANDE_DO_SUL SANTA_CATARINA]
+  DS135  Paulistas                paulista             179 216 114  STATE_SAO_PAULO  [SAO_PAULO]
+  DS136  Brazilians               brazilian            93 145 98    STATE_MINAS_GERAIS  [MINAS_GERAIS]
+  DS137  Yemenites                yemenite             193 151 122  STATE_YEMEN  [YEMEN]
+  DS138  Mashriqi                 mashriqi             112 224 201  STATE_SYRIA  [HEDJAZ TRANSJORDAN PALESTINE LEBANON SYRIA ALEPPO BAGHDAD DEIR_EZ_ZOR BASRA KHUZESTAN]
+  DS139  Kurds                    kurdish              87 186 131   STATE_ERZURUM  [MOSUL DIYARBAKIR ERZURUM URMIA PERSIAN_KURDISTAN]
+  DS140  Persians                 persian              159 160 91   STATE_IRAKAJEMI  [FARS LARISTAN KHORASAN ISFAHAN IRAKAJEMI KERMAN SEMNAN HERAT]
+  DS141  Baluchi                  baluchi              164 77 193   STATE_BALUCHISTAN  [SISTAN BALUCHISTAN NORTHERN_BALUCHISTAN]
+  DS142  Mazanderani              mazanderani          158 68 137   STATE_MAZANDARAN  [MAZANDARAN]
+  DS143  Azerbaijani              azerbaijani          145 211 124  STATE_TABRIZ  [TABRIZ AZERBAIJAN ELIZAVETPOL]
+  DS144  Luri                     luri                 89 85 201    STATE_LURISTAN  [LURISTAN]
+  DS145  Dagestani                dagestani            200 70 40    STATE_DAGESTAN  [DAGESTAN]
+  DS146  Circassians              circassian           62 86 55     STATE_KUBAN  [KUBAN]
+  DS147  Armenians                armenian             101 160 151  STATE_ARMENIA  [ARMENIA]
+  DS148  Georgians                georgian             99 152 206   STATE_GREATER_CAUCASUS  [GREATER_CAUCASUS]
+  DS149  Tatars                   tatar                216 69 138   STATE_KAZAN  [KAZAN UFA]
+  DS150  Kazakhs                  kazak                150 70 118   STATE_SYRDARYA  [URALSK SEMIRECHE AKMOLINSK JETISY SYRDARYA AKTOBE]
+  DS151  Uzbeks                   uzbek                161 99 165   STATE_UZBEKIA  [KHIVA UZBEKIA FERGANA]
+  DS152  Tajiks                   tajik                179 80 201   STATE_TAJIKISTAN  [TAJIKISTAN BALKH]
+  DS153  Kyrgyz                   kirgiz               124 87 155   STATE_KIRGHIZIA  [KIRGHIZIA]
+  DS154  Turkmens                 turkmen              145 66 72    STATE_TURKMENIA  [TURKMENIA MERZ]
+  DS155  Pashtuns                 pashtun              111 219 135  STATE_PASHTUNISTAN  [PASHTUNISTAN KABUL QUETTA KANDAHAR]
+  DS156  Hazaras                  hazara               142 81 173   STATE_CENTRAL_HIGHLANDS  [CENTRAL_HIGHLANDS]
+  DS157  Tibetans                 tibetan              132 121 86   STATE_LHASA  [LHASA NGARI QINGHAI EASTERN_HIMALAYAS]
+  DS158  Nepali                   nepali               89 140 107   STATE_HIMALAYAS  [HIMALAYAS]
+  DS159  Bihari                   bihari               118 162 191  STATE_BIHAR  [BIHAR]
+  DS160  Bengali                  bengali              95 84 173    STATE_EAST_BENGAL  [WEST_BENGAL EAST_BENGAL]
+  DS161  Assamese                 assamese             165 145 107  STATE_ASSAM  [ASSAM]
+  DS162  Hindustani               hindustani           193 66 60    STATE_AGRA  [DELHI AGRA]
+  DS163  Avadhi                   avadhi               91 204 104   STATE_AWADH  [AWADH]
+  DS164  Gujarati                 gujarati             117 60 196   STATE_GUJARAT  [GUJARAT]
+  DS165  Rajputs                  rajput               196 102 62   STATE_RAJPUTANA  [MALWA RAJPUTANA]
+  DS166  Kashmiri                 kashmiri             135 162 219  STATE_KASHMIR  [KASHMIR]
+  DS167  Punjabi                  panjabi              98 129 173   STATE_PUNJAB  [PUNJAB HILL_PUNJAB]
+  DS168  Marathi                  marathi              100 160 173  STATE_BOMBAY  [CENTRAL_PROVINCES BOMBAY]
+  DS169  Sindi                    sindi                139 145 90   STATE_SINDH  [SINDH]
+  DS170  Sinhalese                sinhala              96 196 152   STATE_CEYLON  [CEYLON]
+  DS171  Odias                    oriya                211 216 108  STATE_ORISSA  [ORISSA]
+  DS172  Telugu                   telegu               108 68 181   STATE_HYDERABAD  [CIRCARS HYDERABAD KURNOOL]
+  DS173  Kannadigas               kannada              86 149 188   STATE_MYSORE  [MYSORE]
+  DS174  Malayalis                malayalam            84 116 147   STATE_TRAVANCORE  [TRAVANCORE]
+  DS175  Tamils                   tamil                153 175 63   STATE_MADRAS  [MADRAS]
+  DS176  Han                      han                  190 80 48    STATE_SOUTHERN_ANHUI  [DZUNGARIA SICHUAN YUNNAN GUIZHOU GUANGXI BEIJING SHANXI NINGXIA GANSU XIAN CHONGQING ZHEJIANG JIANGSU NANJING HENAN ZHILI JIANGXI SOUTHERN_ANHUI NORTHERN_ANHUI WESTERN_HUBEI EASTERN_HUBEI HUNAN SHANDONG SUZHOU SHENGJING]
+  DS177  Uighurs                  uighur               84 92 109    STATE_TIANSHAN  [TIANSHAN]
+  DS178  Yue                      yue                  90 72 191    STATE_GUANGDONG  [SHAOZHOU GUANGDONG]
+  DS179  Mongols                  mongol               74 125 155   STATE_HINGGAN  [ALXA HINGGAN ULIASTAI URGA ALTAI]
+  DS180  Evenki                   evenki               95 160 77    STATE_AMUR  [OUTER_MANCHURIA SAKHALIN UPPER_YENISEYSK OKHOTSK AMUR]
+  DS181  Manchu                   manchu               233 207 84   STATE_SOUTHERN_MANCHURIA  [SOUTHERN_MANCHURIA NORTHERN_MANCHURIA]
+  DS182  Min                      min                  76 184 196   STATE_FUJIAN  [FUJIAN FORMOSA]
+  DS183  Khmers                   khmer                58 170 67    STATE_CAMBODIA  [CAMBODIA]
+  DS184  Thai                     thai                 79 188 221   STATE_BANGKOK  [BANGKOK CHIANG_MAI]
+  DS185  Vietnamese               vietnamese           183 75 154   STATE_ANNAM  [TONKIN ANNAM MEKONG]
+  DS186  Lao                      lao                  63 204 178   STATE_NAKHON_RATCHASIMA  [LAOS NAKHON_RATCHASIMA]
+  DS187  Karens                   karen                76 181 142   STATE_TENASSERIM  [TENASSERIM]
+  DS188  Burmese                  burmese              219 74 202   STATE_PEGU  [KACHIN PEGU ARAKAN MANDALAY]
+  DS189  Shans                    shan                 135 197 219  STATE_SHAN_STATES  [SHAN_STATES]
+  DS190  Japanese                 japanese             123 160 80   STATE_KANTO  [HOKKAIDO TOHOKU KANTO TOKAI KANSAI KYUSHU CHUGOKU SHIKOKU KYOTO HOKUSHINETSU]
+  DS191  Koreans                  korean               152 69 158   STATE_YANGHO  [SEOUL BUSAN SARIWON PYONGYANG YANGHO]
+  DS192  Malay                    malay                51 60 165    STATE_MALAYA  [MALAYA]
+  DS193  Dayaks                   dayak                72 186 87    STATE_NORTH_BORNEO  [NORTH_BORNEO]
+  DS194  Borneans                 bornean              183 108 99   STATE_EAST_BORNEO  [WEST_BORNEO EAST_BORNEO]
+  DS195  Javanese                 javan                193 72 206   STATE_WEST_JAVA  [WEST_JAVA EAST_JAVA CENTRAL_JAVA]
+  DS196  Sumatrans                sumatran             127 82 191   STATE_NORTH_SUMATRA  [NORTH_SUMATRA ACEH SOUTH_SUMATRA]
+  DS197  Melanesians              melanesian           209 89 117   STATE_WESTERN_NEW_GUINEA  [WESTERN_NEW_GUINEA EASTERN_NEW_GUINEA SOLOMON_ISLANDS FIJI VANUATU KANAK BOUGAINVILLE NAURU]
+  DS198  Moluccans                moluccan             144 158 221  STATE_SUNDA_ISLANDS  [MOLUCCAS SUNDA_ISLANDS CELEBES]
+  DS199  Lumads                   lumad                121 97 216   STATE_MINDANAO  [MINDANAO]
+  DS200  Tagalogs                 tagalog              163 156 65   STATE_LUZON  [LUZON]
+  DS201  Visayans                 visayan              116 178 193  STATE_VISAYAS  [VISAYAS]
+  DS202  Micronesians             micronesian          178 98 80    STATE_WEST_MICRONESIA  [WEST_MICRONESIA EAST_MICRONESIA]
+  DS203  Polynesians              polynesian           130 104 186  STATE_TAHITI  [TAHITI TONGA]
+  DS204  Aboriginals              aborigine            178 71 121   STATE_SOUTH_AUSTRALIA  [NEW_SOUTH_WALES VICTORIA QUEENSLAND SOUTH_AUSTRALIA WESTERN_AUSTRALIA NORTHERN_TERRITORY]
+  DS205  Māori                    maori                84 173 79    STATE_NORTH_ISLAND  [NORTH_ISLAND SOUTH_ISLAND]
+  DS206  Ugrians                  ugrian               100 91 147   STATE_NENETSIA  [OB NENETSIA SURGUT]
+  DS207  Chukchi                  chukchi              72 142 126   STATE_KAMCHATKA  [KAMCHATKA]
+  DS208  Yakuts                   yakut                118 193 187  STATE_YAKUTSK  [YAKUTSK KOLYMA]
+  DS209  Tuvans                   tuvan                140 185 206  STATE_TUVA  [TUVA]
+  DS210  Tarascans                tarascan             110 173 76   STATE_OAXACA  [OAXACA]
+  DS211  Asturleonese             asturleonese         186 137 117  STATE_LEON  [ASTURIAS LEON]
+  DS212  Kalmyks                  kalmyk               250 182 3    STATE_KALMYKIA  [KALMYKIA]
+  DS213  Chechens                 chechen              12 61 45     STATE_NORTH_CAUCASUS  [NORTH_CAUCASUS]
+  DS214  Buryats                  buryat               203 198 52   STATE_BURYATIA  [BURYATIA]
+  DS215  Chuvash                  chuvash              249 125 4    STATE_CHUVASHIA  [CHUVASHIA]
+  DS216  Bundeli                  bundeli              151 136 216  STATE_BUNDELKHAND  [BUNDELKHAND]
+  DS217  Australians              australian           109 163 73   STATE_TASMANIA  [TASMANIA]
+  DS218  Ryukyuans                ryukyuan             90 181 59    STATE_RYUKYU_ISLANDS  [RYUKYU_ISLANDS]

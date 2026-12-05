@@ -82,26 +82,6 @@
 		}
 	}
 	s:STATE_SENEGAL = {
-		region_state:FTR = {
-			create_pop = {
-				culture = fulbe
-				size = 16001
-			}
-			create_pop = {
-				culture = wolof
-				size = 1279
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fulbe
-				size = 1600
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = wolof
-				size = 1200
-			}
-		}
 		region_state:DS65 = {
 			create_pop = {
 				culture = fulbe
@@ -135,21 +115,21 @@
 			}
 			create_pop = {
 				culture = fulbe
-				size = 64003
+				size = 80004
 			}
 			create_pop = {
 				culture = wolof
-				size = 5117
+				size = 6396
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = fulbe
-				size = 6400
+				size = 8000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = wolof
-				size = 4800
+				size = 6000
 			}
 			create_pop = {
 				culture = portuguese
@@ -253,48 +233,26 @@
 		}
 	}
 	s:STATE_SIERRA_LEONE = {
-		region_state:SIL = {
-			create_pop = {
-				culture = british
-				size = 35
-			}
-			create_pop = {
-				culture = afro_caribbean
-				size = 3002
-			}
-			create_pop = {
-				culture = yoruba
-				size = 1624
-			}
-			create_pop = {
-				culture = equatorial_bantu
-				size = 2402
-			}
-			create_pop = {
-				culture = kissi
-				size = 1020
-			}
-		}
 		region_state:DS66 = {
 			create_pop = {
 				culture = british
-				size = 140
+				size = 175
 			}
 			create_pop = {
 				culture = afro_caribbean
-				size = 12010
+				size = 15012
 			}
 			create_pop = {
 				culture = yoruba
-				size = 6496
+				size = 8120
 			}
 			create_pop = {
 				culture = equatorial_bantu
-				size = 9608
+				size = 12010
 			}
 			create_pop = {
 				culture = kissi
-				size = 4082
+				size = 5102
 			}
 			create_pop = {
 				culture = kissi
@@ -373,66 +331,35 @@
 		}
 	}
 	s:STATE_LIBERIA = {
-		region_state:LIB = {
-			create_pop = {
-				culture = kru
-				size = 42840
-			}
-			create_pop = {
-				culture = bassa
-				size = 20000
-			}
-			create_pop = {
-				culture = bassa
-				size = 2660
-			}
-			create_pop = {
-				culture = kissi
-				size = 1760
-			}
-			create_pop = {
-				culture = mande
-				size = 4000
-			}
-			create_pop = {
-				culture = afro_american
-				size = 902
-			}
-			create_pop = {
-				culture = kru
-				religion = protestant
-				size = 3280
-			}
-		}
 		region_state:DS64 = {
 			create_pop = {
 				culture = kru
-				size = 171360
+				size = 214200
 			}
 			create_pop = {
 				culture = bassa
-				size = 80000
+				size = 100000
 			}
 			create_pop = {
 				culture = bassa
-				size = 10640
+				size = 13300
 			}
 			create_pop = {
 				culture = kissi
-				size = 7040
+				size = 8800
 			}
 			create_pop = {
 				culture = mande
-				size = 16000
+				size = 20000
 			}
 			create_pop = {
 				culture = afro_american
-				size = 3608
+				size = 4510
 			}
 			create_pop = {
 				culture = kru
 				religion = protestant
-				size = 13120
+				size = 16400
 			}
 			create_pop = {
 				culture = kru
@@ -457,190 +384,98 @@
 		}
 	}
 	s:STATE_HAUSALAND = {
-		region_state:SOK = {
-			create_pop = {
-				culture = hausa
-				size = 107705
-			}
-			create_pop = {
-				culture = songhai
-				size = 4800
-			}
-			create_pop = {
-				culture = fulbe
-				size = 64482
-			}
-			create_pop = {
-				culture = yoruba
-				size = 36080
-			}
-			create_pop = {
-				culture = hausa
-				religion = animist
-				size = 28880
-			}
-			create_pop = {
-				culture = equatorial_bantu
-				size = 22480
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = hausa
-				size = 12634
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = hausa
-				religion = animist
-				size = 8000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = yoruba
-				size = 4000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = equatorial_bantu
-				size = 4000
-			}
-		}
-		region_state:BRG = {
-			create_pop = {
-				culture = mande
-				size = 8000
-			}
-		}
 		region_state:DS68 = {
 			create_pop = {
 				culture = hausa
-				size = 430818
+				size = 538523
 			}
 			create_pop = {
 				culture = songhai
-				size = 19200
+				size = 24000
 			}
 			create_pop = {
 				culture = fulbe
-				size = 257930
+				size = 322412
 			}
 			create_pop = {
 				culture = yoruba
-				size = 144320
+				size = 180400
 			}
 			create_pop = {
 				culture = hausa
 				religion = animist
-				size = 115520
+				size = 144400
 			}
 			create_pop = {
 				culture = equatorial_bantu
-				size = 89920
+				size = 112400
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = hausa
-				size = 50535
+				size = 63169
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = hausa
 				religion = animist
-				size = 32000
+				size = 40000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = yoruba
-				size = 16000
+				size = 20000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = equatorial_bantu
-				size = 16000
+				size = 20000
 			}
 			create_pop = {
 				culture = mande
-				size = 32000
+				size = 40000
 			}
 		}
 	}
 	s:STATE_BENIN = {
-		region_state:BEN = {
-			create_pop = {
-				culture = edo
-				size = 98758
-			}
-			create_pop = {
-				culture = ibo
-				size = 62400
-			}
-			create_pop = {
-				culture = yoruba
-				size = 46399
-			}
-			create_pop = {
-				culture = fulbe
-				size = 53600
-			}
-			create_pop = {
-				culture = tiv
-				size = 37200
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = tiv
-				size = 37200
-			}
-		}
 		region_state:DS69 = {
 			create_pop = {
 				culture = edo
-				size = 395034
+				size = 493792
 			}
 			create_pop = {
 				culture = ibo
-				size = 249600
+				size = 312000
 			}
 			create_pop = {
 				culture = yoruba
-				size = 185597
+				size = 231996
 			}
 			create_pop = {
 				culture = fulbe
-				size = 214400
+				size = 268000
 			}
 			create_pop = {
 				culture = tiv
-				size = 148800
+				size = 186000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = tiv
-				size = 148800
+				size = 186000
 			}
 		}
 	}
 	s:STATE_YORUBA_STATES = {
-		region_state:OYO = {
-			create_pop = {
-				culture = yoruba
-				size = 309602
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fon
-				size = 5599
-			}
-		}
 		region_state:DS70 = {
 			create_pop = {
 				culture = yoruba
-				size = 1238406
+				size = 1548008
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = fon
-				size = 22397
+				size = 27996
 			}
 		}
 	}
@@ -676,86 +511,45 @@
 		}
 	}
 	s:STATE_OUTER_HAUSALAND = {
-		region_state:HAU = {
-			create_pop = {
-				culture = hausa
-				size = 33790
-			}
-			create_pop = {
-				culture = dyula
-				size = 3192
-			}
-			create_pop = {
-				culture = equatorial_bantu
-				size = 19107
-			}
-			create_pop = {
-				culture = tuareg
-				size = 7296
-			}
-			create_pop = {
-				culture = songhai
-				size = 6042
-			}
-			create_pop = {
-				culture = fulbe
-				size = 4901
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = tuareg
-				size = 2280
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = songhai
-				size = 1710
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fulbe
-				size = 1710
-			}
-		}
 		region_state:DS72 = {
 			create_pop = {
 				culture = hausa
-				size = 135158
+				size = 168948
 			}
 			create_pop = {
 				culture = dyula
-				size = 12768
+				size = 15960
 			}
 			create_pop = {
 				culture = equatorial_bantu
-				size = 76427
+				size = 95534
 			}
 			create_pop = {
 				culture = tuareg
-				size = 29182
+				size = 36478
 			}
 			create_pop = {
 				culture = songhai
-				size = 24170
+				size = 30212
 			}
 			create_pop = {
 				culture = fulbe
-				size = 19604
+				size = 24505
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = tuareg
-				size = 9120
+				size = 11400
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = songhai
-				size = 6840
+				size = 8550
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = fulbe
-				size = 6840
+				size = 8550
 			}
 			create_pop = {
 				culture = hausa
@@ -812,50 +606,27 @@
 		}
 	}
 	s:STATE_BORNU = {
-		region_state:BOR = {
-			create_pop = {
-				culture = kanuri
-				size = 84798
-			}
-			create_pop = {
-				culture = hausa
-				size = 23800
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = hausa
-				size = 2600
-			}
-			create_pop = {
-				culture = fulbe
-				size = 14400
-			}
-			create_pop = {
-				culture = bedouin
-				size = 1600
-			}
-		}
 		region_state:DS73 = {
 			create_pop = {
 				culture = kanuri
-				size = 339190
+				size = 423988
 			}
 			create_pop = {
 				culture = hausa
-				size = 95200
+				size = 119000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = hausa
-				size = 10400
+				size = 13000
 			}
 			create_pop = {
 				culture = fulbe
-				size = 57600
+				size = 72000
 			}
 			create_pop = {
 				culture = bedouin
-				size = 6400
+				size = 8000
 			}
 		}
 	}
@@ -954,26 +725,6 @@
 		}
 	}
 	s:STATE_GUINEA = {
-		region_state:FTJ = {
-			create_pop = {
-				culture = fulbe
-				size = 59272
-			}
-			create_pop = {
-				culture = mande
-				size = 20000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fulbe
-				size = 1000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = mande
-				size = 4000
-			}
-		}
 		region_state:DS74 = {
 			create_pop = {
 				culture = mande
@@ -1012,21 +763,21 @@
 			}
 			create_pop = {
 				culture = fulbe
-				size = 237088
+				size = 296360
 			}
 			create_pop = {
 				culture = mande
-				size = 80000
+				size = 100000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = fulbe
-				size = 4000
+				size = 5000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = mande
-				size = 16000
+				size = 20000
 			}
 			create_pop = {
 				culture = fulbe
@@ -1059,25 +810,6 @@
 		}
 	}
 	s:STATE_GOLD_COAST = {
-		region_state:ASH = {
-			create_pop = {
-				culture = akan
-				size = 87262
-			}
-			create_pop = {
-				culture = mossi
-				size = 8799
-			}
-			create_pop = {
-				culture = ewe
-				size = 17799
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = ewe
-				size = 3000
-			}
-		}
 		region_state:DS63 = {
 			create_pop = {
 				culture = akan
@@ -1109,20 +841,20 @@
 			}
 			create_pop = {
 				culture = akan
-				size = 349046
+				size = 436308
 			}
 			create_pop = {
 				culture = mossi
-				size = 35197
+				size = 43996
 			}
 			create_pop = {
 				culture = ewe
-				size = 71197
+				size = 88996
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = ewe
-				size = 12000
+				size = 15000
 			}
 		}
 	}
@@ -1161,52 +893,28 @@
 		}
 	}
 	s:STATE_DAHOMEY = {
-		region_state:DAH = {
-			create_pop = {
-				culture = fon
-				size = 57598
-			}
-			create_pop = {
-				culture = yoruba
-				size = 6894
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = yoruba
-				size = 6000
-			}
-			create_pop = {
-				culture = akan
-				size = 7470
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fulbe
-				size = 2600
-			}
-		}
 		region_state:DS75 = {
 			create_pop = {
 				culture = fon
-				size = 230390
+				size = 287988
 			}
 			create_pop = {
 				culture = yoruba
-				size = 27578
+				size = 34472
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = yoruba
-				size = 24000
+				size = 30000
 			}
 			create_pop = {
 				culture = akan
-				size = 29882
+				size = 37352
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = fulbe
-				size = 10400
+				size = 13000
 			}
 			create_pop = {
 				culture = mande
@@ -1294,7 +1002,7 @@
 		region_state:DS76 = {
 			create_pop = {
 				culture = swahili
-				size = 306240
+				size = 382800
 			}
 			create_pop = {
 				culture = sukuma
@@ -1335,7 +1043,7 @@
 			}
 			create_pop = {
 				culture = swahili
-				size = 24000
+				size = 30000
 			}
 			create_pop = {
 				pop_type = slaves
@@ -1343,51 +1051,8 @@
 				size = 45000
 			}
 		}
-		region_state:ZAN = {
-			create_pop = {
-				culture = swahili
-				size = 76560
-			}
-			create_pop = {
-				culture = swahili
-				size = 6000
-			}
-		}
 	}
 	s:STATE_TANGANYIKA = {
-		region_state:KRG = {
-			create_pop = {
-				culture = lacustrine_bantu
-				size = 23320
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = lacustrine_bantu
-				size = 1400
-			}
-		}
-		region_state:RWD = {
-			create_pop = {
-				culture = ruanda
-				size = 100399
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = ruanda
-				size = 2000
-			}
-		}
-		region_state:BRD = {
-			create_pop = {
-				culture = rundi
-				size = 90401
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = rundi
-				size = 3200
-			}
-		}
 		region_state:DS77 = {
 			create_pop = {
 				culture = nyamwezi
@@ -1429,65 +1094,34 @@
 			}
 			create_pop = {
 				culture = lacustrine_bantu
-				size = 93280
+				size = 116600
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = lacustrine_bantu
-				size = 5600
+				size = 7000
 			}
 			create_pop = {
 				culture = ruanda
-				size = 401597
+				size = 501996
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = ruanda
-				size = 8000
+				size = 10000
 			}
 			create_pop = {
 				culture = rundi
-				size = 361603
+				size = 452004
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = rundi
-				size = 12800
+				size = 16000
 			}
 		}
 	}
 	s:STATE_KENYA = {
-		region_state:MBS = {
-			create_pop = {
-				culture = bedouin
-				religion = ibadi
-				size = 1000
-			}
-			create_pop = {
-				culture = swahili
-				size = 4520
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = lacustrine_bantu
-				size = 480
-			}
-		}
-		region_state:WTU = {
-			create_pop = {
-				culture = swahili
-				size = 1842
-			}
-			create_pop = {
-				culture = somali
-				size = 1414
-			}
-			create_pop = {
-				culture = oromo
-				religion = sunni
-				size = 444
-			}
-		}
 		region_state:DS76 = {
 			create_pop = {
 				culture = kikuyu
@@ -1508,16 +1142,16 @@
 			}
 			create_pop = {
 				culture = swahili
-				size = 7368
+				size = 9210
 			}
 			create_pop = {
 				culture = somali
-				size = 5656
+				size = 7070
 			}
 			create_pop = {
 				culture = oromo
 				religion = sunni
-				size = 1776
+				size = 2220
 			}
 			create_pop = {
 				culture = swahili
@@ -1540,16 +1174,16 @@
 			create_pop = {
 				culture = bedouin
 				religion = ibadi
-				size = 4001
+				size = 5001
 			}
 			create_pop = {
 				culture = swahili
-				size = 18080
+				size = 22600
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = lacustrine_bantu
-				size = 1920
+				size = 2400
 			}
 			create_pop = {
 				culture = lacustrine_bantu
@@ -1615,97 +1249,48 @@
 		}
 	}
 	s:STATE_OROMIA = {
-		region_state:HAR = {
-			create_pop = {
-				culture = amhara
-				religion = sunni
-				size = 19927
-			}
-			create_pop = {
-				culture = oromo
-				religion = sunni
-				size = 27201
-			}
-			create_pop = {
-				culture = somali
-				size = 19424
-			}
-			create_pop = {
-				culture = somali
-				size = 5770
-				pop_type = slaves
-			}
-		}
-		region_state:SHW = {
-			create_pop = {
-				culture = amhara
-				size = 50472
-			}
-			create_pop = {
-				culture = oromo
-				religion = oriental_orthodox
-				size = 81261
-			}
-			create_pop = {
-				culture = kikuyu
-				size = 3647
-				pop_type = slaves
-			}
-		}
-		region_state:ARS = {
-			create_pop = {
-				culture = oromo
-				religion = sunni
-				size = 49440
-			}
-			create_pop = {
-				culture = kikuyu
-				size = 3600
-				pop_type = slaves
-			}
-		}
 		region_state:DS79 = {
 			create_pop = {
 				culture = amhara
 				religion = sunni
-				size = 79709
+				size = 99636
 			}
 			create_pop = {
 				culture = oromo
 				religion = sunni
-				size = 108803
+				size = 136004
 			}
 			create_pop = {
 				culture = somali
-				size = 77697
+				size = 97121
 			}
 			create_pop = {
 				culture = somali
-				size = 23079
+				size = 28849
 				pop_type = slaves
 			}
 			create_pop = {
 				culture = amhara
-				size = 201888
+				size = 252360
 			}
 			create_pop = {
 				culture = oromo
 				religion = oriental_orthodox
-				size = 325043
+				size = 406304
 			}
 			create_pop = {
 				culture = kikuyu
-				size = 14587
+				size = 18234
 				pop_type = slaves
 			}
 			create_pop = {
 				culture = oromo
 				religion = sunni
-				size = 197760
+				size = 247200
 			}
 			create_pop = {
 				culture = kikuyu
-				size = 14400
+				size = 18000
 				pop_type = slaves
 			}
 			create_pop = {
@@ -1715,117 +1300,39 @@
 		}
 	}
 	s:STATE_AMHARA = {
-		region_state:WLG = {
-			create_pop = {
-				culture = amhara
-				size = 18000
-			}
-			create_pop = {
-				culture = oromo
-				religion = oriental_orthodox
-				size = 24001
-			}
-			create_pop = {
-				culture = oromo
-				religion = animist
-				size = 29120
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = amhara
-				size = 9600
-			}
-		}
-		region_state:HDY = {
-			create_pop = {
-				culture = amhara
-				size = 32800
-			}
-			create_pop = {
-				culture = oromo
-				religion = sunni
-				size = 50481
-			}
-			create_pop = {
-				culture = oromo
-				religion = animist
-				size = 14479
-			}
-		}
-		region_state:KFA = {
-			create_pop = {
-				culture = oromo
-				size = 64080
-			}
-			create_pop = {
-				culture = amhara
-				size = 12080
-			}
-			create_pop = {
-				culture = sidama
-				size = 10000
-			}
-			create_pop = {
-				culture = kikuyu
-				size = 3971
-				pop_type = slaves
-			}
-		}
-		region_state:SDM = {
-			create_pop = {
-				culture = sidama
-				size = 32000
-			}
-			create_pop = {
-				culture = kikuyu
-				size = 600
-				pop_type = slaves
-			}
-		}
-		region_state:WLT = {
-			create_pop = {
-				culture = sidama
-				size = 48000
-			}
-			create_pop = {
-				culture = kikuyu
-				size = 1720
-				pop_type = slaves
-			}
-		}
 		region_state:DS79 = {
 			create_pop = {
 				culture = amhara
-				size = 57600
+				size = 90000
 			}
 			create_pop = {
 				culture = oromo
 				religion = oriental_orthodox
-				size = 96003
+				size = 120004
 			}
 			create_pop = {
 				culture = oromo
 				religion = animist
-				size = 116480
+				size = 145600
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = amhara
-				size = 30720
+				size = 48000
 			}
 			create_pop = {
 				culture = amhara
-				size = 104960
+				size = 164000
 			}
 			create_pop = {
 				culture = oromo
 				religion = sunni
-				size = 201923
+				size = 252404
 			}
 			create_pop = {
 				culture = oromo
 				religion = animist
-				size = 57917
+				size = 72396
 			}
 			create_pop = {
 				culture = oromo
@@ -1848,19 +1355,19 @@
 			}
 			create_pop = {
 				culture = oromo
-				size = 256320
+				size = 320400
 			}
 			create_pop = {
 				culture = amhara
-				size = 38656
+				size = 60400
 			}
 			create_pop = {
 				culture = sidama
-				size = 40000
+				size = 50000
 			}
 			create_pop = {
 				culture = kikuyu
-				size = 15885
+				size = 19856
 				pop_type = slaves
 			}
 			create_pop = {
@@ -1875,261 +1382,128 @@
 			}
 			create_pop = {
 				culture = sidama
-				size = 192000
+				size = 240000
 			}
 			create_pop = {
 				culture = kikuyu
-				size = 6880
+				size = 8600
 				pop_type = slaves
 			}
 			create_pop = {
 				culture = sidama
-				size = 128000
-			}
-			create_pop = {
-				culture = kikuyu
-				size = 2400
-				pop_type = slaves
-			}
-		}
-		region_state:WLO = {
-			create_pop = {
-				culture = amhara
-				size = 14400
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = amhara
-				size = 7680
-			}
-			create_pop = {
-				culture = amhara
-				size = 26240
-			}
-			create_pop = {
-				culture = amhara
-				size = 9664
-			}
-		}
-	}
-	s:STATE_GONDER = {
-		region_state:QWR = {
-			create_pop = {
-				culture = amhara
-				size = 104400
-			}
-			create_pop = {
-				culture = kikuyu
-				size = 7704
-				pop_type = slaves
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = oromo
-				religion = animist
-				size = 5000
-			}
-		}
-		region_state:BGM = {
-			create_pop = {
-				culture = amhara
-				size = 87040
-			}
-			create_pop = {
-				culture = oromo
-				religion = animist
-				size = 13200
-			}
-			create_pop = {
-				culture = oromo
-				religion = sunni
-				size = 27200
-			}
-			create_pop = {
-				culture = amhara
-				religion = jewish
-				size = 4800
-			}
-			create_pop = {
-				culture = kikuyu
-				size = 7704
-				pop_type = slaves
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = oromo
-				religion = animist
-				size = 5000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = amhara
-				size = 5200
-			}
-		}
-		region_state:AWS = {
-			create_pop = {
-				culture = afar
-				size = 10400
-			}
-			create_pop = {
-				culture = amhara
-				size = 900
-			}
-			create_pop = {
-				culture = tigray
-				religion = sunni
-				size = 872
-			}
-			create_pop = {
-				culture = kikuyu
-				size = 1339
-				pop_type = slaves
-			}
-		}
-		region_state:TGR = {
-			create_pop = {
-				culture = amhara
-				size = 52000
-			}
-			create_pop = {
-				culture = amhara
-				religion = jewish
-				size = 4800
-			}
-			create_pop = {
-				culture = tigray
-				size = 60086
-			}
-			create_pop = {
-				culture = kikuyu
-				size = 12857
-				pop_type = slaves
-			}
-		}
-		region_state:GJM = {
-			create_pop = {
-				culture = amhara
-				size = 72040
-			}
-			create_pop = {
-				culture = oromo
-				size = 52080
-			}
-			create_pop = {
-				culture = oromo
-				religion = animist
-				size = 40000
-			}
-			create_pop = {
-				culture = kikuyu
-				size = 14080
-				pop_type = slaves
-			}
-		}
-		region_state:DS80 = {
-			create_pop = {
-				culture = amhara
-				size = 417600
-			}
-			create_pop = {
-				culture = kikuyu
-				size = 30816
-				pop_type = slaves
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = oromo
-				religion = animist
-				size = 20000
-			}
-			create_pop = {
-				culture = amhara
-				size = 348160
-			}
-			create_pop = {
-				culture = oromo
-				religion = animist
-				size = 52800
-			}
-			create_pop = {
-				culture = oromo
-				religion = sunni
-				size = 108800
-			}
-			create_pop = {
-				culture = amhara
-				religion = jewish
-				size = 19200
-			}
-			create_pop = {
-				culture = kikuyu
-				size = 30816
-				pop_type = slaves
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = oromo
-				religion = animist
-				size = 20000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = amhara
-				size = 20800
-			}
-			create_pop = {
-				culture = afar
-				size = 41600
-			}
-			create_pop = {
-				culture = amhara
-				size = 3600
-			}
-			create_pop = {
-				culture = tigray
-				religion = sunni
-				size = 3488
-			}
-			create_pop = {
-				culture = kikuyu
-				size = 5355
-				pop_type = slaves
-			}
-			create_pop = {
-				culture = amhara
-				size = 208000
-			}
-			create_pop = {
-				culture = amhara
-				religion = jewish
-				size = 19200
-			}
-			create_pop = {
-				culture = tigray
-				size = 240346
-			}
-			create_pop = {
-				culture = kikuyu
-				size = 51430
-				pop_type = slaves
-			}
-			create_pop = {
-				culture = amhara
-				size = 288160
-			}
-			create_pop = {
-				culture = oromo
-				size = 208320
-			}
-			create_pop = {
-				culture = oromo
-				religion = animist
 				size = 160000
 			}
 			create_pop = {
 				culture = kikuyu
-				size = 56320
+				size = 3000
+				pop_type = slaves
+			}
+		}
+	}
+	s:STATE_GONDER = {
+		region_state:DS80 = {
+			create_pop = {
+				culture = amhara
+				size = 522000
+			}
+			create_pop = {
+				culture = kikuyu
+				size = 38520
+				pop_type = slaves
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = oromo
+				religion = animist
+				size = 25000
+			}
+			create_pop = {
+				culture = amhara
+				size = 435200
+			}
+			create_pop = {
+				culture = oromo
+				religion = animist
+				size = 66000
+			}
+			create_pop = {
+				culture = oromo
+				religion = sunni
+				size = 136000
+			}
+			create_pop = {
+				culture = amhara
+				religion = jewish
+				size = 24000
+			}
+			create_pop = {
+				culture = kikuyu
+				size = 38520
+				pop_type = slaves
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = oromo
+				religion = animist
+				size = 25000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = amhara
+				size = 26000
+			}
+			create_pop = {
+				culture = afar
+				size = 52000
+			}
+			create_pop = {
+				culture = amhara
+				size = 4500
+			}
+			create_pop = {
+				culture = tigray
+				religion = sunni
+				size = 4360
+			}
+			create_pop = {
+				culture = kikuyu
+				size = 6694
+				pop_type = slaves
+			}
+			create_pop = {
+				culture = amhara
+				size = 260000
+			}
+			create_pop = {
+				culture = amhara
+				religion = jewish
+				size = 24000
+			}
+			create_pop = {
+				culture = tigray
+				size = 300432
+			}
+			create_pop = {
+				culture = kikuyu
+				size = 64287
+				pop_type = slaves
+			}
+			create_pop = {
+				culture = amhara
+				size = 360200
+			}
+			create_pop = {
+				culture = oromo
+				size = 260400
+			}
+			create_pop = {
+				culture = oromo
+				religion = animist
+				size = 200000
+			}
+			create_pop = {
+				culture = kikuyu
+				size = 70400
 				pop_type = slaves
 			}
 		}
@@ -2194,225 +1568,92 @@
 		}
 	}
 	s:STATE_SOMALILAND = {
-		region_state:ISQ = {
+		region_state:DS81 = {
 			create_pop = {
 				culture = somali
-				size = 21800
+				size = 109000
 			}
 			create_pop = {
 				culture = oromo
 				religion = animist
-				size = 600
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = somali
 				size = 3000
 			}
 			create_pop = {
 				pop_type = slaves
+				culture = somali
+				size = 15000
+			}
+			create_pop = {
+				pop_type = slaves
 				culture = oromo
 				religion = animist
-				size = 200
+				size = 1000
 			}
-		}
-		region_state:WSG = {
 			create_pop = {
 				culture = somali
-				size = 16735
+				size = 83676
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = somali
-				size = 1400
+				size = 7000
 			}
-		}
-		region_state:GLD = {
 			create_pop = {
 				culture = somali
-				size = 31600
+				size = 158000
 			}
 			create_pop = {
 				culture = oromo
 				religion = animist
-				size = 2400
+				size = 12000
 			}
 			create_pop = {
 				culture = swahili
-				size = 6400
+				size = 32000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = somali
-				size = 1656
+				size = 8280
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = oromo
 				religion = animist
-				size = 800
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = swahili
-				size = 1600
-			}
-		}
-		region_state:MJT = {
-			create_pop = {
-				culture = somali
-				size = 56408
-			}
-			create_pop = {
-				culture = oromo
-				religion = animist
-				size = 1200
-			}
-			create_pop = {
-				culture = swahili
-				size = 8880
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = somali
-				size = 5000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = oromo
-				religion = animist
-				size = 400
+				size = 4000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = swahili
-				size = 800
+				size = 8000
 			}
-		}
-		region_state:DS81 = {
 			create_pop = {
 				culture = somali
-				size = 69760
+				size = 282040
 			}
 			create_pop = {
 				culture = oromo
 				religion = animist
-				size = 2400
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = somali
-				size = 9600
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = oromo
-				religion = animist
-				size = 800
-			}
-			create_pop = {
-				culture = somali
-				size = 53553
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = somali
-				size = 4480
-			}
-			create_pop = {
-				culture = somali
-				size = 101120
-			}
-			create_pop = {
-				culture = oromo
-				religion = animist
-				size = 9600
+				size = 6000
 			}
 			create_pop = {
 				culture = swahili
-				size = 25600
+				size = 44400
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = somali
-				size = 5299
+				size = 25000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = oromo
 				religion = animist
-				size = 3200
+				size = 2000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = swahili
-				size = 6400
-			}
-			create_pop = {
-				culture = somali
-				size = 180506
-			}
-			create_pop = {
-				culture = oromo
-				religion = animist
-				size = 4800
-			}
-			create_pop = {
-				culture = swahili
-				size = 35520
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = somali
-				size = 16000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = oromo
-				religion = animist
-				size = 1600
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = swahili
-				size = 3200
-			}
-		}
-		region_state:HOB = {
-			create_pop = {
-				culture = somali
-				size = 17440
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = somali
-				size = 2400
-			}
-			create_pop = {
-				culture = somali
-				size = 13388
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = somali
-				size = 1120
-			}
-			create_pop = {
-				culture = somali
-				size = 25280
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = somali
-				size = 1325
-			}
-			create_pop = {
-				culture = somali
-				size = 45126
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = somali
 				size = 4000
 			}
 		}
@@ -2442,154 +1683,78 @@
 		}
 	}
 	s:STATE_NORTH_MADAGASCAR = {
-		region_state:MAD = {
-			create_pop = {
-				culture = malagasy
-				size = 180061
-			}
-			create_pop = {
-				culture = malagasy
-				religion = catholic
-				size = 1000
-			}
-			create_pop = {
-				culture = malagasy
-				religion = sunni
-				size = 19560
-			}
-			create_pop = {
-				culture = malagasy
-				religion = protestant
-				size = 2400
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = malagasy
-				size = 6000
-			}
-		}
 		region_state:DS82 = {
 			create_pop = {
 				culture = malagasy
-				size = 720243
+				size = 900304
 			}
 			create_pop = {
 				culture = malagasy
 				religion = catholic
-				size = 4000
+				size = 5000
 			}
 			create_pop = {
 				culture = malagasy
 				religion = sunni
-				size = 78240
+				size = 97800
 			}
 			create_pop = {
 				culture = malagasy
 				religion = protestant
-				size = 9600
+				size = 12000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = malagasy
-				size = 24000
+				size = 30000
 			}
 		}
 	}
 	s:STATE_UGANDA = {
-		region_state:BUG = {
-			create_pop = {
-				culture = lacustrine_bantu
-				size = 91100
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = lacustrine_bantu
-				size = 3900
-			}
-			create_pop = {
-				culture = baganda
-				size = 58438
-			}
-		}
-		region_state:BNY = {
-			create_pop = {
-				culture = baganda
-				size = 40000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = baganda
-				size = 2000
-			}
-			create_pop = {
-				culture = lacustrine_bantu
-				size = 6800
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = lacustrine_bantu
-				size = 400
-			}
-		}
-		region_state:ANK = {
-			create_pop = {
-				culture = baganda
-				size = 34200
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = baganda
-				size = 1800
-			}
-			create_pop = {
-				culture = lacustrine_bantu
-				size = 12400
-			}
-		}
 		region_state:DS83 = {
 			create_pop = {
 				culture = lacustrine_bantu
-				size = 364400
+				size = 455500
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = lacustrine_bantu
-				size = 15600
+				size = 19500
 			}
 			create_pop = {
 				culture = baganda
-				size = 233750
+				size = 292188
 			}
 			create_pop = {
 				culture = baganda
-				size = 160000
+				size = 200000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = baganda
-				size = 8000
+				size = 10000
 			}
 			create_pop = {
 				culture = lacustrine_bantu
-				size = 27200
+				size = 34000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = lacustrine_bantu
-				size = 1600
+				size = 2000
 			}
 			create_pop = {
 				culture = baganda
-				size = 136800
+				size = 171000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = baganda
-				size = 7200
+				size = 9000
 			}
 			create_pop = {
 				culture = lacustrine_bantu
-				size = 49600
+				size = 62000
 			}
 			create_pop = {
 				culture = luo
@@ -2713,38 +1878,6 @@
 		}
 	}
 	s:STATE_MOCAMBIQUE = {
-		region_state:TGI = {
-			create_pop = {
-				culture = swahili
-				size = 3999
-			}
-			create_pop = {
-				culture = makua
-				religion = sunni
-				size = 400
-			}
-			create_pop = {
-				culture = makua
-				pop_type = slaves
-				size = 600
-			}
-		}
-		region_state:AGC = {
-			create_pop = {
-				culture = swahili
-				size = 5919
-			}
-			create_pop = {
-				culture = makua
-				religion = sunni
-				size = 608
-			}
-			create_pop = {
-				culture = makua
-				pop_type = slaves
-				size = 840
-			}
-		}
 		region_state:DS85 = {
 			create_pop = {
 				culture = makua
@@ -2789,107 +1922,69 @@
 			}
 			create_pop = {
 				culture = swahili
-				size = 15997
+				size = 19996
 			}
 			create_pop = {
 				culture = makua
 				religion = sunni
-				size = 1600
+				size = 2000
 			}
 			create_pop = {
 				culture = makua
 				pop_type = slaves
-				size = 2400
+				size = 3000
 			}
 			create_pop = {
 				culture = swahili
-				size = 23677
+				size = 29596
 			}
 			create_pop = {
 				culture = makua
 				religion = sunni
-				size = 2432
+				size = 3040
 			}
 			create_pop = {
 				culture = makua
 				pop_type = slaves
-				size = 3360
+				size = 4200
 			}
 		}
 	}
 	s:STATE_WADDAI = {
-		region_state:WAD = {
-			create_pop = {
-				culture = fur
-				size = 21601
-			}
-			create_pop = {
-				culture = bedouin
-				size = 3200
-			}
-			create_pop = {
-				culture = equatorial_bantu
-				size = 9999
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = equatorial_bantu
-				size = 2400
-			}
-		}
-		region_state:BGI = {
-			create_pop = {
-				culture = baguirmi
-				size = 6398
-			}
-			create_pop = {
-				culture = equatorial_bantu
-				size = 6400
-			}
-			create_pop = {
-				culture = sara
-				size = 13600
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = sara
-				size = 1600
-			}
-		}
 		region_state:DS72 = {
 			create_pop = {
 				culture = fur
-				size = 86403
+				size = 108004
 			}
 			create_pop = {
 				culture = bedouin
-				size = 12800
+				size = 16000
 			}
 			create_pop = {
 				culture = equatorial_bantu
-				size = 39997
+				size = 49996
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = equatorial_bantu
-				size = 9600
+				size = 12000
 			}
 			create_pop = {
 				culture = baguirmi
-				size = 25594
+				size = 31992
 			}
 			create_pop = {
 				culture = equatorial_bantu
-				size = 25600
+				size = 32000
 			}
 			create_pop = {
 				culture = sara
-				size = 54400
+				size = 68000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = sara
-				size = 6400
+				size = 8000
 			}
 			create_pop = {
 				culture = bedouin
@@ -3107,95 +2202,48 @@
 		region_state:DS87 = {
 			create_pop = {
 				culture = fluvian_bantu
-				size = 411825
+				size = 433500
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = fluvian_bantu
-				size = 32775
+				size = 34500
 			}
 			create_pop = {
 				culture = azande
-				size = 361956
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = azande
-				size = 27081
-			}
-			create_pop = {
-				culture = fluvian_bantu
-				size = 216600
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fluvian_bantu
-				size = 11400
-			}
-			create_pop = {
-				culture = fluvian_bantu
-				size = 304950
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fluvian_bantu
-				size = 14250
-			}
-			create_pop = {
-				culture = luba
-				size = 91211
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = luba
-				size = 11400
-			}
-		}
-		region_state:UTR = {
-			create_pop = {
-				culture = fluvian_bantu
-				size = 21675
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fluvian_bantu
-				size = 1725
-			}
-			create_pop = {
-				culture = azande
-				size = 19050
+				size = 381006
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = azande
-				size = 1425
+				size = 28506
 			}
 			create_pop = {
 				culture = fluvian_bantu
-				size = 11400
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fluvian_bantu
-				size = 600
-			}
-			create_pop = {
-				culture = fluvian_bantu
-				size = 16050
+				size = 228000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = fluvian_bantu
-				size = 750
+				size = 12000
+			}
+			create_pop = {
+				culture = fluvian_bantu
+				size = 321000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = fluvian_bantu
+				size = 15000
 			}
 			create_pop = {
 				culture = luba
-				size = 4801
+				size = 96012
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = luba
-				size = 600
+				size = 12000
 			}
 		}
 	}
@@ -3235,54 +2283,29 @@
 		}
 	}
 	s:STATE_BAS_CONGO = {
-		region_state:KON = {
-			create_pop = {
-				culture = bakongo
-				size = 50400
-			}
-			create_pop = {
-				culture = bakongo
-				religion = catholic
-				size = 8400
-			}
-			create_pop = {
-				culture = fluvian_bantu
-				size = 36800
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fluvian_bantu
-				size = 4000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = bakongo
-				size = 6000
-			}
-		}
 		region_state:DS86 = {
 			create_pop = {
 				culture = bakongo
-				size = 201600
+				size = 252000
 			}
 			create_pop = {
 				culture = bakongo
 				religion = catholic
-				size = 33600
+				size = 42000
 			}
 			create_pop = {
 				culture = fluvian_bantu
-				size = 147200
+				size = 184000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = fluvian_bantu
-				size = 16000
+				size = 20000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = bakongo
-				size = 24000
+				size = 30000
 			}
 			create_pop = {
 				culture = bakongo
@@ -3606,7 +2629,7 @@
 			}
 			create_pop = {
 				culture = shona
-				size = 76803
+				size = 96004
 			}
 			create_pop = {
 				culture = lacustrine_bantu
@@ -3626,7 +2649,7 @@
 			}
 			create_pop = {
 				culture = shona
-				size = 76803
+				size = 96004
 			}
 			create_pop = {
 				culture = lacustrine_bantu
@@ -3638,11 +2661,11 @@
 			}
 			create_pop = {
 				culture = nguni
-				size = 18800
+				size = 23500
 			}
 			create_pop = {
 				culture = shona
-				size = 87920
+				size = 109900
 			}
 			create_pop = {
 				culture = sena
@@ -3659,11 +2682,11 @@
 			}
 			create_pop = {
 				culture = shona
-				size = 50400
+				size = 63000
 			}
 			create_pop = {
 				culture = shona
-				size = 160000
+				size = 200000
 			}
 			create_pop = {
 				culture = sena
@@ -3682,32 +2705,6 @@
 				pop_type = slaves
 				culture = lacustrine_bantu
 				size = 2000
-			}
-		}
-		region_state:ZIM = {
-			create_pop = {
-				culture = shona
-				size = 19201
-			}
-			create_pop = {
-				culture = shona
-				size = 19201
-			}
-			create_pop = {
-				culture = nguni
-				size = 4700
-			}
-			create_pop = {
-				culture = shona
-				size = 21980
-			}
-			create_pop = {
-				culture = shona
-				size = 12600
-			}
-			create_pop = {
-				culture = shona
-				size = 40000
 			}
 		}
 	}
@@ -3819,142 +2816,69 @@
 		}
 	}
 	s:STATE_ZULULAND = {
-		region_state:ZUL = {
-			create_pop = {
-				culture = zulu
-				size = 53599
-			}
-			create_pop = {
-				culture = boer
-				size = 401
-			}
-			create_pop = {
-				culture = xhosa
-				size = 3180
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = xhosa
-				size = 3200
-			}
-		}
-		region_state:BST = {
-			create_pop = {
-				culture = sotho
-				size = 20019
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = sotho
-				size = 1580
-			}
-		}
 		region_state:DS94 = {
 			create_pop = {
 				culture = zulu
-				size = 214397
+				size = 267996
 			}
 			create_pop = {
 				culture = boer
-				size = 1282
+				size = 2004
 			}
 			create_pop = {
 				culture = xhosa
-				size = 12720
+				size = 15900
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = xhosa
-				size = 12800
+				size = 16000
 			}
 			create_pop = {
 				culture = sotho
-				size = 80077
+				size = 100096
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = sotho
-				size = 6320
-			}
-		}
-		region_state:NAL = {
-			create_pop = {
-				culture = boer
-				size = 321
+				size = 7900
 			}
 		}
 	}
 	s:STATE_VRYSTAAT = {
-		region_state:ORA = {
-			create_pop = {
-				culture = sotho
-				size = 3044
-			}
-			create_pop = {
-				culture = boer
-				size = 1600
-			}
-			create_pop = {
-				culture = nguni
-				size = 2000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = nguni
-				size = 2000
-			}
-		}
-		region_state:PHL = {
-			create_pop = {
-				culture = griqua
-				size = 2416
-			}
-			create_pop = {
-				culture = tswana
-				size = 1200
-			}
-			create_pop = {
-				culture = sotho
-				size = 2400
-			}
-			create_pop = {
-				culture = boer
-				size = 240
-			}
-		}
 		region_state:DS95 = {
 			create_pop = {
 				culture = sotho
-				size = 12176
+				size = 15220
 			}
 			create_pop = {
 				culture = boer
-				size = 6400
+				size = 8000
 			}
 			create_pop = {
 				culture = nguni
-				size = 8000
+				size = 10000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = nguni
-				size = 8000
+				size = 10000
 			}
 			create_pop = {
 				culture = griqua
-				size = 9664
+				size = 12080
 			}
 			create_pop = {
 				culture = tswana
-				size = 4800
+				size = 6000
 			}
 			create_pop = {
 				culture = sotho
-				size = 9600
+				size = 12000
 			}
 			create_pop = {
 				culture = boer
-				size = 960
+				size = 1200
 			}
 			create_pop = {
 				culture = sotho
@@ -3963,31 +2887,6 @@
 		}
 	}
 	s:STATE_TRANSVAAL = {
-		region_state:TRN = {
-			create_pop = {
-				culture = boer
-				size = 2038
-			}
-			create_pop = {
-				culture = nguni
-				size = 6000
-			}
-			create_pop = {
-				culture = khoisan
-				size = 2000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = khoisan
-				size = 2000
-			}
-		}
-		region_state:SWZ = {
-			create_pop = {
-				culture = nguni
-				size = 12879
-			}
-		}
 		region_state:DS95 = {
 			create_pop = {
 				culture = sotho
@@ -4011,24 +2910,24 @@
 			}
 			create_pop = {
 				culture = boer
-				size = 8154
+				size = 10192
 			}
 			create_pop = {
 				culture = nguni
-				size = 24000
+				size = 30000
 			}
 			create_pop = {
 				culture = khoisan
-				size = 8000
+				size = 10000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = khoisan
-				size = 8000
+				size = 10000
 			}
 			create_pop = {
 				culture = nguni
-				size = 51517
+				size = 64396
 			}
 			create_pop = {
 				culture = shona
@@ -4065,58 +2964,31 @@
 		}
 	}
 	s:STATE_CAPE_COLONY = {
-		region_state:SAF = {
-			create_pop = {
-				culture = khoisan
-				size = 29738
-			}
-			create_pop = {
-				culture = sotho
-				size = 8001
-			}
-			create_pop = {
-				culture = khoisan
-				religion = protestant
-				size = 19170
-			}
-			create_pop = {
-				culture = british
-				size = 8820
-			}
-			create_pop = {
-				culture = boer
-				size = 19102
-			}
-			create_pop = {
-				culture = griqua
-				size = 2430
-			}
-		}
 		region_state:DS92 = {
 			create_pop = {
 				culture = khoisan
-				size = 118954
+				size = 148692
 			}
 			create_pop = {
 				culture = sotho
-				size = 32003
+				size = 40004
 			}
 			create_pop = {
 				culture = khoisan
 				religion = protestant
-				size = 76682
+				size = 95852
 			}
 			create_pop = {
 				culture = british
-				size = 35280
+				size = 44100
 			}
 			create_pop = {
 				culture = boer
-				size = 76406
+				size = 95508
 			}
 			create_pop = {
 				culture = griqua
-				size = 9718
+				size = 12148
 			}
 			create_pop = {
 				culture = khoisan
@@ -4125,24 +2997,6 @@
 		}
 	}
 	s:STATE_NORTHERN_CAPE = {
-		region_state:WBL = {
-			create_pop = {
-				culture = griqua
-				size = 3400
-			}
-			create_pop = {
-				culture = khoisan
-				size = 600
-			}
-			create_pop = {
-				culture = tswana
-				size = 7600
-			}
-			create_pop = {
-				culture = tswana
-				size = 1200
-			}
-		}
 		region_state:DS97 = {
 			create_pop = {
 				culture = sotho
@@ -4179,19 +3033,19 @@
 			}
 			create_pop = {
 				culture = griqua
-				size = 13600
+				size = 17000
 			}
 			create_pop = {
 				culture = khoisan
-				size = 2400
+				size = 3000
 			}
 			create_pop = {
 				culture = tswana
-				size = 30400
+				size = 38000
 			}
 			create_pop = {
 				culture = tswana
-				size = 4800
+				size = 6000
 			}
 			create_pop = {
 				culture = khoisan
@@ -4225,20 +3079,6 @@
 		}
 	}
 	s:STATE_LOURENCO_MARQUES = {
-		region_state:GZA = {
-			create_pop = {
-				culture = nguni
-				size = 53409
-			}
-			create_pop = {
-				culture = shona
-				size = 31200
-			}
-			create_pop = {
-				culture = tonga
-				size = 64600
-			}
-		}
 		region_state:DS98 = {
 			create_pop = {
 				culture = nguni
@@ -4254,15 +3094,15 @@
 			}
 			create_pop = {
 				culture = nguni
-				size = 213634
+				size = 267043
 			}
 			create_pop = {
 				culture = shona
-				size = 124800
+				size = 156000
 			}
 			create_pop = {
 				culture = tonga
-				size = 258400
+				size = 323000
 			}
 		}
 	}
