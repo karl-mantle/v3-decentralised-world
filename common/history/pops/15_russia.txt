@@ -974,11 +974,24 @@
 		region_state:DS41 = {
 			create_pop = {
 				culture = ukrainian
-				size = 81600
+				size = 61200
 			}
 			create_pop = {
 				culture = russian
-				size = 43520
+				size = 21760
+			}
+			create_pop = {
+				culture = ashkenazi
+				size = 10880
+			}
+			create_pop = {
+				culture = bulgarian
+				size = 28832
+			}
+			create_pop = {
+				culture = turkish
+				religion = orthodox
+				size = 15776
 			}
 		}
 		region_state:DS48 = {
@@ -987,21 +1000,20 @@
 				size = 303466
 			}
 			create_pop = {
-				culture = ashkenazi
-				size = 54400
+				culture = ukrainian
+				size = 20400
 			}
 			create_pop = {
-				culture = bulgarian
-				size = 28832
+				culture = russian
+				size = 21760
+			}
+			create_pop = {
+				culture = ashkenazi
+				size = 43520
 			}
 			create_pop = {
 				culture = east_german
 				size = 16864
-			}
-			create_pop = {
-				culture = turkish
-				religion = orthodox
-				size = 15776
 			}
 		}
 	}

@@ -530,12 +530,20 @@
 	s:STATE_DOBRUDJA = {
 		region_state:DS48 = {
 			create_pop = {
+				culture = turkish
+				size = 14761
+			}
+			create_pop = {
 				culture = ukrainian
 				size = 3000
 			}
 			create_pop = {
 				culture = romanian
 				size = 76000
+			}
+			create_pop = {
+				culture = turkish
+				size = 640
 			}
 			create_pop = {
 				culture = ukrainian
@@ -549,7 +557,7 @@
 		region_state:DS33 = {
 			create_pop = {
 				culture = turkish
-				size = 59044
+				size = 44283
 			}
 			create_pop = {
 				culture = bulgarian
@@ -561,7 +569,7 @@
 			}
 			create_pop = {
 				culture = turkish
-				size = 2560
+				size = 1920
 			}
 			create_pop = {
 				culture = bulgarian
@@ -659,16 +667,14 @@
 		}
 	}
 	s:STATE_SLOVENIA = {
-		region_state:DS19 = {
-			create_pop = {
-				culture = south_german
-				size = 21388
-			}
-		}
 		region_state:DS36 = {
 			create_pop = {
 				culture = slovene
 				size = 464400
+			}
+			create_pop = {
+				culture = south_german
+				size = 21388
 			}
 		}
 	}

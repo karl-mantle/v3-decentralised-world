@@ -2,7 +2,7 @@ Decentralised World - generation report
 
 Class 1 (recognised): ENG
 Class 2 (unrecognised): CHI
-Class 3 (decentralised, one per majority culture): 240 (DS01 .. DS242), covering 676 states
+Class 3 (decentralised, one per majority culture): 241 (DS01 .. DS243), covering 676 states
 
 Class 1/2 tags (tag, class, capital state, province, claims):
   ENG  class 1  STATE_HOME_COUNTIES          x7543C8  6 claims (defined formation states): EAST_ANGLIA HOME_COUNTIES LANCASHIRE MIDLANDS WEST_COUNTRY YORKSHIRE
@@ -29,7 +29,7 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS16  Dutch                    dutch                84 179 196   STATE_HOLLAND  [HOLLAND FRIESLAND GELRE]
   DS17  Walloons                 wallonian            204 118 154  STATE_WALLONIA  [WALLONIA]
   DS18  Flemish                  flemish              43 141 172   STATE_FLANDERS  [FLANDERS]
-  DS19  South Germans            south_german         127 183 97   STATE_AUSTRIA  [AUSTRIA BOHEMIA MORAVIA STYRIA TYROL SOUTH_TYROL WURTTEMBERG BADEN BAVARIA FRANCONIA SLOVENIA TRANSDANUBIA DELVIDEK BANAT SOUTHERN_TRANSYLVANIA NORTHERN_TRANSYLVANIA]
+  DS19  South Germans            south_german         127 183 97   STATE_AUSTRIA  [AUSTRIA BOHEMIA STYRIA TYROL SOUTH_TYROL WURTTEMBERG BADEN BAVARIA FRANCONIA TRANSDANUBIA]
   DS20  Czechs                   czech                124 153 70   STATE_BOHEMIA  [BOHEMIA MORAVIA]
   DS21  North Italians           north_italian        96 140 74    STATE_LOMBARDY  [PROVENCE SOUTH_TYROL EAST_SWITZERLAND LOMBARDY PIEDMONT EMILIA TUSCANY ROMAGNA VENETIA ISTRIA]
   DS22  North Germans            north_german         62 77 100    STATE_SAXONY  [POMERANIA ELBE WESTPHALIA ANHALT RHINELAND NORTH_RHINE BRANDENBURG SCHLESWIG_HOLSTEIN HANNOVER BRUNSWICK SAXONY HESSE MECKLENBURG LOWER_SILESIA WEST_PRUSSIA EAST_PRUSSIA RUHR]
@@ -57,7 +57,7 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS44  Latvians                 latvian              50 153 113   STATE_RIGA  [RIGA COURLAND]
   DS45  Lithuanians              lithuanian           71 170 216   STATE_LITHUANIA  [LITHUANIA VILNIUS]
   DS46  Poles                    polish               113 87 214   STATE_GREATER_POLAND  [MAZOVIA GREATER_POLAND LESSER_POLAND POSEN WEST_GALICIA UPPER_SILESIA]
-  DS47  Hungarians               hungarian            53 120 168   STATE_TRANSDANUBIA  [CENTRAL_HUNGARY TRANSDANUBIA BANAT RUTHENIA]
+  DS47  Hungarians               hungarian            53 120 168   STATE_TRANSDANUBIA  [CENTRAL_HUNGARY TRANSDANUBIA DELVIDEK RUTHENIA]
   DS48  Romanians                romanian             79 104 142   STATE_WALLACHIA  [DOBRUDJA BEKES BANAT SOUTHERN_TRANSYLVANIA NORTHERN_TRANSYLVANIA MOLDAVIA WALLACHIA BESSARABIA BUKOVINA]
   DS49  Slovaks                  slovak               102 131 165  STATE_SLOVAKIA  [SLOVAKIA]
   DS50  Misri                    misri                226 218 112  STATE_LOWER_EGYPT  [LOWER_EGYPT UPPER_EGYPT MIDDLE_EGYPT EGYPTIAN_DESERT MATRUH SINAI]
@@ -65,12 +65,12 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS52  Tigrayans                tigray               163 102 116  STATE_ERITREA  [ERITREA]
   DS53  Sudanese                 sudanese             162 77 104   STATE_BLUE_NILE  [DONGOLA KORDOFAN BLUE_NILE]
   DS54  Fur                      fur                  75 88 140    STATE_DARFUR  [DARFUR]
-  DS55  Maghrebi                 maghrebi             124 156 211  STATE_TUNISIA  [MARRAKECH FEZ AL_RIF ALGIERS CONSTANTINE ORAN TUNISIA TRIPOLI]
-  DS56  Amazighs                 berber               136 161 216  STATE_CONSTANTINE  [MATRUH MARRAKECH FEZ AL_RIF INNER_MOROCCO ALGIERS CONSTANTINE ORAN TUNISIA SAHARA TRIPOLI]
+  DS55  Maghrebi                 maghrebi             124 156 211  STATE_TUNISIA  [MARRAKECH FEZ AL_RIF INNER_MOROCCO ALGIERS CONSTANTINE ORAN TUNISIA TRIPOLI]
+  DS56  Amazighs                 berber               136 161 216  STATE_CONSTANTINE  [MATRUH MARRAKECH FEZ INNER_MOROCCO ALGIERS CONSTANTINE ORAN TUNISIA SAHARA EAST_SAHARA TRIPOLI]
   DS57  Tuareg                   tuareg               70 67 150    STATE_NIGER  [EAST_SAHARA NIGER]
-  DS58  Bidan                    bidan                165 97 127   STATE_MAURITANIA  [WEST_SAHARA MAURITANIA INNER_MAURITANIA]
+  DS58  Bidan                    bidan                165 97 127   STATE_MAURITANIA  [INNER_MOROCCO SAHARA WEST_SAHARA MAURITANIA INNER_MAURITANIA]
   DS59  Bambaras                 bambara              160 69 58    STATE_EASTERN_MALI  [EASTERN_MALI]
-  DS60  Fulbes                   fulbe                207 209 123  STATE_WESTERN_MALI  [WESTERN_MALI]
+  DS60  Fulbes                   fulbe                207 209 123  STATE_WESTERN_MALI  [MAURITANIA WESTERN_MALI]
   DS61  Songhai                  songhai              170 204 130  STATE_TIMBUKTU  [TIMBUKTU]
   DS62  Tubu                     teda                 77 196 64    STATE_CHAD  [CHAD]
   DS63  Akans                    akan                 140 209 216  STATE_GOLD_COAST  [IVORY_COAST GOLD_COAST TOGO]
@@ -84,7 +84,7 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS71  Igbo                     ibo                  140 96 81    STATE_NIGER_DELTA  [NIGER_DELTA]
   DS72  Equatorial Bantu         equatorial_bantu     227 194 96   STATE_SOUTH_CAMEROON  [OUTER_HAUSALAND NIGERIA WADDAI NORTH_CAMEROON SOUTH_CAMEROON UBANGI_SHARI GABON]
   DS73  Kanuri                   kanuri               140 47 64    STATE_BORNU  [BORNU]
-  DS74  Mande                    mande                204 219 107  STATE_GUINEA  [GUINEA]
+  DS74  Mande                    mande                204 219 107  STATE_GUINEA  [INNER_MAURITANIA GUINEA]
   DS75  Fon                      fon                  140 214 139  STATE_DAHOMEY  [DAHOMEY]
   DS76  Lacustrine Bantu         lacustrine_bantu     104 170 147  STATE_ZANZIBAR  [LINDI ZANZIBAR KENYA KAZEMBE ZAMBIA]
   DS77  Rwandans                 ruanda               168 112 216  STATE_TANGANYIKA  [TANGANYIKA]
@@ -251,3 +251,4 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS240  Dinkas                   dinka                87 133 142   STATE_KORDOFAN  [KORDOFAN BLUE_NILE]
   DS241  Assyrians                assyrian             115 209 191  STATE_MOSUL  [MOSUL DEIR_EZ_ZOR]
   DS242  Gaels                    scottish_gaelic      186 135 59   STATE_HIGHLANDS  [HIGHLANDS]
+  DS243  Haratins                 haratin              103 219 136  STATE_MAURITANIA  [MAURITANIA INNER_MAURITANIA]

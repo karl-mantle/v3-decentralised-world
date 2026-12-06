@@ -1204,18 +1204,12 @@
 		}
 	}
 	s:STATE_MORAVIA = {
-		region_state:DS19 = {
+		region_state:DS20 = {
 			create_pop = {
 				culture = south_german
 				size = 10000
 				pop_type = aristocrats
 			}
-			create_pop = {
-				culture = south_german
-				size = 470408
-			}
-		}
-		region_state:DS20 = {
 			create_pop = {
 				culture = czech
 				size = 3500
@@ -1253,6 +1247,10 @@
 				religion = catholic
 				pop_type = clerks
 				size = 5000
+			}
+			create_pop = {
+				culture = south_german
+				size = 470408
 			}
 			create_pop = {
 				culture = czech

@@ -1917,3 +1917,11 @@ DS242 = {
 	cultures = { scottish_gaelic }
 	capital = STATE_HIGHLANDS
 }
+
+DS243 = {
+	color = { 103 219 136 }
+	country_type = decentralized
+	tier = principality
+	cultures = { haratin }
+	capital = STATE_MAURITANIA
+}

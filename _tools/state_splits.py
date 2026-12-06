@@ -29,7 +29,7 @@ To check a split, regenerate and then render it (writes _previews/<STATE>.png):
 SPLIT_CULTURE_ORDER = [
     "iroquoian", "algonquian", "pueblo", "apache", "comanche", "cajun", "muskogean", "zapotec", "miskito",
     "nordestino", "tupinamba", "amazonic", "sami", "karelian", "east_german", "ashkenazi", "szekely",
-    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic",
+    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin",
 ]
 
 STATE_SPLITS = {
@@ -994,7 +994,7 @@ STATE_SPLITS = {
         "sections": {
             "sami": [(4560, 150), (4610, 140), (4640, 160), (4580, 180), (4540, 190), (4515, 192),
                      (4495, 222)],                                                     # Finnmark and inner Troms
-            "norwegian": [(4520, 208), (4500, 200), (4470, 240), (4420, 300), (4380, 370), (4350, 420)],
+            "norwegian": [(4470, 240), (4420, 300), (4380, 370), (4350, 420)],
         },
         "pops": {
             "finnish": ["sami"],                 # the Kvens
@@ -1030,7 +1030,7 @@ STATE_SPLITS = {
     },
     "STATE_INGRIA": {    # Saint Petersburg
         "sections": {
-            "finnish": [(4790, 530), (4800, 540), (4782, 525)],                         # the Karelian Isthmus
+            "finnish": {"provinces": ["xE9C671"], "anchors": [(4790, 530), (4800, 540), (4782, 525)]},                         # the Karelian Isthmus
             "estonian": [(4732, 575), (4735, 595), (4745, 565)],                        # by Narva
             "russian": [(4769, 547), (4782, 585), (4810, 560), (4850, 545), (4760, 600)],
         },
@@ -1089,7 +1089,7 @@ STATE_SPLITS = {
     # ---------------------------------------------------------------- Europe: the Carpathians and the Balkans
     "STATE_RUTHENIA": {
         "sections": {
-            "hungarian": [(4615, 915)],                                                 # the lowland south-west
+            "hungarian": {"provinces": ["xA0531B"], "anchors": [(4615, 915)]},                                                 # the lowland south-west
             "ukrainian": [(4611, 898), (4640, 905), (4655, 915)],
         },
         "pops": {
@@ -1098,42 +1098,43 @@ STATE_SPLITS = {
     },
     "STATE_NORTHERN_TRANSYLVANIA": {
         "sections": {
-            "south_german": {"pocket": [(4670, 935, 1)]},                              # Nosnerland, Bistritz
-            "szekely": [(4682, 975), (4690, 985), (4675, 965)],                                      # Csik and Udvarhely
+                        "szekely": {"pocket": [(4670, 935, 1)], "anchors": [(4682, 975), (4690, 985), (4675, 965)]},  # with Nosnerland                                      # Csik and Udvarhely
             "romanian": [(4634, 943), (4628, 952), (4664, 950), (4650, 930)],
         },
         "pops": {
             "hungarian": ["szekely"],
+            "south_german": {"szekely": 0.5, "romanian": 0.5}, "ashkenazi": {"szekely": 0.5, "romanian": 0.5},
         },
     },
     "STATE_SOUTHERN_TRANSYLVANIA": {
         "sections": {
-            "south_german": {"pocket": [(4640, 978, 1)]},                              # Hermannstadt, the Konigsboden
-            "szekely": {"pocket": [(4690, 988, 2)]},                                    # Haromszek
+                        "szekely": {"provinces": ["x51E0A0"], "pocket": [(4690, 988, 2), (4640, 978, 1)]},                                    # Haromszek
             "romanian": [(4635, 973), (4647, 980), (4620, 970), (4660, 975)],
         },
         "pops": {
             "hungarian": ["szekely"],
+            "south_german": {"szekely": 0.5, "romanian": 0.5}, "ashkenazi": {"szekely": 0.5, "romanian": 0.5},
         },
     },
     "STATE_BESSARABIA": {
         "sections": {
-            "ukrainian": [(4745, 922), (4765, 925), (4755, 935)],                       # Khotyn, the north
-            "romanian": [(4765, 960), (4780, 975), (4760, 990), (4790, 955), (4754, 947)],
+            "ukrainian": {"provinces": ["x1E1DEF", "x5F2259", "x23621B", "xB0E0A0"]},
+            "romanian": [(4754, 947)],
         },
         "pops": {
-            "russian": ["ukrainian"],
+            "ukrainian": {"ukrainian": 0.75, "romanian": 0.25},
+            "russian": {"ukrainian": 0.5, "romanian": 0.5},
+            "bulgarian": ["ukrainian"], "turkish": ["ukrainian"],
+            "ashkenazi": {"ukrainian": 0.2, "romanian": 0.8},
         },
     },
     "STATE_BANAT": {
         "sections": {
-            "south_german": {"provinces": ["x15C7D1", "x90E021"]},                  # the Swabian plain round Temeswar
-            "hungarian": {"provinces": ["xF56517"]},                                # the north-west, by Szeged
-            "serb": {"provinces": ["xC381B6", "x1161A0"]},                           # Torontal and the south-west
+            "serb": {"provinces": ["xF56517", "x15C7D1", "x90E021", "xC381B6", "x1161A0"]},   # the western Banat plain
             "romanian": [(4600, 990)],                                               # Krasso-Szoreny, the east
         },
         "pops": {
-            "croat": ["serb"],
+            "hungarian": ["serb"], "south_german": ["serb"], "croat": ["serb"],
         },
     },
     "STATE_SLAVONIA": {
@@ -1144,8 +1145,12 @@ STATE_SPLITS = {
     },
     "STATE_BOSNIA": {
         "sections": {
-            "serb": [(4462, 1005), (4475, 1012), (4483, 1008), (4525, 1030), (4528, 1050), (4520, 1062)],  # the Krajina, the Drina, eastern Herzegovina
-            "bosniak": [(4495, 1028), (4510, 1035), (4515, 1012), (4495, 1050), (4485, 1022)],
+            # roughly today's Republika Srpska: the Krajina, the Posavina corridor, the Drina and eastern Herzegovina
+            "serb": {"provinces": ["xA40356", "xF06101", "x7C904A", "x3B7D2B", "xDA817B", "xD0A0A0", "x3F67BA",
+                                   "x1121E0", "x9021E0"]},
+            # Bihac, central Bosnia, Tuzla, Sarajevo and western Herzegovina
+            "bosniak": {"provinces": ["x1E7362", "x50209F", "x19AF6A", "x23D67C", "xD021A0", "x51A0A0", "xAC2DD3",
+                                      "x5F13FD"]},
         },
         "pops": {
             "croat": ["bosniak"], "sephardic": ["bosniak"],
@@ -1265,12 +1270,6 @@ STATE_SPLITS = {
             "south_german": ["romanian"], "szekely": ["romanian"], "hungarian": ["romanian"],
         },
     },
-    "STATE_MORAVIA": {
-        "sections": {
-            "south_german": {"pocket": [(4465, 893, 1), (4495, 862, 1)]},             # Znaim and the Schonhengstgau
-            "czech": [(4471, 883)],
-        },
-    },
     "STATE_SAMARA": {
         "sections": {
             "east_german": {"pocket": [(5205, 796, 4)]},
@@ -1296,32 +1295,35 @@ STATE_SPLITS = {
     },
     "STATE_FEZ": {
         "sections": {
-            "berber": {"pocket": [(3980, 1315, 2)]},                                  # the Middle Atlas
-            "maghrebi": [(3960, 1290)],
-        },
-    },
-    "STATE_AL_RIF": {
-        "sections": {
-            "berber": {"pocket": [(4005, 1265, 1)]},                                  # the Rif mountains
-            "maghrebi": [(3970, 1262)],
+            "berber": {"provinces": ["xFAE2BB", "xE445EF", "x60B040", "xB98CBC", "xA0F040"]},   # the Middle Atlas
+            "maghrebi": [(3950, 1300)],
         },
     },
     "STATE_ORAN": {
         "sections": {
-            "berber": {"pocket": [(4058, 1285, 3)]},                                  # the Tlemcen and Trara hills
-            "maghrebi": [(4090, 1280)],
+            "maghrebi": {"provinces": ["x3E6888", "xB735DB", "xC2269C", "xDFB0C0"]},   # Oran, Mostaganem and the coast
+            "berber": [(4071, 1323)],
+        },
+        "pops": {
+            "sephardic": ["maghrebi"], "turkish": ["maghrebi"], "french": ["maghrebi"], "bambara": ["maghrebi"],
         },
     },
     "STATE_ALGIERS": {
         "sections": {
-            "berber": [(4175, 1240), (4190, 1250), (4185, 1265), (4168, 1271), (4195, 1235)],   # Kabylie
-            "maghrebi": [(4130, 1240), (4145, 1235), (4130, 1270), (4145, 1295), (4160, 1310)],  # Algiers, the Mitidja, Titteri
+            "maghrebi": {"provinces": ["x20EF40", "x713C2F", "xA75E78", "xCB898B"]},   # Algiers and the coast
+            "berber": [(4168, 1272)],
+        },
+        "pops": {
+            "sephardic": ["maghrebi"], "turkish": ["maghrebi"], "french": ["maghrebi"], "bambara": ["maghrebi"],
         },
     },
     "STATE_CONSTANTINE": {
         "sections": {
-            "maghrebi": {"pocket": [(4280, 1250, 5)]},                                # Bone and the coast
-            "berber": [(4230, 1260)],
+            "maghrebi": {"provinces": ["x0050A0", "x265E07", "x7C6240", "x8090DF", "xA39A15", "xB5486B"]},   # Bone, Philippeville, Bougie and the coast
+            "berber": [(4280, 1257)],
+        },
+        "pops": {
+            "sephardic": ["maghrebi"], "turkish": ["maghrebi"], "french": ["maghrebi"], "bambara": ["maghrebi"],
         },
     },
     "STATE_TUNISIA": {
@@ -1356,20 +1358,107 @@ STATE_SPLITS = {
     # Bedouin pockets in the Sahara and the Sahel, sized by their share of the pops
     "STATE_INNER_MOROCCO": {
         "sections": {
+            "maghrebi": {"provinces": ["xF05E87", "x9BC3AC", "x8FBBB6", "xE95985"]},  # Oujda and the Oriental
+            "bidan": {"provinces": ["x0FA44F", "x4DE76B", "x53C5EF", "x88C527", "x8ACEDE",
+                                    "x8DCD09", "x9E582E", "xE80E2E", "xF414B2"]},  # the lower Draa: Tekna country
             "bedouin": {"pocket": [(4050, 1400, 3)]},
-            "berber": [(3863, 1437)],
+            "berber": [(3950, 1360)],                                                # the Atlas, Tafilalt and the Draa oases
+        },
+        "pops": {
+            "haratin": ["berber"], "bambara": ["maghrebi"],
         },
     },
-    "STATE_SAHARA": {    # the Chaamba
+    "STATE_SAHARA": {
         "sections": {
-            "bedouin": {"pocket": [(4170, 1380, 30)]},
-            "berber": [(4049, 1457)],
+            "berber": {"provinces": ["x008A0A", "x089FF7", "x09EC6F", "x1394B1", "x140607", "x14609F",
+                                    "x1536CA", "x15CED1", "x1783CF", "x1F9883", "x21FC64", "x22310B",
+                                    "x26E9E9", "x2757FF", "x2F7181", "x30682F", "x324E1C", "x34AD8A",
+                                    "x350758", "x392DB3", "x3CE25A", "x3DB617", "x3ED67E", "x43B410",
+                                    "x45AF53", "x46B89E", "x46E750", "x4D3500", "x4E4DA2", "x56A6B3",
+                                    "x576379", "x5BFB7A", "x5C8A53", "x5D9B60", "x5E233D", "x608478",
+                                    "x612632", "x62BD11", "x664938", "x6ACC2E", "x6B03DA", "x6B176D",
+                                    "x6B4D57", "x6F0047", "x6F252B", "x6F3580", "x6F3C24", "x6FE134",
+                                    "x70B47F", "x70E367", "x722A5A", "x7671DB", "x787F3A", "x7B1E9F",
+                                    "x7D22DF", "x7FFDB1", "x84DB6C", "x8620D7", "x8C2F34", "x8E4559",
+                                    "x90DB5E", "x99086B", "x9D6371", "xA070C0", "xA0EF80", "xA36636",
+                                    "xA47565", "xA6304D", "xA72BE2", "xA7699B", "xABE890", "xAF2A9E",
+                                    "xB302E6", "xB677A1", "xB8E7BE", "xBAB376", "xBC6F72", "xBE98F2",
+                                    "xC3E15F", "xC6BC56", "xC6FE2D", "xC77157", "xCAF0B7", "xCB9DD1",
+                                    "xCD571A", "xCD590D", "xD00F23", "xD52495", "xD8F876", "xD9E02B",
+                                    "xDCCCCD", "xDF4666", "xDF5706", "xE2CBA3", "xE681C0", "xE73DD2",
+                                    "xE9333D", "xEA702A", "xEC5208", "xECF7EE", "xED2BE3", "xEE6630",
+                                    "xF0463F", "xF22659", "xF31A7A", "xF3E4D6", "xF91B1F", "xFB0014",
+                                    "xFB74D4", "xFC812A", "xFEBBD3", "xFFC5B4"]},   # the Mzab and the Touat oases
+            "bidan": {"provinces": ["x027E4D", "x1BA6EA", "x1D8677", "x25C6FB", "x266167", "x28D510",
+                                    "x2F0B76", "x3060E3", "x32A024", "x332062", "x38C9BC", "x3D43DE",
+                                    "x3F7038", "x41B2D7", "x45B81D", "x4905B4", "x4B6139", "x583802",
+                                    "x5DBB0F", "x607001", "x64CB6B", "x6FBC7D", "x8271D9", "x83E080",
+                                    "x87A998", "x94395E", "xAA9218", "xADB0EB", "xB0F0C0", "xB86099",
+                                    "xBF24DC", "xC95D24", "xCC3665", "xD9F265", "xDB8955", "xE52497",
+                                    "xEA3DEC", "xF5DC2E", "xF80EB2"]},   # Reguibat and Tekna country
+            "bedouin": {"provinces": ["x0909F9", "x0C3DF6", "x0CBB1C", "x14928D", "x2394D5", "x2DDAD8",
+                                    "x338330", "x346936", "x3C6419", "x41B92E", "x475AC0", "x495F26",
+                                    "x49FA10", "x57B315", "x5F5B45", "x609CF6", "x65727B", "x657367",
+                                    "x7793B1", "x7E04B9", "x869692", "x9C5EBC", "xA059A1", "xAFADA4",
+                                    "xB0086E", "xC46661", "xC72FCD", "xCF7973", "xE6014A", "xEDEECD",
+                                    "xFE3526"]},   # the Chaamba
+        },
+        "pops": {
+            "haratin": ["berber"],
         },
     },
     "STATE_EAST_SAHARA": {
         "sections": {
-            "bedouin": {"pocket": [(4300, 1430, 23)]},
-            "tuareg": [(4124, 1606)],
+            "tuareg": {"provinces": ["x009C77", "x00DBCD", "x00EEEA", "x0111E0", "x01B101", "x01D8C5",
+                                    "x02D341", "x030D3A", "x050E11", "x080040", "x08EFD1", "x0D1A14",
+                                    "x0D88A2", "x0E724B", "x0E9A6B", "x129251", "x142FF9", "x14D1B4",
+                                    "x15D6C8", "x166616", "x18297C", "x1AA1B0", "x1BB153", "x1BDA61",
+                                    "x1CA3FC", "x1DC48F", "x205920", "x212B65", "x23E76E", "x2432FD",
+                                    "x299F9A", "x29EC27", "x2A383E", "x2BEBA7", "x2D52AF", "x2E7AED",
+                                    "x3129F9", "x31F0C0", "x321FBF", "x323DED", "x333668", "x3418CE",
+                                    "x38156A", "x382239", "x3939A8", "x3A0A41", "x3B18D1", "x3BD60C",
+                                    "x3CA4E9", "x3ED0EE", "x4185C5", "x434333", "x44C2B6", "x47BC2A",
+                                    "x4A5AA8", "x4C8CD5", "x4CC886", "x4DF1D7", "x4E9EE4", "x4EBEAD",
+                                    "x4EFBB3", "x4F745C", "x516F08", "x519ED7", "x527BDF", "x528EA9",
+                                    "x531A8F", "x56B4C3", "x57F67D", "x587872", "x5AA1D2", "x5B4F2E",
+                                    "x5B5BC7", "x5BE8F0", "x5D52C8", "x5D6827", "x5D7C20", "x5E2D7B",
+                                    "x6128D2", "x6607B5", "x69F831", "x6C003A", "x6CDBA0", "x6E3BD1",
+                                    "x6EB17D", "x6FA0A6", "x7000EE", "x718472", "x723DCD", "x75B43E",
+                                    "x773BE4", "x7823EC", "x7CB41E", "x7E044B", "x7E0C0C", "x809060",
+                                    "x80CA07", "x810990", "x826411", "x831768", "x8544DE", "x8698D9",
+                                    "x8735C5", "x873702", "x889BE5", "x8B4F55", "x8CBB09", "x8FAA7B",
+                                    "x903031", "x90D020", "x92297B", "x94ADDB", "x9B3B5E", "x9D0416",
+                                    "xA135BD", "xA206B7", "xA4A134", "xA4ED68", "xA68480", "xA7C676",
+                                    "xA81959", "xA84AB9", "xA8E858", "xAA6179", "xAB8FF8", "xABB300",
+                                    "xACBA82", "xAD5729", "xAE14E1", "xB019F4", "xB02F76", "xB17D4F",
+                                    "xB32A1B", "xB4BF69", "xBB3F7B", "xBDC56D", "xBECCF9", "xBF938D",
+                                    "xC025CF", "xC72015", "xC8B4A8", "xCB828A", "xCBE5F1", "xCC6CE1",
+                                    "xCE7361", "xD014D8", "xD08147", "xD0EE2D", "xD2B058", "xD3FB1F",
+                                    "xD50155", "xD8BF99", "xD9F238", "xDC7482", "xE122A0", "xE279A0",
+                                    "xE37F76", "xE959DC", "xE9B604", "xEA906E", "xEBDC0B", "xEC2F1F",
+                                    "xEE08B6", "xF07118", "xF25AA3", "xF30208", "xF7AA89", "xF8D6B9",
+                                    "xF97F78", "xFA8E8D", "xFC03CD", "xFF55DD"]},   # the Ahaggar, Ajjer and Ifoghas Tuareg
+            "berber": {"provinces": ["x17B5D5", "x35846A", "x35A004", "x3C36A2", "x4050A0", "x40C34C",
+                                    "x46E6AB", "x4C1AA1", "x683A56", "x8C02C7", "x8E3794", "x92685C",
+                                    "x99404C", "x9B0D73", "xA0F080", "xA6DDD2", "xB79FAD", "xB80798",
+                                    "xB9A662", "xB9AF30", "xB9E99C", "xBAD421", "xBD40F6", "xC8C1F2",
+                                    "xCD4F3F", "xD0827C", "xDBB4E7"]},   # Touggourt and the Oued Righ
+            "bedouin": {"provinces": ["x00F82C", "x040FB0", "x06AD38", "x075A58", "x07AA74", "x0C3495",
+                                    "x0D2EFA", "x121445", "x1278FB", "x1CD9D7", "x1E1A4F", "x1EFFAC",
+                                    "x1F568B", "x28569B", "x2A051C", "x2EF0DE", "x2F448D", "x315D65",
+                                    "x332D15", "x374D72", "x3B9BCE", "x422CE2", "x449CD7", "x5480D1",
+                                    "x54A9C4", "x58A662", "x5A8EA2", "x5BE9E8", "x5D99A9", "x7438DB",
+                                    "x764CC4", "x79C694", "x7C9235", "x7FF932", "x810724", "x83134F",
+                                    "x8C7B4B", "x8E81A6", "x904CD5", "x90D0A0", "x95997D", "x969764",
+                                    "x99252D", "x9AEE6E", "xA70B58", "xADC02B", "xAEA4F5", "xB36DB1",
+                                    "xB36EF6", "xB8C8DB", "xB99ECE", "xBB8D82", "xBEE5D4", "xC41901",
+                                    "xC721E2", "xC74F00", "xCC9974", "xD0AD00", "xD466BA", "xD54C2F",
+                                    "xD55E0D", "xD79F61", "xD8CB3A", "xDFF227", "xE35CC8", "xE9AB3F",
+                                    "xEB67B9", "xEB915D", "xECF140", "xEDAF33", "xEEC9F1", "xF29DC7",
+                                    "xF7139E"]},   # the Chaamba
+        },
+        "pops": {
+            "maghrebi": ["berber"], "sephardic": ["berber"],
         },
     },
     "STATE_EGYPTIAN_DESERT": {
@@ -1380,14 +1469,20 @@ STATE_SPLITS = {
     },
     "STATE_UPPER_EGYPT": {
         "sections": {
-            "bedouin": {"pocket": [(4830, 1520, 2)]},                                 # the desert edge west of the Nile
+            "bedouin": {"pocket": [(4870, 1460, 2)]},                                 # the north, across from Sinai
             "misri": [(4844, 1512)],
         },
     },
     "STATE_CHAD": {
         "sections": {
-            "bedouin": [(4430, 1790), (4470, 1790), (4510, 1790), (4550, 1790), (4590, 1790), (4630, 1790)],  # Kanem and Batha
-            "teda": [(4430, 1680), (4480, 1640), (4530, 1640), (4580, 1660), (4630, 1680), (4500, 1590)],     # Tibesti, Borkou, Ennedi
+            "bedouin": {"provinces": ["x05157F", "x0ED3DF", "x14F30B", "x1B9B38", "x2FF27D", "x313F1F",
+                                    "x378621", "x3B5C8C", "x3C103D", "x3C839E", "x4EECCF", "x5090E0",
+                                    "x52FC22", "x5BE279", "x5E906B", "x5E999C", "x6AA8EC", "x7520C5",
+                                    "x95B8A3", "x9C076E", "x9CFD89", "xABB94D", "xACA2EB", "xADD845",
+                                    "xAEED98", "xB08C7E", "xB56846", "xB6CA51", "xC04D21", "xC78AC9",
+                                    "xCA5315", "xD04469", "xD3A1E4", "xEC4EA1", "xF1E8A3", "xF87030",
+                                    "xFB24F5", "xFDD8D2", "xFE3A82"]},   # Batha (Wadai's, 1836)
+            "teda": [(4500, 1640), (4440, 1780)],                                    # Tibesti, Borkou, Ennedi and Kanem
         },
     },
     "STATE_WADDAI": {
@@ -1398,7 +1493,7 @@ STATE_SPLITS = {
     },
     "STATE_DARFUR": {
         "sections": {
-            "bedouin": {"pocket": [(4665, 1652, 3)]},
+            "bedouin": {"pocket": [(4705, 1675, 12)]},   # the north-east desert
             "fur": [(4703, 1860)],
         },
     },
@@ -1426,17 +1521,18 @@ STATE_SPLITS = {
     },
     "STATE_KORDOFAN": {
         "sections": {
-            "sudanese": [(4740, 1760), (4790, 1760), (4740, 1814), (4785, 1813)],     # El Obeid and the north
-            "nuba": [(4767, 1845), (4740, 1850), (4800, 1845)],                       # the Nuba mountains
-            "dinka": [(4785, 1876), (4750, 1875), (4815, 1870)],
+            "sudanese": [(4740, 1760), (4790, 1760), (4740, 1814), (4785, 1813), (4725, 1850)],  # El Obeid, the north, the Baggara west
+            "nuba": [(4775, 1850), (4800, 1855), (4820, 1845)],                       # the Nuba mountains
+            "dinka": [(4730, 1892), (4760, 1892), (4790, 1890), (4815, 1885)],       # the Bahr el Arab, Abyei
         },
     },
     "STATE_BLUE_NILE": {
         "sections": {
             "bedouin": {"pocket": [(4900, 1715, 4)]},                                 # the Butana
-            "sudanese": [(4836, 1739), (4866, 1771), (4926, 1740), (4890, 1720), (4850, 1790)],  # Khartoum, the Gezira, Sennar
-            "nuba": [(4880, 1830), (4910, 1800), (4860, 1830)],
-            "dinka": [(4827, 1874), (4850, 1880), (4830, 1850)],                     # the Upper Nile
+            "sudanese": [(4836, 1739), (4866, 1771), (4926, 1740), (4890, 1720), (4850, 1790), (4880, 1800),
+                         (4900, 1780), (4905, 1840)],                                # Khartoum, the Gezira, Kassala, Sennar, the Funj
+            "nuba": [(4830, 1840), (4855, 1850), (4880, 1862)],                      # the hills east of the White Nile
+            "dinka": [(4830, 1890), (4850, 1900), (4875, 1900)],                     # the Upper Nile: Shilluk, Dinka, Nuer
         },
         "pops": {
             "nuer": ["dinka"], "beja": ["sudanese"], "misri": ["sudanese"],
@@ -1550,28 +1646,26 @@ STATE_SPLITS = {
     },
     "STATE_DOBRUDJA": {
         "sections": {
-            "romanian": {"provinces": ["x50F5CB", "x7763F3", "xD9E021", "x7F25CD"]},  # Tulcea, the delta, Constanta
-            "bulgarian": {"provinces": ["x316021", "x940C8D", "xA3D7CE", "xB06121"]}, # Silistra, Dobrich, Balchik
+            "romanian": {"provinces": ["x50F5CB", "x7763F3", "xD9E021", "x7F25CD", "xB06121"]},  # Tulcea, the delta, Constanta
+            "bulgarian": {"provinces": ["x316021", "x940C8D", "xA3D7CE"]},           # Silistra, Dobrich, Balchik
         },
         "pops": {
             "ukrainian": ["romanian"],
+            "turkish": {"romanian": 0.25, "bulgarian": 0.75},
         },
     },
     "STATE_DELVIDEK": {
         "sections": {
-            "south_german": {"pocket": [(4525, 990, 2)]},                              # the Batschka Swabians
+            "hungarian": {"pocket": [(4525, 990, 2)]},                                 # the western Batschka
             "serb": [(4551, 991)],
         },
-    },
-    "STATE_SLOVENIA": {
-        "sections": {
-            "south_german": {"pocket": [(4445, 985, 1)]},                              # Gottschee
-            "slovene": [(4422, 972)],
+        "pops": {
+            "south_german": ["hungarian"],
         },
     },
     "STATE_TRANSDANUBIA": {
         "sections": {
-            "south_german": {"pocket": [(4505, 968, 2)]},                              # Swabian Turkey, Baranya and Tolna
+            "south_german": {"provinces": ["x30A020", "xA709B7"]},                    # West Hungary, on the Austrian border
             "hungarian": [(4518, 943)],
         },
     },
@@ -1579,6 +1673,30 @@ STATE_SPLITS = {
         "sections": {
             "north_italian": {"provinces": ["x11C0E0"]},                              # Ticino
             "alemannic": [(4300, 940)],
+        },
+    },
+    "STATE_MAURITANIA": {
+        "sections": {
+            "fulbe": {"provinces": ["x21A0F5", "x2A22CB", "x313645", "x6566A0", "xB03040", "xF0F041"]},   # Futa Toro
+            "haratin": {"provinces": ["x1E38D7", "x1EF394", "x2CBC0B", "x32772F", "x329F39", "x3548BF",
+                                    "x3BA23E", "x465B23", "x46C022", "x4F74DF", "x58E2C6", "x6796ED",
+                                    "x6D5D50", "x6DFD32", "x7030C0", "x74063E", "x824A63", "x8E8C95",
+                                    "xABD39E", "xB070C0", "xB0EE2C", "xB274BE", "xB6F68E", "xBE4407",
+                                    "xC41F5C", "xCBCD11", "xD10873", "xD1C794", "xD2ED35", "xDC457A",
+                                    "xEF3040", "xFBDBB8"]},   # Trarza and Brakna, the river country
+            "bidan": {"provinces": ["x0D57A1", "x0EF47B", "x13CA97", "x153541", "x17D963", "x1A4167",
+                                    "x1C026D", "x1F8376", "x26AAF6", "x3A6183", "x49B20E", "x5F17D5",
+                                    "x5F1D19", "x727FA1", "x799C35", "x891E75", "x8EDE46", "x9A8160",
+                                    "x9DAADE", "xA5D3E6", "xAC39A0", "xB0CEA1", "xB47854", "xB55389",
+                                    "xC492B5", "xD34BB3", "xDF05DC", "xE7FC7D", "xF1E6C3", "xFB39E4",
+                                    "xFF05E2"]},   # the north
+        },
+    },
+    "STATE_INNER_MAURITANIA": {
+        "sections": {
+            "haratin": {"pocket": [(3905, 1623, 4)]},                                   # the Adrar oases
+            "mande": {"pocket": [(3847, 1744, 30)]},                                    # the Soninke south
+            "bidan": [(3880, 1600)],
         },
     },
 }
