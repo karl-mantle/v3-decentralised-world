@@ -21,10 +21,10 @@ STATE_SPLITS = {
             "anglo_canadian": [(2330, 1005), (2385, 985), (2290, 990), (2250, 1015), (2225, 930), (2190, 945)],
             # north shore of Lake Erie (Grand River)
             "iroquoian": [(2278, 1050)],
-            # Minnesota border east to Thunder Bay
-            "algonquian": [(1950, 875), (1990, 890), (2030, 890)],
-            # the north: Hudson and James Bay lowlands, Superior north shore east of Thunder Bay
-            "cree": [(2000, 760), (2100, 730), (2200, 810), (2060, 670), (2100, 870), (2150, 895)],
+            # Ojibwe country: Minnesota border, Thunder Bay and the Lake Superior north shore
+            "algonquian": [(1950, 875), (1990, 890), (2030, 890), (2100, 880), (2150, 900)],
+            # the north: Hudson and James Bay lowlands
+            "cree": [(2000, 760), (2100, 730), (2200, 810), (2060, 670)],
         },
         "pops": {
             "franco_canadian": ["anglo_canadian"],

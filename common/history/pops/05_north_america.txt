@@ -1018,7 +1018,7 @@
 			}
 			create_pop = {
 				culture = metis
-				size = 721
+				size = 1457
 			}
 			create_pop = {
 				culture = siouan
@@ -1032,7 +1032,7 @@
 			}
 			create_pop = {
 				culture = metis
-				size = 3275
+				size = 2539
 			}
 			create_pop = {
 				culture = cree
