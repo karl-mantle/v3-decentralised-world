@@ -11,12 +11,12 @@ Class 1/2 tags (tag, class, capital state, province, claims):
 Stripped from vanilla global history: add_contextless_journal_entry x6, add_involvement x1, add_journal_entry x1, add_modifier x10, add_radicals x7, add_radicals_in_state x32, add_treasury x6, create_bidirectional_truce x2, trigger_event x3
 
 Class 3 tags (tag, name, culture, flag/map colour, capital, states):
-  DS01  Swedes                   swedish              132 158 224  STATE_SVEALAND  [SVEALAND GOTALAND SCANIA NORRLAND GOTLAND OSTROBOTHNIA ALAND]
+  DS01  Swedes                   swedish              132 158 224  STATE_SVEALAND  [SVEALAND GOTALAND SCANIA NORRLAND GOTLAND UUSIMAA OSTROBOTHNIA ALAND]
   DS02  Danes                    danish               106 82 142   STATE_ZEALAND  [JUTLAND ZEALAND]
   DS03  Norwegians               norwegian            135 69 100   STATE_WESTERN_NORWAY  [WESTERN_NORWAY NORTHERN_NORWAY EASTERN_NORWAY]
   DS04  Icelanders               icelandic            110 173 122  STATE_ICELAND  [ICELAND]
   DS05  Inuit                    inuit                140 43 49    STATE_ALASKA  [GREENLAND ALASKA QUEBEC NEWFOUNDLAND YUKON_TERRITORY NORTHWEST_TERRITORIES NUNAVUT]
-  DS06  Finns                    finnish              204 73 134   STATE_UUSIMAA  [UUSIMAA OSTROBOTHNIA INGRIA KUOPIO OULU WEST_KARELIA]
+  DS06  Finns                    finnish              204 73 134   STATE_UUSIMAA  [SVEALAND NORRLAND EASTERN_NORWAY UUSIMAA OSTROBOTHNIA INGRIA KUOPIO OULU WEST_KARELIA]
   DS07  English                  british              210 156 140  STATE_HOME_COUNTIES  [HOME_COUNTIES LANCASHIRE YORKSHIRE MIDLANDS EAST_ANGLIA WEST_COUNTRY BERMUDA SOUTH_ATLANTIC_ISLANDS]
   DS08  Welsh                    welsh                117 127 174  STATE_WALES  [WALES]
   DS09  Scots                    scottish             155 93 133   STATE_LOWLANDS  [HIGHLANDS LOWLANDS ULSTER]

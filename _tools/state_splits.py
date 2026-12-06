@@ -1045,6 +1045,22 @@ STATE_SPLITS = {
     },
 
     # ---------------------------------------------------------------- Europe: the north
+    # Finnskogen: the Forest Finns of the Varmland-Solor border, still Finnish-speaking in 1836
+    "STATE_EASTERN_NORWAY": {
+        "sections": {
+            "finnish": {"provinces": ["x673DA2"]},
+            "norwegian": [(4340, 555), (4328, 511), (4364, 526)],
+        },
+    },
+    "STATE_SVEALAND": {
+        "sections": {
+            "finnish": {"provinces": ["xE7A6D6"]},
+            "swedish": [(4506, 555), (4442, 525), (4412, 555)],
+        },
+        "pops": {
+            "finnish": {"finnish": 0.3, "swedish": 0.7},    # most of vanilla's Finns were Stockholm's
+        },
+    },
     "STATE_NORTHERN_NORWAY": {
         "sections": {
             "sami": [(4560, 150), (4610, 140), (4640, 160), (4580, 180), (4540, 190), (4515, 192),
@@ -1057,17 +1073,18 @@ STATE_SPLITS = {
     },
     "STATE_NORRLAND": {
         "sections": {
-            # Lappland, with the Tornedalen Finns
-            "sami": [(4450, 260), (4500, 240), (4560, 250), (4600, 240), (4420, 300), (4480, 300)],
+            # the Torne valley (Pajala, Overtornea, Haparanda), Finnish-speaking, with the Tornedalen Finns
+            "finnish": {"provinces": ["xB08854", "x17C5B9", "x0B3385", "x1B9E26", "xD30875", "xB0CD27"]},
+            "sami": [(4450, 260), (4500, 240), (4560, 250), (4600, 240), (4420, 300), (4480, 300)],   # Lappland
             "swedish": [(4598, 333), (4560, 360), (4500, 400), (4440, 435), (4482, 465), (4482, 495), (4420, 420)],
-        },
-        "pops": {
-            "finnish": ["sami"],
         },
     },
     "STATE_KOLA": {
         "sections": {
-            "russian": {"pocket": [(4857, 223, 4)]},                                   # Kola, on the Murmansk fjord
+            # Kola on the Murmansk fjord, and the Pomor villages of the Tersky coast on the White Sea
+            "russian": {"pocket": [(4857, 223, 4)],
+                        "provinces": ["x96AD41", "x5FEE86", "x8A9DB3", "x524940", "xA09A15", "xA1F95E", "x58F3E7",
+                                      "x57190F", "x5A4AAB", "xFAD2A2", "x157479", "xD0C711", "xA46459", "xBD6B78", "xF475D7"]},
             "sami": [(4930, 260)],
         },
         "pops": {
@@ -1076,8 +1093,12 @@ STATE_SPLITS = {
     },
     "STATE_EAST_KARELIA": {
         "sections": {
-            "russian": {"pocket": [(4880, 470, 12)]},                                  # Petrozavodsk on Lake Onega
-            "karelian": [(4830, 380)],
+            # the Pomor White Sea coast (Kem, Soroka, Sumsky Posad), and the Onega shores: Petrozavodsk,
+            # Kondopoga, Zaonezhye, Povenets and Pudozh
+            "russian": {"provinces": ["x645723", "xD6546C", "x571684", "x3A0477", "xC16D56", "x21C080", "xE3121F",
+                                      "xB0D6F8", "xE53818", "x51742F", "xB0726B"],
+                        "anchors": [(4878, 475), (4878, 462), (4892, 439), (4915, 450), (4940, 470), (4900, 500)]},
+            "karelian": [(4830, 380), (4820, 430), (4835, 490), (4845, 345), (4810, 470), (4862, 405), (4865, 440), (4855, 370)],   # Viena and Olonets Karelia
         },
         "pops": {
             "finnish": ["karelian"],
@@ -1100,6 +1121,14 @@ STATE_SPLITS = {
         },
         "pops": {
             "swedish": ["finnish"],
+        },
+    },
+    "STATE_UUSIMAA": {
+        "sections": {
+            # the Aboland archipelago and the Nyland coast: Ekenas, Helsingfors, Borga, Lovisa
+            "swedish": {"provinces": ["xE041E0", "x33CFEC", "xD9DA78", "xE0C0E0", "x76CE44", "x0BA694", "xCC9AA7",
+                                      "x07C636", "x85F5A0"]},
+            "finnish": [(4604, 527), (4628, 483), (4589, 496), (4658, 513), (4690, 500)],
         },
     },
     "STATE_OSTROBOTHNIA": {

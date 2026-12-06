@@ -1,5 +1,11 @@
 ﻿POPS = {
 	s:STATE_SVEALAND = {
+		region_state:DS06 = {
+			create_pop = {
+				culture = finnish
+				size = 9600
+			}
+		}
 		region_state:DS01 = {
 			create_pop = {
 				culture = swedish
@@ -7,7 +13,7 @@
 			}
 			create_pop = {
 				culture = finnish
-				size = 32000
+				size = 22400
 			}
 			create_pop = {
 				culture = ashkenazi
@@ -44,11 +50,13 @@
 		}
 	}
 	s:STATE_NORRLAND = {
-		region_state:DS231 = {
+		region_state:DS06 = {
 			create_pop = {
 				culture = finnish
 				size = 20000
 			}
+		}
+		region_state:DS231 = {
 			create_pop = {
 				culture = sami
 				size = 18000
@@ -120,14 +128,16 @@
 		}
 	}
 	s:STATE_EASTERN_NORWAY = {
+		region_state:DS06 = {
+			create_pop = {
+				culture = finnish
+				size = 7000
+			}
+		}
 		region_state:DS03 = {
 			create_pop = {
 				culture = norwegian
 				size = 345800
-			}
-			create_pop = {
-				culture = finnish
-				size = 7000
 			}
 		}
 	}
