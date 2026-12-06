@@ -1512,13 +1512,11 @@
 				size = 4000
 			}
 		}
-		region_state:DS105 = {
+		region_state:DS223 = {
 			create_pop = {
 				culture = siouan
 				size = 1996
 			}
-		}
-		region_state:DS223 = {
 			create_pop = {
 				culture = comanche
 				size = 18000

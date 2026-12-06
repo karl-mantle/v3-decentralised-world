@@ -173,8 +173,9 @@ STATE_SPLITS = {
         "sections": {
             "salish": [(1500, 952), (1497, 926), (1498, 972), (1492, 914)],          # Flathead, Bitterroot
             "siouan": [(1546, 960), (1561, 935), (1626, 984), (1604, 948), (1596, 904), (1569, 987),
-                       (1533, 1000)],                                                # Blackfoot and Crow
-            "dakota": [(1691, 918), (1685, 967), (1696, 995)],                       # Fort Peck, Powder River
+                       (1533, 1000), (1666, 915), (1691, 918), (1712, 935)],         # Blackfoot, Crow, Assiniboine
+            # south of the Yellowstone: Powder River country, joining the Dakota lands to the east
+            "dakota": [(1696, 995), (1712, 985), (1683, 1007)],
         },
     },
     "STATE_WYOMING": {
@@ -186,16 +187,21 @@ STATE_SPLITS = {
     },
     "STATE_NORTH_DAKOTA": {
         "sections": {
-            # Mandan, Hidatsa and Arikara on the upper Missouri, Assiniboine to the north-west
-            "siouan": [(1798, 956), (1763, 933), (1734, 917), (1753, 953), (1740, 973), (1785, 915)],
-            "dakota": [(1845, 954), (1887, 954), (1839, 919), (1881, 925)],
+            # Assiniboine, Hidatsa and Mandan in the north-west, joining the Sioux lands in Montana
+            "siouan": [(1734, 917), (1763, 933), (1785, 915), (1750, 905)],
+            # the south-west (joining South Dakota and south-east Montana), the Missouri and the east
+            "dakota": [(1753, 953), (1740, 973), (1798, 956), (1845, 954), (1887, 954), (1839, 919),
+                       (1881, 925)],
         },
     },
     "STATE_NEBRASKA": {
         "sections": {
             "caddoan": [(1859, 1120), (1879, 1106), (1841, 1125), (1857, 1128), (1830, 1106)],  # Pawnee, Platte and Loup
-            "siouan": [(1910, 1110), (1895, 1122), (1914, 1126), (1880, 1074), (1879, 1090)],   # Omaha, Ponca, Otoe
-            "dakota": [(1737, 1093), (1752, 1068), (1807, 1066), (1803, 1114), (1782, 1114), (1808, 1138)],  # Lakota
+            # Omaha and Otoe in the east, and the southern plains, joining Kansas, Colorado and Wyoming
+            "siouan": [(1910, 1110), (1895, 1122), (1914, 1126), (1879, 1090), (1782, 1114), (1808, 1138),
+                       (1750, 1110)],
+            # Lakota and Ponca country along the South Dakota border
+            "dakota": [(1752, 1080), (1790, 1086), (1825, 1088), (1858, 1085), (1880, 1076)],
         },
     },
     "STATE_KANSAS": {
@@ -300,7 +306,6 @@ STATE_SPLITS = {
                       (1872, 1389), (1954, 1393), (1887, 1423)],
             "caddoan": [(1928, 1339), (1956, 1312), (1923, 1306), (1894, 1328), (1887, 1318), (1882, 1329),
                         (1886, 1358)],                                               # Caddo and Wichita
-            "siouan": [(1856, 1300)],                                                 # the Red River
             "comanche": [(1779, 1308), (1780, 1268), (1827, 1336), (1811, 1360), (1773, 1347), (1817, 1287),
                          (1844, 1354)],                                              # Comancheria
             "apache": [(1746, 1412), (1799, 1410), (1824, 1414), (1840, 1394), (1829, 1454), (1873, 1490)],  # Lipan
@@ -308,6 +313,7 @@ STATE_SPLITS = {
         },
         "pops": {
             "afro_american": ["dixie"],
+            "siouan": ["comanche"],              # Kiowa, allied with the Comanche
         },
     },
     "STATE_OKLAHOMA": {
