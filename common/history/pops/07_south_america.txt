@@ -340,16 +340,16 @@
 				size = 28200
 			}
 		}
-		region_state:DS126 = {
-			create_pop = {
-				culture = quechua
-				size = 102800
-			}
-		}
 		region_state:DS128 = {
 			create_pop = {
 				culture = amazonian
 				size = 8000
+			}
+		}
+		region_state:DS126 = {
+			create_pop = {
+				culture = quechua
+				size = 102800
 			}
 		}
 		region_state:DS132 = {
@@ -365,6 +365,12 @@
 				culture = south_andean
 				size = 220792
 			}
+		}
+		region_state:DS129 = {
+			create_pop = {
+				culture = aimara
+				size = 268004
+			}
 			create_pop = {
 				culture = afro_caribeno
 				size = 3200
@@ -374,12 +380,6 @@
 			create_pop = {
 				culture = amazonian
 				size = 47000
-			}
-		}
-		region_state:DS129 = {
-			create_pop = {
-				culture = aimara
-				size = 268004
 			}
 		}
 		region_state:DS126 = {
@@ -551,6 +551,12 @@
 		}
 	}
 	s:STATE_JUJUY = {
+		region_state:DS132 = {
+			create_pop = {
+				culture = guarani
+				size = 10000
+			}
+		}
 		region_state:DS126 = {
 			create_pop = {
 				culture = south_andean

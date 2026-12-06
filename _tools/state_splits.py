@@ -700,9 +700,13 @@ STATE_SPLITS = {
     },
     "STATE_JUJUY": {
         "sections": {
+            # the Chaco forest: Chiriguano at Yacuiba, Wichi and Toba east of Oran, unconquered in 1836
+            "guarani": {"provinces": ["xC9249D", "x369CE3", "x3DEF82", "xB01D65", "xC3F7F6", "xE6ADAE", "x402B62",
+                                      "x256EF2", "xEAB107", "x204070", "xC11533"]},
             "quechua": {"owners": ["BOL"]},                                            # the Puna and Tarija (Bolivian, 1836)
             "platinean": {"owners": ["ARG"]},                                          # Jujuy and Salta
         },
+        "add_pops": {"guarani": 10000},                                                # vanilla has none here
     },
     "STATE_BAJO_PARAGUAY": {
         "sections": {
@@ -880,11 +884,16 @@ STATE_SPLITS = {
     },
 
     # ---------------------------------------------------------------- Peru and Bolivia
+    # The map squeezes the Andes: Huanuco, Huancayo and Ayacucho sit two or three provinces from the sea,
+    # so the creole/mestizo South Andeans hold only the coastal provinces and coastal cities.
     "STATE_CAJAMARCA": {
         "sections": {
             "amazonian": {"terrain": ["jungle"]},                                     # the montana: Ashaninka and others
-            "south_andean": [(2260, 2235), (2283, 2260), (2290, 2290), (2265, 2215)],   # Piura, Lambayeque, Trujillo
-            "quechua": {"provinces": ["xE709F8", "xAD65A3", "x8170A2", "x1D15F7"], "anchors": [(2310, 2265), (2340, 2238), (2370, 2235), (2330, 2280), (2350, 2260)]},
+            # the coast from Tumbes to Trujillo, and the Piura and Lambayeque desert behind it
+            "south_andean": {"provinces": ["x2A7F60", "x4CD5E4", "x3EA1E4", "xC000D0", "x08FB24", "xF91A3D", "x5C955D",
+                                           "x2E0608", "x4080D0"],
+                             "anchors": [(2260, 2235), (2265, 2215), (2250, 2205)]},
+            "quechua": {"provinces": ["xE709F8", "xAD65A3", "x8170A2", "x1D15F7"], "anchors": [(2311, 2267), (2340, 2238), (2370, 2235), (2330, 2280), (2350, 2260)]},
         },
         "pops": {
             "afro_caribeno": ["south_andean"],
@@ -892,9 +901,13 @@ STATE_SPLITS = {
     },
     "STATE_LIMA": {
         "sections": {
-            "amazonian": {"terrain": ["jungle"]},                                     # the montana: Ashaninka and others
-            "south_andean": [(2340, 2378), (2355, 2380), (2330, 2350), (2318, 2320)],   # Lima and the coast
-            "quechua": [(2400, 2293), (2400, 2340), (2440, 2320), (2420, 2390), (2460, 2370), (2380, 2350)],
+            # the montana, and the Gran Pajonal and Chanchamayo, Ashaninka land until the 1840s
+            "amazonian": {"terrain": ["jungle"],
+                          "provinces": ["x88CDF0", "x6EB212", "x99E70D", "x48284E", "x64989F", "xF2A18E", "xCF5BB8", "xDEA3E2", "xA4735B", "xE69BC9"]},
+            "south_andean": {"provinces": ["x5E4494", "x91B0BF", "x187234", "x20C0B0", "x6BEF27", "x928ED8", "x60C030",
+                                           "xD3F539", "x32863F", "x25CF2A", "x05FB9B"]},  # Lima, Callao and the coast
+            # Huanuco, Huaraz, Cerro de Pasco, Tarma and Huancayo
+            "quechua": [(2353, 2325), (2377, 2372), (2330, 2350), (2360, 2300), (2420, 2390), (2380, 2350), (2340, 2330), (2395, 2365)],
         },
         "pops": {
             "afro_caribeno": ["south_andean"],
@@ -902,9 +915,11 @@ STATE_SPLITS = {
     },
     "STATE_ICA": {
         "sections": {
-            "amazonian": {"terrain": ["jungle"]},                                     # the montana: Ashaninka and others
-            "south_andean": [(2385, 2418), (2392, 2457), (2380, 2440), (2400, 2470)],   # Ica, Pisco, Nazca
-            "quechua": [(2460, 2413), (2523, 2386), (2440, 2370), (2490, 2420), (2430, 2440), (2412, 2400)],
+            # the montana, Puerto Maldonado and the Madre de Dios
+            "amazonian": {"terrain": ["jungle"], "provinces": ["xBDFBD1", "x7DD2F8", "x1F2F47", "xF0A4FE", "xD54205", "x3F9FD5"]},
+            "south_andean": {"provinces": ["xE5E702", "xB0BAC0", "x6040B0", "xDF00B0"]},  # Pisco, Ica and Nazca
+            # vanilla's Iquicha: the Quechua peasants of Huanta, self-ruled until 1839; Ayacucho, Cuzco
+            "quechua": {"owners": ["IQU"], "anchors": [(2460, 2414), (2411, 2399), (2490, 2420), (2430, 2440), (2440, 2370), (2480, 2400)]},
         },
         "pops": {
             "afro_caribeno": ["south_andean"],
@@ -913,19 +928,24 @@ STATE_SPLITS = {
     "STATE_LA_PAZ": {
         "sections": {
             "south_andean": {"pocket": [(2549, 2476, 3)]},                                # La Paz city
-            "amazonian": [(2580, 2360), (2620, 2380), (2660, 2400), (2560, 2410), (2540, 2345)],  # the Beni lowlands
-            "aimara": [(2530, 2470), (2536, 2505), (2545, 2440), (2525, 2490)],      # the altiplano
-            "quechua": [(2600, 2460), (2630, 2470), (2660, 2450), (2610, 2500), (2580, 2515)],  # Cochabamba
+            # the altiplano, and the Yungas below La Paz
+            "aimara": {"provinces": ["x22BE37", "x4B6AB8"], "anchors": [(2530, 2470), (2536, 2505), (2545, 2440), (2525, 2490)]},
+            # the Beni: the Moxos missions at Trinidad, Caupolican, and the Yuracare forest of the Chapare
+            "amazonian": {"provinces": ["xFBAC56", "xB4F357", "x0D584B", "xE74282", "x959B26", "x131739", "x4758AE", "x95A83A",
+                                        "x46BCB9", "x931FDA", "x4721A4", "x2CBF49", "x12108F", "x84F56A"],
+                          "anchors": [(2580, 2360), (2620, 2380), (2660, 2400), (2560, 2410), (2540, 2345), (2650, 2440)]},
+            "quechua": [(2591, 2505), (2578, 2478), (2600, 2495), (2575, 2515), (2610, 2515)],  # the Cochabamba valleys
         },
         "pops": {
-            "afro_caribeno": ["south_andean"],
+            "afro_caribeno": ["aimara"],                                              # the Afro-Bolivians of the Yungas
         },
     },
     "STATE_AREQUIPA": {
         "sections": {
-            "south_andean": [(2456, 2488), (2476, 2503)],                             # Arequipa and the coast
-            "aimara": [(2500, 2515), (2510, 2470), (2520, 2450)],                     # Puno and the lake
-            "quechua": [(2460, 2440), (2480, 2420), (2500, 2410)],
+            # Arequipa city and the coast from Camana to Tacna, joining Arica's
+            "south_andean": {"provinces": ["x7C1054", "xF6869A", "xD66487", "xDFC0B0", "x67EC55", "x007035", "xC72B01"]},
+            "aimara": [(2497, 2461), (2500, 2480), (2510, 2470), (2520, 2450), (2495, 2495)],   # Puno and the lake
+            "quechua": [(2460, 2440), (2480, 2420), (2500, 2410), (2450, 2460)],
         },
         "pops": {
             "afro_caribeno": ["south_andean"],
@@ -934,14 +954,16 @@ STATE_SPLITS = {
     "STATE_SANTA_CRUZ": {
         "sections": {
             "south_andean": {"pocket": [(2655, 2503, 5)]},                           # Santa Cruz de la Sierra
-            "quechua": [(2595, 2470), (2600, 2510), (2605, 2550), (2615, 2590), (2625, 2480), (2630, 2540)],  # the Andean valleys
-            "amazonian": [(2720, 2470), (2760, 2500), (2740, 2540), (2690, 2440), (2660, 2430)],  # the Chiquitos and Moxos missions
+            # the Chiquitos and Moxos missions, and the Yuracare forest towards Cochabamba
+            "amazonian": {"provinces": ["xE715DC", "x415E16", "x15042F", "x6FC251", "x6A5C0E"],
+                          "anchors": [(2720, 2470), (2760, 2500), (2740, 2540), (2690, 2440), (2660, 2430)]},
+            "quechua": [(2595, 2520), (2600, 2510), (2605, 2550), (2615, 2590), (2630, 2540)],  # Vallegrande, Mizque, Tomina
             "guarani": [(2655, 2585), (2700, 2595), (2740, 2585), (2680, 2565)],     # the Chiriguano Cordillera
         },
     },
     "STATE_POTOSI": {
         "sections": {
-            "aimara": [(2540, 2520), (2540, 2545), (2545, 2580), (2555, 2605)],      # the Uyuni altiplano
+            "aimara": {"provinces": ["x97595D"], "anchors": [(2540, 2520), (2540, 2545), (2545, 2580), (2555, 2605)]},  # Oruro and the Uyuni altiplano
             "quechua": [(2585, 2515), (2595, 2540), (2600, 2575), (2610, 2605)],     # Potosi and Chuquisaca
         },
         "pops": {
