@@ -258,14 +258,6 @@
 	s:STATE_WEST_INDIES = {
 		region_state:DS125 = {
 			create_pop = {
-				culture = french
-				size = 22200
-			}
-			create_pop = {
-				culture = afro_antillean
-				size = 216104
-			}
-			create_pop = {
 				culture = danish
 				size = 3992
 			}
@@ -281,6 +273,18 @@
 				culture = afro_caribbean
 				size = 234768
 			}
+		}
+		region_state:DS122 = {
+			create_pop = {
+				culture = french
+				size = 22200
+			}
+			create_pop = {
+				culture = afro_antillean
+				size = 216104
+			}
+		}
+		region_state:DS31 = {
 			create_pop = {
 				culture = dutch
 				size = 396
@@ -297,6 +301,8 @@
 				culture = dutch
 				size = 1112
 			}
+		}
+		region_state:DS124 = {
 			create_pop = {
 				culture = sephardic
 				size = 1202
@@ -329,19 +335,10 @@
 		}
 	}
 	s:STATE_WESTERN_CUBA = {
-		region_state:DS124 = {
+		region_state:DS123 = {
 			create_pop = {
 				culture = caribeno
 				size = 159612
-			}
-			create_pop = {
-				culture = afro_caribeno
-				size = 39122
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = afro_caribeno
-				size = 179536
 			}
 			create_pop = {
 				culture = spanish
@@ -359,6 +356,17 @@
 				culture = basque
 				size = 3000
 			}
+		}
+		region_state:DS124 = {
+			create_pop = {
+				culture = afro_caribeno
+				size = 39122
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = afro_caribeno
+				size = 179536
+			}
 			create_pop = {
 				culture = han
 				size = 1200
@@ -366,11 +374,17 @@
 		}
 	}
 	s:STATE_EASTERN_CUBA = {
-		region_state:DS124 = {
+		region_state:DS123 = {
 			create_pop = {
 				culture = caribeno
 				size = 78491
 			}
+			create_pop = {
+				culture = spanish
+				size = 8000
+			}
+		}
+		region_state:DS124 = {
 			create_pop = {
 				culture = afro_caribeno
 				size = 39122
@@ -380,18 +394,20 @@
 				culture = afro_caribeno
 				size = 91777
 			}
-			create_pop = {
-				culture = spanish
-				size = 8000
-			}
 		}
 	}
 	s:STATE_CENTRAL_CUBA = {
-		region_state:DS124 = {
+		region_state:DS123 = {
 			create_pop = {
 				culture = caribeno
 				size = 100616
 			}
+			create_pop = {
+				culture = spanish
+				size = 12000
+			}
+		}
+		region_state:DS124 = {
 			create_pop = {
 				culture = afro_caribeno
 				size = 32104
@@ -400,10 +416,6 @@
 				pop_type = slaves
 				culture = afro_caribeno
 				size = 137198
-			}
-			create_pop = {
-				culture = spanish
-				size = 12000
 			}
 		}
 	}

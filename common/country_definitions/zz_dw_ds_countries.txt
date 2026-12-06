@@ -971,7 +971,7 @@ DS123 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { caribeno }
-	capital = STATE_SANTO_DOMINGO
+	capital = STATE_WESTERN_CUBA
 }
 
 DS124 = {
@@ -1019,7 +1019,7 @@ DS129 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { aimara }
-	capital = STATE_POTOSI
+	capital = STATE_LA_PAZ
 }
 
 DS130 = {
@@ -1043,7 +1043,7 @@ DS132 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { guarani }
-	capital = STATE_MATO_GROSSO
+	capital = STATE_BAJO_PARAGUAY
 }
 
 DS133 = {
@@ -1804,4 +1804,28 @@ DS227 = {
 	tier = principality
 	cultures = { miskito }
 	capital = STATE_NICARAGUA
+}
+
+DS228 = {
+	color = { 142 201 96 }
+	country_type = decentralized
+	tier = principality
+	cultures = { nordestino }
+	capital = STATE_BAHIA
+}
+
+DS229 = {
+	color = { 155 52 128 }
+	country_type = decentralized
+	tier = principality
+	cultures = { tupinamba }
+	capital = STATE_PERNAMBUCO
+}
+
+DS230 = {
+	color = { 211 211 105 }
+	country_type = decentralized
+	tier = principality
+	cultures = { amazonic }
+	capital = STATE_PARA
 }

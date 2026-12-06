@@ -639,4 +639,344 @@ STATE_SPLITS = {
             "afro_caribeno": ["north_andean"],
         },
     },
+
+    # ---------------------------------------------------------------- the Southern Cone
+    "STATE_PATAGONIA": {
+        "sections": {
+            "platinean": {"pocket": [(2655, 3092, 3)]},                               # Carmen de Patagones, the Rio Negro mouth
+            "patagonian": [(2500, 3200)],
+        },
+    },
+    "STATE_RIO_NEGRO": {    # "Mendoza" in game
+        "sections": {
+            "platinean": [(2600, 2900), (2625, 2915)],                                # San Luis and the north-eastern plains
+            "patagonian": [(2536, 2866), (2528, 2882), (2518, 2898), (2540, 2950), (2560, 3000), (2530, 2930),
+                           (2625, 2995), (2645, 3050)],
+        },
+        "pops": {
+            "afro_caribeno": ["platinean"],
+        },
+    },
+    "STATE_LA_PAMPA": {     # "Cordoba" in game
+        "sections": {
+            "patagonian": {"pocket": [(2612, 2952, 7)]},                              # the southern pampa
+            "platinean": [(2620, 2850)],
+        },
+    },
+    "STATE_BUENOS_AIRES": {
+        "sections": {
+            "patagonian": {"pocket": [(2668, 3050, 8)]},                              # beyond the frontier, towards Bahia Blanca
+            "platinean": [(2730, 2950)],
+        },
+    },
+    "STATE_ARAUCANIA": {
+        "sections": {
+            "south_andean": [(2435, 3088), (2445, 3135), (2430, 3170), (2440, 3200)],  # Araucania, Los Lagos, Chiloe
+            "patagonian": [(2460, 3260), (2450, 3330), (2470, 3450), (2550, 3480), (2420, 3400)],  # Aysen and Magallanes
+        },
+    },
+    "STATE_ANTOFAGASTA": {
+        "sections": {
+            "aimara": [(2522, 2623), (2538, 2628), (2550, 2650), (2530, 2660), (2545, 2610)],  # Atacama and the altiplano
+            "south_andean": [(2503, 2624), (2501, 2651), (2495, 2700), (2510, 2685)],         # the coast and the south
+        },
+        "pops": {
+            "quechua": ["aimara"],
+            "afro_caribeno": ["south_andean"],
+        },
+    },
+    "STATE_JUJUY": {
+        "sections": {
+            "quechua": [(2560, 2640), (2590, 2625), (2609, 2654), (2631, 2640), (2654, 2622)],  # the Puna and Tarija
+            "platinean": [(2610, 2683), (2671, 2685), (2575, 2690), (2640, 2700)],             # Jujuy, Salta, Oran
+        },
+    },
+    "STATE_BAJO_PARAGUAY": {
+        "sections": {
+            "platinean": [(2792, 2698), (2800, 2720), (2826, 2732), (2810, 2680), (2780, 2710)],  # Asuncion and the river
+            "guarani": [(2819, 2626), (2845, 2698), (2850, 2660), (2830, 2650), (2860, 2720)],
+        },
+        "pops": {
+            "spanish": ["platinean"],
+            "afro_caribeno": ["platinean"],
+        },
+    },
+    "STATE_CHACO": {
+        "sections": {
+            "guarani": [(2640, 2690), (2670, 2700), (2700, 2715), (2725, 2730)],        # the Gran Chaco
+            "platinean": [(2631, 2760), (2650, 2790), (2700, 2780), (2747, 2748), (2754, 2730)],
+        },
+        "pops": {
+            "quechua": ["guarani"],
+        },
+    },
+    "STATE_CORRIENTES": {
+        "sections": {
+            "guarani": [(2845, 2718), (2862, 2706)],                                     # Misiones
+            "brazilian": [(2817, 2748), (2828, 2755)],                                   # the Uruguay river border
+            "platinean": [(2765, 2760), (2759, 2775), (2745, 2805), (2785, 2770), (2800, 2775)],
+        },
+        "pops": {
+            "afro_caribeno": ["platinean"],
+        },
+    },
+    "STATE_SANTA_FE": {
+        "sections": {
+            "guarani": [(2700, 2770), (2730, 2775), (2760, 2780)],                      # the northern Chaco fringe
+            "platinean": [(2690, 2850), (2709, 2849), (2767, 2850), (2709, 2881), (2760, 2902), (2730, 2820)],
+        },
+    },
+    "STATE_URUGUAY": {
+        "sections": {
+            "sulista": [(2800, 2830), (2830, 2830), (2860, 2850), (2840, 2840)],        # the north, by Rio Grande do Sul
+            "platinean": [(2775, 2865), (2845, 2865), (2850, 2890), (2818, 2925), (2848, 2924), (2790, 2900)],
+        },
+        "convert": {
+            "brazilian": "sulista",
+        },
+    },
+    "STATE_RIO_GRANDE_DO_SUL": {
+        "sections": {
+            "guarani": [(2840, 2760), (2860, 2770), (2825, 2785)],                      # the Missoes
+            "sulista": [(2890, 2760), (2925, 2775), (2890, 2793), (2940, 2805), (2900, 2830), (2880, 2815)],
+        },
+        "pops": {
+            "afro_brazilian": ["sulista"],
+        },
+    },
+    "STATE_PARANA": {
+        "sections": {
+            "paulista": [(2916, 2636), (2880, 2640), (2940, 2650)],                     # the north, towards Sao Paulo
+            "sulista": [(2901, 2699), (2870, 2700), (2930, 2710), (2950, 2690)],        # Curitiba and the south
+        },
+    },
+
+    # ---------------------------------------------------------------- Brazil
+    "STATE_MATO_GROSSO": {
+        "sections": {
+            "amazonian": [(2650, 2310), (2720, 2320), (2800, 2320), (2880, 2320), (2920, 2360), (2700, 2370),
+                          (2780, 2380), (2860, 2390)],                               # the northern forest
+            "quechua": [(2625, 2390), (2640, 2430), (2670, 2455)],                    # the Bolivian border
+            "paulista": [(2738, 2460), (2825, 2462), (2841, 2489), (2900, 2450), (2930, 2500), (2780, 2440)],  # Cuiaba
+            "guarani": [(2857, 2579), (2800, 2600), (2870, 2630), (2900, 2560), (2780, 2550), (2730, 2520)],  # the south
+        },
+        "pops": {
+            "south_andean": ["quechua"],
+            "afro_brazilian": ["paulista"],
+            "platinean": ["paulista"],
+        },
+    },
+    "STATE_GOIAS": {
+        "sections": {
+            "brazilian": [(2950, 2400)],
+        },
+        "convert": {
+            "nordestino": "brazilian",
+        },
+    },
+    # The north-east: Afro-Brazilians on the plantation coast, Nordestinos in the sertao
+    # (Amazonic peoples in western Maranhao), Tupinamba pockets.
+    "STATE_BAHIA": {
+        "sections": {
+            "afro_brazilian": [(3200, 2420), (3207, 2440), (3220, 2380), (3200, 2480), (3190, 2510)],  # the Reconcavo and the coast
+            "nordestino": [(3080, 2385), (3060, 2340), (3120, 2350), (3100, 2450), (3130, 2420), (3150, 2500)],
+        },
+    },
+    "STATE_PERNAMBUCO": {
+        "sections": {
+            "tupinamba": {"pocket": [(3200, 2300, 2)]},
+            "afro_brazilian": [(3280, 2300), (3270, 2330), (3285, 2320), (3250, 2345)],  # the zona da mata, Recife
+            "nordestino": [(3190, 2320), (3220, 2310), (3230, 2340), (3180, 2290)],
+        },
+    },
+    "STATE_PARAIBA": {
+        "sections": {
+            "tupinamba": {"pocket": [(3285, 2252, 1)]},
+            "afro_brazilian": [(3290, 2265), (3275, 2268)],
+            "nordestino": [(3230, 2265), (3250, 2262)],
+        },
+    },
+    "STATE_RIO_GRANDE_DO_NORTE": {
+        "sections": {
+            "tupinamba": {"pocket": [(3270, 2228, 1)]},
+            "afro_brazilian": [(3285, 2240)],
+            "nordestino": [(3245, 2235), (3260, 2235)],
+        },
+    },
+    "STATE_CEARA": {
+        "sections": {
+            "tupinamba": {"pocket": [(3168, 2210, 1)]},                               # the Ibiapaba
+            "afro_brazilian": [(3205, 2185), (3225, 2195), (3180, 2185)],             # Fortaleza and the coast
+            "nordestino": [(3190, 2230), (3210, 2250), (3175, 2215), (3220, 2225)],
+        },
+    },
+    "STATE_PIAUI": {
+        "sections": {
+            "tupinamba": {"pocket": [(3150, 2240, 1)]},
+            "afro_brazilian": [(3110, 2190), (3120, 2220), (3100, 2250)],             # the lower Parnaiba, Teresina
+            "nordestino": [(3090, 2290), (3130, 2300), (3070, 2330), (3140, 2260)],
+        },
+    },
+    "STATE_MARANHAO": {
+        "sections": {
+            "tupinamba": {"pocket": [(3040, 2150, 2)]},
+            "afro_brazilian": [(3060, 2150), (3080, 2170), (3100, 2200), (3070, 2210)],  # Sao Luis and the Itapecuru
+            "amazonic": [(3020, 2180), (3030, 2230), (3040, 2280), (3060, 2310), (3090, 2270)],
+        },
+    },
+    "STATE_PARA": {
+        "sections": {
+            "tupinamba": [(3030, 2135), (3040, 2165)],                                # the Bragantina coast
+            # Belem, the lower Amazon and Santarem
+            "amazonic": [(2985, 2146), (2910, 2118), (2930, 2098), (2840, 2160), (2960, 2200), (2920, 2280),
+                         (3020, 2290), (2790, 2150)],
+            # Amapa by the Guianas, and the forest south of the river
+            "amazonian": [(2790, 2055), (2850, 2050), (2942, 2057), (2800, 2250), (2850, 2290), (2780, 2190)],
+        },
+        "pops": {
+            "afro_brazilian": ["amazonic"],
+            "french": ["amazonian"],
+        },
+    },
+    "STATE_AMAZONAS": {
+        "sections": {
+            "amazonic": {"pocket": [(2770, 2150, 8)]},                                # the river, joining Para's
+            "amazonian": [(2600, 2150)],
+        },
+        "pops": {
+            "afro_brazilian": ["amazonic"],
+        },
+    },
+
+    # ---------------------------------------------------------------- Peru and Bolivia
+    "STATE_CAJAMARCA": {
+        "sections": {
+            "south_andean": [(2260, 2235), (2283, 2260), (2290, 2290), (2265, 2215)],   # Piura, Lambayeque, Trujillo
+            "quechua": [(2310, 2265), (2340, 2238), (2370, 2235), (2330, 2280), (2350, 2260)],
+        },
+        "pops": {
+            "afro_caribeno": ["south_andean"],
+            "amazonian": ["quechua"],
+        },
+    },
+    "STATE_LIMA": {
+        "sections": {
+            "south_andean": [(2340, 2378), (2355, 2380), (2330, 2350), (2318, 2320)],   # Lima and the coast
+            "quechua": [(2400, 2293), (2400, 2340), (2440, 2320), (2420, 2390), (2460, 2370), (2380, 2350)],
+        },
+        "pops": {
+            "afro_caribeno": ["south_andean"],
+            "amazonian": ["quechua"],
+        },
+    },
+    "STATE_ICA": {
+        "sections": {
+            "south_andean": [(2385, 2418), (2392, 2457), (2380, 2440), (2400, 2470)],   # Ica, Pisco, Nazca
+            "quechua": [(2460, 2413), (2523, 2386), (2440, 2370), (2490, 2420), (2430, 2440), (2412, 2400)],
+        },
+        "pops": {
+            "afro_caribeno": ["south_andean"],
+            "amazonian": ["quechua"],
+        },
+    },
+    "STATE_PASTAZA": {
+        "sections": {
+            "quechua": [(2330, 2190), (2350, 2210)],                                    # the Andean edge
+            "south_andean": [(2400, 2245), (2380, 2230)],                               # Moyobamba
+            "amazonian": [(2400, 2150), (2450, 2180), (2470, 2220), (2360, 2150), (2420, 2200)],
+        },
+    },
+    "STATE_LA_PAZ": {
+        "sections": {
+            "amazonian": [(2580, 2360), (2620, 2380), (2660, 2400), (2560, 2410)],     # the Beni lowlands
+            "aimara": [(2536, 2505), (2550, 2477), (2530, 2470)],                     # the altiplano, La Paz
+            "quechua": [(2610, 2445), (2640, 2460), (2620, 2490), (2670, 2450)],      # Cochabamba
+            "south_andean": [(2595, 2507), (2575, 2500)],
+        },
+        "pops": {
+            "afro_caribeno": ["south_andean"],
+        },
+    },
+    "STATE_AREQUIPA": {
+        "sections": {
+            "south_andean": [(2456, 2488), (2476, 2503)],                             # Arequipa and the coast
+            "aimara": [(2500, 2515), (2510, 2470), (2520, 2450)],                     # Puno and the lake
+            "quechua": [(2460, 2440), (2480, 2420), (2500, 2410)],
+        },
+        "pops": {
+            "afro_caribeno": ["south_andean"],
+        },
+    },
+    "STATE_SANTA_CRUZ": {
+        "sections": {
+            "quechua": [(2605, 2480), (2605, 2540), (2620, 2560)],                    # the Andean foothills
+            "south_andean": [(2655, 2503), (2663, 2520), (2690, 2450), (2650, 2430)],  # Santa Cruz de la Sierra
+            "guarani": [(2655, 2580), (2700, 2590), (2730, 2535), (2770, 2520), (2770, 2460)],  # the Cordillera and Chiquitos
+        },
+        "pops": {
+            "amazonian": ["guarani"],
+        },
+    },
+    "STATE_POTOSI": {
+        "sections": {
+            "aimara": [(2540, 2540), (2545, 2580), (2560, 2600)],                     # the Uyuni altiplano
+            "south_andean": [(2570, 2520), (2580, 2550)],                             # Potosi
+            "quechua": [(2605, 2545), (2610, 2580), (2600, 2510)],
+        },
+    },
+    "STATE_TARAPACA": {
+        "sections": {
+            "south_andean": [(2500, 2518), (2500, 2550), (2500, 2580)],               # Arica, Iquique
+            "aimara": [(2520, 2530), (2520, 2560), (2522, 2590)],
+        },
+        "pops": {
+            "afro_caribeno": ["south_andean"],
+        },
+    },
+
+    # ---------------------------------------------------------------- the Caribbean
+    "STATE_WESTERN_CUBA": {
+        "sections": {
+            "caribeno": {"pocket": [(2178, 1587, 2)]},                                # Vuelta Abajo, Pinar del Rio
+            "afro_caribeno": [(2220, 1575)],
+        },
+        "pops": {
+            "spanish": ["caribeno"], "galician": ["caribeno"], "basque": ["caribeno"], "catalan": ["caribeno"],
+        },
+    },
+    "STATE_CENTRAL_CUBA": {
+        "sections": {
+            "caribeno": [(2303, 1593), (2315, 1600), (2325, 1605)],                   # Sancti Spiritus and Camaguey
+            "afro_caribeno": [(2257, 1587), (2273, 1588), (2287, 1592)],              # Matanzas and the sugar belt
+        },
+        "pops": {
+            "spanish": ["caribeno"],
+        },
+    },
+    "STATE_EASTERN_CUBA": {
+        "sections": {
+            "caribeno": [(2345, 1628), (2362, 1621)],                                 # Holguin and Bayamo
+            "afro_caribeno": [(2382, 1641), (2398, 1640)],                            # Santiago and Guantanamo
+        },
+        "pops": {
+            "spanish": ["caribeno"],
+        },
+    },
+    # The West Indies by vanilla's colonial owners: British and Danish islands to the Afro-Caribbeans,
+    # French to the Afro-Antilleans, Dutch to the Afro-Brazilians, Venezuelan (Spanish) to the Afro-Caribenos.
+    "STATE_WEST_INDIES": {
+        "sections": {
+            "afro_caribbean": {"provinces": ["x30F080", "x335389", "x89337A", "x445B6C", "x5299CA", "x70F001",
+                                             "xF0F001", "x707080", "xD496B1", "x446C63", "x606060", "x89334D"]},
+            "afro_antillean": {"provinces": ["x33895B", "x9C52CA"]},
+            "afro_brazilian": {"provinces": ["xB03080", "xECC061", "x1D9B6B"]},
+            "afro_caribeno": {"provinces": ["xF07001"]},
+        },
+        "pops": {
+            "british": ["afro_caribbean"], "danish": ["afro_caribbean"],
+            "french": ["afro_antillean"],
+            "dutch": ["afro_brazilian"],
+            "sephardic": ["afro_caribeno"], "north_andean": ["afro_caribeno"],
+        },
+    },
 }
