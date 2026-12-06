@@ -29,7 +29,7 @@ To check a split, regenerate and then render it (writes _previews/<STATE>.png):
 SPLIT_CULTURE_ORDER = [
     "iroquoian", "algonquian", "pueblo", "apache", "comanche", "cajun", "muskogean", "zapotec", "miskito",
     "nordestino", "tupinamba", "amazonic", "sami", "karelian", "east_german", "ashkenazi", "szekely",
-    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec",
+    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro",
 ]
 
 STATE_SPLITS = {
@@ -607,11 +607,11 @@ STATE_SPLITS = {
             "afro_antillean": {"provinces": ["x80C050", "x705AB9", "x439BC2", "x8C64ED", "x61BE2C", "xC591AC",
                                              "x049E29", "x20DD27", "xA082D3", "xF23696", "xF20136", "x148FB5",
                                              "x9F0090"]},
-            "afro_caribbean": [(2780, 1990)],
+            "afro_caribbean": [(2725, 1925), (2770, 1945), (2815, 1965), (2860, 1985)],   # the plantation coast
+            "amazonian": [(2740, 1995), (2790, 2030), (2840, 2050), (2760, 2060), (2720, 2030)],  # the interior: Arawak, Carib, Wapishana
         },
         "pops": {
             "french": ["afro_antillean"],
-            "amazonian": ["afro_caribbean", "afro_antillean"],  # some go east, by province count
         },
     },
 
@@ -684,8 +684,8 @@ STATE_SPLITS = {
     },
     "STATE_ARAUCANIA": {
         "sections": {
-            "south_andean": [(2435, 3088), (2445, 3135), (2430, 3170), (2440, 3200)],  # Araucania, Los Lagos, Chiloe
-            "patagonian": [(2460, 3260), (2450, 3330), (2470, 3450), (2550, 3480), (2420, 3400)],  # Aysen and Magallanes
+            "south_andean": {"owners": ["CHL"]},                                       # Chiloe and the Chilean forts
+            "patagonian": {"owners": ["THL", "SLK"]},                                  # the free Mapuche, Tehuelche and Selk'nam
         },
     },
     "STATE_ANTOFAGASTA": {
@@ -866,32 +866,32 @@ STATE_SPLITS = {
     # ---------------------------------------------------------------- Peru and Bolivia
     "STATE_CAJAMARCA": {
         "sections": {
+            "amazonian": {"terrain": ["jungle"]},                                     # the montana: Ashaninka and others
             "south_andean": [(2260, 2235), (2283, 2260), (2290, 2290), (2265, 2215)],   # Piura, Lambayeque, Trujillo
             "quechua": {"provinces": ["xE709F8", "xAD65A3", "x8170A2", "x1D15F7"], "anchors": [(2310, 2265), (2340, 2238), (2370, 2235), (2330, 2280), (2350, 2260)]},
         },
         "pops": {
             "afro_caribeno": ["south_andean"],
-            "amazonian": ["quechua"],
         },
     },
     "STATE_LIMA": {
         "sections": {
+            "amazonian": {"terrain": ["jungle"]},                                     # the montana: Ashaninka and others
             "south_andean": [(2340, 2378), (2355, 2380), (2330, 2350), (2318, 2320)],   # Lima and the coast
             "quechua": [(2400, 2293), (2400, 2340), (2440, 2320), (2420, 2390), (2460, 2370), (2380, 2350)],
         },
         "pops": {
             "afro_caribeno": ["south_andean"],
-            "amazonian": ["quechua"],
         },
     },
     "STATE_ICA": {
         "sections": {
+            "amazonian": {"terrain": ["jungle"]},                                     # the montana: Ashaninka and others
             "south_andean": [(2385, 2418), (2392, 2457), (2380, 2440), (2400, 2470)],   # Ica, Pisco, Nazca
             "quechua": [(2460, 2413), (2523, 2386), (2440, 2370), (2490, 2420), (2430, 2440), (2412, 2400)],
         },
         "pops": {
             "afro_caribeno": ["south_andean"],
-            "amazonian": ["quechua"],
         },
     },
     "STATE_LA_PAZ": {
@@ -917,12 +917,10 @@ STATE_SPLITS = {
     },
     "STATE_SANTA_CRUZ": {
         "sections": {
-            "quechua": [(2595, 2480), (2600, 2530), (2610, 2580), (2620, 2612)],     # the Andean valleys, Tarija side
-            "south_andean": [(2655, 2500), (2690, 2470), (2660, 2440), (2700, 2515)],  # Santa Cruz de la Sierra
-            "guarani": [(2745, 2465), (2770, 2520), (2745, 2580), (2690, 2600), (2660, 2585)],  # Chiquitos and the Cordillera
-        },
-        "pops": {
-            "amazonian": ["guarani"],
+            "south_andean": {"pocket": [(2655, 2503, 5)]},                           # Santa Cruz de la Sierra
+            "quechua": [(2595, 2470), (2600, 2510), (2605, 2550), (2615, 2590), (2625, 2480), (2630, 2540)],  # the Andean valleys
+            "amazonian": [(2720, 2470), (2760, 2500), (2740, 2540), (2690, 2440), (2660, 2430)],  # the Chiquitos and Moxos missions
+            "guarani": [(2655, 2585), (2700, 2595), (2740, 2585), (2680, 2565)],     # the Chiriguano Cordillera
         },
     },
     "STATE_POTOSI": {
@@ -1759,6 +1757,37 @@ STATE_SPLITS = {
         },
         "pops": {
             "afro_caribeno": ["mexican"],
+        },
+    },
+
+    # ---------------------------------------------------------------- South America, reviewed against 1836
+    "STATE_ANTIOQUIA": {    # Antioquia, the Caribbean coast, the Choco and the Colombian Guajira
+        "sections": {
+            "guajiro": {"provinces": ["xF2F0CC", "xC564C3", "x49C3E3"]},              # the independent Wayuu of the Guajira
+            "afro_caribeno": [(2340, 1910), (2345, 1950), (2350, 1985)],             # the Choco, the Pacific mining country
+            "north_andean": [(2380, 1930), (2420, 1960), (2380, 1870), (2410, 1900), (2440, 1880)],
+        },
+        "pops": {
+            "afro_caribeno": {"afro_caribeno": 0.5, "north_andean": 0.5},
+            "muisca": ["north_andean"],
+        },
+    },
+    "STATE_ZULIA": {
+        "sections": {
+            "guajiro": {"provinces": ["x9EB190", "xAF5192"]},                          # the Venezuelan Guajira
+            "north_andean": [(2490, 1880)],
+        },
+    },
+    "STATE_BOLIVAR": {      # Venezuelan Guayana and the Orinoco
+        "sections": {
+            "north_andean": [(2600, 1890), (2650, 1880), (2700, 1900), (2670, 1920), (2720, 1925)],  # the Llanos and Angostura on the Orinoco
+            "amazonian": [(2650, 1990), (2700, 2030), (2620, 2050), (2600, 2000), (2690, 1965), (2580, 2060)],  # south of the Orinoco
+        },
+    },
+    "STATE_LOS_RIOS": {     # Chile from the Maule south
+        "sections": {
+            "south_andean": [(2440, 2945), (2460, 2960), (2445, 2980)],              # Concepcion and the Chilean north
+            "patagonian": [(2450, 3010), (2440, 3040), (2465, 3025)],                # the Mapuche south of the Biobio
         },
     },
 }

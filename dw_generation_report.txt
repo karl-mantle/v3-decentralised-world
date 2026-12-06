@@ -2,7 +2,7 @@ Decentralised World - generation report
 
 Class 1 (recognised): ENG
 Class 2 (unrecognised): CHI
-Class 3 (decentralised, one per majority culture): 242 (DS01 .. DS244), covering 676 states
+Class 3 (decentralised, one per majority culture): 243 (DS01 .. DS245), covering 676 states
 
 Class 1/2 tags (tag, class, capital state, province, claims):
   ENG  class 1  STATE_HOME_COUNTIES          x7543C8  6 claims (defined formation states): EAST_ANGLIA HOME_COUNTIES LANCASHIRE MIDLANDS WEST_COUNTRY YORKSHIRE
@@ -133,16 +133,16 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS121  Central Americans        central_american     193 188 91   STATE_SAN_SALVADOR  [CHIAPAS SAN_SALVADOR GUATEMALA HONDURAS NICARAGUA COSTA_RICA PANAMA]
   DS122  Afro-Antilleans          afro_antillean       130 109 168  STATE_HAITI  [HAITI WEST_INDIES GUAYANA INDIAN_OCEAN_TERRITORY]
   DS123  Caribeños                caribeno             204 149 108  STATE_WESTERN_CUBA  [SANTO_DOMINGO WESTERN_CUBA EASTERN_CUBA CENTRAL_CUBA]
-  DS124  Afro-Caribeños           afro_caribeno        121 150 78   STATE_WESTERN_CUBA  [PUERTO_RICO WEST_INDIES WESTERN_CUBA EASTERN_CUBA CENTRAL_CUBA]
+  DS124  Afro-Caribeños           afro_caribeno        121 150 78   STATE_ANTIOQUIA  [PUERTO_RICO WEST_INDIES WESTERN_CUBA ANTIOQUIA EASTERN_CUBA CENTRAL_CUBA]
   DS125  Afro-Caribbeans          afro_caribbean       94 84 140    STATE_JAMAICA  [GUATEMALA BAHAMAS WEST_INDIES JAMAICA GUAYANA]
   DS126  Quechua                  quechua              102 204 175  STATE_ECUADOR  [ECUADOR CAUCA SANTA_CRUZ LA_PAZ POTOSI CAJAMARCA LIMA ICA AREQUIPA JUJUY MATO_GROSSO]
   DS127  North Andeans            north_andean         161 117 183  STATE_CUNDINAMARCA  [ECUADOR ZULIA MIRANDA BOLIVAR ANTIOQUIA GUAVIARE CUNDINAMARCA CAUCA]
-  DS128  Amazonians               amazonian            168 118 53   STATE_GUAVIARE  [GUAVIARE PASTAZA LA_PAZ AMAZONAS MATO_GROSSO PARA ACRE]
+  DS128  Amazonians               amazonian            168 118 53   STATE_GUAVIARE  [GUAYANA BOLIVAR GUAVIARE PASTAZA SANTA_CRUZ LA_PAZ CAJAMARCA LIMA ICA AMAZONAS MATO_GROSSO PARA ACRE]
   DS129  Aymara                   aimara               173 93 145   STATE_LA_PAZ  [TARAPACA ANTOFAGASTA LA_PAZ POTOSI AREQUIPA]
   DS130  South Andeans            south_andean         92 168 170   STATE_SANTIAGO  [TARAPACA ANTOFAGASTA SANTA_CRUZ LA_PAZ CAJAMARCA LIMA ICA AREQUIPA SANTIAGO LOS_RIOS ARAUCANIA]
   DS131  Platineans               platinean            88 99 133    STATE_BUENOS_AIRES  [URUGUAY JUJUY BAJO_PARAGUAY BUENOS_AIRES PATAGONIA RIO_NEGRO LA_PAMPA SANTA_FE CORRIENTES TUCUMAN CHACO]
   DS132  Guarani                  guarani              194 109 46   STATE_BAJO_PARAGUAY  [SANTA_CRUZ ALTO_PARAGUAY BAJO_PARAGUAY SANTA_FE CORRIENTES CHACO MATO_GROSSO RIO_GRANDE_DO_SUL]
-  DS133  Patagonians              patagonian           158 91 138   STATE_PATAGONIA  [BUENOS_AIRES PATAGONIA RIO_NEGRO LA_PAMPA ARAUCANIA]
+  DS133  Patagonians              patagonian           158 91 138   STATE_PATAGONIA  [BUENOS_AIRES PATAGONIA RIO_NEGRO LA_PAMPA LOS_RIOS ARAUCANIA]
   DS134  Sulistas                 sulista              125 209 170  STATE_RIO_GRANDE_DO_SUL  [URUGUAY RIO_GRANDE_DO_SUL PARANA SANTA_CATARINA]
   DS135  Paulistas                paulista             179 216 114  STATE_SAO_PAULO  [MATO_GROSSO PARANA SAO_PAULO]
   DS136  Brazilians               brazilian            93 145 98    STATE_MINAS_GERAIS  [CORRIENTES MINAS_GERAIS GOIAS]
@@ -253,3 +253,4 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS242  Gaels                    scottish_gaelic      186 135 59   STATE_HIGHLANDS  [HIGHLANDS]
   DS243  Haratins                 haratin              103 219 136  STATE_MAURITANIA  [MAURITANIA INNER_MAURITANIA]
   DS244  Mixtecs                  mixtec               115 196 131  STATE_MEXICO  [MEXICO OAXACA]
+  DS245  Guajiros                 guajiro              153 104 97   STATE_ANTIOQUIA  [ZULIA ANTIOQUIA]

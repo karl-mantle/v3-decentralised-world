@@ -979,7 +979,7 @@ DS124 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { afro_caribeno }
-	capital = STATE_WESTERN_CUBA
+	capital = STATE_ANTIOQUIA
 }
 
 DS125 = {
@@ -1932,4 +1932,12 @@ DS244 = {
 	tier = principality
 	cultures = { mixtec }
 	capital = STATE_MEXICO
+}
+
+DS245 = {
+	color = { 153 104 97 }
+	country_type = decentralized
+	tier = principality
+	cultures = { guajiro }
+	capital = STATE_ANTIOQUIA
 }

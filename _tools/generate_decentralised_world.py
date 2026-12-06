@@ -272,7 +272,7 @@ majority = {s: c.most_common(1)[0][0] for s, c in state_culture_pops.items() if 
 # split states (state_splits.py). A section is a list of anchors, or a dict with any of:
 # anchors, provinces, releasable (a tag in country_creation listing provinces), hub_ring (the
 # state's hub provinces and their neighbours), impassable (the state's impassable provinces), owners
-# (the provinces vanilla tags held in 1836), pocket
+# (the provinces vanilla tags held in 1836), terrain (the state's provinces of those terrain types), pocket
 # (the n provinces nearest a point). Fixed provinces are taken first, in section
 # order; every other province is grown into from the anchors (see grow()).
 TOOLS = os.path.dirname(os.path.abspath(__file__))
@@ -373,6 +373,8 @@ for s in ds_states:
             fixed |= hubs | set(n for h in hubs for n in adjacent[h])
         if v.get("impassable"):
             fixed |= set(regions[s]["impassable"])
+        if v.get("terrain"):                # every province of these terrain types (e.g. jungle)
+            fixed |= set(pv for pv in free if terrain.get(pv) in v["terrain"])
         for tag in v.get("owners", []):     # the provinces this tag held in vanilla's 1836
             fixed |= set(vanilla_1836.get((s, tag), []))
         for px, py, n in v.get("pocket", []):   # the n free provinces nearest a point
