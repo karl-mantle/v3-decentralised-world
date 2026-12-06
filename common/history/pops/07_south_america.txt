@@ -1186,12 +1186,6 @@
 		}
 	}
 	s:STATE_RIO_GRANDE_DO_NORTE = {
-		region_state:DS229 = {
-			create_pop = {
-				culture = tupinamba
-				size = 4944
-			}
-		}
 		region_state:DS31 = {
 			create_pop = {
 				pop_type = slaves
@@ -1208,15 +1202,13 @@
 				culture = nordestino
 				size = 29902
 			}
+			create_pop = {
+				culture = tupinamba
+				size = 4944
+			}
 		}
 	}
 	s:STATE_CEARA = {
-		region_state:DS229 = {
-			create_pop = {
-				culture = tupinamba
-				size = 2000
-			}
-		}
 		region_state:DS31 = {
 			create_pop = {
 				pop_type = slaves
@@ -1232,6 +1224,10 @@
 			create_pop = {
 				culture = nordestino
 				size = 69779
+			}
+			create_pop = {
+				culture = tupinamba
+				size = 2000
 			}
 		}
 	}
@@ -1259,12 +1255,6 @@
 		}
 	}
 	s:STATE_PERNAMBUCO = {
-		region_state:DS229 = {
-			create_pop = {
-				culture = tupinamba
-				size = 29920
-			}
-		}
 		region_state:DS31 = {
 			create_pop = {
 				pop_type = slaves
@@ -1281,15 +1271,13 @@
 				culture = nordestino
 				size = 188932
 			}
+			create_pop = {
+				culture = tupinamba
+				size = 29920
+			}
 		}
 	}
 	s:STATE_PARAIBA = {
-		region_state:DS229 = {
-			create_pop = {
-				culture = tupinamba
-				size = 7445
-			}
-		}
 		region_state:DS31 = {
 			create_pop = {
 				pop_type = slaves
@@ -1305,6 +1293,10 @@
 			create_pop = {
 				culture = nordestino
 				size = 45114
+			}
+			create_pop = {
+				culture = tupinamba
+				size = 7445
 			}
 		}
 	}

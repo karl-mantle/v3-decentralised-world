@@ -808,7 +808,9 @@ STATE_SPLITS = {
         },
     },
     # The north-east: Afro-Brazilians on the plantation coast, Nordestinos in the sertao
-    # (Amazonic peoples in western Maranhao), Tupinamba pockets.
+    # (Amazonic peoples in western Maranhao). The coastal Tupi mission villages were Portuguese-speaking
+    # caboclo towns by 1836, so their pops go to the Nordestinos; the only free Tupi land left was the
+    # Pindare-Gurupi forest of the Guajajara, Tembe and Ka'apor, across the Para-Maranhao border.
     "STATE_BAHIA": {
         "sections": {
             "afro_brazilian": [(3200, 2420), (3207, 2440), (3220, 2380), (3200, 2480), (3190, 2510)],  # the Reconcavo and the coast
@@ -817,30 +819,38 @@ STATE_SPLITS = {
     },
     "STATE_PERNAMBUCO": {
         "sections": {
-            "tupinamba": {"pocket": [(3200, 2300, 2)]},
             "afro_brazilian": [(3280, 2300), (3270, 2330), (3285, 2320), (3250, 2345)],  # the zona da mata, Recife
             "nordestino": [(3190, 2320), (3220, 2310), (3230, 2340), (3180, 2290)],
+        },
+        "pops": {
+            "tupinamba": ["nordestino"],     # Directorate villages, assimilated caboclos by 1836
         },
     },
     "STATE_PARAIBA": {
         "sections": {
-            "tupinamba": {"pocket": [(3285, 2252, 1)]},
             "afro_brazilian": [(3290, 2265), (3275, 2268)],
             "nordestino": [(3230, 2265), (3250, 2262)],
+        },
+        "pops": {
+            "tupinamba": ["nordestino"],     # Directorate villages, assimilated caboclos by 1836
         },
     },
     "STATE_RIO_GRANDE_DO_NORTE": {
         "sections": {
-            "tupinamba": {"pocket": [(3270, 2228, 1)]},
             "afro_brazilian": [(3285, 2240)],
             "nordestino": [(3245, 2235), (3260, 2235)],
+        },
+        "pops": {
+            "tupinamba": ["nordestino"],     # Directorate villages, assimilated caboclos by 1836
         },
     },
     "STATE_CEARA": {
         "sections": {
-            "tupinamba": {"pocket": [(3168, 2210, 1)]},                               # the Ibiapaba
             "afro_brazilian": [(3205, 2185), (3225, 2195), (3180, 2185)],             # Fortaleza and the coast
             "nordestino": [(3190, 2230), (3210, 2250), (3175, 2215), (3220, 2225)],
+        },
+        "pops": {
+            "tupinamba": ["nordestino"],     # Directorate villages, assimilated caboclos by 1836
         },
     },
     "STATE_PIAUI": {
@@ -854,14 +864,14 @@ STATE_SPLITS = {
     },
     "STATE_MARANHAO": {
         "sections": {
-            "tupinamba": {"pocket": [(3030, 2215, 2)]},   # the Guajajara of the Pindare
-            "afro_brazilian": [(3060, 2150), (3080, 2170), (3100, 2200), (3070, 2210)],  # Sao Luis and the Itapecuru
-            "amazonic": [(3020, 2180), (3030, 2230), (3040, 2280), (3060, 2310), (3090, 2270)],
+            "tupinamba": {"pocket": [(3030, 2215, 2), (3025, 2203, 2)], "provinces": ["x80C250", "x90FE1E", "x424458", "x0E45FF", "x4081F6"]},   # the Guajajara of the Pindare
+            "afro_brazilian": {"provinces": ["x2EABC5"], "anchors": [(3060, 2150), (3080, 2170), (3100, 2200), (3070, 2210)]},  # Sao Luis and the Itapecuru
+            "amazonic": [(3030, 2230), (3040, 2280), (3060, 2310), (3090, 2270)],
         },
     },
     "STATE_PARA": {
         "sections": {
-            "tupinamba": [(3030, 2135), (3040, 2165)],                                # the Bragantina coast
+            "tupinamba": [(3025, 2175), (3020, 2195)],                                # the Tembe and Ka'apor of the Gurupi
             # Belem, the lower Amazon and Santarem
             "amazonic": [(2985, 2146), (2910, 2118), (2930, 2098), (2840, 2160), (2960, 2200), (2920, 2280),
                          (3020, 2290), (2790, 2150)],
@@ -981,28 +991,36 @@ STATE_SPLITS = {
     },
 
     # ---------------------------------------------------------------- the Caribbean
+    # Cuba: the slave sugar belt from Havana's hinterland through Matanzas, Colon, Cienfuegos and Trinidad
+    # is Afro-Caribeno; the creole tobacco and cattle land is Caribeno. A quarter of the Afro-Caribenos
+    # (the free people of colour and town slaves) live in the Caribeno towns.
     "STATE_WESTERN_CUBA": {
         "sections": {
-            "caribeno": {"pocket": [(2178, 1587, 2)]},                                # Vuelta Abajo, Pinar del Rio
-            "afro_caribeno": [(2220, 1575)],
+            # Vuelta Abajo (Canarian tobacco farmers), Havana and the Isle of Pines
+            "caribeno": {"provinces": ["xB325C7", "x61FC10", "xFCDEED", "xF3F2C9"]},
+            "afro_caribeno": {"provinces": ["xDCAB5D", "x4DD008"]},                 # the Guines-Matanzas sugar belt
         },
         "pops": {
+            "afro_caribeno": {"afro_caribeno": 0.75, "caribeno": 0.25},
             "spanish": ["caribeno"], "galician": ["caribeno"], "basque": ["caribeno"], "catalan": ["caribeno"],
         },
     },
     "STATE_CENTRAL_CUBA": {
         "sections": {
-            "caribeno": [(2303, 1593), (2315, 1600), (2325, 1605)],                   # Sancti Spiritus and Camaguey
-            "afro_caribeno": [(2257, 1587), (2273, 1588), (2287, 1592)],              # Matanzas and the sugar belt
+            "afro_caribeno": {"provinces": ["xC3EB7D", "xFE4123", "x58C211", "xA70607"]},  # Colon, Sagua, Cienfuegos, the Trinidad valley
+            # Villa Clara, Remedios, Sancti Spiritus, Ciego de Avila and Puerto Principe: the creole cattle country
+            "caribeno": {"provinces": ["x20EFEA", "xC464AE", "xEBE1C7", "x9957D8", "x152D1C", "xD810EC"]},
         },
         "pops": {
+            "afro_caribeno": {"afro_caribeno": 0.75, "caribeno": 0.25},
             "spanish": ["caribeno"],
         },
     },
     "STATE_EASTERN_CUBA": {
         "sections": {
-            "caribeno": [(2345, 1628), (2362, 1621)],                                 # Holguin and Bayamo
-            "afro_caribeno": [(2382, 1641), (2398, 1640)],                            # Santiago and Guantanamo
+            "caribeno": [(2345, 1628), (2362, 1621), (2339, 1637)],                   # Bayamo, Holguin and Manzanillo
+            # Santiago's free coloured majority and the French coffee estates of Guantanamo and the Sierra
+            "afro_caribeno": [(2382, 1641), (2398, 1640)],
         },
         "pops": {
             "spanish": ["caribeno"],

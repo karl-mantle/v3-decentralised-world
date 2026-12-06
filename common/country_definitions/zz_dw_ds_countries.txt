@@ -1819,7 +1819,7 @@ DS229 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { tupinamba }
-	capital = STATE_PERNAMBUCO
+	capital = STATE_MARANHAO
 }
 
 DS230 = {

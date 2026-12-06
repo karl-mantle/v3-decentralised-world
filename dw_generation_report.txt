@@ -238,7 +238,7 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS226  Zapotecs                 zapotec              198 164 85   STATE_OAXACA  [OAXACA]
   DS227  Miskitos                 miskito              120 107 206  STATE_NICARAGUA  [NICARAGUA]
   DS228  Nordestinos              nordestino           142 201 96   STATE_BAHIA  [BAHIA RIO_GRANDE_DO_NORTE PERNAMBUCO PIAUI CEARA PARAIBA GOIAS]
-  DS229  Tupinambas               tupinamba            155 52 128   STATE_PERNAMBUCO  [RIO_GRANDE_DO_NORTE PERNAMBUCO MARANHAO PARA CEARA PARAIBA]
+  DS229  Tupinambas               tupinamba            155 52 128   STATE_MARANHAO  [MARANHAO PARA]
   DS230  Amazonics                amazonic             211 211 105  STATE_PARA  [AMAZONAS MARANHAO PARA]
   DS231  Sámi                     sami                 108 198 216  STATE_NORTHERN_NORWAY  [NORRLAND NORTHERN_NORWAY OULU KOLA]
   DS232  Karelians                karelian             99 168 137   STATE_EAST_KARELIA  [EAST_KARELIA WEST_KARELIA]

@@ -341,6 +341,15 @@
 				size = 159612
 			}
 			create_pop = {
+				culture = afro_caribeno
+				size = 9780
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = afro_caribeno
+				size = 44884
+			}
+			create_pop = {
 				culture = spanish
 				size = 15000
 			}
@@ -360,12 +369,12 @@
 		region_state:DS124 = {
 			create_pop = {
 				culture = afro_caribeno
-				size = 39122
+				size = 29342
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 179536
+				size = 134652
 			}
 			create_pop = {
 				culture = han
@@ -397,25 +406,34 @@
 		}
 	}
 	s:STATE_CENTRAL_CUBA = {
+		region_state:DS124 = {
+			create_pop = {
+				culture = afro_caribeno
+				size = 24078
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = afro_caribeno
+				size = 102898
+			}
+		}
 		region_state:DS123 = {
 			create_pop = {
 				culture = caribeno
 				size = 100616
 			}
 			create_pop = {
-				culture = spanish
-				size = 12000
-			}
-		}
-		region_state:DS124 = {
-			create_pop = {
 				culture = afro_caribeno
-				size = 32104
+				size = 8026
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_caribeno
-				size = 137198
+				size = 34300
+			}
+			create_pop = {
+				culture = spanish
+				size = 12000
 			}
 		}
 	}
