@@ -1350,14 +1350,17 @@ STATE_SPLITS = {
     },
     "STATE_FEZ": {
         "sections": {
-            "berber": {"provinces": ["xFAE2BB", "xE445EF", "x60B040", "xB98CBC", "xA0F040"]},   # the Middle Atlas
-            "maghrebi": [(3950, 1300)],
+            "berber": {"provinces": ["xE445EF", "x60B040", "xB98CBC", "xA0F040"]},   # the Middle Atlas
+            "maghrebi": [(3950, 1300), (3978, 1283)],                                 # Fez, Meknes, Rabat and the Gharb
         },
     },
+    # Algeria in 1836 spoke Arabic on the coast, the plains and the high plateaus (Mascara, Tlemcen, Medea,
+    # Setif, Constantine, the Hodna and the Ziban); Berber survived in Kabylia, the Aures, the Ouarsenis
+    # and the Ksour mountains.
     "STATE_ORAN": {
         "sections": {
-            "maghrebi": {"provinces": ["x3E6888", "xB735DB", "xC2269C", "xDFB0C0"]},   # Oran, Mostaganem and the coast
-            "berber": [(4071, 1323)],
+            "berber": {"provinces": ["xA07040", "x465605", "xBCA418"]},              # the Ksour mountains, Ain Sefra
+            "maghrebi": [(4078, 1257), (4095, 1270), (4066, 1272), (4096, 1305)],     # Oran, Mascara, Tlemcen
         },
         "pops": {
             "sephardic": ["maghrebi"], "turkish": ["maghrebi"], "french": ["maghrebi"], "bambara": ["maghrebi"],
@@ -1365,8 +1368,10 @@ STATE_SPLITS = {
     },
     "STATE_ALGIERS": {
         "sections": {
-            "maghrebi": {"provinces": ["x20EF40", "x713C2F", "xA75E78", "xCB898B"]},   # Algiers and the coast
-            "berber": [(4168, 1272)],
+            # Great Kabylia east of Algiers, the Bibans, and the Ouarsenis and Zaccar in the west
+            "berber": {"provinces": ["xD14DAC", "xFEE41A", "x20EF40", "x5ACA8F", "xCB898B", "x9D893C",
+                                     "xF151FD", "xD9F21C", "x7E5293"]},
+            "maghrebi": [(4163, 1232), (4156, 1246), (4168, 1272), (4146, 1290), (4130, 1237)],  # Algiers, the Mitidja, Medea, Djelfa
         },
         "pops": {
             "sephardic": ["maghrebi"], "turkish": ["maghrebi"], "french": ["maghrebi"], "bambara": ["maghrebi"],
@@ -1374,11 +1379,21 @@ STATE_SPLITS = {
     },
     "STATE_CONSTANTINE": {
         "sections": {
-            "maghrebi": {"provinces": ["x0050A0", "x265E07", "x7C6240", "x8090DF", "xA39A15", "xB5486B"]},   # Bone, Philippeville, Bougie and the coast
-            "berber": [(4280, 1257)],
+            # Little Kabylia: the Ait Abbas (vanilla's AIT), Bougie, Djidjelli and the Babors; the Chaoui Aures
+            "berber": {"owners": ["AIT"],
+                       "provinces": ["x8090DF", "xB5486B", "xDF1F38", "x137E91", "x3AD789", "x01D0A0", "x8FFB18", "x0C42E2"]},
+            # Constantine, Bone, Tebessa, the Setif plains, the Hodna and the Ziban
+            "maghrebi": [(4243, 1244), (4271, 1224), (4280, 1257), (4252, 1289), (4206, 1290), (4238, 1227)],
         },
+        "convert": {"berber": {"maghrebi": 0.4}},   # vanilla makes the beylik 81% Berber; the plains tribes were Arabic-speaking
         "pops": {
             "sephardic": ["maghrebi"], "turkish": ["maghrebi"], "french": ["maghrebi"], "bambara": ["maghrebi"],
+        },
+    },
+    "STATE_AL_RIF": {
+        "sections": {
+            "berber": {"provinces": ["xFA1C92", "xDFB040", "xCA9F75"]},              # the Rif mountains and Melilla's Guelaya
+            "maghrebi": [(3963, 1256), (3976, 1268)],                                 # Tangier, Tetouan and the Jbala
         },
     },
     "STATE_TUNISIA": {
@@ -1389,9 +1404,30 @@ STATE_SPLITS = {
     },
     "STATE_TRIPOLI": {
         "sections": {
-            "berber": {"provinces": ["x00AA38", "x67758E"], "pocket": [(4360, 1360, 5)]},                                  # the Jebel Nafusa
+            "berber": {"provinces": ["x00AA38", "x67758E", "x68DB95"], "pocket": [(4360, 1360, 5)]},   # the Jebel Nafusa, and Berber-speaking Ghadames
             "maghrebi": [(4397, 1334), (4370, 1335), (4420, 1340), (4345, 1340)],    # Tripoli and the coast
             "bedouin": [(4450, 1380), (4500, 1400), (4400, 1400), (4476, 1379), (4320, 1396)],
+        },
+    },
+    # Libya: vanilla's 1836 nations are the record (Tubu TBI, Zuwaya ZWY, Kel Ajjer AJJ, Fezzan FZN)
+    "STATE_LIBYA": {
+        "sections": {
+            "teda": {"owners": ["TBI"]},                                              # the Tubu of the south (Kufra until the 1840s)
+            "berber": {"pocket": [(4586, 1420, 2)]},                                  # the Awjila and Jalu oases, Berber-speaking
+            "maghrebi": {"pocket": [(4557, 1351, 2), (4604, 1335, 1)]},               # Benghazi and Derna
+            "bedouin": [(4581, 1350), (4600, 1400), (4560, 1450), (4620, 1500), (4640, 1380)],   # the Sa'adi tribes, the Zuwaya
+        },
+        # Cyrenaica was overwhelmingly Bedouin: its towns were small and Awjila had a few thousand people
+        "convert": {"maghrebi": {"bedouin": 0.6}, "berber": {"bedouin": 0.8}},
+    },
+    "STATE_LIBYAN_DESERT": {
+        "sections": {
+            "tuareg": {"owners": ["AJJ"]},                                            # the Kel Ajjer at Ghat
+            "teda": {"owners": ["TBI"]},                                              # the Tubu
+            "bedouin": {"owners": ["FZN", "ZWY"]},                                    # the Fezzan and the Zuwaya
+        },
+        "pops": {
+            "equatorial_bantu": ["bedouin"],
         },
     },
     "STATE_MATRUH": {
