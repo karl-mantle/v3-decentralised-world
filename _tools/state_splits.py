@@ -1391,6 +1391,48 @@ STATE_SPLITS = {
         },
     },
 
+    # Southern Europe region, reviewed against 1836
+    "STATE_BASQUE_COUNTRY": {
+        "sections": {
+            "spanish": {"provinces": ["x9EC9B8"]},                                    # the Ribera of Navarre, Tudela
+            "basque": [(4050, 1065), (4039, 1061), (4028, 1054), (4063, 1067)],
+        },
+    },
+    "STATE_VALENCIA": {
+        "sections": {
+            "spanish": {"provinces": ["x99E5CE"]},                                    # the Castilian-speaking interior: Requena, Utiel
+            "catalan": [(4081, 1154), (4092, 1138), (4084, 1170)],
+        },
+    },
+    "STATE_UPPER_ANDALUSIA": {
+        "sections": {
+            "british": {"provinces": ["xBC6ED3"]},                                       # Gibraltar
+            "spanish": [(4019, 1218), (4010, 1200), (4034, 1215)],
+        },
+        "pops": {
+            "sephardic": ["british"], "north_italian": ["british"], "maltese": ["british"], "portuguese": ["british"],
+        },
+    },
+    "STATE_RHONE": {
+        "sections": {
+            "occitan": {"provinces": ["x704060", "xB8E48D", "x73F176"]},              # Valence and the Drome, Occitan-speaking
+            "francoprovencal": [(4209, 987), (4194, 989), (4229, 1003)],              # Lyon, Saint-Etienne, Grenoble
+        },
+    },
+    "STATE_SAVOY": {
+        "sections": {
+            "francoprovencal": [(4232, 989)],
+        },
+        "convert": {"north_italian": "francoprovencal"},   # vanilla's Savoy Italians; Savoyards spoke Franco-Provencal
+    },
+    "STATE_PIEDMONT": {
+        "sections": {
+            "francoprovencal": {"provinces": ["x90C060"]},                            # the Aosta valley
+            "north_italian": [(4274, 1006), (4308, 1021), (4286, 993)],
+        },
+        "convert": {"french": "francoprovencal"},          # Aosta's French-writing, Franco-Provencal-speaking people
+    },
+
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
     # Ashkenazi and East German pockets in the states of the old Russian and Austrian empires where
     # they are at least 1.5% of the pops, sized by that share (states split above have theirs there).

@@ -1263,8 +1263,12 @@
 	}
 	s:STATE_BASQUE_COUNTRY = {
 		create_state = {
+			country = c:DS26
+			owned_provinces = { x9EC9B8 }
+		}
+		create_state = {
 			country = c:DS28
-			owned_provinces = { x10E0C0 x48868C x702080 xABE0B3 x9EC9B8 }
+			owned_provinces = { x10E0C0 x48868C x702080 xABE0B3 }
 		}
 
 		add_homeland = cu:spanish
@@ -3183,8 +3187,12 @@
 	}
 	s:STATE_RHONE = {
 		create_state = {
+			country = c:DS12
+			owned_provinces = { x704060 x73F176 xB8E48D }
+		}
+		create_state = {
 			country = c:DS13
-			owned_provinces = { x1B4B66 x30C060 x3369C6 x704060 x71A804 x73F176 x7516B6 x8E88DA xB04060 xB8E48D xEF4060 }
+			owned_provinces = { x1B4B66 x30C060 x3369C6 x71A804 x7516B6 x8E88DA xB04060 xEF4060 }
 		}
 
 		add_homeland = cu:french
@@ -3412,8 +3420,12 @@
 	}
 	s:STATE_UPPER_ANDALUSIA = {
 		create_state = {
+			country = c:DS07
+			owned_provinces = { xBC6ED3 }
+		}
+		create_state = {
 			country = c:DS26
-			owned_provinces = { x099199 xA0B040 x27E575 x2030C0 xEE7F54 x20B040 x0010A0 x0362A1 x203DB5 xF50658 xEB9217 x07E82B xBC6ED3 }
+			owned_provinces = { x099199 xA0B040 x27E575 x2030C0 xEE7F54 x20B040 x0010A0 x0362A1 x203DB5 xF50658 xEB9217 x07E82B }
 		}
 
 		add_homeland = cu:spanish
@@ -3429,8 +3441,12 @@
 	}
 	s:STATE_VALENCIA = {
 		create_state = {
+			country = c:DS26
+			owned_provinces = { x99E5CE }
+		}
+		create_state = {
 			country = c:DS29
-			owned_provinces = { x25DD5C x721583 x8FDF80 x99E5CE xCAC27C xDFEF80 xD06040 }
+			owned_provinces = { x25DD5C x721583 x8FDF80 xCAC27C xDFEF80 xD06040 }
 		}
 
 		add_homeland = cu:catalan
@@ -6686,8 +6702,12 @@
 	}
 	s:STATE_PIEDMONT = {
 		create_state = {
+			country = c:DS13
+			owned_provinces = { x90C060 }
+		}
+		create_state = {
 			country = c:DS21
-			owned_provinces = { xD080E0 xAA6958 xDA86EA xA9397D x90C060 x1140E0 xF00544 xACB500 x11C061 x904061 x54728A x5F6BAA }
+			owned_provinces = { xD080E0 xAA6958 xDA86EA xA9397D x1140E0 xF00544 xACB500 x11C061 x904061 x54728A x5F6BAA }
 		}
 
 		add_homeland = cu:north_italian

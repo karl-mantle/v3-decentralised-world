@@ -13,14 +13,16 @@
 		}
 	}
 	s:STATE_PIEDMONT = {
+		region_state:DS13 = {
+			create_pop = {
+				culture = francoprovencal
+				size = 93996
+			}
+		}
 		region_state:DS21 = {
 			create_pop = {
 				culture = north_italian
 				size = 2367188
-			}
-			create_pop = {
-				culture = french
-				size = 93996
 			}
 			create_pop = {
 				culture = north_italian
@@ -121,7 +123,7 @@
 				size = 195568
 			}
 			create_pop = {
-				culture = north_italian
+				culture = francoprovencal
 				size = 181200
 			}
 		}
@@ -250,11 +252,13 @@
 		}
 	}
 	s:STATE_BASQUE_COUNTRY = {
-		region_state:DS28 = {
+		region_state:DS26 = {
 			create_pop = {
 				culture = spanish
 				size = 229003
 			}
+		}
+		region_state:DS28 = {
 			create_pop = {
 				culture = basque
 				size = 294137
@@ -320,18 +324,10 @@
 		}
 	}
 	s:STATE_UPPER_ANDALUSIA = {
-		region_state:DS26 = {
-			create_pop = {
-				culture = spanish
-				size = 1188141
-			}
+		region_state:DS07 = {
 			create_pop = {
 				culture = british
 				size = 4510
-			}
-			create_pop = {
-				culture = spanish
-				size = 3010
 			}
 			create_pop = {
 				culture = north_italian
@@ -350,6 +346,16 @@
 				size = 410
 			}
 		}
+		region_state:DS26 = {
+			create_pop = {
+				culture = spanish
+				size = 1188141
+			}
+			create_pop = {
+				culture = spanish
+				size = 3010
+			}
+		}
 	}
 	s:STATE_EXTREMADURA = {
 		region_state:DS26 = {
@@ -364,14 +370,16 @@
 		}
 	}
 	s:STATE_VALENCIA = {
+		region_state:DS26 = {
+			create_pop = {
+				culture = spanish
+				size = 201104
+			}
+		}
 		region_state:DS29 = {
 			create_pop = {
 				culture = catalan
 				size = 764685
-			}
-			create_pop = {
-				culture = spanish
-				size = 201104
 			}
 		}
 	}

@@ -642,6 +642,17 @@
 		}
 	}
 	s:STATE_RHONE = {
+		region_state:DS12 = {
+			create_pop = {
+				culture = occitan
+				size = 711985
+			}
+			create_pop = {
+				culture = occitan
+				religion = protestant
+				size = 78428
+			}
+		}
 		region_state:DS13 = {
 			create_pop = {
 				culture = francoprovencal
@@ -651,15 +662,6 @@
 				culture = francoprovencal
 				religion = protestant
 				size = 7736
-			}
-			create_pop = {
-				culture = occitan
-				size = 711985
-			}
-			create_pop = {
-				culture = occitan
-				religion = protestant
-				size = 78428
 			}
 			create_pop = {
 				culture = french
