@@ -103,20 +103,28 @@ STATE_SPLITS = {
     # native peoples on the rural land, Metis spread across the native sections.
     "STATE_ALBERTA": {
         "sections": {
-            "siouan": [(1440, 800), (1520, 820), (1500, 750), (1560, 760)],     # Blackfoot plains
-            "cree": [(1450, 600), (1550, 600), (1420, 690), (1530, 680)],       # the north
+            "siouan": {"owners": ["BLF"], "anchors": [(1440, 820), (1500, 850)]},     # the Blackfoot (and Stoney in the Rockies)
+            "cree": {"owners": ["IRC"], "anchors": [(1470, 700), (1530, 690), (1430, 680)]},  # the Iron Confederacy and the parkland
+            "athabaskan": [(1430, 580), (1500, 570), (1570, 580), (1400, 620)],      # Beaver, Chipewyan and Slavey: the north
         },
         "pops": {
             "metis": ["siouan", "cree"],
         },
+        "convert": {
+            "cree": {"athabaskan": 0.3},         # vanilla has no Dene here
+        },
     },
     "STATE_SASKATCHEWAN": {
         "sections": {
-            "cree": [(1620, 600), (1720, 600), (1620, 700), (1720, 700), (1650, 770), (1730, 770)],
-            "siouan": [(1620, 850), (1690, 860), (1750, 840)],                  # Assiniboine south
+            "cree": {"owners": ["IRC"], "anchors": [(1650, 680), (1720, 680), (1680, 640)]},  # Plains Cree and the forest
+            "siouan": [(1620, 850), (1660, 860)],                                      # the south-west (Assiniboine, Gros Ventre)
+            "athabaskan": [(1630, 570), (1700, 570), (1760, 580)],                    # the Chipewyan north
         },
         "pops": {
             "metis": ["cree", "siouan"],
+        },
+        "convert": {
+            "cree": {"athabaskan": 0.15},
         },
     },
     "STATE_MANITOBA": {
@@ -127,6 +135,9 @@ STATE_SPLITS = {
         },
         "pops": {
             "metis": ["athabaskan", "cree", "siouan"],
+        },
+        "convert": {
+            "cree": {"athabaskan": 0.15},        # the Sayisi Dene of the far north
         },
     },
     "STATE_BRITISH_COLUMBIA": {
@@ -165,30 +176,30 @@ STATE_SPLITS = {
     },
     "STATE_IDAHO": {
         "sections": {
-            # the panhandle, the Clearwater and the Salmon River country
-            "nez_perce": [(1432, 966), (1435, 928), (1452, 980), (1467, 1000), (1453, 1008), (1503, 1000)],
-            # the Snake River plain (Shoshone-Bannock and Northern Paiute)
-            "paiute": [(1451, 1044), (1492, 1073), (1537, 1065), (1547, 1048), (1495, 1042)],
+            "nez_perce": {"owners": ["NZP"], "anchors": [(1435, 928), (1452, 980)]},   # Nez Perce, Coeur d'Alene
+            "paiute": {"owners": ["BNN"], "anchors": [(1451, 1044)]},                 # Shoshone-Bannock, the Snake plain
         },
         "pops": {
-            "yankee": ["paiute"],                # the Oregon Trail, south
-            "anglo_canadian": ["nez_perce"],     # Hudson's Bay posts, north
+            "yankee": ["paiute"],
+            "anglo_canadian": ["nez_perce"],
         },
     },
     "STATE_MONTANA": {
         "sections": {
-            "salish": [(1500, 952), (1497, 926), (1498, 972), (1492, 914)],          # Flathead, Bitterroot
-            "siouan": [(1546, 960), (1561, 935), (1626, 984), (1604, 948), (1596, 904), (1569, 987),
-                       (1533, 1000), (1666, 915), (1691, 918), (1712, 935)],         # Blackfoot, Crow, Assiniboine
-            # south of the Yellowstone: Powder River country, joining the Dakota lands to the east
-            "dakota": [(1696, 995), (1712, 985), (1683, 1007)],
+            "salish": {"owners": ["SLS"]},                                              # the Flathead nation
+            "dakota": {"owners": ["LKT"], "anchors": [(1696, 995), (1712, 985), (1683, 1007)]},  # Lakota, the Powder River
+            "siouan": [(1561, 935), (1626, 984), (1604, 948), (1596, 904), (1666, 915), (1691, 918), (1712, 935)],  # Blackfoot, Crow, Assiniboine
         },
     },
     "STATE_WYOMING": {
         "sections": {
-            "salish": {"pocket": [(1579, 1025, 5)]},                                  # Yellowstone
-            "paiute": [(1623, 1067), (1612, 1100), (1572, 1109), (1582, 1094), (1597, 1065)],  # Shoshone
-            "siouan": [(1677, 1066), (1661, 1012), (1712, 1113), (1614, 1020), (1658, 1095), (1695, 1026)],
+            "salish": {"owners": ["SLS"]},
+            "paiute": {"owners": ["BNN"], "anchors": [(1612, 1100), (1582, 1094)]},  # Shoshone and Bannock
+            "dakota": {"owners": ["LKT"]},                                             # Lakota, the Powder River and Black Hills
+            "siouan": [(1677, 1066), (1661, 1012), (1712, 1113), (1614, 1020), (1658, 1095)],  # Crow, Arapaho, Cheyenne
+        },
+        "convert": {
+            "siouan": {"dakota": 0.2},
         },
     },
     "STATE_NORTH_DAKOTA": {
@@ -202,29 +213,25 @@ STATE_SPLITS = {
     },
     "STATE_NEBRASKA": {
         "sections": {
-            "caddoan": {"anchors": [(1859, 1120), (1879, 1106), (1841, 1125), (1857, 1128), (1830, 1106), (1855, 1136), (1872, 1134)]},
-            # Omaha and Otoe in the east, and the southern plains, joining Kansas, Colorado and Wyoming
-            "siouan": [(1910, 1110), (1895, 1122), (1914, 1126), (1879, 1090), (1782, 1114), (1808, 1138),
-                       (1750, 1110)],
-            # Lakota and Ponca country along the South Dakota border
-            "dakota": [(1752, 1080), (1790, 1086), (1825, 1088), (1858, 1085), (1880, 1076)],
+            "dakota": {"owners": ["LKT"]},                                             # Lakota along the north
+            "caddoan": {"owners": ["PWN"]},                                            # the Pawnee on the Platte and Loup
+            "siouan": [(1910, 1110), (1895, 1122), (1914, 1126), (1879, 1090)],       # Omaha, Otoe and Ponca
         },
     },
     "STATE_KANSAS": {
         "sections": {
-            # Kansa and Osage in the east, the plains in the west
-            "siouan": [(1918, 1169), (1939, 1168), (1928, 1214), (1912, 1192), (1800, 1170), (1783, 1161),
-                       (1802, 1197), (1802, 1221), (1820, 1205)],
-            # the Wichita and Pawnee band down the middle, from the Platte country to the Arkansas River
-            "caddoan": [(1852, 1158), (1860, 1178), (1858, 1198), (1872, 1210), (1883, 1204), (1845, 1190)],
+            "caddoan": {"owners": ["PWN"], "anchors": [(1855, 1180), (1860, 1198), (1872, 1210)]},  # Pawnee north, Wichita south
+            "comanche": {"owners": ["COM"]},                                           # Comancheria south of the Arkansas
+            "siouan": [(1918, 1169), (1939, 1168), (1928, 1214), (1912, 1192), (1800, 1180), (1783, 1165)],  # Kansa and Osage, the plains
+        },
+        "convert": {
+            "siouan": {"comanche": 0.15},
         },
     },
     "STATE_MINNESOTA": {
         "sections": {
-            "algonquian": [(1991, 958), (1928, 937), (1959, 974), (1926, 926), (1960, 906), (2030, 931),
-                           (1946, 970), (1907, 898)],                                # Ojibwe north woods
-            "dakota": [(1968, 1009), (1953, 1031), (1902, 1035), (1887, 954), (1947, 992), (1928, 1004),
-                       (1986, 1036), (1919, 982)],                                   # the south and the prairie
+            "dakota": {"owners": ["LKT"], "anchors": [(1968, 1009), (1953, 1031)]},  # the Dakota west of the Mississippi
+            "algonquian": {"owners": ["USA"]},                                         # Ojibwe country east of it
         },
     },
     "STATE_WISCONSIN": {
@@ -248,9 +255,8 @@ STATE_SPLITS = {
     },
     "STATE_IOWA": {
         "sections": {
-            "dakota": [(1901, 1077), (1929, 1052), (1950, 1077), (1927, 1073), (1924, 1090)],  # the north-west
-            "yankee": [(1964, 1101), (2031, 1104), (2028, 1077), (2010, 1100), (2020, 1123), (1914, 1110),
-                       (1971, 1059), (1991, 1118), (1991, 1077), (1947, 1116), (2002, 1055)],
+            "yankee": [(2028, 1077), (2031, 1104), (2020, 1123), (2025, 1092)],      # the Black Hawk Purchase strip
+            "dakota": [(1901, 1077), (1929, 1052), (1950, 1077), (1964, 1101), (1947, 1116), (1971, 1059), (1991, 1100)],
         },
         "pops": {
             "algonquian": ["dakota"],            # Sauk and Meskwaki
@@ -264,7 +270,7 @@ STATE_SPLITS = {
     },
     "STATE_CALIFORNIA": {
         "sections": {
-            "mexican": {"pocket": [(1402, 1297, 8)]},                                 # Los Angeles and the missions
+            "mexican": {"pocket": [(1402, 1297, 6), (1318, 1232, 3)]},   # Los Angeles and Monterey                                 # Los Angeles and the missions
             "hokan": [(1307, 1202)],
         },
     },
@@ -286,18 +292,21 @@ STATE_SPLITS = {
             "navajo": [(1635, 1229), (1623, 1259), (1636, 1255), (1672, 1224)],
             "apache": {"provinces": ["x0DAC3E"], "anchors": [(1690, 1319), (1634, 1325), (1643, 1341), (1666, 1340), (1718, 1313), (1725, 1337),
                        (1663, 1232)]},
-            "siouan": [(1749, 1288), (1738, 1268), (1722, 1224)],                    # the eastern plains
+            "comanche": {"owners": ["COM"]},                                           # Comancheria, the eastern plains
         },
         "pops": {
-            "paiute": ["navajo"],
-            "mexican": ["pueblo", "navajo", "apache", "siouan"],   # spread over every section                # the Ute border
+            "paiute": ["navajo"],                # the Ute border
+            "mexican": ["pueblo", "navajo", "apache", "comanche"],   # spread over every section
+        },
+        "convert": {
+            "siouan": "comanche",
         },
     },
     "STATE_COLORADO": {
         "sections": {
-            "paiute": [(1627, 1168), (1643, 1215), (1664, 1181), (1666, 1130), (1650, 1130), (1679, 1163)],  # Ute
-            "apache": {"provinces": ["xB1E3F4"], "anchors": [(1720, 1217), (1688, 1209)]},
-            "siouan": [(1708, 1150), (1706, 1128), (1718, 1189), (1738, 1163), (1763, 1194), (1749, 1127)],  # Cheyenne, Arapaho
+            "apache": {"provinces": ["xB1E3F4"], "owners": ["MEX"]},                  # the San Luis valley and the south
+            "paiute": {"owners": ["UTE"]},                                             # the Ute
+            "siouan": {"owners": ["ARP", "USA"]},                                      # Arapaho and Cheyenne
         },
         "pops": {
             "mexican": ["apache"],
@@ -312,8 +321,8 @@ STATE_SPLITS = {
                       (1872, 1389), (1954, 1393), (1887, 1423)],
             "caddoan": [(1928, 1339), (1956, 1312), (1923, 1306), (1894, 1328), (1887, 1318), (1882, 1329),
                         (1886, 1358)],                                               # Caddo and Wichita
-            "comanche": [(1779, 1308), (1780, 1268), (1827, 1336), (1811, 1360), (1773, 1347), (1817, 1287),
-                         (1844, 1354)],                                              # Comancheria
+            "comanche": {"owners": ["COM"], "anchors": [(1779, 1308), (1780, 1268), (1827, 1336), (1811, 1360), (1773, 1347), (1817, 1287),
+                         (1844, 1354)]},                                              # Comancheria
             "apache": [(1746, 1412), (1799, 1410), (1824, 1414), (1840, 1394), (1829, 1454), (1873, 1490)],  # Lipan
             "oodham": [(1672, 1353), (1741, 1361), (1755, 1374), (1736, 1387)],      # the Trans-Pecos
         },
@@ -324,13 +333,15 @@ STATE_SPLITS = {
     },
     "STATE_OKLAHOMA": {
         "sections": {
-            "cherokee": [(1936, 1250), (1927, 1254), (1913, 1244), (1918, 1275), (1903, 1298), (1897, 1279),
-                         (1939, 1300)],                                              # the Five Tribes, east
-            "siouan": [(1905, 1231), (1898, 1245), (1836, 1237), (1789, 1230), (1765, 1229), (1820, 1262)],  # Osage north-east, the western plains
-            "caddoan": [(1866, 1235), (1866, 1252), (1862, 1271), (1858, 1283), (1840, 1282), (1868, 1285)],  # Wichita, from the Kansas line to the Red River
+            "cherokee": {"owners": ["SEQ"]},                                           # the Five Tribes in Indian Territory
+            "caddoan": [(1845, 1238), (1850, 1258), (1858, 1283), (1840, 1282)],      # Wichita, by the Wichita mountains
+            "comanche": [(1790, 1240), (1770, 1232), (1815, 1262), (1800, 1285)],     # Comanche and Kiowa, the west
         },
         "pops": {
             "afro_american": ["cherokee"],
+        },
+        "convert": {
+            "siouan": "comanche",                # Kiowa, allied with the Comanche
         },
     },
 
@@ -378,6 +389,7 @@ STATE_SPLITS = {
     },
     "STATE_NORTH_CAROLINA": {
         "sections": {
+            "cherokee": {"pocket": [(2196, 1262, 2)]},                               # the Cherokee mountains
             "afro_american": [(2322, 1242), (2310, 1239), (2324, 1252), (2344, 1248), (2335, 1272),
                               (2316, 1294), (2294, 1273)],                           # the coastal plain
             "dixie": [(2299, 1255), (2274, 1247), (2251, 1268), (2213, 1259)],       # Piedmont and mountains
@@ -399,8 +411,9 @@ STATE_SPLITS = {
     },
     "STATE_GEORGIA": {
         "sections": {
-            "afro_american": [(2227, 1312), (2209, 1305), (2199, 1321), (2190, 1327), (2177, 1346),
-                              (2178, 1358), (2160, 1336), (2159, 1322), (2182, 1375), (2246, 1346)],
+            "cherokee": {"pocket": [(2163, 1285, 4)]},                               # the Cherokee Nation, New Echota
+            "afro_american": {"pocket": [(2158, 1330, 3)], "anchors": [(2227, 1312), (2209, 1305), (2199, 1321), (2190, 1327), (2177, 1346),
+                              (2178, 1358), (2160, 1336), (2159, 1322), (2182, 1375), (2246, 1346)]},  # the Chattahoochee side joins Alabama's belt
             "dixie": [(2173, 1305), (2195, 1300), (2156, 1292), (2160, 1279), (2218, 1367), (2198, 1376),
                       (2206, 1335), (2231, 1337), (2237, 1368)],                     # north Georgia and the wiregrass
         },
@@ -410,8 +423,8 @@ STATE_SPLITS = {
     },
     "STATE_ALABAMA": {
         "sections": {
-            "afro_american": [(2130, 1338), (2114, 1338), (2096, 1335), (2156, 1350), (2144, 1337),
-                              (2088, 1333), (2151, 1332)],                           # the Black Belt
+            "afro_american": {"pocket": [(2150, 1338, 3)], "anchors": [(2130, 1338), (2114, 1338), (2096, 1335), (2156, 1350), (2144, 1337),
+                              (2088, 1333), (2151, 1332)]},                           # the Black Belt
             "dixie": [(2119, 1310), (2124, 1280), (2091, 1379), (2151, 1366), (2102, 1318), (2137, 1298),
                       (2099, 1278), (2141, 1307), (2126, 1364)],
         },
@@ -555,11 +568,9 @@ STATE_SPLITS = {
     },
     "STATE_CHIAPAS": {
         "sections": {
-            "mexican": [(1972, 1710), (1963, 1728), (1982, 1753), (1993, 1757), (1965, 1700)],  # Tuxtla, the coast, Soconusco
-            "mayan": [(2000, 1715), (2015, 1730), (2025, 1705), (1995, 1735), (2005, 1700)],    # the highlands and the Lacandon
-        },
-        "pops": {
-            "central_american": ["mexican"],
+            "central_american": {"owners": ["UCA"]},                                  # Soconusco, Central American until 1842
+            "mexican": [(1972, 1710), (1963, 1728), (1965, 1700)],                   # Tuxtla and the coast
+            "mayan": [(2000, 1715), (2015, 1730), (2025, 1705), (1995, 1735), (2005, 1700)],  # the highlands and the Lacandon
         },
     },
 
@@ -650,9 +661,8 @@ STATE_SPLITS = {
     },
     "STATE_RIO_NEGRO": {    # "Mendoza" in game
         "sections": {
-            "platinean": [(2600, 2900), (2625, 2915)],                                # San Luis and the north-eastern plains
-            "patagonian": [(2536, 2866), (2528, 2882), (2518, 2898), (2540, 2950), (2560, 3000), (2530, 2930),
-                           (2625, 2995), (2645, 3050)],
+            "platinean": {"owners": ["ARG"]},                                          # Mendoza, San Juan, San Luis (Argentine, 1836)
+            "patagonian": {"owners": ["PAT"]},                                         # beyond the frontier
         },
         "pops": {
             "afro_caribeno": ["platinean"],
@@ -666,8 +676,8 @@ STATE_SPLITS = {
     },
     "STATE_BUENOS_AIRES": {
         "sections": {
-            "patagonian": {"pocket": [(2668, 3050, 8)]},                              # beyond the frontier, towards Bahia Blanca
-            "platinean": [(2730, 2950)],
+            "platinean": {"owners": ["ARG"]},                                          # Buenos Aires inside Rosas's frontier
+            "patagonian": {"owners": ["PAT"]},                                         # the pampas beyond it
         },
     },
     "STATE_ARAUCANIA": {
@@ -688,8 +698,8 @@ STATE_SPLITS = {
     },
     "STATE_JUJUY": {
         "sections": {
-            "quechua": [(2560, 2640), (2590, 2625), (2609, 2654), (2631, 2640), (2654, 2622)],  # the Puna and Tarija
-            "platinean": [(2610, 2683), (2671, 2685), (2575, 2690), (2640, 2700)],             # Jujuy, Salta, Oran
+            "quechua": {"owners": ["BOL"]},                                            # the Puna and Tarija (Bolivian, 1836)
+            "platinean": {"owners": ["ARG"]},                                          # Jujuy and Salta
         },
     },
     "STATE_BAJO_PARAGUAY": {
@@ -704,8 +714,8 @@ STATE_SPLITS = {
     },
     "STATE_CHACO": {
         "sections": {
-            "guarani": [(2640, 2690), (2670, 2700), (2700, 2715), (2725, 2730)],        # the Gran Chaco
-            "platinean": [(2631, 2760), (2650, 2790), (2700, 2780), (2747, 2748), (2754, 2730)],
+            "guarani": {"owners": ["GNI"]},                                            # the unconquered Gran Chaco
+            "platinean": {"owners": ["ARG"]},
         },
         "pops": {
             "quechua": ["guarani"],
@@ -723,8 +733,8 @@ STATE_SPLITS = {
     },
     "STATE_SANTA_FE": {
         "sections": {
-            "guarani": [(2700, 2770), (2730, 2775), (2760, 2780)],                      # the northern Chaco fringe
-            "platinean": [(2690, 2850), (2709, 2849), (2767, 2850), (2709, 2881), (2760, 2902), (2730, 2820)],
+            "guarani": {"owners": ["GNI"]},                                            # the Chaco fringe, the north
+            "platinean": {"owners": ["ARG"]},
         },
     },
     "STATE_URUGUAY": {
@@ -757,9 +767,9 @@ STATE_SPLITS = {
         "sections": {
             "amazonian": [(2650, 2310), (2720, 2320), (2800, 2320), (2880, 2320), (2920, 2360), (2700, 2370),
                           (2780, 2380), (2860, 2390)],                               # the northern forest
-            "quechua": [(2732, 2445), (2735, 2470)],                                 # the Bolivian border
+            "quechua": {"owners": ["BOL"], "anchors": [(2732, 2445), (2735, 2470)]},                                 # the Bolivian border
             "paulista": [(2885, 2450), (2905, 2510), (2895, 2580), (2925, 2470), (2875, 2625)],  # the east, by Sao Paulo and Goias
-            "guarani": [(2765, 2450), (2775, 2500), (2785, 2560), (2800, 2620), (2810, 2480), (2820, 2540)],  # the Pantanal and the Paraguay border
+            "guarani": {"owners": ["PRG"], "anchors": [(2765, 2450), (2775, 2500), (2785, 2560), (2800, 2620), (2810, 2480), (2820, 2540)]},  # the Pantanal and the Paraguay border
         },
         "pops": {
             "south_andean": ["quechua"],
@@ -813,14 +823,16 @@ STATE_SPLITS = {
     },
     "STATE_PIAUI": {
         "sections": {
-            "tupinamba": {"pocket": [(3150, 2240, 1)]},
             "afro_brazilian": [(3110, 2190), (3120, 2220), (3100, 2250)],             # the lower Parnaiba, Teresina
             "nordestino": [(3090, 2290), (3130, 2300), (3070, 2330), (3140, 2260)],
+        },
+        "pops": {
+            "tupinamba": ["nordestino"],         # no indigenous enclave survived in Piaui by 1836
         },
     },
     "STATE_MARANHAO": {
         "sections": {
-            "tupinamba": {"pocket": [(3040, 2150, 2)]},
+            "tupinamba": {"pocket": [(3030, 2215, 2)]},   # the Guajajara of the Pindare
             "afro_brazilian": [(3060, 2150), (3080, 2170), (3100, 2200), (3070, 2210)],  # Sao Luis and the Itapecuru
             "amazonic": [(3020, 2180), (3030, 2230), (3040, 2280), (3060, 2310), (3090, 2270)],
         },
@@ -1328,7 +1340,7 @@ STATE_SPLITS = {
     },
     "STATE_MATRUH": {
         "sections": {
-            "berber": {"pocket": [(4692, 1425, 3)]},                                  # Siwa
+            "berber": {"pocket": [(4692, 1425, 1)]},                                  # the Siwa oasis
             "misri": [(4729, 1376), (4760, 1385), (4775, 1400), (4750, 1420)],       # towards Alexandria
             "bedouin": [(4667, 1369), (4695, 1366), (4710, 1367), (4700, 1400), (4730, 1450), (4760, 1460)],
         },
@@ -1348,11 +1360,11 @@ STATE_SPLITS = {
             "maghrebi": {"provinces": ["xF05E87", "x9BC3AC", "x8FBBB6", "xE95985"]},  # Oujda and the Oriental
             "bidan": {"provinces": ["x0FA44F", "x4DE76B", "x53C5EF", "x88C527", "x8ACEDE",
                                     "x8DCD09", "x9E582E", "xE80E2E", "xF414B2"]},  # the lower Draa: Tekna country
-            "bedouin": {"pocket": [(4050, 1400, 3)]},
             "berber": [(3950, 1360)],                                                # the Atlas, Tafilalt and the Draa oases
         },
         "pops": {
             "haratin": ["berber"], "bambara": ["maghrebi"],
+            "bedouin": ["maghrebi"],             # the Maqil Arabs lived among the Moroccans, not apart
         },
     },
     "STATE_SAHARA": {
@@ -1474,7 +1486,7 @@ STATE_SPLITS = {
     },
     "STATE_WADDAI": {
         "sections": {
-            "bedouin": {"pocket": [(4680, 1810, 6)]},
+            "bedouin": {"pocket": [(4470, 1825, 6)]},   # Salamat and Missiriya, by Batha
             "equatorial_bantu": [(4441, 1843)],
         },
     },
@@ -1482,12 +1494,6 @@ STATE_SPLITS = {
         "sections": {
             "bedouin": {"pocket": [(4705, 1675, 12)]},   # the north-east desert
             "fur": [(4703, 1860)],
-        },
-    },
-    "STATE_ERITREA": {    # the Rashaida
-        "sections": {
-            "bedouin": {"pocket": [(4950, 1700, 2)]},
-            "tigray": [(5002, 1750)],
         },
     },
     "STATE_NORTH_CAMEROON": {    # by Lake Chad
@@ -1684,6 +1690,12 @@ STATE_SPLITS = {
             "haratin": {"pocket": [(3905, 1623, 4)]},                                   # the Adrar oases
             "mande": {"pocket": [(3847, 1744, 30)]},                                    # the Soninke south
             "bidan": [(3880, 1600)],
+        },
+    },
+    "STATE_TENNESSEE": {
+        "sections": {
+            "cherokee": {"pocket": [(2185, 1262, 2)]},                               # the Hiwassee, south-east
+            "dixie": [(2114, 1243)],
         },
     },
 }

@@ -611,16 +611,6 @@
 		}
 	}
 	s:STATE_BUENOS_AIRES = {
-		region_state:DS133 = {
-			create_pop = {
-				culture = patagonian
-				size = 2000
-			}
-			create_pop = {
-				culture = patagonian
-				size = 30000
-			}
-		}
 		region_state:DS131 = {
 			create_pop = {
 				culture = platinean
@@ -634,6 +624,16 @@
 				pop_type = slaves
 				culture = afro_caribeno
 				size = 13200
+			}
+		}
+		region_state:DS133 = {
+			create_pop = {
+				culture = patagonian
+				size = 2000
+			}
+			create_pop = {
+				culture = patagonian
+				size = 30000
 			}
 		}
 	}
@@ -1005,11 +1005,11 @@
 			create_pop = {
 				pop_type = slaves
 				culture = afro_brazilian
-				size = 2241
+				size = 2091
 			}
 			create_pop = {
 				culture = afro_brazilian
-				size = 3657
+				size = 3414
 			}
 		}
 		region_state:DS134 = {
@@ -1020,11 +1020,11 @@
 			create_pop = {
 				pop_type = slaves
 				culture = afro_brazilian
-				size = 3884
+				size = 4034
 			}
 			create_pop = {
 				culture = afro_brazilian
-				size = 6340
+				size = 6583
 			}
 		}
 	}
@@ -1170,12 +1170,6 @@
 		}
 	}
 	s:STATE_PIAUI = {
-		region_state:DS229 = {
-			create_pop = {
-				culture = tupinamba
-				size = 3000
-			}
-		}
 		region_state:DS31 = {
 			create_pop = {
 				pop_type = slaves
@@ -1191,6 +1185,10 @@
 			create_pop = {
 				culture = nordestino
 				size = 31839
+			}
+			create_pop = {
+				culture = tupinamba
+				size = 3000
 			}
 		}
 	}

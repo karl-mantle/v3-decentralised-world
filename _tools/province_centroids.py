@@ -38,3 +38,20 @@ with open(out, "w", newline="\n") as f:
     for x, y in sorted(pairs):
         f.write("x%06X,x%06X\n" % (x, y))
 print("%d adjacent pairs -> %s" % (len(pairs), out))
+
+# neighbouring provinces whose centres are joined across a river -> _tools/province_rivers.csv
+# (the generator makes those crossings dearer when it grows split-state sections)
+riv = np.asarray(Image.open(os.path.join(game, "map_data", "rivers.png")).convert("RGB")).astype(np.int16)
+river = ~((riv == 255).all(-1) | (riv == [122, 122, 122]).all(-1) | (riv == [255, 0, 128]).all(-1))
+cx = dict(zip(ids.tolist(), xs)); cy = dict(zip(ids.tolist(), ys))
+pa = np.array(sorted(pairs))
+t = np.linspace(0.15, 0.85, 15)
+px = (np.array([cx[a] for a in pa[:, 0]])[:, None] * (1 - t) + np.array([cx[b] for b in pa[:, 1]])[:, None] * t).round().astype(int) % w
+py = (np.array([cy[a] for a in pa[:, 0]])[:, None] * (1 - t) + np.array([cy[b] for b in pa[:, 1]])[:, None] * t).round().astype(int).clip(0, h - 1)
+crosses = river[py, px].any(1)
+out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "province_rivers.csv")
+with open(out, "w", newline="\n") as f:
+    f.write("a,b\n")
+    for (a, b) in pa[crosses]:
+        f.write("x%06X,x%06X\n" % (a, b))
+print("%d river crossings -> %s" % (crosses.sum(), out))

@@ -19,7 +19,7 @@ Countries come in three classes (starting tech and laws for each are in class_se
 Starting diplomacy, treaties, power blocs, armies, lobbies, historical trade, vanilla claims
 and the 1836 historical situation (starting journals, events, radicals, debts...) are wiped.
 """
-import os, re, sys, glob, colorsys, hashlib, collections, shutil
+import os, re, sys, glob, colorsys, hashlib, collections, shutil, heapq, math
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from class_setup import CLASSES, CLASS_1_TAGS, CLASS_2_TAGS   # noqa: E402
@@ -60,6 +60,12 @@ COLONIAL_AFFAIRS_COST_MULT = -1.0 # Class 1/2 pay no bureaucracy for the Colonia
 # fades each year. Year N uses the year-1 values times (1 - PROSPERITY_DECAY) ** (N - 1).
 PROSPERITY_YEARS = 15
 PROSPERITY_DECAY = 0.10
+# split states: sections grow out from their anchors over neighbouring provinces; a step costs its
+# distance, times these factors when it crosses a terrain change, a mountain edge or a river, so
+# section borders follow the land instead of running in straight lines between anchors
+SPLIT_TERRAIN_COST = 2.0
+SPLIT_MOUNTAIN_COST = 3.0
+SPLIT_RIVER_COST = 3.0
 PROSPERITY_MODIFIERS = {          # year-1 values
     "state_colony_growth_speed_mult": 1.5,     # +150% colonisation rate
     "state_standard_of_living_add": 10,        # +10 standard of living
@@ -265,9 +271,10 @@ majority = {s: c.most_common(1)[0][0] for s, c in state_culture_pops.items() if 
 
 # split states (state_splits.py). A section is a list of anchors, or a dict with any of:
 # anchors, provinces, releasable (a tag in country_creation listing provinces), hub_ring (the
-# state's hub provinces and their neighbours), impassable (the state's impassable provinces), pocket
+# state's hub provinces and their neighbours), impassable (the state's impassable provinces), owners
+# (the provinces vanilla tags held in 1836), pocket
 # (the n provinces nearest a point). Fixed provinces are taken first, in section
-# order; every other province goes to the section with the nearest anchor.
+# order; every other province is grown into from the anchors (see grow()).
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 centroid, adjacent = {}, collections.defaultdict(set)
 with open(os.path.join(TOOLS, "province_centroids.csv")) as fh:
@@ -287,6 +294,61 @@ for f in glob.glob(os.path.join(C, "country_creation", "*.txt")):
         pv = re.search(r"\bprovinces\s*=\s*\{([^}]*)\}", b)
         if pv:
             releasable_provs[k] = [norm(x) for x in pv.group(1).split()]
+vanilla_1836 = collections.defaultdict(list)    # (state, vanilla tag) -> provinces it owns in 1836
+for f in glob.glob(os.path.join(GAME, "common", "history", "states", "*.txt")):
+    parts = re.split(r"\bs:(STATE_\w+)\s*=", strip_comments(read(f)))
+    for i in range(1, len(parts), 2):
+        for tag, provs in re.findall(r"country\s*=\s*c:(\w+)\s*owned_provinces\s*=\s*\{([^}]*)\}", parts[i + 1]):
+            vanilla_1836[(parts[i], tag)] += [norm(x) for x in provs.split()]
+river_pairs = set()
+with open(os.path.join(TOOLS, "province_rivers.csv")) as fh:
+    for line in fh.read().split("\n")[1:]:
+        if line:
+            a, b = line.split(",")
+            river_pairs.add((a, b))
+            river_pairs.add((b, a))
+terrain = dict((norm(k), v) for k, v in re.findall(r'^(x[0-9A-Fa-f]{6})\s*=\s*"(\w+)"',
+                                                   read(os.path.join(GAME, "map_data", "province_terrains.txt")), re.M))
+
+
+def step_cost(a, b):
+    (ax, ay), (bx, by) = centroid[a], centroid[b]
+    c = math.hypot(ax - bx, ay - by)
+    ta, tb = terrain.get(a), terrain.get(b)
+    if ta != tb:
+        c *= SPLIT_MOUNTAIN_COST if "mountain" in (ta, tb) else SPLIT_TERRAIN_COST
+    if (a, b) in river_pairs:
+        c *= SPLIT_RIVER_COST
+    return c
+
+
+def grow(free, anchors):
+    """Assign free provinces to the anchor cultures by cheapest path over neighbouring free provinces
+    (a multi-source Dijkstra seeded at the province nearest each anchor). Provinces no path reaches
+    (islands) go to the nearest anchor."""
+    free_set = set(free)
+    best, owner, heap = {}, {}, []
+    for c, (ax, ay) in anchors:
+        seed = min(free, key=lambda pv: (centroid[pv][0] - ax) ** 2 + (centroid[pv][1] - ay) ** 2)
+        d = math.hypot(centroid[seed][0] - ax, centroid[seed][1] - ay)
+        if d < best.get(seed, float("inf")):
+            best[seed], owner[seed] = d, c
+            heapq.heappush(heap, (d, seed, c))
+    while heap:
+        d, pv, c = heapq.heappop(heap)
+        if d > best[pv] or owner[pv] != c:
+            continue
+        for nb in adjacent[pv]:
+            if nb in free_set:
+                nd = d + step_cost(pv, nb)
+                if nd < best.get(nb, float("inf")):
+                    best[nb], owner[nb] = nd, c
+                    heapq.heappush(heap, (nd, nb, c))
+    for pv in free:
+        if pv not in owner:
+            x, y = centroid[pv]
+            owner[pv] = min(anchors, key=lambda ca: (x - ca[1][0]) ** 2 + (y - ca[1][1]) ** 2)[0]
+    return owner
 
 
 def section_spec(v):
@@ -311,6 +373,8 @@ for s in ds_states:
             fixed |= hubs | set(n for h in hubs for n in adjacent[h])
         if v.get("impassable"):
             fixed |= set(regions[s]["impassable"])
+        for tag in v.get("owners", []):     # the provinces this tag held in vanilla's 1836
+            fixed |= set(vanilla_1836.get((s, tag), []))
         for px, py, n in v.get("pocket", []):   # the n free provinces nearest a point
             near = sorted((pv for pv in free if pv not in fixed),
                           key=lambda pv: (centroid[pv][0] - px) ** 2 + (centroid[pv][1] - py) ** 2)
@@ -319,9 +383,10 @@ for s in ds_states:
         free = [pv for pv in free if pv not in fixed]
     anchors = [(c, a) for c, v in sp["sections"].items() for a in section_spec(v).get("anchors", [])]
     assert anchors or not free, "state_splits.py: %s has provinces left but no anchors" % s
-    for pv in free:
-        x, y = centroid[pv]
-        sec[min(anchors, key=lambda ca: (x - ca[1][0]) ** 2 + (y - ca[1][1]) ** 2)[0]].append(pv)
+    if free:
+        owner = grow(free, anchors)
+        for pv in free:
+            sec[owner[pv]].append(pv)
     ds_sections[s] = collections.OrderedDict((c, pv) for c, pv in sec.items() if pv)
 for s in STATE_SPLITS:
     assert s in ds_sections, "state_splits.py: %s is not a Class 3 state" % s
@@ -422,10 +487,16 @@ for f in sorted(glob.glob(os.path.join(H, "pops", "*.txt"))):
         bucket = collections.OrderedDict((t, []) for t in new_owners[s])
         has_ds = s in ds_sections
 
-        def to_ds(pb, f=1.0):
+        def to_ds(pb, f=1.0, conv=True):
             cu = re.search(r"culture\s*=\s*(\w+)", pb).group(1)
-            new = STATE_SPLITS.get(s, {}).get("convert", {}).get(cu)
-            if new:     # state_splits.py `convert`: these pops change culture
+            new = conv and STATE_SPLITS.get(s, {}).get("convert", {}).get(cu)
+            if isinstance(new, dict):   # `convert` shares: part of these pops change culture
+                for nc, sh in new.items():
+                    to_ds(re.sub(r"culture\s*=\s*\w+", "culture = " + nc, pb), f * sh, False)
+                f *= 1 - sum(new.values())
+                if f <= 0:
+                    return
+            elif new:   # state_splits.py `convert`: these pops change culture
                 pb, cu = re.sub(r"culture\s*=\s*\w+", "culture = " + new, pb), new
             for target, share in ds_targets(s, cu):
                 part = pb if f * share == 1.0 else scale_pop(pb, f * share)

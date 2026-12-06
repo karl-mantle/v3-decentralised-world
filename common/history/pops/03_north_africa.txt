@@ -221,12 +221,6 @@
 		}
 	}
 	s:STATE_ERITREA = {
-		region_state:DS51 = {
-			create_pop = {
-				culture = bedouin
-				size = 15900
-			}
-		}
 		region_state:DS52 = {
 			create_pop = {
 				culture = tigray
@@ -240,6 +234,10 @@
 				culture = tigray
 				religion = sunni
 				size = 64000
+			}
+			create_pop = {
+				culture = bedouin
+				size = 15900
 			}
 			create_pop = {
 				culture = afar
@@ -486,6 +484,10 @@
 	s:STATE_INNER_MOROCCO = {
 		region_state:DS55 = {
 			create_pop = {
+				culture = bedouin
+				size = 27008
+			}
+			create_pop = {
 				culture = maghrebi
 				size = 222396
 			}
@@ -499,12 +501,6 @@
 			create_pop = {
 				culture = bidan
 				size = 14612
-			}
-		}
-		region_state:DS51 = {
-			create_pop = {
-				culture = bedouin
-				size = 27008
 			}
 		}
 		region_state:DS56 = {
