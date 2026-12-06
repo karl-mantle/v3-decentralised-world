@@ -1341,6 +1341,56 @@ STATE_SPLITS = {
         },
     },
 
+    # Western Europe region, reviewed against 1836
+    "STATE_WALES": {
+        "sections": {
+            # "Little England beyond Wales" in south Pembrokeshire, and anglicised Cardiff and Monmouthshire
+            "british": {"provinces": ["xA0A040", "x2020C0"]},
+            "welsh": [(4004, 795), (4002, 766), (4017, 780)],
+        },
+    },
+    "STATE_BRITTANY": {
+        "sections": {
+            # Basse-Bretagne, west of the Saint-Brieuc to Vannes line, spoke Breton
+            "breton": {"provinces": ["x32C2E2", "xD0E080", "xD584A0", "x2368E7", "x2BD902", "x55607E"]},
+            "french": [(4050, 942), (4052, 918), (4056, 903)],                        # Gallo Haute-Bretagne: Rennes, Nantes
+        },
+    },
+    "STATE_ALSACE_LORRAINE": {
+        "sections": {
+            # the map puts the Metz hub province on the Saar border, covering Thionville and Forbach:
+            # German Lorraine, Moselle and Rhine Franconian like the Saar; the south (Chateau-Salins) is French
+            "north_german": {"provinces": ["x4899A2"]},
+            "french": {"provinces": ["xF0C0A0"]},
+            "alemannic": [(4267, 898), (4261, 923)],                                  # Alsace
+        },
+        "convert": {"south_german": "north_german"},
+    },
+    "STATE_RHINELAND": {
+        "sections": {
+            "south_german": {"owners": ["BAV"]},                                      # the Bavarian Palatinate
+            "north_german": [(4254, 878), (4250, 866)],                               # Prussian Saarbrucken and Trier
+        },
+    },
+    "STATE_WALLONIA": {
+        "sections": {
+            "north_german": {"owners": ["LUX"]},                                      # Luxembourgish-speaking Luxembourg
+            "wallonian": [(4211, 854), (4222, 843), (4202, 851)],
+        },
+    },
+    "STATE_FRENCH_LOW_COUNTRIES": {
+        "sections": {
+            "flemish": {"provinces": ["xD0854D"]},                                    # the Westhoek by Dunkirk, Flemish-speaking
+            "french": [(4144, 841), (4167, 844), (4157, 852)],
+        },
+    },
+    "STATE_LOWLANDS": {
+        "sections": {
+            "scottish_gaelic": {"provinces": ["x206080"]},                            # Highland Perthshire, Gaelic-speaking
+            "scottish": [(4020, 682), (3994, 681), (4042, 632)],
+        },
+    },
+
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
     # Ashkenazi and East German pockets in the states of the old Russian and Austrian empires where
     # they are at least 1.5% of the pops, sized by that share (states split above have theirs there).

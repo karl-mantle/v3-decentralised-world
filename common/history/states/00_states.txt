@@ -3065,8 +3065,12 @@
 	}
 	s:STATE_WALES = {
 		create_state = {
+			country = c:DS07
+			owned_provinces = { x2020C0 xA0A040 }
+		}
+		create_state = {
 			country = c:DS08
-			owned_provinces = { x2020C0 xA2308A x775D55 xA0A040 xB7FC74 x20A040 x70D92B xA02040 x633EF5 }
+			owned_provinces = { xA2308A x775D55 xB7FC74 x20A040 x70D92B xA02040 x633EF5 }
 		}
 
 		add_homeland = cu:british
@@ -3123,8 +3127,12 @@
 	}
 	s:STATE_LOWLANDS = {
 		create_state = {
+			country = c:DS242
+			owned_provinces = { x206080 }
+		}
+		create_state = {
 			country = c:DS09
-			owned_provinces = { xB2A15E x20E080 x676072 xA0E080 x0B53FA x832656 xA06080 x363883 x80F634 xD01BE2 xDCD566 x206080 x002C82 xA0E000 x193EFC x9B6ACC }
+			owned_provinces = { xB2A15E x20E080 x676072 xA0E080 x0B53FA x832656 xA06080 x363883 x80F634 xD01BE2 xDCD566 x002C82 xA0E000 x193EFC x9B6ACC }
 		}
 
 		add_homeland = cu:scottish
@@ -3185,8 +3193,12 @@
 	}
 	s:STATE_FRENCH_LOW_COUNTRIES = {
 		create_state = {
+			country = c:DS18
+			owned_provinces = { xD0854D }
+		}
+		create_state = {
 			country = c:DS11
-			owned_provinces = { x106000 x5362AC x70C020 xA0A080 xD0854D xE0A0C0 }
+			owned_provinces = { x106000 x5362AC x70C020 xA0A080 xE0A0C0 }
 		}
 
 		add_homeland = cu:french
@@ -3202,8 +3214,16 @@
 	}
 	s:STATE_ALSACE_LORRAINE = {
 		create_state = {
+			country = c:DS22
+			owned_provinces = { x4899A2 }
+		}
+		create_state = {
+			country = c:DS11
+			owned_provinces = { xF0C0A0 }
+		}
+		create_state = {
 			country = c:DS14
-			owned_provinces = { x4899A2 x6E4891 xCC3250 xF0C0A0 }
+			owned_provinces = { x6E4891 xCC3250 }
 		}
 
 		add_homeland = cu:french
@@ -3243,7 +3263,11 @@
 	s:STATE_BRITTANY = {
 		create_state = {
 			country = c:DS15
-			owned_provinces = { x10A040 x2368E7 x2BD902 x32C2E2 x50F4A7 x55607E x706000 x85E5AC xA0B0D1 xABF468 xC4D7A2 xD0E080 xD584A0 xF91DD2 }
+			owned_provinces = { x2368E7 x2BD902 x32C2E2 x55607E xD0E080 xD584A0 }
+		}
+		create_state = {
+			country = c:DS11
+			owned_provinces = { x10A040 x50F4A7 x706000 x85E5AC xA0B0D1 xABF468 xC4D7A2 xF91DD2 }
 		}
 
 		add_homeland = cu:french
@@ -3451,8 +3475,12 @@
 	}
 	s:STATE_WALLONIA = {
 		create_state = {
+			country = c:DS22
+			owned_provinces = { xD001A0 }
+		}
+		create_state = {
 			country = c:DS17
-			owned_provinces = { xD001A0 xB0A0C0 x916574 x2D32D7 x8080A0 xEF2040 x3A5FB9 x5180A0 }
+			owned_provinces = { xB0A0C0 x916574 x2D32D7 x8080A0 xEF2040 x3A5FB9 x5180A0 }
 		}
 
 		add_homeland = cu:wallonian
@@ -6528,8 +6556,12 @@
 	}
 	s:STATE_RHINELAND = {
 		create_state = {
+			country = c:DS19
+			owned_provinces = { x11C021 x707505 }
+		}
+		create_state = {
 			country = c:DS22
-			owned_provinces = { xD080A0 x904020 xC1B963 x5D7A68 x11C021 x707505 }
+			owned_provinces = { xD080A0 x904020 xC1B963 x5D7A68 }
 		}
 
 		add_homeland = cu:north_german
