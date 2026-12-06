@@ -103,7 +103,6 @@ STATE_SPLITS = {
     # native peoples on the rural land, Metis spread across the native sections.
     "STATE_ALBERTA": {
         "sections": {
-            "anglo_canadian": {"hub_ring": True},
             "siouan": [(1440, 800), (1520, 820), (1500, 750), (1560, 760)],     # Blackfoot plains
             "cree": [(1450, 600), (1550, 600), (1420, 690), (1530, 680)],       # the north
         },
@@ -113,7 +112,6 @@ STATE_SPLITS = {
     },
     "STATE_SASKATCHEWAN": {
         "sections": {
-            "anglo_canadian": {"hub_ring": True},
             "cree": [(1620, 600), (1720, 600), (1620, 700), (1720, 700), (1650, 770), (1730, 770)],
             "siouan": [(1620, 850), (1690, 860), (1750, 840)],                  # Assiniboine south
         },
@@ -123,7 +121,6 @@ STATE_SPLITS = {
     },
     "STATE_MANITOBA": {
         "sections": {
-            "anglo_canadian": {"hub_ring": True},                               # Red River and the posts
             "athabaskan": [(1830, 570), (1900, 570), (1850, 600)],              # Dene of the far north
             "cree": [(1820, 680), (1900, 680), (1980, 640), (1930, 760), (1880, 720)],
             "siouan": [(1810, 820), (1830, 870)],                               # Assiniboine south-west
@@ -134,7 +131,7 @@ STATE_SPLITS = {
     },
     "STATE_BRITISH_COLUMBIA": {
         "sections": {
-            "anglo_canadian": {"hub_ring": True},
+            "anglo_canadian": {"provinces": ["x38DFFE", "xE06C22", "x4D3ACE", "x515BE2"]},   # Vancouver
             "salish": [(1180, 860), (1230, 830), (1280, 850), (1150, 810)],     # coast, Fraser, southern interior
             "athabaskan": [(1100, 600), (1200, 600), (1250, 700), (1150, 700), (1300, 780)],
         },
@@ -205,7 +202,7 @@ STATE_SPLITS = {
     },
     "STATE_NEBRASKA": {
         "sections": {
-            "caddoan": [(1859, 1120), (1879, 1106), (1841, 1125), (1857, 1128), (1830, 1106)],  # Pawnee, Platte and Loup
+            "caddoan": {"anchors": [(1859, 1120), (1879, 1106), (1841, 1125), (1857, 1128), (1830, 1106), (1855, 1136), (1872, 1134)]},
             # Omaha and Otoe in the east, and the southern plains, joining Kansas, Colorado and Wyoming
             "siouan": [(1910, 1110), (1895, 1122), (1914, 1126), (1879, 1090), (1782, 1114), (1808, 1138),
                        (1750, 1110)],
@@ -215,11 +212,11 @@ STATE_SPLITS = {
     },
     "STATE_KANSAS": {
         "sections": {
-            # Kansa and Osage in the east, the plains to the north-west
-            "siouan": [(1918, 1169), (1939, 1168), (1901, 1179), (1928, 1214), (1899, 1165), (1874, 1155),
-                       (1876, 1174), (1838, 1173), (1783, 1161)],
-            # Wichita on the Arkansas River and the south-west
-            "caddoan": [(1883, 1204), (1822, 1203), (1802, 1221), (1851, 1206), (1802, 1197)],
+            # Kansa and Osage in the east, the plains in the west
+            "siouan": [(1918, 1169), (1939, 1168), (1928, 1214), (1912, 1192), (1800, 1170), (1783, 1161),
+                       (1802, 1197), (1802, 1221), (1820, 1205)],
+            # the Wichita and Pawnee band down the middle, from the Platte country to the Arkansas River
+            "caddoan": [(1852, 1158), (1860, 1178), (1858, 1198), (1872, 1210), (1883, 1204), (1845, 1190)],
         },
     },
     "STATE_MINNESOTA": {
@@ -285,21 +282,21 @@ STATE_SPLITS = {
     },
     "STATE_NEW_MEXICO": {
         "sections": {
-            "mexican": {"pocket": [(1668, 1280, 6)]},                                 # Albuquerque to Socorro
             "pueblo": [(1687, 1255), (1695, 1237), (1649, 1273), (1620, 1271), (1703, 1258)],
             "navajo": [(1635, 1229), (1623, 1259), (1636, 1255), (1672, 1224)],
-            "apache": [(1690, 1319), (1634, 1325), (1643, 1341), (1666, 1340), (1718, 1313), (1725, 1337),
-                       (1663, 1232)],                                                # Mescalero, Gila, Jicarilla
+            "apache": {"provinces": ["x0DAC3E"], "anchors": [(1690, 1319), (1634, 1325), (1643, 1341), (1666, 1340), (1718, 1313), (1725, 1337),
+                       (1663, 1232)]},
             "siouan": [(1749, 1288), (1738, 1268), (1722, 1224)],                    # the eastern plains
         },
         "pops": {
-            "paiute": ["navajo"],                # the Ute border
+            "paiute": ["navajo"],
+            "mexican": ["pueblo", "navajo", "apache", "siouan"],   # spread over every section                # the Ute border
         },
     },
     "STATE_COLORADO": {
         "sections": {
             "paiute": [(1627, 1168), (1643, 1215), (1664, 1181), (1666, 1130), (1650, 1130), (1679, 1163)],  # Ute
-            "apache": [(1720, 1217), (1688, 1209)],                                   # Jicarilla, San Luis valley
+            "apache": {"provinces": ["xB1E3F4"], "anchors": [(1720, 1217), (1688, 1209)]},
             "siouan": [(1708, 1150), (1706, 1128), (1718, 1189), (1738, 1163), (1763, 1194), (1749, 1127)],  # Cheyenne, Arapaho
         },
         "pops": {
@@ -329,9 +326,8 @@ STATE_SPLITS = {
         "sections": {
             "cherokee": [(1936, 1250), (1927, 1254), (1913, 1244), (1918, 1275), (1903, 1298), (1897, 1279),
                          (1939, 1300)],                                              # the Five Tribes, east
-            "siouan": [(1905, 1231), (1888, 1230), (1836, 1237), (1789, 1230), (1765, 1229), (1836, 1263),
-                       (1870, 1237)],                                                # Osage, Ponca, the western plains
-            "caddoan": [(1862, 1271), (1858, 1283), (1837, 1282), (1868, 1285)],     # Wichita and Caddo
+            "siouan": [(1905, 1231), (1898, 1245), (1836, 1237), (1789, 1230), (1765, 1229), (1820, 1262)],  # Osage north-east, the western plains
+            "caddoan": [(1866, 1235), (1866, 1252), (1862, 1271), (1858, 1283), (1840, 1282), (1868, 1285)],  # Wichita, from the Kansas line to the Red River
         },
         "pops": {
             "afro_american": ["cherokee"],
@@ -429,7 +425,7 @@ STATE_SPLITS = {
             "afro_american": [(2083, 1311), (2080, 1320), (2074, 1312), (2057, 1321), (2047, 1332),
                               (2039, 1327), (2043, 1340), (2043, 1310), (2035, 1293), (2024, 1313),
                               (2028, 1339), (2016, 1358), (2018, 1369), (2039, 1281)],
-            "dixie": [(2077, 1292), (2058, 1289), (2077, 1339), (2063, 1363), (2067, 1386)],
+            "dixie": {"provinces": ["x861CB7"], "anchors": [(2077, 1292), (2058, 1289), (2077, 1339), (2063, 1363), (2067, 1386)]},
         },
         "pops": {
             "afro_american": {"afro_american": 0.8, "dixie": 0.2},
@@ -463,11 +459,7 @@ STATE_SPLITS = {
     "STATE_FLORIDA": {
         "sections": {
             "muskogean": {"provinces": ["xF41CC0", "x7FA347", "x3CDD1A", "x552AD8", "xE740E5"]},  # vanilla Seminole (SML)
-            "afro_american": [(2175, 1385), (2195, 1384), (2154, 1377)],             # Middle Florida
             "dixie": [(2109, 1385), (2234, 1388), (2219, 1404), (2215, 1443), (2265, 1493), (2223, 1414)],
-        },
-        "pops": {
-            "afro_american": {"afro_american": 0.8, "dixie": 0.2},
         },
     },
 
@@ -475,9 +467,9 @@ STATE_SPLITS = {
     "STATE_SONORA": {
         "sections": {
             # the Pimeria Alta: the north-west desert and the border
-            "oodham": [(1495, 1350), (1520, 1365), (1545, 1380), (1567, 1372), (1540, 1400)],
-            "mexican": [(1575, 1426), (1570, 1444), (1597, 1471), (1586, 1412), (1610, 1422), (1603, 1375),
-                        (1610, 1450)],
+            "oodham": {"provinces": ["xE9BBD3", "xBB07D6", "x0F641B", "x8BD05C"], "anchors": [(1495, 1350), (1520, 1365), (1545, 1380), (1567, 1372), (1540, 1400)]},
+            "mexican": {"provinces": ["x54B1CE", "x575437", "xE8078D", "x2DAABF", "x7036C3", "x4271A2"], "anchors": [(1575, 1426), (1570, 1444), (1597, 1471), (1586, 1412), (1610, 1422), (1603, 1375),
+                        (1610, 1450)]},
         },
     },
     "STATE_CHIHUAHUA": {
@@ -577,7 +569,7 @@ STATE_SPLITS = {
             "afro_caribbean": {"provinces": ["xD0B040", "x02073E", "x7D333F"]},   # Belize (British in vanilla)
             "mayan": [(2010, 1760), (2015, 1740), (2040, 1710), (2055, 1700), (2030, 1730), (2057, 1727),
                       (2005, 1775)],                                                # the highlands and Peten
-            "central_american": [(2032, 1780), (2045, 1775), (2055, 1760), (2068, 1745), (2050, 1748)],  # Guatemala City, the Oriente
+            "central_american": {"provinces": ["x42124E", "xD030C0"], "anchors": [(2032, 1780), (2045, 1775), (2055, 1760), (2068, 1745), (2050, 1748)]},
         },
         "pops": {
             "british": ["afro_caribbean"],
@@ -617,7 +609,7 @@ STATE_SPLITS = {
             "north_andean": [(2340, 2014), (2353, 2025), (2348, 2040), (2378, 2039), (2320, 2050), (2310, 2065),
                              (2332, 2067)],
             # Pasto and the southern highlands
-            "quechua": [(2355, 2082), (2372, 2068), (2345, 2093), (2340, 2080)],
+            "quechua": {"provinces": ["x53873F", "xDFB23F", "xCCF8B8"], "anchors": [(2355, 2082), (2372, 2068), (2345, 2093), (2340, 2080)]},
         },
         "pops": {
             "afro_caribeno": ["north_andean"],
@@ -638,7 +630,7 @@ STATE_SPLITS = {
     "STATE_ECUADOR": {
         "sections": {
             # the coast (Esmeraldas, Manabi, Guayaquil) and the Galapagos
-            "north_andean": [(2265, 2090), (2260, 2115), (2258, 2140), (2273, 2161), (2270, 2180), (2280, 2100)],
+            "north_andean": {"provinces": ["x4000D0", "x697D35", "x0582C9", "x755FE4", "x92111D", "x71A577"], "anchors": [(2265, 2090), (2260, 2115), (2258, 2140), (2273, 2161), (2270, 2180), (2280, 2100)]},
             # the Sierra and the Oriente
             "quechua": [(2302, 2101), (2298, 2084), (2301, 2146), (2289, 2170), (2295, 2200), (2330, 2110),
                         (2350, 2120), (2330, 2150), (2310, 2125)],
@@ -746,8 +738,8 @@ STATE_SPLITS = {
     },
     "STATE_RIO_GRANDE_DO_SUL": {
         "sections": {
-            "guarani": [(2840, 2760), (2860, 2770), (2825, 2785)],                      # the Missoes
-            "sulista": [(2890, 2760), (2925, 2775), (2890, 2793), (2940, 2805), (2900, 2830), (2880, 2815)],
+            "guarani": [(2840, 2760), (2860, 2770)],                      # the Missoes
+            "sulista": [(2890, 2760), (2925, 2775), (2890, 2793), (2940, 2805), (2900, 2830), (2880, 2815), (2830, 2790)],
         },
         "pops": {
             "afro_brazilian": ["sulista"],
@@ -765,9 +757,9 @@ STATE_SPLITS = {
         "sections": {
             "amazonian": [(2650, 2310), (2720, 2320), (2800, 2320), (2880, 2320), (2920, 2360), (2700, 2370),
                           (2780, 2380), (2860, 2390)],                               # the northern forest
-            "quechua": [(2625, 2390), (2640, 2430), (2670, 2455)],                    # the Bolivian border
-            "paulista": [(2738, 2460), (2825, 2462), (2841, 2489), (2900, 2450), (2930, 2500), (2780, 2440)],  # Cuiaba
-            "guarani": [(2857, 2579), (2800, 2600), (2870, 2630), (2900, 2560), (2780, 2550), (2730, 2520)],  # the south
+            "quechua": [(2732, 2445), (2735, 2470)],                                 # the Bolivian border
+            "paulista": [(2885, 2450), (2905, 2510), (2895, 2580), (2925, 2470), (2875, 2625)],  # the east, by Sao Paulo and Goias
+            "guarani": [(2765, 2450), (2775, 2500), (2785, 2560), (2800, 2620), (2810, 2480), (2820, 2540)],  # the Pantanal and the Paraguay border
         },
         "pops": {
             "south_andean": ["quechua"],
@@ -861,7 +853,7 @@ STATE_SPLITS = {
     "STATE_CAJAMARCA": {
         "sections": {
             "south_andean": [(2260, 2235), (2283, 2260), (2290, 2290), (2265, 2215)],   # Piura, Lambayeque, Trujillo
-            "quechua": [(2310, 2265), (2340, 2238), (2370, 2235), (2330, 2280), (2350, 2260)],
+            "quechua": {"provinces": ["xE709F8", "xAD65A3", "x8170A2", "x1D15F7"], "anchors": [(2310, 2265), (2340, 2238), (2370, 2235), (2330, 2280), (2350, 2260)]},
         },
         "pops": {
             "afro_caribeno": ["south_andean"],
@@ -888,19 +880,12 @@ STATE_SPLITS = {
             "amazonian": ["quechua"],
         },
     },
-    "STATE_PASTAZA": {
-        "sections": {
-            "quechua": [(2330, 2190), (2350, 2210)],                                    # the Andean edge
-            "south_andean": [(2400, 2245), (2380, 2230)],                               # Moyobamba
-            "amazonian": [(2400, 2150), (2450, 2180), (2470, 2220), (2360, 2150), (2420, 2200)],
-        },
-    },
     "STATE_LA_PAZ": {
         "sections": {
-            "amazonian": [(2580, 2360), (2620, 2380), (2660, 2400), (2560, 2410)],     # the Beni lowlands
-            "aimara": [(2536, 2505), (2550, 2477), (2530, 2470)],                     # the altiplano, La Paz
-            "quechua": [(2610, 2445), (2640, 2460), (2620, 2490), (2670, 2450)],      # Cochabamba
-            "south_andean": [(2595, 2507), (2575, 2500)],
+            "south_andean": {"pocket": [(2549, 2476, 3)]},                                # La Paz city
+            "amazonian": [(2580, 2360), (2620, 2380), (2660, 2400), (2560, 2410), (2540, 2345)],  # the Beni lowlands
+            "aimara": [(2530, 2470), (2536, 2505), (2545, 2440), (2525, 2490)],      # the altiplano
+            "quechua": [(2600, 2460), (2630, 2470), (2660, 2450), (2610, 2500), (2580, 2515)],  # Cochabamba
         },
         "pops": {
             "afro_caribeno": ["south_andean"],
@@ -918,9 +903,9 @@ STATE_SPLITS = {
     },
     "STATE_SANTA_CRUZ": {
         "sections": {
-            "quechua": [(2605, 2480), (2605, 2540), (2620, 2560)],                    # the Andean foothills
-            "south_andean": [(2655, 2503), (2663, 2520), (2690, 2450), (2650, 2430)],  # Santa Cruz de la Sierra
-            "guarani": [(2655, 2580), (2700, 2590), (2730, 2535), (2770, 2520), (2770, 2460)],  # the Cordillera and Chiquitos
+            "quechua": [(2595, 2480), (2600, 2530), (2610, 2580), (2620, 2612)],     # the Andean valleys, Tarija side
+            "south_andean": [(2655, 2500), (2690, 2470), (2660, 2440), (2700, 2515)],  # Santa Cruz de la Sierra
+            "guarani": [(2745, 2465), (2770, 2520), (2745, 2580), (2690, 2600), (2660, 2585)],  # Chiquitos and the Cordillera
         },
         "pops": {
             "amazonian": ["guarani"],
@@ -928,9 +913,11 @@ STATE_SPLITS = {
     },
     "STATE_POTOSI": {
         "sections": {
-            "aimara": [(2540, 2540), (2545, 2580), (2560, 2600)],                     # the Uyuni altiplano
-            "south_andean": [(2570, 2520), (2580, 2550)],                             # Potosi
-            "quechua": [(2605, 2545), (2610, 2580), (2600, 2510)],
+            "aimara": [(2540, 2520), (2540, 2545), (2545, 2580), (2555, 2605)],      # the Uyuni altiplano
+            "quechua": [(2585, 2515), (2595, 2540), (2600, 2575), (2610, 2605)],     # Potosi and Chuquisaca
+        },
+        "pops": {
+            "south_andean": ["quechua"],
         },
     },
     "STATE_TARAPACA": {

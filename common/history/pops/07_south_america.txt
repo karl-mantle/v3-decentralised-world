@@ -254,34 +254,30 @@
 		}
 	}
 	s:STATE_PASTAZA = {
-		region_state:DS126 = {
-			create_pop = {
-				culture = quechua
-				size = 4004
-			}
-			create_pop = {
-				culture = quechua
-				size = 3200
-			}
-		}
-		region_state:DS130 = {
-			create_pop = {
-				culture = south_andean
-				size = 11996
-			}
-			create_pop = {
-				culture = south_andean
-				size = 1700
-			}
-		}
 		region_state:DS128 = {
 			create_pop = {
 				culture = amazonian
 				size = 40000
 			}
 			create_pop = {
+				culture = south_andean
+				size = 11996
+			}
+			create_pop = {
+				culture = quechua
+				size = 4004
+			}
+			create_pop = {
 				culture = amazonian
 				size = 32000
+			}
+			create_pop = {
+				culture = south_andean
+				size = 1700
+			}
+			create_pop = {
+				culture = quechua
+				size = 3200
 			}
 		}
 	}
@@ -355,6 +351,16 @@
 		}
 	}
 	s:STATE_LA_PAZ = {
+		region_state:DS130 = {
+			create_pop = {
+				culture = south_andean
+				size = 220792
+			}
+			create_pop = {
+				culture = afro_caribeno
+				size = 3200
+			}
+		}
 		region_state:DS128 = {
 			create_pop = {
 				culture = amazonian
@@ -373,16 +379,6 @@
 				size = 318000
 			}
 		}
-		region_state:DS130 = {
-			create_pop = {
-				culture = south_andean
-				size = 220792
-			}
-			create_pop = {
-				culture = afro_caribeno
-				size = 3200
-			}
-		}
 	}
 	s:STATE_POTOSI = {
 		region_state:DS129 = {
@@ -391,13 +387,11 @@
 				size = 121996
 			}
 		}
-		region_state:DS130 = {
+		region_state:DS126 = {
 			create_pop = {
 				culture = south_andean
 				size = 24000
 			}
-		}
-		region_state:DS126 = {
 			create_pop = {
 				culture = quechua
 				size = 14000
