@@ -18,9 +18,11 @@ STATE_SPLITS = {
     "STATE_ONTARIO": {
         "sections": {
             # settled Upper Canada: Lake Ontario, Ottawa valley, Georgian Bay, north of Lake Huron
-            "anglo_canadian": [(2330, 1005), (2385, 985), (2290, 990), (2250, 1015), (2225, 930), (2190, 945)],
-            # north shore of Lake Erie (Grand River)
-            "iroquoian": [(2278, 1050)],
+            "anglo_canadian": [(2330, 1005), (2385, 985), (2290, 990), (2250, 1015), (2225, 930), (2190, 945),
+                               # Lake Erie shore and Niagara around the Grand River
+                               (2252, 1050), (2244, 1063), (2222, 1072), (2282, 1033), (2293, 1027)],
+            # Six Nations of the Grand River: Brantford and Caledonia down to the river mouth at Dunnville
+            "iroquoian": [(2271, 1045), (2264, 1057), (2285, 1058)],
             # Ojibwe country: Minnesota border, Thunder Bay and the Lake Superior north shore
             "algonquian": [(1950, 875), (1990, 890), (2030, 890), (2100, 880), (2150, 900)],
             # the north: Hudson and James Bay lowlands
