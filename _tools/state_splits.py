@@ -1495,6 +1495,77 @@ STATE_SPLITS = {
         "convert": {"south_german": {"alemannic": 0.3}},   # southern Baden spoke Alemannic
     },
 
+    # Eastern Europe region, reviewed against 1836
+    "STATE_WEST_PRUSSIA": {
+        "sections": {
+            # Pomerelia: Kashubia, Putzig, Konitz, the Kulm land and Strasburg, Polish-speaking countryside
+            "polish": {"provinces": ["x178C99", "x611F2F", "x945000", "x41A021", "x55FD02", "x374AC3"]},
+            "north_german": [(4520, 737), (4526, 731), (4519, 748)],                  # Danzig, Elbing, Marienburg
+        },
+    },
+    "STATE_EAST_PRUSSIA": {
+        "sections": {
+            "lithuanian": {"provinces": ["x72FDF3", "x40A0A0", "x981EBE", "x2399A2"]},   # Lithuania Minor: Memel, Tilsit
+            # Masuria and southern Warmia: Polish-speaking Masurians and Warmians
+            "polish": {"provinces": ["x9FD037", "xBF9F20", "x47C900", "x7D6DC3", "xAEA6D6", "xC04521", "xEEF586"]},
+            "north_german": [(4554, 719), (4565, 718), (4558, 735)],                  # Konigsberg and Natangen
+        },
+        "convert": {"north_german": {"polish": 0.3}},   # vanilla undercounts the Masurians
+    },
+    "STATE_POSEN": {
+        "sections": {
+            # the German west and north: Meseritz, Neutomischel, Fraustadt and Lissa, Deutsch Krone, the Netze and Bromberg
+            "north_german": {"provinces": ["xC32D8B", "xE513C0", "x2141A0", "x085962", "xFCC7B7"]},
+            "polish": [(4483, 796), (4495, 791), (4503, 821)],
+        },
+    },
+    "STATE_LESSER_POLAND": {
+        "sections": {
+            "ukrainian": {"provinces": ["xEB0783", "x44ACBB"]},                       # the Chelm land and Hrubieszow
+            "polish": [(4602, 826), (4600, 792), (4612, 808)],
+        },
+    },
+    "STATE_MAZOVIA": {
+        "sections": {
+            "byelorussian": {"provinces": ["xDE551D", "x4969E4", "xC06121"]},         # Bielsk, Sokolka and Podlasie
+            "polish": [(4535, 777), (4604, 764), (4567, 779)],
+        },
+        "pops": {
+            "ukrainian": ["byelorussian"],
+        },
+    },
+    "STATE_WEST_GALICIA": {
+        "sections": {
+            "ukrainian": {"provinces": ["x90E060", "xC7B7B8"]},                       # the Lemkos and Sanok
+            "polish": [(4540, 862), (4588, 854), (4605, 855)],
+        },
+    },
+    "STATE_EAST_GALICIA": {
+        "sections": {
+            "polish": {"provinces": ["xA2805F", "xCAE5B0", "x11A021"]},               # west of the San, and Lwow
+            "ukrainian": [(4651, 889), (4666, 908), (4673, 870), (4635, 884)],
+        },
+    },
+    "STATE_BREST": {
+        "sections": {
+            "ukrainian": {"provinces": ["xAB3AC5", "xBFDF20", "x157352", "xCCD197", "x862F77"]},   # West Polesia: Brest, Kobryn, Pinsk
+            "byelorussian": [(4645, 748), (4676, 761), (4695, 735), (4709, 789)],
+        },
+    },
+    "STATE_VILNIUS": {
+        "sections": {
+            "byelorussian": {"provinces": ["x41E061"]},                               # the Belarusian-speaking south, towards Lida
+            "lithuanian": [(4684, 705), (4669, 725)],
+        },
+    },
+    "STATE_CHERSON": {
+        "sections": {
+            "romanian": {"provinces": ["x3E66A1", "xA81C77"]},                        # the Moldovans of the left bank: Dubossary, Tiraspol
+            "russian": {"provinces": ["x716121", "x89CE7C", "xB02161"]},              # Odessa, Nikolaev and Kherson
+            "ukrainian": [(4805, 927), (4858, 918), (4888, 913), (4782, 907)],
+        },
+    },
+
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
     # Ashkenazi and East German pockets in the states of the old Russian and Austrian empires where
     # they are at least 1.5% of the pops, sized by that share (states split above have theirs there).

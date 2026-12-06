@@ -1,15 +1,17 @@
 ﻿POPS = {
 	s:STATE_VILNIUS = {
+		region_state:DS40 = {
+			create_pop = {
+				culture = byelorussian
+				religion = catholic
+				size = 147130
+			}
+		}
 		region_state:DS45 = {
 			create_pop = {
 				culture = polish
 				pop_type = aristocrats
 				size = 4500
-			}
-			create_pop = {
-				culture = byelorussian
-				religion = catholic
-				size = 147130
 			}
 			create_pop = {
 				culture = latvian
@@ -308,6 +310,28 @@
 		}
 	}
 	s:STATE_MAZOVIA = {
+		region_state:DS40 = {
+			create_pop = {
+				culture = byelorussian
+				religion = catholic
+				size = 70000
+			}
+			create_pop = {
+				culture = byelorussian
+				religion = orthodox
+				size = 20311
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = catholic
+				size = 30000
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 7855
+			}
+		}
 		region_state:DS46 = {
 			create_pop = {
 				culture = polish
@@ -329,26 +353,6 @@
 			create_pop = {
 				culture = russian
 				size = 37678
-			}
-			create_pop = {
-				culture = byelorussian
-				religion = catholic
-				size = 70000
-			}
-			create_pop = {
-				culture = byelorussian
-				religion = orthodox
-				size = 20311
-			}
-			create_pop = {
-				culture = ukrainian
-				religion = catholic
-				size = 30000
-			}
-			create_pop = {
-				culture = ukrainian
-				religion = orthodox
-				size = 7855
 			}
 			create_pop = {
 				culture = polish
@@ -431,6 +435,13 @@
 		}
 	}
 	s:STATE_LESSER_POLAND = {
+		region_state:DS41 = {
+			create_pop = {
+				culture = ukrainian
+				religion = catholic
+				size = 160774
+			}
+		}
 		region_state:DS46 = {
 			create_pop = {
 				culture = polish
@@ -448,11 +459,6 @@
 			create_pop = {
 				culture = east_german
 				size = 19663
-			}
-			create_pop = {
-				culture = ukrainian
-				religion = catholic
-				size = 160774
 			}
 			create_pop = {
 				culture = russian
@@ -636,6 +642,17 @@
 		}
 	}
 	s:STATE_BREST = {
+		region_state:DS41 = {
+			create_pop = {
+				culture = ukrainian
+				religion = catholic
+				size = 98908
+			}
+			create_pop = {
+				culture = ukrainian
+				size = 34751
+			}
+		}
 		region_state:DS40 = {
 			create_pop = {
 				culture = byelorussian
@@ -649,15 +666,6 @@
 			create_pop = {
 				culture = lithuanian
 				size = 10524
-			}
-			create_pop = {
-				culture = ukrainian
-				religion = catholic
-				size = 98908
-			}
-			create_pop = {
-				culture = ukrainian
-				size = 34751
 			}
 			create_pop = {
 				culture = polish
@@ -895,22 +903,26 @@
 		}
 	}
 	s:STATE_CHERSON = {
+		region_state:DS48 = {
+			create_pop = {
+				culture = romanian
+				size = 39420
+			}
+		}
+		region_state:DS39 = {
+			create_pop = {
+				culture = russian
+				size = 203300
+			}
+		}
 		region_state:DS41 = {
 			create_pop = {
 				culture = ukrainian
 				size = 593470
 			}
 			create_pop = {
-				culture = russian
-				size = 203300
-			}
-			create_pop = {
 				culture = ashkenazi
 				size = 86140
-			}
-			create_pop = {
-				culture = romanian
-				size = 39420
 			}
 			create_pop = {
 				culture = east_german
