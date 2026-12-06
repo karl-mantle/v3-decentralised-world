@@ -1726,20 +1726,24 @@
 	}
 	s:STATE_RIO_GRANDE = {
 		create_state = {
-			country = c:DS120
-			owned_provinces = { x00879A x059C97 x08C98F x0F59F0 x1B9AEE x1BD480 x1CC654 x2F16DF x41A909 x4EE20D x54B95F x592CDF x59E37B x60385F x7B177A x7F00A8 x80B080 x9486AD x9F69AD xA20ABD xB65993 xBA8759 xD51E89 xDCEE0B xEA81D3 xF9A35E xFC72E1 xFEC6A5 }
+			country = c:DS222
+			owned_provinces = { x00879A x059C97 x08C98F x0F59F0 x1BD480 x2F16DF x41A909 x4EE20D x592CDF x60385F x9486AD xA20ABD xB65993 xBA8759 xD51E89 xDCEE0B xF9A35E }
 		}
 		create_state = {
 			country = c:DS116
-			owned_provinces = { x00B001 x0DA7FA x1C58D1 x20360A x304ACD x3A264E x4C9B4D x4FF638 x50EF80 x654D48 x6EDB2C x766F08 x8030C0 x883E5B x9C099B xA164AB xA98620 xA995BC xB13782 xBCFFF7 xC03001 xC1EF57 xC202B5 xC68684 xCAEB7A xD69138 xDDC3A9 xDDE205 xDEEEB0 xE1E8AB xE4E032 xE86EA3 xE96480 xF01B64 xF32D13 xF33EC5 xF468A1 xF53F63 }
+			owned_provinces = { x00B001 x0DA7FA x1B9AEE x1C58D1 x1CC654 x20360A x304ACD x3A264E x4C9B4D x4FF638 x50EF80 x54B95F x59E37B x654D48 x6EDB2C x766F08 x7B177A x7F00A8 x8030C0 x80B080 x883E5B x9C099B x9F69AD xA164AB xA98620 xA995BC xB13782 xBCFFF7 xC03001 xC1EF57 xC202B5 xC68684 xCAEB7A xD69138 xDDC3A9 xDDE205 xDEEEB0 xE1E8AB xE4E032 xE86EA3 xE96480 xEA81D3 xF01B64 xF32D13 xF33EC5 xF468A1 xF53F63 xFC72E1 xFEC6A5 }
 		}
 
 		add_homeland = cu:mexican
 	}
 	s:STATE_DURANGO = {
 		create_state = {
+			country = c:DS120
+			owned_provinces = { x27C1A1 x2F69FF x403080 x5B96E6 x83F6C7 xB57A54 xB7EC5C xC46F80 xD87641 xE40A9D xEA20F2 }
+		}
+		create_state = {
 			country = c:DS116
-			owned_provinces = { x00B080 x10BBF0 x1C03D7 x1DD207 x27C1A1 x2F69FF x403080 x476D93 x4F60EB x5B96E6 x6AAD8E x6F6565 x74AF76 x83F6C7 x929ECC x95CA42 xB57A54 xB7EC5C xC46F80 xD374E4 xD87641 xE40A9D xE755F0 xEA20F2 xEC0A4D xF88218 }
+			owned_provinces = { x00B080 x10BBF0 x1C03D7 x1DD207 x476D93 x4F60EB x6AAD8E x6F6565 x74AF76 x929ECC x95CA42 xD374E4 xE755F0 xEC0A4D xF88218 }
 		}
 
 		add_homeland = cu:mexican
@@ -1754,12 +1758,16 @@
 	}
 	s:STATE_BAJIO = {
 		create_state = {
+			country = c:DS210
+			owned_provinces = { x4606C7 x725961 xD0B080 }
+		}
+		create_state = {
 			country = c:DS119
-			owned_provinces = { x4606C7 x6B4C3A x70C1FF x725961 x749EC2 xD03080 xD0B080 }
+			owned_provinces = { x503080 x70C1FF x749EC2 x75E1C3 }
 		}
 		create_state = {
 			country = c:DS116
-			owned_provinces = { x2214C5 x34ABA3 x44B0D0 x4BFB55 x503080 x5F1A07 x6FBC1A x71F349 x732A81 x75E1C3 x9BAC78 xC0B001 xD6EED0 xE3628B xEC946F }
+			owned_provinces = { x2214C5 x34ABA3 x44B0D0 x4BFB55 x5F1A07 x6B4C3A x6FBC1A x71F349 x732A81 x9BAC78 xC0B001 xD03080 xD6EED0 xE3628B xEC946F }
 		}
 
 		add_homeland = cu:nahua
@@ -1768,11 +1776,11 @@
 	s:STATE_YUCATAN = {
 		create_state = {
 			country = c:DS116
-			owned_provinces = { x1DB7A7 x23EF68 x47D122 x5030C0 x68F271 x69E5AF x8BE638 xA59F7B xA8DEBE xD1EC91 xDB85B0 xDD8B61 xE3AD92 }
+			owned_provinces = { x23EF68 x47D122 x68F271 xA8DEBE xA59F7B xDB85B0 }
 		}
 		create_state = {
 			country = c:DS118
-			owned_provinces = { x2C4E34 x35FEEB x40B001 x4F7405 x51E4B6 x54250B x90AC14 x91484C xB598B9 xCE98DE xCE9FD1 xE280B2 xE31B45 xE68FD8 xFEE4D4 }
+			owned_provinces = { x1DB7A7 x2C4E34 x35FEEB x40B001 x4F7405 x5030C0 x51E4B6 x54250B x69E5AF x8BE638 x90AC14 x91484C xB598B9 xCE98DE xCE9FD1 xD1EC91 xDD8B61 xE280B2 xE31B45 xE3AD92 xE68FD8 xFEE4D4 }
 		}
 
 		add_homeland = cu:mexican
@@ -1781,14 +1789,14 @@
 	s:STATE_MEXICO = {
 		create_state = {
 			country = c:DS119
-			owned_provinces = { x0A1D52 x44E6F0 x51EB34 x5B5167 x6EFE9A }
+			owned_provinces = { x0A1D52 x44E6F0 x51EB34 x5A4C5B x5B5167 x6EFE9A }
 		}
 		create_state = {
 			country = c:DS116
-			owned_provinces = { x0EBDEC x10B080 x204077 x3A857C x5A4C5B x5A9469 x6BEB21 x903040 }
+			owned_provinces = { x0EBDEC x10B080 x204077 x3A857C x5A9469 x6BEB21 x903040 }
 		}
 		create_state = {
-			country = c:DS226
+			country = c:DS244
 			owned_provinces = { x10B040 xCC93D9 xD5F2F8 }
 		}
 
@@ -1799,8 +1807,12 @@
 	}
 	s:STATE_VERACRUZ = {
 		create_state = {
+			country = c:DS119
+			owned_provinces = { x067F2A x1B2176 x1CB3F9 x253627 x5CE75E x9BDCE5 xD08EE2 xD0EF80 xECF9FC }
+		}
+		create_state = {
 			country = c:DS116
-			owned_provinces = { x067F2A x1B2176 x1B599E x1C69F0 x1CB3F9 x253627 x447790 x4BF28B x5CE75E x5ED62A x87A6C4 x8A6294 x9030C0 x9BDCE5 xD08EE2 xD0EF80 xECF9FC xEE1E8B }
+			owned_provinces = { x1B599E x1C69F0 x447790 x4BF28B x5ED62A x87A6C4 x8A6294 x9030C0 xEE1E8B }
 		}
 
 		add_homeland = cu:mexican
@@ -1809,11 +1821,15 @@
 	s:STATE_GUERRERO = {
 		create_state = {
 			country = c:DS210
-			owned_provinces = { x01EFB4 x10EF01 x8CC01A xA80151 xAA660B xF28CF4 }
+			owned_provinces = { x8CC01A xF28CF4 }
 		}
 		create_state = {
 			country = c:DS116
-			owned_provinces = { x0B94E3 x469921 x4712FC x5AC30A x600DE6 xB846DD xDF5040 }
+			owned_provinces = { x0B94E3 x4712FC xB846DD }
+		}
+		create_state = {
+			country = c:DS119
+			owned_provinces = { x01EFB4 x10EF01 x469921 x5AC30A x600DE6 xA80151 xAA660B xDF5040 }
 		}
 
 		add_homeland = cu:mexican
@@ -1822,12 +1838,16 @@
 	}
 	s:STATE_OAXACA = {
 		create_state = {
-			country = c:DS210
-			owned_provinces = { x08E7F6 x1616D8 x460749 x51A981 xA547C9 xC0C070 }
+			country = c:DS116
+			owned_provinces = { x1616D8 x44D03C }
 		}
 		create_state = {
-			country = c:DS116
-			owned_provinces = { x1BC4D0 x2113D8 x3A8CF5 x44D03C x502C96 x651EB1 x8293A6 x90B040 x90B0C0 x98D949 xA095E4 xAF030C xC83AE5 xD30430 }
+			country = c:DS244
+			owned_provinces = { x08E7F6 x1BC4D0 x460749 x51A981 xA547C9 xC0C070 }
+		}
+		create_state = {
+			country = c:DS226
+			owned_provinces = { x2113D8 x3A8CF5 x502C96 x651EB1 x8293A6 x90B040 x90B0C0 x98D949 xA095E4 xAF030C xC83AE5 xD30430 }
 		}
 
 		add_homeland = cu:mexican
@@ -1848,7 +1868,7 @@
 	}
 	s:STATE_ZACATECAS = {
 		create_state = {
-			country = c:DS119
+			country = c:DS116
 			owned_provinces = { x06468D x079132 x0C6D43 x1043A1 x10545A x236BF3 x6725CB x6D5F07 x99570C x9AA3B4 x9B87CC x9B8923 xA00496 xB6FB08 xBFB49D xDDC184 xE6A7AE xFC9EFC xFEBF1A }
 		}
 
@@ -6745,8 +6765,12 @@
 	}
 	s:STATE_BAJA_CALIFORNIA = {
 		create_state = {
+			country = c:DS116
+			owned_provinces = { x205040 xBC4223 xC642C3 x1E47C8 x7546F8 x6320AE }
+		}
+		create_state = {
 			country = c:DS120
-			owned_provinces = { x205040 xBC4223 xC642C3 x1E47C8 x9F7207 x7546F8 x0418C4 xD34672 xDD6E50 x6320AE xF8AB7F x249043 x3FF655 x57EBCB x0D1D9D xD5E26E xB0A278 x21AA9D xBED6FE xA1B232 x657B7B x247143 x90DF58 x11D494 x567116 xD4D12E x5B4ABD xC42EA6 }
+			owned_provinces = { x9F7207 x0418C4 xD34672 xDD6E50 xF8AB7F x249043 x3FF655 x57EBCB x0D1D9D xD5E26E xB0A278 x21AA9D xBED6FE xA1B232 x657B7B x247143 x90DF58 x11D494 x567116 xD4D12E x5B4ABD xC42EA6 }
 		}
 
 		add_homeland = cu:mexican

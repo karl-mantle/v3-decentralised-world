@@ -29,7 +29,7 @@ To check a split, regenerate and then render it (writes _previews/<STATE>.png):
 SPLIT_CULTURE_ORDER = [
     "iroquoian", "algonquian", "pueblo", "apache", "comanche", "cajun", "muskogean", "zapotec", "miskito",
     "nordestino", "tupinamba", "amazonic", "sami", "karelian", "east_german", "ashkenazi", "szekely",
-    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin",
+    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec",
 ]
 
 STATE_SPLITS = {
@@ -488,16 +488,17 @@ STATE_SPLITS = {
                         (1660, 1445), (1725, 1480), (1695, 1495)],
         },
     },
-    "STATE_RIO_GRANDE": {
+    "STATE_RIO_GRANDE": {   # Coahuila, Nuevo Leon, Tamaulipas
         "sections": {
-            # the Coahuila desert, the Bolson and the upper Rio Grande
-            "oodham": [(1745, 1430), (1745, 1470), (1745, 1505), (1770, 1450), (1790, 1425), (1770, 1485)],
-            # Saltillo, Monterrey and Tamaulipas
-            "mexican": [(1807, 1498), (1869, 1503), (1865, 1592), (1841, 1542), (1831, 1462), (1850, 1480),
-                        (1799, 1511)],
+            "apache": [(1790, 1425), (1770, 1445), (1748, 1432)],                    # the Lipan, northern Coahuila on the Rio Grande
+            "mexican": [(1807, 1498), (1869, 1503), (1865, 1592), (1841, 1542), (1831, 1462), (1799, 1511), (1750, 1490)],
         },
         "pops": {
             "afro_caribeno": ["mexican"],
+        },
+        "convert": {
+            # the Coahuiltecan peoples were mostly absorbed by 1836; the free remainder were Lipan Apache
+            "oodham": {"apache": 0.25, "mexican": 0.75},
         },
     },
     "STATE_JALISCO": {      # Jalisco, Nayarit, Colima and western Michoacan
@@ -509,53 +510,59 @@ STATE_SPLITS = {
     },
     "STATE_BAJIO": {
         "sections": {
-            # Morelia and the Tarascan plateau, Queretaro's Sierra Gorda and the Huasteca rim
-            "nahua": [(1783, 1640), (1795, 1632), (1815, 1625), (1835, 1615), (1848, 1605), (1845, 1595)],
+            "tarascan": [(1783, 1640), (1795, 1632)],                                # the Purepecha of Morelia and Patzcuaro
+            "nahua": {"pocket": [(1845, 1600, 4)]},                                   # the Huasteca potosina
             "mexican": [(1800, 1609), (1814, 1609), (1824, 1595), (1790, 1590), (1800, 1560), (1815, 1545),
-                        (1785, 1575), (1825, 1575)],
+                        (1785, 1575), (1825, 1575), (1820, 1625)],                   # Guanajuato, Queretaro, San Luis Potosi
         },
         "pops": {
-            "tarascan": ["nahua"],
             "afro_caribeno": ["mexican"],
         },
     },
     "STATE_MEXICO": {
         "sections": {
-            "nahua": [(1835, 1625), (1850, 1622), (1862, 1635), (1820, 1632)],      # Hidalgo and the Puebla sierra
-            "mexican": [(1825, 1648), (1838, 1652), (1856, 1651), (1875, 1665), (1835, 1675), (1815, 1660)],
-            "zapotec": [(1868, 1683), (1885, 1680), (1855, 1692)],                  # southern Puebla, towards Oaxaca
+            "nahua": [(1835, 1625), (1850, 1622), (1862, 1635), (1820, 1632), (1840, 1678)],  # Hidalgo, the Puebla sierra, Morelos
+            "mexican": [(1825, 1648), (1838, 1652), (1856, 1651), (1875, 1665), (1815, 1660)],  # the valley of Mexico, Puebla
+            "mixtec": [(1868, 1683), (1885, 1680), (1855, 1692)],                    # the Mixteca poblana
         },
         "pops": {
-            "mixtec": ["zapotec"],
             "afro_caribeno": ["mexican"],
+        },
+        "convert": {
+            "zapotec": "mixtec",                 # southern Puebla is the Mixteca; the Zapotecs lived in Oaxaca
         },
     },
-    "STATE_GUERRERO": {
+    "STATE_GUERRERO": {     # Guerrero and the Michoacan coast
         "sections": {
-            "tarascan": [(1770, 1675), (1782, 1685), (1795, 1700), (1799, 1695)],   # Tierra Caliente, the Michoacan coast
-            "mexican": [(1814, 1694), (1824, 1715), (1834, 1682), (1840, 1705)],    # Chilpancingo, Acapulco, Costa Chica
+            "tarascan": [(1770, 1675), (1782, 1685)],                                # the Michoacan side
+            "mexican": {"pocket": [(1824, 1715, 3)]},                                # Acapulco and the Costa Chica
+            "nahua": [(1799, 1695), (1814, 1694), (1834, 1682), (1840, 1705)],       # the Guerrero highlands and La Montana
         },
         "pops": {
-            "nahua": ["tarascan"],
-            "zapotec": ["tarascan"],
             "afro_caribeno": ["mexican"],
+            "zapotec": ["nahua"],
         },
     },
     "STATE_OAXACA": {
         "sections": {
-            "tarascan": [(1850, 1690), (1858, 1696), (1865, 1715), (1855, 1720), (1872, 1692)],  # the Mixteca and the sierra
-            "mexican": [(1882, 1713), (1900, 1733), (1922, 1728), (1945, 1720), (1900, 1700), (1960, 1725)],  # the valleys, Tehuantepec
+            "mexican": {"pocket": [(1882, 1713, 2)]},                                # Antequera (Oaxaca city)
+            "mixtec": [(1850, 1690), (1858, 1696), (1865, 1715), (1855, 1720), (1870, 1690), (1872, 1728), (1878, 1700)],  # the Mixteca and its coast
+            "zapotec": [(1893, 1712), (1900, 1700), (1900, 1733), (1922, 1728), (1945, 1720), (1960, 1725),
+                        (1915, 1690)],                                               # the valleys, the Sierra, the Isthmus
         },
         "pops": {
-            "nahua": ["tarascan"],
-            "zapotec": ["tarascan"],
             "afro_caribeno": ["mexican"],
+            "nahua": ["zapotec"],
+        },
+        "convert": {
+            "tarascan": "mixtec",                # vanilla's Oaxaca "Tarascans": the Purepecha only lived in Michoacan
         },
     },
     "STATE_YUCATAN": {
         "sections": {
-            "mexican": [(2061, 1619), (2034, 1651), (2003, 1679), (2045, 1625), (2020, 1665)],  # Merida, Campeche, Carmen
-            "mayan": [(2098, 1634), (2075, 1680), (2100, 1660), (2060, 1670), (2090, 1610)],    # the east and the south
+            # the Maya were the large majority across the peninsula; Mexicans lived in Merida, Campeche and Tabasco
+            "mexican": {"pocket": [(2061, 1619, 2), (2034, 1651, 2)], "anchors": [(2003, 1679), (2012, 1672)]},
+            "mayan": [(2098, 1634), (2075, 1680), (2100, 1660), (2060, 1670), (2090, 1610), (2045, 1635), (2030, 1665)],
         },
         "pops": {
             "afro_caribeno": ["mexican"],
@@ -1717,6 +1724,41 @@ STATE_SPLITS = {
         },
         "convert": {
             "athabaskan": {"inuit": 0.25},
+        },
+    },
+    "STATE_ZACATECAS": {
+        "sections": {
+            "mexican": [(1757, 1564)],                                               # a mestizo mining state in 1836
+        },
+        "convert": {
+            "nahua": "mexican",
+        },
+    },
+    "STATE_DURANGO": {
+        "sections": {
+            "oodham": [(1670, 1500), (1675, 1530), (1680, 1555)],                    # the Tepehuan of the Sierra Madre
+            "mexican": [(1720, 1510), (1730, 1540), (1740, 1500), (1710, 1555)],
+        },
+        "pops": {
+            "afro_caribeno": ["mexican"],
+        },
+    },
+    "STATE_VERACRUZ": {
+        "sections": {
+            "nahua": [(1865, 1610), (1875, 1625), (1888, 1638), (1955, 1688), (1975, 1690)],  # the Huasteca, Totonacapan, the Sotavento
+            "mexican": [(1894, 1650), (1910, 1660), (1925, 1672), (1937, 1685)],     # Xalapa, Veracruz, Orizaba, Cordoba
+        },
+        "convert": {
+            "mexican": {"nahua": 0.35},          # vanilla has only Mexicans here; the countryside was indigenous
+        },
+    },
+    "STATE_BAJA_CALIFORNIA": {
+        "sections": {
+            "mexican": [(1575, 1540), (1588, 1555), (1562, 1520)],                   # La Paz and the Cape
+            "oodham": [(1460, 1360), (1490, 1400), (1520, 1450), (1545, 1490)],      # the Yuman peoples of the north and centre
+        },
+        "pops": {
+            "afro_caribeno": ["mexican"],
         },
     },
 }

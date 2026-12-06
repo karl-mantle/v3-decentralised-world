@@ -1724,15 +1724,15 @@
 		}
 	}
 	s:STATE_RIO_GRANDE = {
-		region_state:DS120 = {
+		region_state:DS222 = {
 			create_pop = {
-				culture = oodham
-				size = 27000
+				culture = apache
+				size = 6750
 			}
 			create_pop = {
-				culture = oodham
+				culture = apache
 				religion = catholic
-				size = 70004
+				size = 17501
 			}
 		}
 		region_state:DS116 = {
@@ -1741,28 +1741,45 @@
 				size = 121499
 			}
 			create_pop = {
+				culture = mexican
+				size = 20250
+			}
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 52503
+			}
+			create_pop = {
 				culture = afro_caribeno
 				size = 6000
 			}
 		}
 	}
 	s:STATE_VERACRUZ = {
+		region_state:DS119 = {
+			create_pop = {
+				culture = nahua
+				size = 87871
+			}
+		}
 		region_state:DS116 = {
 			create_pop = {
 				culture = mexican
-				size = 251061
+				size = 163190
 			}
 		}
 	}
 	s:STATE_DURANGO = {
+		region_state:DS120 = {
+			create_pop = {
+				culture = oodham
+				size = 20000
+			}
+		}
 		region_state:DS116 = {
 			create_pop = {
 				culture = mexican
 				size = 136199
-			}
-			create_pop = {
-				culture = oodham
-				size = 20000
 			}
 			create_pop = {
 				culture = afro_caribeno
@@ -1787,14 +1804,16 @@
 		}
 	}
 	s:STATE_BAJIO = {
+		region_state:DS210 = {
+			create_pop = {
+				culture = tarascan
+				size = 85162
+			}
+		}
 		region_state:DS119 = {
 			create_pop = {
 				culture = nahua
 				size = 266461
-			}
-			create_pop = {
-				culture = tarascan
-				size = 85162
 			}
 		}
 		region_state:DS116 = {
@@ -1843,14 +1862,14 @@
 				size = 54000
 			}
 		}
-		region_state:DS226 = {
+		region_state:DS244 = {
 			create_pop = {
 				culture = mixtec
 				religion = catholic
 				size = 39996
 			}
 			create_pop = {
-				culture = zapotec
+				culture = mixtec
 				size = 264004
 			}
 		}
@@ -1858,16 +1877,8 @@
 	s:STATE_GUERRERO = {
 		region_state:DS210 = {
 			create_pop = {
-				culture = zapotec
-				size = 13183
-			}
-			create_pop = {
 				culture = tarascan
 				size = 60846
-			}
-			create_pop = {
-				culture = nahua
-				size = 27381
 			}
 		}
 		region_state:DS116 = {
@@ -1880,22 +1891,18 @@
 				size = 15036
 			}
 		}
-	}
-	s:STATE_OAXACA = {
-		region_state:DS210 = {
+		region_state:DS119 = {
 			create_pop = {
 				culture = zapotec
-				size = 40532
-			}
-			create_pop = {
-				culture = tarascan
-				size = 187073
+				size = 13183
 			}
 			create_pop = {
 				culture = nahua
-				size = 84182
+				size = 27381
 			}
 		}
+	}
+	s:STATE_OAXACA = {
 		region_state:DS116 = {
 			create_pop = {
 				culture = mexican
@@ -1904,6 +1911,22 @@
 			create_pop = {
 				culture = afro_caribeno
 				size = 23984
+			}
+		}
+		region_state:DS244 = {
+			create_pop = {
+				culture = mixtec
+				size = 187073
+			}
+		}
+		region_state:DS226 = {
+			create_pop = {
+				culture = zapotec
+				size = 40532
+			}
+			create_pop = {
+				culture = nahua
+				size = 84182
 			}
 		}
 	}
@@ -1927,13 +1950,13 @@
 		}
 	}
 	s:STATE_ZACATECAS = {
-		region_state:DS119 = {
+		region_state:DS116 = {
 			create_pop = {
 				culture = mexican
 				size = 137347
 			}
 			create_pop = {
-				culture = nahua
+				culture = mexican
 				size = 175961
 			}
 		}
@@ -1967,18 +1990,20 @@
 		}
 	}
 	s:STATE_BAJA_CALIFORNIA = {
-		region_state:DS120 = {
+		region_state:DS116 = {
 			create_pop = {
 				culture = mexican
 				size = 8264
 			}
 			create_pop = {
-				culture = oodham
-				size = 13300
-			}
-			create_pop = {
 				culture = afro_caribeno
 				size = 1300
+			}
+		}
+		region_state:DS120 = {
+			create_pop = {
+				culture = oodham
+				size = 13300
 			}
 		}
 	}

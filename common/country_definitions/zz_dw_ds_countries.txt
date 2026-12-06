@@ -1667,7 +1667,7 @@ DS210 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { tarascan }
-	capital = STATE_OAXACA
+	capital = STATE_BAJIO
 }
 
 DS211 = {
@@ -1795,7 +1795,7 @@ DS226 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { zapotec }
-	capital = STATE_MEXICO
+	capital = STATE_OAXACA
 }
 
 DS227 = {
@@ -1924,4 +1924,12 @@ DS243 = {
 	tier = principality
 	cultures = { haratin }
 	capital = STATE_MAURITANIA
+}
+
+DS244 = {
+	color = { 115 196 131 }
+	country_type = decentralized
+	tier = principality
+	cultures = { mixtec }
+	capital = STATE_MEXICO
 }
