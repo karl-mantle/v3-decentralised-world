@@ -979,4 +979,418 @@ STATE_SPLITS = {
             "sephardic": ["afro_caribeno"], "north_andean": ["afro_caribeno"],
         },
     },
+
+    # ---------------------------------------------------------------- Europe: the north
+    "STATE_NORTHERN_NORWAY": {
+        "sections": {
+            "sami": [(4560, 150), (4610, 140), (4640, 160), (4580, 180), (4540, 190)],   # Finnmark and inner Troms
+            "norwegian": [(4520, 208), (4500, 200), (4470, 240), (4420, 300), (4380, 370), (4350, 420)],
+        },
+        "pops": {
+            "finnish": ["sami"],                 # the Kvens
+        },
+    },
+    "STATE_NORRLAND": {
+        "sections": {
+            # Lappland, with the Tornedalen Finns
+            "sami": [(4450, 260), (4500, 240), (4560, 250), (4600, 240), (4420, 300), (4480, 300)],
+            "swedish": [(4598, 333), (4560, 360), (4500, 400), (4440, 435), (4482, 465), (4482, 495), (4420, 420)],
+        },
+        "pops": {
+            "finnish": ["sami"],
+        },
+    },
+    "STATE_KOLA": {
+        "sections": {
+            "russian": {"pocket": [(4857, 223, 4)]},                                   # Kola, on the Murmansk fjord
+            "sami": [(4930, 260)],
+        },
+        "pops": {
+            "finnish": ["sami"], "karelian": ["sami"], "norwegian": ["sami"],
+        },
+    },
+    "STATE_EAST_KARELIA": {
+        "sections": {
+            "russian": {"pocket": [(4880, 470, 12)]},                                  # Petrozavodsk on Lake Onega
+            "karelian": [(4830, 380)],
+        },
+        "pops": {
+            "finnish": ["karelian"],
+        },
+    },
+    "STATE_INGRIA": {    # Saint Petersburg
+        "sections": {
+            "east_german": {"pocket": [(4782, 585, 1)]},
+            "finnish": [(4790, 530), (4800, 540), (4782, 525)],                         # the Karelian Isthmus
+            "estonian": [(4732, 575), (4735, 595), (4745, 565)],                        # by Narva
+            "russian": [(4769, 547), (4782, 585), (4810, 560), (4850, 545), (4760, 600)],
+        },
+    },
+
+    # ---------------------------------------------------------------- Europe: Russia and Ukraine
+    "STATE_KURSK": {
+        "sections": {
+            "ukrainian": [(4925, 858), (4960, 860), (5000, 865), (5030, 858), (4905, 845), (4925, 843)],  # Sloboda Ukraine
+            "russian": [(4908, 809), (4987, 810), (5028, 823), (4955, 795), (4935, 822)],
+        },
+    },
+    "STATE_CHERNIHIV": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4859, 823, 1)]},
+            "russian": [(4823, 779), (4850, 775), (4865, 790)],                         # Starodub and the north
+            "ukrainian": [(4808, 807), (4829, 825), (4858, 822), (4800, 830), (4840, 840)],
+        },
+        "pops": {
+            "byelorussian": ["russian"],
+        },
+    },
+    "STATE_ROSTOV": {
+        "sections": {
+            "ukrainian": [(4974, 936), (4985, 900), (4960, 915)],                       # Taganrog and the Azov coast
+            "russian": [(5030, 900), (5050, 842), (5060, 870), (5060, 930), (5100, 900), (5003, 931)],
+        },
+    },
+
+    # ---------------------------------------------------------------- Europe: the Carpathians and the Balkans
+    "STATE_RUTHENIA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4611, 900, 1)]},
+            "hungarian": [(4615, 915)],                                                 # the lowland south-west
+            "ukrainian": [(4611, 898), (4640, 905), (4655, 915)],
+        },
+        "pops": {
+            "south_german": ["hungarian"], "slovak": ["hungarian"], "polish": ["ukrainian"], "romanian": ["ukrainian"],
+        },
+    },
+    "STATE_NORTHERN_TRANSYLVANIA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4658, 958, 1)]},
+            "szekely": [(4682, 975), (4690, 985)],                                      # Csik and Udvarhely
+            "romanian": [(4634, 943), (4628, 952), (4664, 950), (4650, 930)],
+        },
+        "pops": {
+            "hungarian": ["szekely"],
+        },
+    },
+    "STATE_SOUTHERN_TRANSYLVANIA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4635, 974, 1)]},
+            "szekely": {"pocket": [(4690, 988, 2)]},                                    # Haromszek
+            "romanian": [(4635, 973), (4647, 980), (4620, 970), (4660, 975)],
+        },
+        "pops": {
+            "hungarian": ["szekely"],
+        },
+    },
+    "STATE_BESSARABIA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4766, 959, 1)]},                                 # by Kishinev
+            "east_german": {"pocket": [(4767, 987, 1)]},                               # the Budjak colonies
+            "ukrainian": [(4745, 922), (4765, 925), (4755, 935)],                       # Khotyn, the north
+            "romanian": [(4765, 960), (4780, 975), (4760, 990), (4790, 955), (4754, 947)],
+        },
+        "pops": {
+            "russian": ["ukrainian"],
+        },
+    },
+    "STATE_BANAT": {
+        "sections": {
+            "hungarian": {"provinces": ["xC381B6", "xF56517", "x15C7D1"]},          # Torontal and Csanad, the north-west
+            "serb": {"provinces": ["x90E021", "x1161A0"]},                           # the south-west, towards Pancevo
+            "romanian": [(4600, 990)],                                               # Krasso-Szoreny, the east
+        },
+        "pops": {
+            "south_german": ["hungarian"],      # the Danube Swabians
+            "croat": ["serb"],
+        },
+    },
+    "STATE_SLAVONIA": {
+        "sections": {
+            "serb": {"pocket": [(4542, 995, 2)]},                                       # eastern Slavonia and Srem
+            "croat": [(4500, 990)],
+        },
+    },
+    "STATE_BOSNIA": {
+        "sections": {
+            "serb": [(4462, 1005), (4475, 1012), (4483, 1008), (4525, 1030), (4528, 1050), (4520, 1062)],  # the Krajina, the Drina, eastern Herzegovina
+            "bosniak": [(4495, 1028), (4510, 1035), (4515, 1012), (4495, 1050), (4485, 1022)],
+        },
+        "pops": {
+            "croat": ["bosniak"], "sephardic": ["bosniak"],
+        },
+    },
+
+    # ---------------------------------------------------------------- Europe: Anatolia and Thrace
+    "STATE_EASTERN_THRACE": {
+        "sections": {
+            "greek": {"pocket": [(4708, 1122, 2)]},                                    # Gallipoli and the Marmara shore
+            "turkish": [(4735, 1105)],
+        },
+    },
+    "STATE_AYDIN": {
+        "sections": {
+            "greek": [(4708, 1160), (4712, 1175), (4705, 1190), (4720, 1170)],         # Smyrna and the coast
+            "turkish": [(4735, 1150), (4738, 1180), (4730, 1205), (4740, 1165)],
+        },
+        "pops": {
+            "lacustrine_bantu": ["turkish"], "circassian": ["turkish"],
+            "armenian": ["greek"], "sephardic": ["greek"], "north_italian": ["greek"], "bulgarian": ["greek"],
+        },
+    },
+    "STATE_TRABZON": {
+        "sections": {
+            "greek": [(4993, 1116), (5021, 1116), (5040, 1125), (5005, 1130)],         # Trebizond and the Pontic east
+            "turkish": [(4929, 1109), (4945, 1116), (4968, 1123), (4915, 1105)],
+        },
+        "pops": {
+            "armenian": ["greek"], "georgian": ["greek"],
+            "circassian": ["turkish"], "lacustrine_bantu": ["turkish"],
+        },
+    },
+    "STATE_ERZURUM": {
+        "sections": {
+            "armenian": [(5000, 1135), (5031, 1139), (5060, 1130), (5085, 1140)],       # Erzincan, Erzurum, the north
+            "kurdish": [(5010, 1165), (5040, 1170), (5080, 1180), (5100, 1165), (4996, 1164)],
+        },
+        "pops": {
+            "turkish": ["kurdish"], "circassian": ["kurdish"], "lacustrine_bantu": ["kurdish"],
+            "greek": ["armenian"], "georgian": ["armenian"], "sephardic": ["armenian"],
+        },
+    },
+    "STATE_KARS": {
+        "sections": {
+            "georgian": [(5060, 1100), (5075, 1098), (5050, 1110)],                    # Ardahan and Artvin
+            "armenian": [(5080, 1125), (5095, 1130), (5065, 1130)],                    # Kars
+        },
+        "pops": {
+            "kurdish": ["armenian"], "azerbaijani": ["armenian"],
+            "turkish": ["georgian"], "circassian": ["georgian"], "greek": ["georgian"],
+        },
+    },
+
+    # ---------------------------------------------------------------- Europe: the west
+    "STATE_ISTRIA": {
+        "sections": {
+            "slovene": {"provinces": ["x108021", "x56C78A"]},                         # Gorizia and Carniola
+            "north_italian": {"provinces": ["x3060BF", "x36B2E3"]},                   # Trieste and the west coast
+            "croat": {"provinces": ["xF0A040", "xB061C0"]},                           # inner and eastern Istria
+        },
+        "pops": {
+            "south_german": ["north_italian"], "hungarian": ["croat"],
+        },
+    },
+    "STATE_PROVENCE": {
+        "sections": {
+            "north_italian": {"provinces": ["x5080E0"]},                              # Nice (Sardinian in vanilla)
+            "occitan": [(4240, 1035)],
+        },
+        "pops": {
+            "sephardic": ["north_italian"], "french": ["occitan"],
+        },
+    },
+    "STATE_LANGUEDOC": {
+        "sections": {
+            "catalan": {"pocket": [(4160, 1070, 1)]},                                 # Roussillon
+            "occitan": [(4150, 1040)],
+        },
+    },
+    "STATE_AQUITAINE": {
+        "sections": {
+            "basque": {"pocket": [(4065, 1060, 1)]},                                  # Labourd and Lower Navarre
+            "occitan": [(4090, 1030)],
+        },
+    },
+    "STATE_ARAGON": {
+        "sections": {
+            "aragonese": [(4065, 1070), (4086, 1078), (4100, 1075), (4105, 1092)],    # Huesca, the Pyrenees, the Franja
+            "spanish": [(4075, 1095), (4075, 1120), (4060, 1105), (4090, 1115)],
+        },
+        "pops": {
+            "catalan": ["aragonese"],
+        },
+    },
+    "STATE_LEON": {
+        "sections": {
+            "asturleonese": [(3955, 1075), (3965, 1085), (3950, 1095)],
+            "spanish": [(3960, 1110), (3970, 1120), (3945, 1115)],
+        },
+        "pops": {
+            "galician": ["asturleonese"],
+        },
+    },
+
+    # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
+    # Ashkenazi and East German pockets in the states of the old Russian and Austrian empires where
+    # they are at least 1.5% of the pops, sized by that share (states split above have theirs there).
+    "STATE_BOHEMIA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4468, 859, 1)]},
+            "czech": [(4425, 855)],
+        },
+    },
+    "STATE_BREST": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4634, 793, 2)]},
+            "byelorussian": [(4645, 748)],
+        },
+    },
+    "STATE_BUKOVINA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4675, 940, 1)]},
+            "ukrainian": [(4675, 940)],
+        },
+    },
+    "STATE_CHERSON": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4814, 945, 3)]},
+            "east_german": {"pocket": [(4888, 913, 1)]},
+            "ukrainian": [(4825, 957)],
+        },
+    },
+    "STATE_COURLAND": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4626, 653, 1)]},
+            "east_german": {"pocket": [(4604, 646, 1)]},
+            "latvian": [(4642, 657)],
+        },
+    },
+    "STATE_EAST_GALICIA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4651, 889, 1)]},
+            "ukrainian": [(4644, 870)],
+        },
+    },
+    "STATE_GREATER_POLAND": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4573, 824, 3)]},
+            "east_german": {"pocket": [(4521, 829, 1)]},
+            "polish": [(4544, 798)],
+        },
+    },
+    "STATE_KHARKOV": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4883, 829, 1)]},
+            "ukrainian": [(4926, 871)],
+        },
+    },
+    "STATE_KIEV": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4755, 861, 6)]},
+            "ukrainian": [(4784, 855)],
+        },
+    },
+    "STATE_LESSER_POLAND": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4625, 842, 1)]},
+            "east_german": {"pocket": [(4600, 792, 1)]},
+            "polish": [(4602, 826)],
+        },
+    },
+    "STATE_LITHUANIA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4647, 673, 3)]},
+            "east_german": {"pocket": [(4627, 692, 1)]},
+            "lithuanian": [(4647, 708)],
+        },
+    },
+    "STATE_MAZOVIA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4604, 764, 2)]},
+            "east_german": {"pocket": [(4634, 765, 1)]},
+            "polish": [(4535, 777)],
+        },
+    },
+    "STATE_MINSK": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4733, 778, 5)]},
+            "byelorussian": [(4720, 733)],
+        },
+    },
+    "STATE_MOGILEV": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4774, 721, 3)]},
+            "byelorussian": [(4771, 735)],
+        },
+    },
+    "STATE_MORAVIA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4484, 885, 1)]},
+            "czech": [(4471, 883)],
+        },
+    },
+    "STATE_MOSCOW": {
+        "sections": {
+            "east_german": {"pocket": [(4942, 689, 1)]},
+            "russian": [(4943, 662)],
+        },
+    },
+    "STATE_RIGA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4681, 618, 1)]},
+            "east_german": {"pocket": [(4707, 672, 1)]},
+            "latvian": [(4646, 644)],
+        },
+    },
+    "STATE_SAMARA": {
+        "sections": {
+            "east_german": {"pocket": [(5205, 796, 4)]},
+            "russian": [(5234, 766)],
+        },
+    },
+    "STATE_SARATOV": {
+        "sections": {
+            "east_german": {"pocket": [(5069, 822, 3)]},
+            "russian": [(5136, 809)],
+        },
+    },
+    "STATE_SLOVAKIA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4581, 898, 1)]},
+            "slovak": [(4487, 912)],
+        },
+    },
+    "STATE_TALINN": {
+        "sections": {
+            "east_german": {"pocket": [(4637, 588, 1)]},
+            "estonian": [(4657, 569)],
+        },
+    },
+    "STATE_TARTU": {
+        "sections": {
+            "east_german": {"pocket": [(4712, 614, 1)]},
+            "estonian": [(4699, 600)],
+        },
+    },
+    "STATE_TAURIDA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4911, 898, 1)]},
+            "east_german": {"pocket": [(4957, 902, 1)]},
+            "ukrainian": [(4902, 912)],
+        },
+    },
+    "STATE_VILNIUS": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4656, 733, 1)]},
+            "lithuanian": [(4684, 705)],
+        },
+    },
+    "STATE_VITEBSK": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4746, 691, 1)]},
+            "byelorussian": [(4779, 687)],
+        },
+    },
+    "STATE_VOLHYNIA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4666, 824, 2)]},
+            "east_german": {"pocket": [(4701, 839, 1)]},
+            "ukrainian": [(4666, 824)],
+        },
+    },
+    "STATE_WEST_GALICIA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4605, 855, 1)]},
+            "polish": [(4540, 862)],
+        },
+    },
 }

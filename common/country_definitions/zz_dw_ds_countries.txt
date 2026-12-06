@@ -1163,7 +1163,7 @@ DS147 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { armenian }
-	capital = STATE_ARMENIA
+	capital = STATE_ERZURUM
 }
 
 DS148 = {
@@ -1828,4 +1828,60 @@ DS230 = {
 	tier = principality
 	cultures = { amazonic }
 	capital = STATE_PARA
+}
+
+DS231 = {
+	color = { 108 198 216 }
+	country_type = decentralized
+	tier = principality
+	cultures = { sami }
+	capital = STATE_NORTHERN_NORWAY
+}
+
+DS232 = {
+	color = { 99 168 137 }
+	country_type = decentralized
+	tier = principality
+	cultures = { karelian }
+	capital = STATE_EAST_KARELIA
+}
+
+DS233 = {
+	color = { 107 188 171 }
+	country_type = decentralized
+	tier = principality
+	cultures = { east_german }
+	capital = STATE_GREATER_POLAND
+}
+
+DS234 = {
+	color = { 209 73 120 }
+	country_type = decentralized
+	tier = principality
+	cultures = { ashkenazi }
+	capital = STATE_KIEV
+}
+
+DS235 = {
+	color = { 118 216 88 }
+	country_type = decentralized
+	tier = principality
+	cultures = { szekely }
+	capital = STATE_NORTHERN_TRANSYLVANIA
+}
+
+DS236 = {
+	color = { 81 153 135 }
+	country_type = decentralized
+	tier = principality
+	cultures = { bosniak }
+	capital = STATE_BOSNIA
+}
+
+DS237 = {
+	color = { 86 133 183 }
+	country_type = decentralized
+	tier = principality
+	cultures = { aragonese }
+	capital = STATE_ARAGON
 }

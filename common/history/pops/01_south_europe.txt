@@ -262,11 +262,7 @@
 		}
 	}
 	s:STATE_ARAGON = {
-		region_state:DS26 = {
-			create_pop = {
-				culture = spanish
-				size = 389486
-			}
+		region_state:DS237 = {
 			create_pop = {
 				culture = catalan
 				size = 30202
@@ -274,6 +270,12 @@
 			create_pop = {
 				culture = aragonese
 				size = 214874
+			}
+		}
+		region_state:DS26 = {
+			create_pop = {
+				culture = spanish
+				size = 389486
 			}
 			create_pop = {
 				culture = spanish
@@ -388,16 +390,18 @@
 	s:STATE_LEON = {
 		region_state:DS211 = {
 			create_pop = {
-				culture = spanish
-				size = 260024
-			}
-			create_pop = {
 				culture = asturleonese
 				size = 372894
 			}
 			create_pop = {
 				culture = galician
 				size = 10003
+			}
+		}
+		region_state:DS26 = {
+			create_pop = {
+				culture = spanish
+				size = 260024
 			}
 		}
 	}
@@ -484,14 +488,16 @@
 		}
 	}
 	s:STATE_EASTERN_THRACE = {
+		region_state:DS38 = {
+			create_pop = {
+				culture = greek
+				size = 281992
+			}
+		}
 		region_state:DS32 = {
 			create_pop = {
 				culture = turkish
 				size = 832996
-			}
-			create_pop = {
-				culture = greek
-				size = 281992
 			}
 			create_pop = {
 				culture = north_italian
@@ -590,16 +596,18 @@
 	s:STATE_BOSNIA = {
 		region_state:DS35 = {
 			create_pop = {
+				culture = serb
+				size = 372400
+			}
+		}
+		region_state:DS236 = {
+			create_pop = {
 				culture = bosniak
 				size = 304908
 			}
 			create_pop = {
 				culture = sephardic
 				size = 3196
-			}
-			create_pop = {
-				culture = serb
-				size = 372400
 			}
 			create_pop = {
 				culture = croat
@@ -702,14 +710,16 @@
 		}
 	}
 	s:STATE_SLAVONIA = {
+		region_state:DS35 = {
+			create_pop = {
+				culture = serb
+				size = 48040
+			}
+		}
 		region_state:DS37 = {
 			create_pop = {
 				culture = croat
 				size = 282048
-			}
-			create_pop = {
-				culture = serb
-				size = 48040
 			}
 			create_pop = {
 				culture = hungarian
@@ -724,20 +734,24 @@
 	s:STATE_ISTRIA = {
 		region_state:DS36 = {
 			create_pop = {
+				culture = slovene
+				size = 344504
+			}
+		}
+		region_state:DS21 = {
+			create_pop = {
 				culture = north_italian
 				size = 197800
 			}
 			create_pop = {
-				culture = hungarian
-				size = 4000
-			}
-			create_pop = {
-				culture = slovene
-				size = 344504
-			}
-			create_pop = {
 				culture = south_german
 				size = 9792
+			}
+		}
+		region_state:DS37 = {
+			create_pop = {
+				culture = hungarian
+				size = 4000
 			}
 			create_pop = {
 				culture = croat

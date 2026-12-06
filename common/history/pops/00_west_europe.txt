@@ -44,11 +44,7 @@
 		}
 	}
 	s:STATE_NORRLAND = {
-		region_state:DS01 = {
-			create_pop = {
-				culture = swedish
-				size = 289400
-			}
+		region_state:DS231 = {
 			create_pop = {
 				culture = finnish
 				size = 20000
@@ -56,6 +52,12 @@
 			create_pop = {
 				culture = sami
 				size = 18000
+			}
+		}
+		region_state:DS01 = {
+			create_pop = {
+				culture = swedish
+				size = 289400
 			}
 		}
 	}
@@ -100,11 +102,7 @@
 		}
 	}
 	s:STATE_NORTHERN_NORWAY = {
-		region_state:DS03 = {
-			create_pop = {
-				culture = norwegian
-				size = 284860
-			}
+		region_state:DS231 = {
 			create_pop = {
 				culture = sami
 				size = 40000
@@ -112,6 +110,12 @@
 			create_pop = {
 				culture = finnish
 				size = 12400
+			}
+		}
+		region_state:DS03 = {
+			create_pop = {
+				culture = norwegian
+				size = 284860
 			}
 		}
 	}
@@ -545,11 +549,17 @@
 		}
 	}
 	s:STATE_PROVENCE = {
-		region_state:DS12 = {
+		region_state:DS21 = {
 			create_pop = {
 				culture = north_italian
 				size = 131100
 			}
+			create_pop = {
+				culture = sephardic
+				size = 2440
+			}
+		}
+		region_state:DS12 = {
 			create_pop = {
 				culture = occitan
 				size = 41100
@@ -566,10 +576,6 @@
 			create_pop = {
 				culture = french
 				size = 37612
-			}
-			create_pop = {
-				culture = sephardic
-				size = 2440
 			}
 		}
 	}
@@ -591,6 +597,12 @@
 		}
 	}
 	s:STATE_LANGUEDOC = {
+		region_state:DS29 = {
+			create_pop = {
+				culture = catalan
+				size = 145206
+			}
+		}
 		region_state:DS12 = {
 			create_pop = {
 				culture = occitan
@@ -600,10 +612,6 @@
 				culture = occitan
 				religion = protestant
 				size = 167963
-			}
-			create_pop = {
-				culture = catalan
-				size = 145206
 			}
 			create_pop = {
 				culture = french
@@ -896,6 +904,12 @@
 		}
 	}
 	s:STATE_AQUITAINE = {
+		region_state:DS28 = {
+			create_pop = {
+				culture = basque
+				size = 60145
+			}
+		}
 		region_state:DS12 = {
 			create_pop = {
 				culture = occitan
@@ -909,10 +923,6 @@
 			create_pop = {
 				culture = french
 				size = 58129
-			}
-			create_pop = {
-				culture = basque
-				size = 60145
 			}
 			create_pop = {
 				culture = sephardic
@@ -1134,17 +1144,7 @@
 		}
 	}
 	s:STATE_BOHEMIA = {
-		region_state:DS20 = {
-			create_pop = {
-				culture = south_german
-				size = 1499608
-			}
-			create_pop = {
-				culture = czech
-				religion = catholic
-				pop_type = shopkeepers
-				size = 20000
-			}
+		region_state:DS234 = {
 			create_pop = {
 				culture = ashkenazi
 				pop_type = shopkeepers
@@ -1159,6 +1159,22 @@
 				culture = ashkenazi
 				pop_type = laborers
 				size = 30000
+			}
+			create_pop = {
+				culture = ashkenazi
+				size = 25996
+			}
+		}
+		region_state:DS20 = {
+			create_pop = {
+				culture = south_german
+				size = 1499608
+			}
+			create_pop = {
+				culture = czech
+				religion = catholic
+				pop_type = shopkeepers
+				size = 20000
 			}
 			create_pop = {
 				culture = czech
@@ -1177,24 +1193,10 @@
 				religion = catholic
 				size = 2504808
 			}
-			create_pop = {
-				culture = ashkenazi
-				size = 25996
-			}
 		}
 	}
 	s:STATE_MORAVIA = {
-		region_state:DS20 = {
-			create_pop = {
-				culture = south_german
-				size = 10000
-				pop_type = aristocrats
-			}
-			create_pop = {
-				culture = czech
-				size = 3500
-				pop_type = aristocrats
-			}
+		region_state:DS234 = {
 			create_pop = {
 				culture = ashkenazi
 				pop_type = shopkeepers
@@ -1209,6 +1211,23 @@
 				culture = ashkenazi
 				pop_type = laborers
 				size = 10000
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 21896
+			}
+		}
+		region_state:DS20 = {
+			create_pop = {
+				culture = south_german
+				size = 10000
+				pop_type = aristocrats
+			}
+			create_pop = {
+				culture = czech
+				size = 3500
+				pop_type = aristocrats
 			}
 			create_pop = {
 				culture = czech
@@ -1241,11 +1260,6 @@
 				culture = czech
 				religion = protestant
 				size = 5062
-			}
-			create_pop = {
-				culture = ashkenazi
-				religion = jewish
-				size = 21896
 			}
 			create_pop = {
 				culture = polish

@@ -1142,3 +1142,38 @@ DS230 = {
 	pattern = "pattern_solid.tga"
 	color1 = hsv360 { 60 50 83 }
 }
+
+DS231 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 190 50 85 }
+}
+
+DS232 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 153 41 66 }
+}
+
+DS233 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 167 43 74 }
+}
+
+DS234 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 339 65 82 }
+}
+
+DS235 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 106 59 85 }
+}
+
+DS236 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 165 47 60 }
+}
+
+DS237 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 211 53 72 }
+}

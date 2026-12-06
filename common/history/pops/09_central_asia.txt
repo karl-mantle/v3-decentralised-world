@@ -232,6 +232,13 @@
 		}
 	}
 	s:STATE_SAMARA = {
+		region_state:DS233 = {
+			create_pop = {
+				culture = east_german
+				religion = protestant
+				size = 60000
+			}
+		}
 		region_state:DS39 = {
 			create_pop = {
 				culture = russian
@@ -244,11 +251,6 @@
 			create_pop = {
 				culture = mordvin
 				size = 105000
-			}
-			create_pop = {
-				culture = east_german
-				religion = protestant
-				size = 60000
 			}
 			create_pop = {
 				culture = ukrainian
@@ -319,6 +321,18 @@
 		}
 	}
 	s:STATE_SARATOV = {
+		region_state:DS233 = {
+			create_pop = {
+				culture = east_german
+				religion = orthodox
+				size = 20512
+			}
+			create_pop = {
+				culture = east_german
+				religion = protestant
+				size = 56900
+			}
+		}
 		region_state:DS39 = {
 			create_pop = {
 				culture = russian
@@ -339,16 +353,6 @@
 			create_pop = {
 				culture = chuvash
 				size = 17643
-			}
-			create_pop = {
-				culture = east_german
-				religion = orthodox
-				size = 20512
-			}
-			create_pop = {
-				culture = east_german
-				religion = protestant
-				size = 56900
 			}
 		}
 	}
