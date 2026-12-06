@@ -11,7 +11,7 @@ Class 1/2 tags (tag, class, capital state, province, claims):
 Stripped from vanilla global history: add_contextless_journal_entry x6, add_involvement x1, add_journal_entry x1, add_modifier x10, add_radicals x7, add_radicals_in_state x32, add_treasury x6, create_bidirectional_truce x2, trigger_event x3
 
 Class 3 tags (tag, name, culture, flag/map colour, capital, states):
-  DS01  Swedes                   swedish              132 158 224  STATE_SVEALAND  [SVEALAND GOTALAND SCANIA NORRLAND GOTLAND ALAND]
+  DS01  Swedes                   swedish              132 158 224  STATE_SVEALAND  [SVEALAND GOTALAND SCANIA NORRLAND GOTLAND OSTROBOTHNIA ALAND]
   DS02  Danes                    danish               106 82 142   STATE_ZEALAND  [JUTLAND ZEALAND]
   DS03  Norwegians               norwegian            135 69 100   STATE_WESTERN_NORWAY  [WESTERN_NORWAY NORTHERN_NORWAY EASTERN_NORWAY]
   DS04  Icelanders               icelandic            110 173 122  STATE_ICELAND  [ICELAND]
@@ -240,8 +240,8 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS228  Nordestinos              nordestino           142 201 96   STATE_BAHIA  [BAHIA RIO_GRANDE_DO_NORTE PERNAMBUCO PIAUI CEARA PARAIBA]
   DS229  Tupinambas               tupinamba            155 52 128   STATE_PERNAMBUCO  [RIO_GRANDE_DO_NORTE PERNAMBUCO MARANHAO PARA PIAUI CEARA PARAIBA]
   DS230  Amazonics                amazonic             211 211 105  STATE_PARA  [AMAZONAS MARANHAO PARA]
-  DS231  Sámi                     sami                 108 198 216  STATE_NORTHERN_NORWAY  [NORRLAND NORTHERN_NORWAY KOLA]
-  DS232  Karelians                karelian             99 168 137   STATE_EAST_KARELIA  [EAST_KARELIA]
+  DS231  Sámi                     sami                 108 198 216  STATE_NORTHERN_NORWAY  [NORRLAND NORTHERN_NORWAY OULU KOLA]
+  DS232  Karelians                karelian             99 168 137   STATE_EAST_KARELIA  [EAST_KARELIA WEST_KARELIA]
   DS233  Eastern Germans          east_german          107 188 171  STATE_SARATOV  [SAMARA SARATOV]
   DS235  Szeklers                 szekely              118 216 88   STATE_NORTHERN_TRANSYLVANIA  [SOUTHERN_TRANSYLVANIA NORTHERN_TRANSYLVANIA]
   DS236  Bosniaks                 bosniak              81 153 135   STATE_BOSNIA  [BOSNIA]

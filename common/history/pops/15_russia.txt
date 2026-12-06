@@ -473,6 +473,12 @@
 		}
 	}
 	s:STATE_WEST_KARELIA = {
+		region_state:DS232 = {
+			create_pop = {
+				culture = karelian
+				size = 3486
+			}
+		}
 		region_state:DS06 = {
 			create_pop = {
 				culture = finnish
@@ -486,10 +492,6 @@
 			create_pop = {
 				culture = swedish
 				size = 8715
-			}
-			create_pop = {
-				culture = russian
-				size = 3486
 			}
 		}
 	}
@@ -506,18 +508,26 @@
 		}
 	}
 	s:STATE_OSTROBOTHNIA = {
-		region_state:DS06 = {
-			create_pop = {
-				culture = finnish
-				size = 135542
-			}
+		region_state:DS01 = {
 			create_pop = {
 				culture = swedish
 				size = 66458
 			}
 		}
+		region_state:DS06 = {
+			create_pop = {
+				culture = finnish
+				size = 135542
+			}
+		}
 	}
 	s:STATE_OULU = {
+		region_state:DS231 = {
+			create_pop = {
+				culture = sami
+				size = 7500
+			}
+		}
 		region_state:DS06 = {
 			create_pop = {
 				culture = finnish
@@ -526,10 +536,6 @@
 			create_pop = {
 				culture = swedish
 				size = 1250
-			}
-			create_pop = {
-				culture = sami
-				size = 7500
 			}
 		}
 	}

@@ -992,7 +992,8 @@ STATE_SPLITS = {
     # ---------------------------------------------------------------- Europe: the north
     "STATE_NORTHERN_NORWAY": {
         "sections": {
-            "sami": [(4560, 150), (4610, 140), (4640, 160), (4580, 180), (4540, 190)],   # Finnmark and inner Troms
+            "sami": [(4560, 150), (4610, 140), (4640, 160), (4580, 180), (4540, 190), (4515, 192),
+                     (4495, 222)],                                                     # Finnmark and inner Troms
             "norwegian": [(4520, 208), (4500, 200), (4470, 240), (4420, 300), (4380, 370), (4350, 420)],
         },
         "pops": {
@@ -1035,6 +1036,30 @@ STATE_SPLITS = {
         },
         "pops": {
             "east_german": ["estonian"],
+        },
+    },
+    "STATE_OULU": {
+        "sections": {
+            "sami": [(4650, 200), (4700, 215), (4620, 225), (4740, 230)],              # Lapland: Enontekio, Inari, Utsjoki
+            "finnish": [(4650, 300), (4700, 340), (4620, 380), (4740, 300), (4680, 400)],
+        },
+        "pops": {
+            "swedish": ["finnish"],
+        },
+    },
+    "STATE_OSTROBOTHNIA": {
+        "sections": {
+            "swedish": [(4590, 420), (4600, 440), (4595, 455)],                        # the Swedish coast: Vaasa, Jakobstad
+            "finnish": [(4640, 430), (4670, 450), (4650, 460), (4660, 415)],
+        },
+    },
+    "STATE_WEST_KARELIA": {
+        "sections": {
+            "karelian": {"pocket": [(4825, 485, 3)]},                                 # Salmi and Suojarvi, by Lake Ladoga
+            "finnish": [(4770, 490)],
+        },
+        "convert": {
+            "russian": "karelian",
         },
     },
 
@@ -1156,7 +1181,8 @@ STATE_SPLITS = {
     },
     "STATE_ERZURUM": {
         "sections": {
-            "armenian": [(5000, 1135), (5031, 1139), (5060, 1130), (5085, 1140)],       # Erzincan, Erzurum, the north
+            "armenian": {"provinces": ["xD0901D"],
+                         "anchors": [(5000, 1135), (5031, 1139), (5060, 1130), (5085, 1140)]},  # Erzincan, Erzurum, the north
             "kurdish": [(5010, 1165), (5040, 1170), (5080, 1180), (5100, 1165), (4996, 1164)],
         },
         "pops": {
@@ -1352,9 +1378,9 @@ STATE_SPLITS = {
             "misri": [(4832, 1575)],
         },
     },
-    "STATE_UPPER_EGYPT": {    # the eastern desert
+    "STATE_UPPER_EGYPT": {
         "sections": {
-            "bedouin": {"pocket": [(4895, 1570, 2)]},
+            "bedouin": {"pocket": [(4830, 1520, 2)]},                                 # the desert edge west of the Nile
             "misri": [(4844, 1512)],
         },
     },
@@ -1437,9 +1463,10 @@ STATE_SPLITS = {
     },
     "STATE_MOSUL": {
         "sections": {
-            "assyrian": [(5095, 1235), (5090, 1225)],                                # the Nineveh plain
+            "assyrian": {"provinces": ["xA2BD38"], "anchors": [(5095, 1235), (5090, 1225)]},  # the Nineveh plain
             "kurdish": [(5110, 1220), (5125, 1235), (5107, 1257), (5122, 1255), (5130, 1270)],
-            "mashriqi": [(5071, 1244), (5065, 1260), (5085, 1270)],                  # Mosul and the Jazira
+            "mashriqi": {"provinces": ["x07BB1D", "x2090E0"],
+                         "anchors": [(5071, 1244), (5065, 1260), (5085, 1270)]},      # Mosul and the Jazira
         },
         "pops": {
             "armenian": ["assyrian"], "sephardic": ["assyrian"],
@@ -1449,9 +1476,10 @@ STATE_SPLITS = {
     },
     "STATE_DEIR_EZ_ZOR": {
         "sections": {
-            "kurdish": [(4990, 1225), (5015, 1228)],
+            "kurdish": {"provinces": ["xCE5C9A"], "anchors": [(4990, 1225), (5015, 1228)]},
             "assyrian": [(5045, 1225), (5055, 1240)],                                # the Khabur
-            "mashriqi": [(5019, 1285), (5000, 1260), (5040, 1265), (4985, 1250)],    # the Euphrates
+            "mashriqi": {"provinces": ["x1B437C"],
+                         "anchors": [(5019, 1285), (5000, 1260), (5040, 1265), (4985, 1250)]},  # the Euphrates
         },
     },
     "STATE_BASRA": {
