@@ -1152,7 +1152,19 @@
 		}
 	}
 	s:STATE_BOHEMIA = {
-		region_state:DS234 = {
+		region_state:DS19 = {
+			create_pop = {
+				culture = south_german
+				size = 1499608
+			}
+		}
+		region_state:DS20 = {
+			create_pop = {
+				culture = czech
+				religion = catholic
+				pop_type = shopkeepers
+				size = 20000
+			}
 			create_pop = {
 				culture = ashkenazi
 				pop_type = shopkeepers
@@ -1167,24 +1179,6 @@
 				culture = ashkenazi
 				pop_type = laborers
 				size = 30000
-			}
-			create_pop = {
-				culture = ashkenazi
-				size = 25996
-			}
-		}
-		region_state:DS19 = {
-			create_pop = {
-				culture = south_german
-				size = 1499608
-			}
-		}
-		region_state:DS20 = {
-			create_pop = {
-				culture = czech
-				religion = catholic
-				pop_type = shopkeepers
-				size = 20000
 			}
 			create_pop = {
 				culture = czech
@@ -1203,6 +1197,10 @@
 				religion = catholic
 				size = 2504808
 			}
+			create_pop = {
+				culture = ashkenazi
+				size = 25996
+			}
 		}
 	}
 	s:STATE_MORAVIA = {
@@ -1217,7 +1215,12 @@
 				size = 470408
 			}
 		}
-		region_state:DS234 = {
+		region_state:DS20 = {
+			create_pop = {
+				culture = czech
+				size = 3500
+				pop_type = aristocrats
+			}
 			create_pop = {
 				culture = ashkenazi
 				pop_type = shopkeepers
@@ -1232,18 +1235,6 @@
 				culture = ashkenazi
 				pop_type = laborers
 				size = 10000
-			}
-			create_pop = {
-				culture = ashkenazi
-				religion = jewish
-				size = 21896
-			}
-		}
-		region_state:DS20 = {
-			create_pop = {
-				culture = czech
-				size = 3500
-				pop_type = aristocrats
 			}
 			create_pop = {
 				culture = czech
@@ -1272,6 +1263,11 @@
 				culture = czech
 				religion = protestant
 				size = 5062
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 21896
 			}
 			create_pop = {
 				culture = polish
@@ -1379,6 +1375,12 @@
 		}
 	}
 	s:STATE_EAST_SWITZERLAND = {
+		region_state:DS21 = {
+			create_pop = {
+				culture = north_italian
+				size = 186786
+			}
+		}
 		region_state:DS14 = {
 			create_pop = {
 				culture = alemannic
@@ -1388,10 +1390,6 @@
 			create_pop = {
 				culture = alemannic
 				size = 388400
-			}
-			create_pop = {
-				culture = north_italian
-				size = 186786
 			}
 		}
 	}

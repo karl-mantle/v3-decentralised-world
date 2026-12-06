@@ -1851,15 +1851,7 @@ DS233 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { east_german }
-	capital = STATE_GREATER_POLAND
-}
-
-DS234 = {
-	color = { 209 73 120 }
-	country_type = decentralized
-	tier = principality
-	cultures = { ashkenazi }
-	capital = STATE_KIEV
+	capital = STATE_SARATOV
 }
 
 DS235 = {

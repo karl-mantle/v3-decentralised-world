@@ -23,7 +23,7 @@ import os, re, sys, glob, colorsys, hashlib, collections, shutil
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from class_setup import CLASSES, CLASS_1_TAGS, CLASS_2_TAGS   # noqa: E402
-from state_splits import STATE_SPLITS   # noqa: E402
+from state_splits import STATE_SPLITS, SPLIT_CULTURE_ORDER   # noqa: E402
 
 # ----------------------------------------------------------------- settings
 DS_PREFIX = "DS"
@@ -182,11 +182,13 @@ regions = {}
 for f in glob.glob(os.path.join(GAME, "map_data", "state_regions", "*.txt")):
     for k, b in blocks(strip_comments(read(f))):
         st = dict(statements(b))
-        pv = re.search(r"provinces\s*=\s*\{([^}]*)\}", b)
+        pv = re.search(r"\bprovinces\s*=\s*\{([^}]*)\}", b)
+        imp = re.search(r"\bimpassable\s*=\s*\{([^}]*)\}", b)
         regions[k] = dict(
             id=int(st.get("id", 0)),
             provinces=[norm(p) for p in pv.group(1).split()] if pv else [],
             hubs=[norm(st[h]) for h in ("city", "port", "farm", "mine", "wood") if h in st],
+            impassable=[norm(p) for p in imp.group(1).split()] if imp else [],
         )
 
 formation = {}       # tag -> dict(major, culture_states, states)
@@ -263,7 +265,8 @@ majority = {s: c.most_common(1)[0][0] for s, c in state_culture_pops.items() if 
 
 # split states (state_splits.py). A section is a list of anchors, or a dict with any of:
 # anchors, provinces, releasable (a tag in country_creation listing provinces), hub_ring (the
-# state's hub provinces and their neighbours), pocket (the n provinces nearest a point). Fixed provinces are taken first, in section
+# state's hub provinces and their neighbours), impassable (the state's impassable provinces), pocket
+# (the n provinces nearest a point). Fixed provinces are taken first, in section
 # order; every other province goes to the section with the nearest anchor.
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 centroid, adjacent = {}, collections.defaultdict(set)
@@ -306,6 +309,8 @@ for s in ds_states:
         if v.get("hub_ring"):
             hubs = set(regions[s]["hubs"])
             fixed |= hubs | set(n for h in hubs for n in adjacent[h])
+        if v.get("impassable"):
+            fixed |= set(regions[s]["impassable"])
         for px, py, n in v.get("pocket", []):   # the n free provinces nearest a point
             near = sorted((pv for pv in free if pv not in fixed),
                           key=lambda pv: (centroid[pv][0] - px) ** 2 + (centroid[pv][1] - py) ** 2)
@@ -322,11 +327,11 @@ for s in STATE_SPLITS:
     assert s in ds_sections, "state_splits.py: %s is not a Class 3 state" % s
 
 # tag numbers stay stable: cultures are numbered by the first state they are the vanilla majority
-# of (whether or not they still own land), then cultures that only own split sections, in
-# state_splits.py order (so new entries at the end of that file never renumber tags). A culture
-# left with no land (e.g. split away everywhere) gets no tag, leaving a gap in the numbering.
+# of (whether or not they still own land), then cultures that only own split sections, in the
+# pinned SPLIT_CULTURE_ORDER, then any new ones in state_splits.py order (add those to the end of
+# SPLIT_CULTURE_ORDER). A culture left with no land gets no tag, leaving a gap in the numbering.
 numbering = list(dict.fromkeys(majority.get(s) or (states[s]["homeland"] or ["british"])[0] for s in ds_states))
-numbering = list(dict.fromkeys(numbering + [c for s in STATE_SPLITS for c in ds_sections[s]]))
+numbering = list(dict.fromkeys(numbering + SPLIT_CULTURE_ORDER + [c for s in STATE_SPLITS for c in ds_sections[s]]))
 ds_of_culture = {c: "%s%0*d" % (DS_PREFIX, DS_DIGITS, i + 1) for i, c in enumerate(numbering)}
 landed = set(c for s in ds_states for c in ds_sections[s])
 ds_cultures = [c for c in numbering if c in landed]

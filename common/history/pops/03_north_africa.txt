@@ -203,10 +203,6 @@
 				size = 512
 			}
 			create_pop = {
-				culture = bedouin
-				size = 11120
-			}
-			create_pop = {
 				culture = misri
 				religion = oriental_orthodox
 				size = 871
@@ -215,6 +211,12 @@
 				pop_type = slaves
 				culture = sudanese
 				size = 101
+			}
+		}
+		region_state:DS51 = {
+			create_pop = {
+				culture = bedouin
+				size = 11120
 			}
 		}
 	}

@@ -689,12 +689,6 @@
 		}
 	}
 	s:STATE_CROATIA = {
-		region_state:DS19 = {
-			create_pop = {
-				culture = south_german
-				size = 40396
-			}
-		}
 		region_state:DS37 = {
 			create_pop = {
 				culture = croat
@@ -710,18 +704,16 @@
 				size = 28000
 			}
 			create_pop = {
+				culture = south_german
+				size = 40396
+			}
+			create_pop = {
 				culture = serb
 				size = 176000
 			}
 		}
 	}
 	s:STATE_SLAVONIA = {
-		region_state:DS19 = {
-			create_pop = {
-				culture = south_german
-				size = 20140
-			}
-		}
 		region_state:DS35 = {
 			create_pop = {
 				culture = serb
@@ -736,6 +728,10 @@
 			create_pop = {
 				culture = hungarian
 				size = 16000
+			}
+			create_pop = {
+				culture = south_german
+				size = 20140
 			}
 		}
 	}
