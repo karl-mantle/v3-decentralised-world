@@ -16,12 +16,16 @@
 ```
 (`python` on PATH is only the Microsoft Store stub; use the uv-managed Python above.)
 
+`_tools/state_splits.py` (hand-edited) divides chosen states between several Class 3 culture tags; see **Split states** below.
+The generator needs only the standard library. The map tools (`province_centroids.py`, `preview_splits.py`) need Pillow and numpy, which live in a git-ignored venv at `_tools/.venv` (the uv Python refuses system-wide installs). Recreate it with `python3.11.exe -m venv _tools/.venv` and then `_tools/.venv/Scripts/python.exe -m pip install pillow numpy`.
+
 After regenerating, check the diff of the output and the report.
 
 ## Country classes (the only terms used from now on)
 - **Class 1**: recognised centralised states. Currently only **England** (`CLASS_1_TAGS`). Tech and laws are based on vanilla Great Britain.
 - **Class 2**: unrecognised centralised states. Currently only **Great Qing (CHI)** (`CLASS_2_TAGS`). Tech and laws are based on vanilla Great Qing.
 - **Class 3**: the decentralised, culture-based tags made by the generator (DS01, DS02, ...). Tech and laws are based on vanilla decentralised African nations: no technology (vanilla tier 7, the majority), traditional decentralised laws, debt slavery and native conscription 3.
+- Exception: states listed in `_tools/state_splits.py` are divided between several Class 3 tags (see Split states).
 - No other country is on the map at start. Don't use the old d-tag / c-tag terms.
 
 ## Design rules (chosen deliberately; don't change without asking)
@@ -33,6 +37,12 @@ After regenerating, check the diff of the output and the report.
 - All vanilla country history is wiped; every country's tech, laws, effects and tax come from `class_setup.py`. All vanilla starting buildings are wiped.
 - Starting diplomacy, treaties, power blocs, armies, lobbies and historical trade are wiped.
 - **No 1836 historical situation**: global-history journals, events, radicals, debts, modifiers, truces and involvement are stripped (`HISTORY_GLOBAL_DROP`). Generic auto-activating JEs (urbanisation, prestige goods, ideologies) and later tag-specific JEs are left alone.
+
+## Split states (state by state, as the user reviews regions)
+- Most states go whole to their majority culture's Class 3 tag. A state in `STATE_SPLITS` is divided into culture sections instead: each province goes to the culture of its nearest anchor point. Anchors are (x, y) in `provinces.png` pixels; province centres are in `_tools/province_centroids.csv`, which is committed and regenerated only if the map changes. Each section belongs to that culture's single worldwide Class 3 tag, which is created if the culture isn't a majority anywhere. Tags created only by splits are numbered after the majority cultures, so existing tags keep their numbers.
+- Pops follow their culture to its section. The `pops` map in `STATE_SPLITS` sends cultures without a section to the listed sections, split by province count (Ontario: Franco-Canadians go to Anglo-Canadians, Métis to Cree and Algonquians, Sioux to Algonquians). Any other culture is spread over all sections.
+- After regenerating, run `_tools/.venv/Scripts/python.exe _tools/preview_splits.py "<game>"` and look at `_previews/<STATE>.png`, which shows owners, anchors and a coordinate ruler.
+- Done so far: **Ontario** (Anglo-Canadians in the south-east and north of Lake Huron, Iroquoians on the Lake Erie shore, Algonquians from the Minnesota border to Thunder Bay, Cree in the north).
 
 ## Decisions (common/decisions/zz_dw_decisions.txt, on_actions in zz_dw_on_actions.txt)
 - Class 1/2 tags get the `dw_centralised` variable in history. A country released by a `dw_centralised` country gets it too, and also gets `dw_frontier_charter` if the releaser has it. The release on_actions hook in through `on_actions = { dw_on_country_released }`, so vanilla on_actions aren't overridden. Revolutions and secessions don't get it.

@@ -992,20 +992,8 @@
 				size = 366792
 			}
 			create_pop = {
-				culture = cree
-				size = 12200
-			}
-			create_pop = {
 				culture = franco_canadian
 				size = 23400
-			}
-			create_pop = {
-				culture = iroquoian
-				size = 3902
-			}
-			create_pop = {
-				culture = algonquian
-				size = 3902
 			}
 			create_pop = {
 				culture = franco_canadian
@@ -1013,16 +1001,38 @@
 				size = 600
 			}
 			create_pop = {
+				culture = anglo_canadian
+				size = 12000
+			}
+		}
+		region_state:DS219 = {
+			create_pop = {
+				culture = iroquoian
+				size = 3902
+			}
+		}
+		region_state:DS220 = {
+			create_pop = {
+				culture = algonquian
+				size = 3902
+			}
+			create_pop = {
 				culture = metis
-				size = 3996
+				size = 721
 			}
 			create_pop = {
 				culture = siouan
 				size = 4000
 			}
+		}
+		region_state:DS113 = {
 			create_pop = {
-				culture = anglo_canadian
-				size = 12000
+				culture = cree
+				size = 12200
+			}
+			create_pop = {
+				culture = metis
+				size = 3275
 			}
 			create_pop = {
 				culture = cree

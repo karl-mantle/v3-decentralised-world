@@ -899,7 +899,7 @@ DS113 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { cree }
-	capital = STATE_SASKATCHEWAN
+	capital = STATE_ONTARIO
 }
 
 DS114 = {
@@ -1740,4 +1740,20 @@ DS218 = {
 	tier = principality
 	cultures = { ryukyuan }
 	capital = STATE_RYUKYU_ISLANDS
+}
+
+DS219 = {
+	color = { 233 116 10 }
+	country_type = decentralized
+	tier = principality
+	cultures = { iroquoian }
+	capital = STATE_ONTARIO
+}
+
+DS220 = {
+	color = { 191 118 224 }
+	country_type = decentralized
+	tier = principality
+	cultures = { algonquian }
+	capital = STATE_ONTARIO
 }

@@ -23,6 +23,7 @@ import os, re, sys, glob, colorsys, hashlib, collections, shutil
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from class_setup import CLASSES, CLASS_1_TAGS, CLASS_2_TAGS   # noqa: E402
+from state_splits import STATE_SPLITS   # noqa: E402
 
 # ----------------------------------------------------------------- settings
 DS_PREFIX = "DS"
@@ -259,19 +260,57 @@ for s, v in states.items():
 ds_states = sorted((s for s in new_owners if new_owners[s].get("@DS")),
                    key=lambda s: regions.get(s, {}).get("id", 99999))
 majority = {s: c.most_common(1)[0][0] for s, c in state_culture_pops.items() if c}
-ds_culture = {s: majority.get(s) or (states[s]["homeland"] or ["british"])[0] for s in ds_states}
-ds_cultures = list(dict.fromkeys(ds_culture[s] for s in ds_states))   # numbered by first state id
+
+# split states (state_splits.py): each province goes to the culture of its nearest anchor
+centroid = {}
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "province_centroids.csv")) as fh:
+    for line in fh.read().split("\n")[1:]:
+        if line:
+            pid, x, y, _n = line.split(",")
+            centroid[pid] = (int(x), int(y))
+ds_sections = {}     # state -> OrderedDict(culture -> provs)
+for s in ds_states:
+    sp = STATE_SPLITS.get(s)
+    if not sp:
+        ds_sections[s] = {majority.get(s) or (states[s]["homeland"] or ["british"])[0]: new_owners[s]["@DS"]}
+        continue
+    anchors = [(c, a) for c, al in sp["sections"].items() for a in al]
+    sec = collections.OrderedDict((c, []) for c in sp["sections"])
+    for pv in new_owners[s]["@DS"]:
+        x, y = centroid[pv]
+        sec[min(anchors, key=lambda ca: (x - ca[1][0]) ** 2 + (y - ca[1][1]) ** 2)[0]].append(pv)
+    ds_sections[s] = collections.OrderedDict((c, pv) for c, pv in sec.items() if pv)
+for s in STATE_SPLITS:
+    assert s in ds_sections, "state_splits.py: %s is not a Class 3 state" % s
+
+# tags are numbered by the first state a culture is the majority of; cultures that only own
+# split sections come after, so adding a split doesn't renumber existing tags
+ds_cultures = list(dict.fromkeys(c for s in ds_states for c in ds_sections[s]
+                                 if s not in STATE_SPLITS or c == majority.get(s)))
+ds_cultures += [c for s in ds_states for c in ds_sections[s] if c not in ds_cultures]
 ds_of_culture = {c: "%s%0*d" % (DS_PREFIX, DS_DIGITS, i + 1) for i, c in enumerate(ds_cultures)}
-ds_tag = {s: ds_of_culture[ds_culture[s]] for s in ds_states}
 ds_tags = [ds_of_culture[c] for c in ds_cultures]
-ds_info = {ds_of_culture[c]: dict(culture=c, states=[s for s in ds_states if ds_culture[s] == c])
+ds_info = {ds_of_culture[c]: dict(culture=c, states=[s for s in ds_states if c in ds_sections[s]])
            for c in ds_cultures}
 for t, e in ds_info.items():   # capital: the state with most of the culture's pops
     e["capital"] = max(e["states"], key=lambda s: state_culture_pops[s][e["culture"]])
 ds_set = set(ds_tags)
 for s, no in new_owners.items():
     if "@DS" in no:
-        no[ds_tag[s]] = no.pop("@DS")
+        del no["@DS"]
+        for c, pv in ds_sections[s].items():
+            no[ds_of_culture[c]] = pv
+
+
+def ds_targets(s, culture):
+    """[(Class 3 tag, share)] that a state's pops of this culture go to."""
+    sec = ds_sections[s]
+    if len(sec) == 1:
+        return [(ds_of_culture[next(iter(sec))], 1.0)]
+    to = STATE_SPLITS[s].get("pops", {}).get(culture) or ([culture] if culture in sec else list(sec))
+    to = [c for c in to if c in sec] or list(sec)
+    n = sum(len(sec[c]) for c in to)
+    return [(ds_of_culture[c], len(sec[c]) / n) for c in to]
 
 # ---------------------------------------------------------------- claims (Class 1/2)
 # Capital state, plus:
@@ -325,30 +364,44 @@ for f in sorted(glob.glob(os.path.join(H, "pops", "*.txt"))):
         if s not in states:
             continue
         bucket = collections.OrderedDict((t, []) for t in new_owners[s])
-        ds = ds_tag.get(s)
+        has_ds = s in ds_sections
+
+        def to_ds(pb, f=1.0):
+            cu = re.search(r"culture\s*=\s*(\w+)", pb).group(1)
+            for target, share in ds_targets(s, cu):
+                part = pb if f * share == 1.0 else scale_pop(pb, f * share)
+                if part:
+                    bucket[target].append(part)
+
         for rk, rb in blocks(b):
             t = rk.replace("region_state:", "")
             for pb in (pb for pk, pb in blocks(rb) if pk == "create_pop"):
                 if t in CLASS_OF and cap_state[t] == s:      # Class 1/2 keeps a share of its own pops
-                    for target, share in ((t, CLASS_POP_SHARE), (ds or t, 1 - CLASS_POP_SHARE)):
-                        part = scale_pop(pb, share)
-                        if part:
-                            bucket[target].append(part)
+                    part = scale_pop(pb, CLASS_POP_SHARE)
+                    if part:
+                        bucket[t].append(part)
+                    if has_ds:
+                        to_ds(pb, 1 - CLASS_POP_SHARE)
+                elif has_ds:
+                    to_ds(pb)
                 else:
-                    bucket[ds or next(iter(bucket))].append(pb)
+                    bucket[next(iter(bucket))].append(pb)
         # a Class 1/2 tag with no vanilla pops here takes a share of its cultures' pops
         for t in CENTRAL:
-            if cap_state[t] != s or bucket[t] or not ds:
+            if cap_state[t] != s or bucket[t] or not has_ds:
                 continue
             cults = set(defs[t]["cultures"])
-            idx = [i for i, pb in enumerate(bucket[ds]) if re.search(r"culture\s*=\s*(\w+)", pb).group(1) in cults]
+            dss = [d for d in bucket if d in ds_set]
+            idx = [(d, i) for d in dss for i, pb in enumerate(bucket[d])
+                   if re.search(r"culture\s*=\s*(\w+)", pb).group(1) in cults]
             share = CLASS_NEW_POP_SHARE if idx else CLASS_NEW_FALLBACK_POP_SHARE
-            for i in idx or range(len(bucket[ds])):
-                give, keep = scale_pop(bucket[ds][i], share), scale_pop(bucket[ds][i], 1 - share)
+            for d, i in idx or [(d, i) for d in dss for i in range(len(bucket[d]))]:
+                give, keep = scale_pop(bucket[d][i], share), scale_pop(bucket[d][i], 1 - share)
                 if give:
                     bucket[t].append(give)
-                    bucket[ds][i] = keep
-            bucket[ds] = [pb for pb in bucket[ds] if pb]
+                    bucket[d][i] = keep
+            for d in dss:
+                bucket[d] = [pb for pb in bucket[d] if pb]
         out.append("\ts:%s = {" % s)
         for t, pops in bucket.items():
             if pops:
