@@ -528,14 +528,28 @@
 		}
 	}
 	s:STATE_DOBRUDJA = {
+		region_state:DS48 = {
+			create_pop = {
+				culture = ukrainian
+				size = 3000
+			}
+			create_pop = {
+				culture = romanian
+				size = 76000
+			}
+			create_pop = {
+				culture = ukrainian
+				size = 9000
+			}
+			create_pop = {
+				culture = romanian
+				size = 8000
+			}
+		}
 		region_state:DS33 = {
 			create_pop = {
 				culture = turkish
 				size = 59044
-			}
-			create_pop = {
-				culture = ukrainian
-				size = 3000
 			}
 			create_pop = {
 				culture = bulgarian
@@ -546,16 +560,8 @@
 				size = 3900
 			}
 			create_pop = {
-				culture = romanian
-				size = 76000
-			}
-			create_pop = {
 				culture = turkish
 				size = 2560
-			}
-			create_pop = {
-				culture = ukrainian
-				size = 9000
 			}
 			create_pop = {
 				culture = bulgarian
@@ -564,10 +570,6 @@
 			create_pop = {
 				culture = greek
 				size = 100
-			}
-			create_pop = {
-				culture = romanian
-				size = 8000
 			}
 		}
 	}
@@ -657,14 +659,16 @@
 		}
 	}
 	s:STATE_SLOVENIA = {
+		region_state:DS19 = {
+			create_pop = {
+				culture = south_german
+				size = 21388
+			}
+		}
 		region_state:DS36 = {
 			create_pop = {
 				culture = slovene
 				size = 464400
-			}
-			create_pop = {
-				culture = south_german
-				size = 21388
 			}
 		}
 	}
@@ -685,6 +689,12 @@
 		}
 	}
 	s:STATE_CROATIA = {
+		region_state:DS19 = {
+			create_pop = {
+				culture = south_german
+				size = 40396
+			}
+		}
 		region_state:DS37 = {
 			create_pop = {
 				culture = croat
@@ -700,16 +710,18 @@
 				size = 28000
 			}
 			create_pop = {
-				culture = south_german
-				size = 40396
-			}
-			create_pop = {
 				culture = serb
 				size = 176000
 			}
 		}
 	}
 	s:STATE_SLAVONIA = {
+		region_state:DS19 = {
+			create_pop = {
+				culture = south_german
+				size = 20140
+			}
+		}
 		region_state:DS35 = {
 			create_pop = {
 				culture = serb
@@ -724,10 +736,6 @@
 			create_pop = {
 				culture = hungarian
 				size = 16000
-			}
-			create_pop = {
-				culture = south_german
-				size = 20140
 			}
 		}
 	}

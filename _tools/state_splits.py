@@ -1064,8 +1064,9 @@ STATE_SPLITS = {
     },
     "STATE_NORTHERN_TRANSYLVANIA": {
         "sections": {
+            "south_german": {"pocket": [(4682, 975, 2)]},
             "ashkenazi": {"pocket": [(4658, 958, 1)]},
-            "szekely": [(4682, 975), (4690, 985)],                                      # Csik and Udvarhely
+            "szekely": [(4682, 975), (4690, 985), (4675, 965)],                                      # Csik and Udvarhely
             "romanian": [(4634, 943), (4628, 952), (4664, 950), (4650, 930)],
         },
         "pops": {
@@ -1074,6 +1075,7 @@ STATE_SPLITS = {
     },
     "STATE_SOUTHERN_TRANSYLVANIA": {
         "sections": {
+            "south_german": {"pocket": [(4647, 980, 1)]},
             "ashkenazi": {"pocket": [(4635, 974, 1)]},
             "szekely": {"pocket": [(4690, 988, 2)]},                                    # Haromszek
             "romanian": [(4635, 973), (4647, 980), (4620, 970), (4660, 975)],
@@ -1095,17 +1097,18 @@ STATE_SPLITS = {
     },
     "STATE_BANAT": {
         "sections": {
+            "south_german": {"pocket": [(4597, 991, 2)]},
             "hungarian": {"provinces": ["xC381B6", "xF56517", "x15C7D1"]},          # Torontal and Csanad, the north-west
             "serb": {"provinces": ["x90E021", "x1161A0"]},                           # the south-west, towards Pancevo
             "romanian": [(4600, 990)],                                               # Krasso-Szoreny, the east
         },
         "pops": {
-            "south_german": ["hungarian"],      # the Danube Swabians
             "croat": ["serb"],
         },
     },
     "STATE_SLAVONIA": {
         "sections": {
+            "south_german": {"pocket": [(4489, 984, 1)]},
             "serb": {"pocket": [(4542, 995, 2)]},                                       # eastern Slavonia and Srem
             "croat": [(4500, 990)],
         },
@@ -1222,12 +1225,6 @@ STATE_SPLITS = {
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
     # Ashkenazi and East German pockets in the states of the old Russian and Austrian empires where
     # they are at least 1.5% of the pops, sized by that share (states split above have theirs there).
-    "STATE_BOHEMIA": {
-        "sections": {
-            "ashkenazi": {"pocket": [(4468, 859, 1)]},
-            "czech": [(4425, 855)],
-        },
-    },
     "STATE_BREST": {
         "sections": {
             "ashkenazi": {"pocket": [(4634, 793, 2)]},
@@ -1236,8 +1233,12 @@ STATE_SPLITS = {
     },
     "STATE_BUKOVINA": {
         "sections": {
-            "ashkenazi": {"pocket": [(4675, 940, 1)]},
-            "ukrainian": [(4675, 940)],
+            "ukrainian": {"provinces": ["x7E6263", "x31A0A0", "x067DF0"]},           # Czernowitz and the north
+            "romanian": {"provinces": ["x00A7F4", "xFFCCDA"]},                       # Suceava and the south
+        },
+        "pops": {
+            "polish": ["ukrainian"], "ashkenazi": ["ukrainian"],
+            "south_german": ["romanian"], "szekely": ["romanian"], "hungarian": ["romanian"],
         },
     },
     "STATE_CHERSON": {
@@ -1314,6 +1315,7 @@ STATE_SPLITS = {
     },
     "STATE_MORAVIA": {
         "sections": {
+            "south_german": {"pocket": [(4492, 870, 2)]},
             "ashkenazi": {"pocket": [(4484, 885, 1)]},
             "czech": [(4471, 883)],
         },
@@ -1345,6 +1347,7 @@ STATE_SPLITS = {
     },
     "STATE_SLOVAKIA": {
         "sections": {
+            "south_german": {"pocket": [(4537, 899, 2)]},
             "ashkenazi": {"pocket": [(4581, 898, 1)]},
             "slovak": [(4487, 912)],
         },
@@ -1391,6 +1394,305 @@ STATE_SPLITS = {
         "sections": {
             "ashkenazi": {"pocket": [(4605, 855, 1)]},
             "polish": [(4540, 862)],
+        },
+    },
+
+    # ---------------------------------------------------------------- North Africa
+    "STATE_MARRAKECH": {
+        "sections": {
+            "berber": [(3954, 1348), (3960, 1365), (3945, 1375), (3925, 1380)],      # the High Atlas and the Sous
+            "maghrebi": [(3889, 1336), (3916, 1339), (3921, 1319), (3900, 1355)],
+        },
+        "pops": {
+            "bambara": ["maghrebi"], "sephardic": ["maghrebi"],
+        },
+    },
+    "STATE_FEZ": {
+        "sections": {
+            "berber": {"pocket": [(3980, 1315, 2)]},                                  # the Middle Atlas
+            "maghrebi": [(3960, 1290)],
+        },
+    },
+    "STATE_AL_RIF": {
+        "sections": {
+            "berber": {"pocket": [(4005, 1265, 1)]},                                  # the Rif mountains
+            "maghrebi": [(3970, 1262)],
+        },
+    },
+    "STATE_ORAN": {
+        "sections": {
+            "berber": {"pocket": [(4058, 1285, 3)]},                                  # the Tlemcen and Trara hills
+            "maghrebi": [(4090, 1280)],
+        },
+    },
+    "STATE_ALGIERS": {
+        "sections": {
+            "berber": [(4175, 1240), (4190, 1250), (4185, 1265), (4168, 1271), (4195, 1235)],   # Kabylie
+            "maghrebi": [(4130, 1240), (4145, 1235), (4130, 1270), (4145, 1295), (4160, 1310)],  # Algiers, the Mitidja, Titteri
+        },
+    },
+    "STATE_CONSTANTINE": {
+        "sections": {
+            "maghrebi": {"pocket": [(4280, 1250, 5)]},                                # Bone and the coast
+            "berber": [(4230, 1260)],
+        },
+    },
+    "STATE_TUNISIA": {
+        "sections": {
+            "berber": {"pocket": [(4320, 1365, 3)]},                                  # Djerba and the Matmata
+            "maghrebi": [(4310, 1260)],
+        },
+    },
+    "STATE_TRIPOLI": {
+        "sections": {
+            "berber": {"pocket": [(4360, 1360, 5)]},                                  # the Jebel Nafusa
+            "maghrebi": [(4397, 1334), (4370, 1335), (4420, 1340), (4345, 1340)],    # Tripoli and the coast
+            "bedouin": [(4450, 1380), (4500, 1400), (4400, 1400), (4476, 1379), (4320, 1396)],
+        },
+    },
+    "STATE_MATRUH": {
+        "sections": {
+            "berber": {"pocket": [(4692, 1425, 3)]},                                  # Siwa
+            "misri": [(4729, 1376), (4760, 1385), (4775, 1400), (4750, 1420)],       # towards Alexandria
+            "bedouin": [(4667, 1369), (4695, 1366), (4710, 1367), (4700, 1400), (4730, 1450), (4760, 1460)],
+        },
+    },
+    "STATE_SINAI": {
+        "sections": {
+            "misri": [(4860, 1410)],
+        },
+    },
+    # Bedouin pockets in the Sahara and the Sahel, sized by their share of the pops
+    "STATE_INNER_MOROCCO": {
+        "sections": {
+            "bedouin": {"pocket": [(4050, 1400, 3)]},
+            "berber": [(3863, 1437)],
+        },
+    },
+    "STATE_SAHARA": {    # the Chaamba
+        "sections": {
+            "bedouin": {"pocket": [(4170, 1380, 30)]},
+            "berber": [(4049, 1457)],
+        },
+    },
+    "STATE_EAST_SAHARA": {
+        "sections": {
+            "bedouin": {"pocket": [(4300, 1430, 23)]},
+            "tuareg": [(4124, 1606)],
+        },
+    },
+    "STATE_EGYPTIAN_DESERT": {
+        "sections": {
+            "bedouin": {"pocket": [(4700, 1480, 29)]},
+            "misri": [(4832, 1575)],
+        },
+    },
+    "STATE_UPPER_EGYPT": {    # the eastern desert
+        "sections": {
+            "bedouin": {"pocket": [(4895, 1570, 2)]},
+            "misri": [(4844, 1512)],
+        },
+    },
+    "STATE_CHAD": {    # the Baggara and Shuwa Arabs
+        "sections": {
+            "bedouin": {"pocket": [(4560, 1740, 51)]},
+            "teda": [(4477, 1803)],
+        },
+    },
+    "STATE_WADDAI": {
+        "sections": {
+            "bedouin": {"pocket": [(4680, 1810, 6)]},
+            "equatorial_bantu": [(4441, 1843)],
+        },
+    },
+    "STATE_DARFUR": {
+        "sections": {
+            "bedouin": {"pocket": [(4680, 1870, 3)]},
+            "fur": [(4703, 1860)],
+        },
+    },
+    "STATE_ERITREA": {    # the Rashaida
+        "sections": {
+            "bedouin": {"pocket": [(4950, 1700, 2)]},
+            "tigray": [(5002, 1750)],
+        },
+    },
+    "STATE_NORTH_CAMEROON": {    # by Lake Chad
+        "sections": {
+            "bedouin": {"pocket": [(4408, 1874, 1)]},
+            "equatorial_bantu": [(4401, 1889)],
+        },
+    },
+
+    # ---------------------------------------------------------------- Sudan
+    "STATE_DONGOLA": {
+        "sections": {
+            "sudanese": [(4814, 1610), (4790, 1640), (4776, 1649), (4800, 1680), (4830, 1700), (4860, 1694),
+                         (4850, 1720)],                                               # the Nile valley
+            "beja": [(4904, 1667), (4939, 1650), (4920, 1700), (4950, 1620), (4900, 1620)],   # the Red Sea hills
+            "bedouin": [(4700, 1620), (4700, 1680), (4740, 1600), (4740, 1700), (4680, 1650)],  # the desert
+        },
+    },
+    "STATE_KORDOFAN": {
+        "sections": {
+            "sudanese": [(4740, 1760), (4790, 1760), (4740, 1814), (4785, 1813)],     # El Obeid and the north
+            "nuba": [(4767, 1845), (4740, 1850), (4800, 1845)],                       # the Nuba mountains
+            "dinka": [(4785, 1876), (4750, 1875), (4815, 1870)],
+        },
+    },
+    "STATE_BLUE_NILE": {
+        "sections": {
+            "bedouin": {"pocket": [(4900, 1715, 4)]},                                 # the Butana
+            "sudanese": [(4836, 1739), (4866, 1771), (4926, 1740), (4890, 1720), (4850, 1790)],  # Khartoum, the Gezira, Sennar
+            "nuba": [(4880, 1830), (4910, 1800), (4860, 1830)],
+            "dinka": [(4827, 1874), (4850, 1880), (4830, 1850)],                     # the Upper Nile
+        },
+        "pops": {
+            "nuer": ["dinka"], "beja": ["sudanese"], "misri": ["sudanese"],
+        },
+    },
+
+    # ---------------------------------------------------------------- Arabia and Mesopotamia
+    "STATE_HEDJAZ": {
+        "sections": {
+            "yemenite": [(5055, 1692), (5070, 1700), (5040, 1670)],                  # Asir
+            "mashriqi": [(4941, 1441), (4960, 1480), (5002, 1530), (4991, 1590), (4980, 1560), (5001, 1621)],  # Medina, Jeddah, Mecca
+            "bedouin": [(5050, 1480), (5080, 1580), (5100, 1650), (5020, 1450), (5060, 1530)],  # the interior
+        },
+        "pops": {
+            "sudanese": ["mashriqi"], "circassian": ["mashriqi"], "sephardic": ["mashriqi"],
+        },
+    },
+    "STATE_TRANSJORDAN": {
+        "sections": {
+            "mashriqi": [(4910, 1350), (4905, 1370), (4910, 1390)],                  # Ajloun, Salt, Karak
+            "bedouin": [(4930, 1360), (4930, 1385)],
+        },
+    },
+    "STATE_MOSUL": {
+        "sections": {
+            "assyrian": [(5095, 1235), (5090, 1225)],                                # the Nineveh plain
+            "kurdish": [(5110, 1220), (5125, 1235), (5107, 1257), (5122, 1255), (5130, 1270)],
+            "mashriqi": [(5071, 1244), (5065, 1260), (5085, 1270)],                  # Mosul and the Jazira
+        },
+        "pops": {
+            "armenian": ["assyrian"], "sephardic": ["assyrian"],
+            "turkish": ["kurdish"], "circassian": ["kurdish"], "lacustrine_bantu": ["kurdish"],
+            "bedouin": ["mashriqi"],
+        },
+    },
+    "STATE_DEIR_EZ_ZOR": {
+        "sections": {
+            "kurdish": [(4990, 1225), (5015, 1228)],
+            "assyrian": [(5045, 1225), (5055, 1240)],                                # the Khabur
+            "mashriqi": [(5019, 1285), (5000, 1260), (5040, 1265), (4985, 1250)],    # the Euphrates
+        },
+    },
+    "STATE_BASRA": {
+        "sections": {
+            "bedouin": [(5130, 1360), (5135, 1395), (5150, 1420)],                   # the western desert
+            "mashriqi": [(5151, 1379), (5157, 1336), (5175, 1360), (5190, 1400), (5189, 1426)],
+        },
+    },
+    "STATE_YEMEN": {
+        "sections": {
+            "bedouin": {"pocket": [(5280, 1720, 11)]},                               # Hadramawt and Mahra
+            "yemenite": [(5150, 1760)],
+        },
+    },
+
+    # ---------------------------------------------------------------- Europe (second round)
+    "STATE_WEST_SWITZERLAND": {
+        "sections": {
+            "francoprovencal": [(4245, 955), (4255, 965), (4250, 945)],              # Romandy
+            "alemannic": [(4270, 940), (4280, 960), (4265, 930)],
+        },
+    },
+    "STATE_FRANCHE_COMTE": {
+        "sections": {
+            "francoprovencal": {"pocket": [(4245, 960, 1)]},                         # the southern Jura
+            "french": [(4235, 935)],
+        },
+    },
+    "STATE_AUVERGNE_LIMOUSIN": {
+        "sections": {
+            "french": {"pocket": [(4170, 970, 2)]},                                  # the Bourbonnais, the north
+            "occitan": [(4150, 990)],
+        },
+    },
+    "STATE_SOUTH_TYROL": {
+        "sections": {
+            "south_german": {"provinces": ["x039D0F", "xD040E0"]},                    # Bozen and Brixen
+            "north_italian": {"provinces": ["x1120FF", "xD0BF60"]},                   # Trentino
+        },
+    },
+    "STATE_BOHEMIA": {
+        "sections": {
+            "ashkenazi": {"pocket": [(4468, 859, 1)]},
+            # the Sudetenland: the rim on Saxony, Silesia, Bavaria and Austria
+            "south_german": {"provinces": ["x1D6B94", "x400226", "x67FE18", "x716141", "xA40163", "xD286DB",
+                                           "xEE1941", "xF06141", "xF0E041"]},
+            "czech": [(4425, 860)],
+        },
+    },
+    "STATE_HIGHLANDS": {
+        "sections": {
+            "scottish": [(4030, 570), (4040, 560), (4020, 600), (4010, 632)],        # Orkney, Shetland, Caithness, the Moray coast
+            "scottish_gaelic": [(3983, 628), (3966, 620), (3960, 650), (3950, 600), (3980, 600), (3970, 670)],
+        },
+    },
+    "STATE_ULSTER": {
+        "sections": {
+            "scottish": [(3959, 713), (3965, 705), (3962, 725)],                     # Antrim and Down
+            "irish": [(3932, 707), (3923, 723), (3948, 729)],
+        },
+        "pops": {
+            "british": ["scottish"],
+        },
+    },
+    "STATE_DOBRUDJA": {
+        "sections": {
+            "romanian": {"provinces": ["x50F5CB", "x7763F3", "xD9E021", "x7F25CD"]},  # Tulcea, the delta, Constanta
+            "bulgarian": {"provinces": ["x316021", "x940C8D", "xA3D7CE", "xB06121"]}, # Silistra, Dobrich, Balchik
+        },
+        "pops": {
+            "ukrainian": ["romanian"],
+        },
+    },
+    "STATE_BEKES": {
+        "sections": {
+            "south_german": {"pocket": [(4625, 926, 1)]},
+            "romanian": [(4600, 960)],
+        },
+    },
+    "STATE_CENTRAL_HUNGARY": {
+        "sections": {
+            "south_german": {"pocket": [(4577, 910, 2)]},
+            "hungarian": [(4536, 932)],
+        },
+    },
+    "STATE_CROATIA": {
+        "sections": {
+            "south_german": {"pocket": [(4442, 996, 1)]},
+            "croat": [(4459, 980)],
+        },
+    },
+    "STATE_DELVIDEK": {
+        "sections": {
+            "south_german": {"pocket": [(4575, 1004, 2)]},
+            "serb": [(4551, 991)],
+        },
+    },
+    "STATE_SLOVENIA": {
+        "sections": {
+            "south_german": {"pocket": [(4449, 964, 1)]},
+            "slovene": [(4422, 972)],
+        },
+    },
+    "STATE_TRANSDANUBIA": {
+        "sections": {
+            "south_german": {"pocket": [(4506, 960, 3)]},
+            "hungarian": [(4518, 943)],
         },
     },
 }

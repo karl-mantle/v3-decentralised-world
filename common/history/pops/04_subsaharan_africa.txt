@@ -1951,14 +1951,20 @@
 		}
 	}
 	s:STATE_WADDAI = {
+		region_state:DS51 = {
+			create_pop = {
+				culture = bedouin
+				size = 16000
+			}
+			create_pop = {
+				culture = bedouin
+				size = 12000
+			}
+		}
 		region_state:DS72 = {
 			create_pop = {
 				culture = fur
 				size = 108004
-			}
-			create_pop = {
-				culture = bedouin
-				size = 16000
 			}
 			create_pop = {
 				culture = equatorial_bantu
@@ -1987,10 +1993,6 @@
 				size = 8000
 			}
 			create_pop = {
-				culture = bedouin
-				size = 12000
-			}
-			create_pop = {
 				culture = equatorial_bantu
 				size = 14000
 			}
@@ -2002,6 +2004,12 @@
 		}
 	}
 	s:STATE_NORTH_CAMEROON = {
+		region_state:DS51 = {
+			create_pop = {
+				culture = bedouin
+				size = 20000
+			}
+		}
 		region_state:DS72 = {
 			create_pop = {
 				culture = equatorial_bantu
@@ -2014,10 +2022,6 @@
 			create_pop = {
 				culture = fulbe
 				size = 89988
-			}
-			create_pop = {
-				culture = bedouin
-				size = 20000
 			}
 			create_pop = {
 				pop_type = slaves

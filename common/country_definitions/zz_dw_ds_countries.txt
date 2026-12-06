@@ -1885,3 +1885,43 @@ DS237 = {
 	cultures = { aragonese }
 	capital = STATE_ARAGON
 }
+
+DS238 = {
+	color = { 142 137 92 }
+	country_type = decentralized
+	tier = principality
+	cultures = { beja }
+	capital = STATE_DONGOLA
+}
+
+DS239 = {
+	color = { 133 80 160 }
+	country_type = decentralized
+	tier = principality
+	cultures = { nuba }
+	capital = STATE_BLUE_NILE
+}
+
+DS240 = {
+	color = { 87 133 142 }
+	country_type = decentralized
+	tier = principality
+	cultures = { dinka }
+	capital = STATE_KORDOFAN
+}
+
+DS241 = {
+	color = { 115 209 191 }
+	country_type = decentralized
+	tier = principality
+	cultures = { assyrian }
+	capital = STATE_MOSUL
+}
+
+DS242 = {
+	color = { 186 135 59 }
+	country_type = decentralized
+	tier = principality
+	cultures = { scottish_gaelic }
+	capital = STATE_HIGHLANDS
+}

@@ -144,6 +144,31 @@
 		}
 	}
 	s:STATE_YEMEN = {
+		region_state:DS51 = {
+			create_pop = {
+				culture = bedouin
+				religion = sunni
+				size = 48000
+			}
+			create_pop = {
+				culture = bedouin
+				religion = sunni
+				size = 16400
+			}
+			create_pop = {
+				culture = bedouin
+				size = 33000
+			}
+			create_pop = {
+				culture = bedouin
+				size = 39000
+			}
+			create_pop = {
+				culture = bedouin
+				religion = sunni
+				size = 12000
+			}
+		}
 		region_state:DS137 = {
 			create_pop = {
 				pop_type = slaves
@@ -162,11 +187,6 @@
 				size = 221000
 			}
 			create_pop = {
-				culture = bedouin
-				religion = sunni
-				size = 48000
-			}
-			create_pop = {
 				culture = sephardic
 				religion = jewish
 				size = 16000
@@ -176,11 +196,6 @@
 				culture = sudanese
 				religion = animist
 				size = 8200
-			}
-			create_pop = {
-				culture = bedouin
-				religion = sunni
-				size = 16400
 			}
 			create_pop = {
 				culture = yemenite
@@ -198,18 +213,10 @@
 				size = 2000
 			}
 			create_pop = {
-				culture = bedouin
-				size = 33000
-			}
-			create_pop = {
 				pop_type = slaves
 				culture = sudanese
 				religion = animist
 				size = 3200
-			}
-			create_pop = {
-				culture = bedouin
-				size = 39000
 			}
 			create_pop = {
 				pop_type = slaves
@@ -228,11 +235,6 @@
 				size = 8000
 			}
 			create_pop = {
-				culture = bedouin
-				religion = sunni
-				size = 12000
-			}
-			create_pop = {
 				culture = sephardic
 				size = 2000
 			}
@@ -245,12 +247,14 @@
 		}
 	}
 	s:STATE_HEDJAZ = {
-		region_state:DS138 = {
+		region_state:DS137 = {
 			create_pop = {
-				culture = bedouin
+				culture = yemenite
 				religion = sunni
-				size = 142000
+				size = 40600
 			}
+		}
+		region_state:DS138 = {
 			create_pop = {
 				pop_type = slaves
 				culture = sudanese
@@ -268,14 +272,16 @@
 				size = 249200
 			}
 			create_pop = {
-				culture = yemenite
-				religion = sunni
-				size = 40600
-			}
-			create_pop = {
 				culture = sephardic
 				religion = jewish
 				size = 300
+			}
+		}
+		region_state:DS51 = {
+			create_pop = {
+				culture = bedouin
+				religion = sunni
+				size = 142000
 			}
 		}
 	}
@@ -356,16 +362,6 @@
 	s:STATE_TRANSJORDAN = {
 		region_state:DS138 = {
 			create_pop = {
-				culture = bedouin
-				religion = sunni
-				size = 18400
-			}
-			create_pop = {
-				culture = bedouin
-				religion = orthodox
-				size = 800
-			}
-			create_pop = {
 				culture = mashriqi
 				religion = sunni
 				size = 13600
@@ -389,6 +385,18 @@
 				pop_type = slaves
 				culture = lacustrine_bantu
 				size = 300
+			}
+		}
+		region_state:DS51 = {
+			create_pop = {
+				culture = bedouin
+				religion = sunni
+				size = 18400
+			}
+			create_pop = {
+				culture = bedouin
+				religion = orthodox
+				size = 800
 			}
 		}
 	}
@@ -656,11 +664,7 @@
 		}
 	}
 	s:STATE_MOSUL = {
-		region_state:DS139 = {
-			create_pop = {
-				culture = kurdish
-				size = 203004
-			}
+		region_state:DS241 = {
 			create_pop = {
 				culture = assyrian
 				religion = oriental_orthodox
@@ -672,21 +676,18 @@
 				size = 7000
 			}
 			create_pop = {
-				culture = mashriqi
-				religion = sunni
-				size = 194296
+				culture = sephardic
+				size = 4200
+			}
+		}
+		region_state:DS139 = {
+			create_pop = {
+				culture = kurdish
+				size = 203004
 			}
 			create_pop = {
 				culture = turkish
 				size = 112804
-			}
-			create_pop = {
-				culture = bedouin
-				size = 16000
-			}
-			create_pop = {
-				culture = sephardic
-				size = 4200
 			}
 			create_pop = {
 				pop_type = slaves
@@ -699,22 +700,37 @@
 				size = 1300
 			}
 		}
-	}
-	s:STATE_DEIR_EZ_ZOR = {
 		region_state:DS138 = {
 			create_pop = {
 				culture = mashriqi
 				religion = sunni
-				size = 144000
+				size = 194296
 			}
+			create_pop = {
+				culture = bedouin
+				size = 16000
+			}
+		}
+	}
+	s:STATE_DEIR_EZ_ZOR = {
+		region_state:DS139 = {
+			create_pop = {
+				culture = kurdish
+				size = 49600
+			}
+		}
+		region_state:DS241 = {
 			create_pop = {
 				culture = assyrian
 				religion = oriental_orthodox
 				size = 43996
 			}
+		}
+		region_state:DS138 = {
 			create_pop = {
-				culture = kurdish
-				size = 49600
+				culture = mashriqi
+				religion = sunni
+				size = 144000
 			}
 			create_pop = {
 				culture = bedouin
@@ -733,6 +749,17 @@
 		}
 	}
 	s:STATE_BASRA = {
+		region_state:DS51 = {
+			create_pop = {
+				culture = bedouin
+				size = 71996
+			}
+			create_pop = {
+				culture = bedouin
+				religion = shiite
+				size = 52004
+			}
+		}
 		region_state:DS138 = {
 			create_pop = {
 				culture = mashriqi
@@ -742,15 +769,6 @@
 				culture = mashriqi
 				religion = sunni
 				size = 13404
-			}
-			create_pop = {
-				culture = bedouin
-				size = 71996
-			}
-			create_pop = {
-				culture = bedouin
-				religion = shiite
-				size = 52004
 			}
 			create_pop = {
 				pop_type = slaves

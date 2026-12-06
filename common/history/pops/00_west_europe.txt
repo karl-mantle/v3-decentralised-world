@@ -255,6 +255,8 @@
 				culture = scottish
 				size = 434886
 			}
+		}
+		region_state:DS242 = {
 			create_pop = {
 				culture = scottish_gaelic
 				size = 237510
@@ -335,16 +337,11 @@
 		}
 	}
 	s:STATE_ULSTER = {
-		region_state:DS10 = {
+		region_state:DS09 = {
 			create_pop = {
 				culture = scottish
 				pop_type = aristocrats
 				size = 15000
-			}
-			create_pop = {
-				culture = irish
-				pop_type = aristocrats
-				size = 10000
 			}
 			create_pop = {
 				culture = scottish
@@ -372,6 +369,21 @@
 				size = 20000
 			}
 			create_pop = {
+				culture = british
+				size = 385111
+			}
+			create_pop = {
+				culture = scottish
+				size = 510084
+			}
+		}
+		region_state:DS10 = {
+			create_pop = {
+				culture = irish
+				pop_type = aristocrats
+				size = 10000
+			}
+			create_pop = {
 				culture = irish
 				pop_type = soldiers
 				size = 25000
@@ -381,17 +393,9 @@
 				size = 1173122
 			}
 			create_pop = {
-				culture = british
-				size = 385111
-			}
-			create_pop = {
 				culture = irish
 				religion = protestant
 				size = 71843
-			}
-			create_pop = {
-				culture = scottish
-				size = 510084
 			}
 			create_pop = {
 				culture = irish
@@ -765,14 +769,16 @@
 		}
 	}
 	s:STATE_AUVERGNE_LIMOUSIN = {
+		region_state:DS11 = {
+			create_pop = {
+				culture = french
+				size = 369270
+			}
+		}
 		region_state:DS12 = {
 			create_pop = {
 				culture = occitan
 				size = 1949056
-			}
-			create_pop = {
-				culture = french
-				size = 369270
 			}
 			create_pop = {
 				culture = occitan
@@ -866,6 +872,12 @@
 		}
 	}
 	s:STATE_FRANCHE_COMTE = {
+		region_state:DS13 = {
+			create_pop = {
+				culture = francoprovencal
+				size = 121924
+			}
+		}
 		region_state:DS11 = {
 			create_pop = {
 				culture = french
@@ -875,10 +887,6 @@
 				culture = french
 				religion = protestant
 				size = 40722
-			}
-			create_pop = {
-				culture = francoprovencal
-				size = 121924
 			}
 			create_pop = {
 				culture = ashkenazi
@@ -1165,11 +1173,13 @@
 				size = 25996
 			}
 		}
-		region_state:DS20 = {
+		region_state:DS19 = {
 			create_pop = {
 				culture = south_german
 				size = 1499608
 			}
+		}
+		region_state:DS20 = {
 			create_pop = {
 				culture = czech
 				religion = catholic
@@ -1196,6 +1206,17 @@
 		}
 	}
 	s:STATE_MORAVIA = {
+		region_state:DS19 = {
+			create_pop = {
+				culture = south_german
+				size = 10000
+				pop_type = aristocrats
+			}
+			create_pop = {
+				culture = south_german
+				size = 470408
+			}
+		}
 		region_state:DS234 = {
 			create_pop = {
 				culture = ashkenazi
@@ -1220,11 +1241,6 @@
 		}
 		region_state:DS20 = {
 			create_pop = {
-				culture = south_german
-				size = 10000
-				pop_type = aristocrats
-			}
-			create_pop = {
 				culture = czech
 				size = 3500
 				pop_type = aristocrats
@@ -1246,10 +1262,6 @@
 				religion = catholic
 				pop_type = clerks
 				size = 5000
-			}
-			create_pop = {
-				culture = south_german
-				size = 470408
 			}
 			create_pop = {
 				culture = czech
@@ -1307,11 +1319,13 @@
 		}
 	}
 	s:STATE_SOUTH_TYROL = {
-		region_state:DS21 = {
+		region_state:DS19 = {
 			create_pop = {
 				culture = south_german
 				size = 183000
 			}
+		}
+		region_state:DS21 = {
 			create_pop = {
 				culture = north_italian
 				size = 308000
@@ -1382,7 +1396,7 @@
 		}
 	}
 	s:STATE_WEST_SWITZERLAND = {
-		region_state:DS14 = {
+		region_state:DS13 = {
 			create_pop = {
 				culture = francoprovencal
 				size = 129756
@@ -1392,6 +1406,8 @@
 				religion = protestant
 				size = 283138
 			}
+		}
+		region_state:DS14 = {
 			create_pop = {
 				culture = alemannic
 				size = 451436
