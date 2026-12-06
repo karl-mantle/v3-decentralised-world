@@ -261,34 +261,70 @@ ds_states = sorted((s for s in new_owners if new_owners[s].get("@DS")),
                    key=lambda s: regions.get(s, {}).get("id", 99999))
 majority = {s: c.most_common(1)[0][0] for s, c in state_culture_pops.items() if c}
 
-# split states (state_splits.py): each province goes to the culture of its nearest anchor
-centroid = {}
-with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "province_centroids.csv")) as fh:
+# split states (state_splits.py). A section is a list of anchors, or a dict with any of:
+# anchors, provinces, releasable (a tag in country_creation listing provinces), hub_ring (the
+# state's hub provinces and their neighbours). Fixed provinces are taken first, in section
+# order; every other province goes to the section with the nearest anchor.
+TOOLS = os.path.dirname(os.path.abspath(__file__))
+centroid, adjacent = {}, collections.defaultdict(set)
+with open(os.path.join(TOOLS, "province_centroids.csv")) as fh:
     for line in fh.read().split("\n")[1:]:
         if line:
             pid, x, y, _n = line.split(",")
             centroid[pid] = (int(x), int(y))
+with open(os.path.join(TOOLS, "province_adjacency.csv")) as fh:
+    for line in fh.read().split("\n")[1:]:
+        if line:
+            a, b = line.split(",")
+            adjacent[a].add(b)
+            adjacent[b].add(a)
+releasable_provs = {}
+for f in glob.glob(os.path.join(C, "country_creation", "*.txt")):
+    for k, b in blocks(strip_comments(read(f))):
+        pv = re.search(r"\bprovinces\s*=\s*\{([^}]*)\}", b)
+        if pv:
+            releasable_provs[k] = [norm(x) for x in pv.group(1).split()]
+
+
+def section_spec(v):
+    return v if isinstance(v, dict) else {"anchors": v}
+
+
 ds_sections = {}     # state -> OrderedDict(culture -> provs)
 for s in ds_states:
     sp = STATE_SPLITS.get(s)
     if not sp:
         ds_sections[s] = {majority.get(s) or (states[s]["homeland"] or ["british"])[0]: new_owners[s]["@DS"]}
         continue
-    anchors = [(c, a) for c, al in sp["sections"].items() for a in al]
+    free = list(new_owners[s]["@DS"])
     sec = collections.OrderedDict((c, []) for c in sp["sections"])
-    for pv in new_owners[s]["@DS"]:
+    for c, v in sp["sections"].items():
+        v = section_spec(v)
+        fixed = set(norm(x) for x in v.get("provinces", []))
+        if v.get("releasable"):
+            fixed |= set(releasable_provs[v["releasable"]])
+        if v.get("hub_ring"):
+            hubs = set(regions[s]["hubs"])
+            fixed |= hubs | set(n for h in hubs for n in adjacent[h])
+        sec[c] += [pv for pv in free if pv in fixed]
+        free = [pv for pv in free if pv not in fixed]
+    anchors = [(c, a) for c, v in sp["sections"].items() for a in section_spec(v).get("anchors", [])]
+    assert anchors or not free, "state_splits.py: %s has provinces left but no anchors" % s
+    for pv in free:
         x, y = centroid[pv]
         sec[min(anchors, key=lambda ca: (x - ca[1][0]) ** 2 + (y - ca[1][1]) ** 2)[0]].append(pv)
     ds_sections[s] = collections.OrderedDict((c, pv) for c, pv in sec.items() if pv)
 for s in STATE_SPLITS:
     assert s in ds_sections, "state_splits.py: %s is not a Class 3 state" % s
 
-# tags are numbered by the first state a culture is the majority of; cultures that only own
-# split sections come after, so adding a split doesn't renumber existing tags
-ds_cultures = list(dict.fromkeys(c for s in ds_states for c in ds_sections[s]
-                                 if s not in STATE_SPLITS or c == majority.get(s)))
-ds_cultures += [c for s in ds_states for c in ds_sections[s] if c not in ds_cultures]
-ds_of_culture = {c: "%s%0*d" % (DS_PREFIX, DS_DIGITS, i + 1) for i, c in enumerate(ds_cultures)}
+# tag numbers stay stable: cultures are numbered by the first state they are the vanilla majority
+# of (whether or not they still own land), then cultures that only own split sections. A culture
+# left with no land (e.g. split away everywhere) gets no tag, leaving a gap in the numbering.
+numbering = list(dict.fromkeys(majority.get(s) or (states[s]["homeland"] or ["british"])[0] for s in ds_states))
+numbering = list(dict.fromkeys(numbering + [c for s in ds_states for c in ds_sections[s]]))
+ds_of_culture = {c: "%s%0*d" % (DS_PREFIX, DS_DIGITS, i + 1) for i, c in enumerate(numbering)}
+landed = set(c for s in ds_states for c in ds_sections[s])
+ds_cultures = [c for c in numbering if c in landed]
 ds_tags = [ds_of_culture[c] for c in ds_cultures]
 ds_info = {ds_of_culture[c]: dict(culture=c, states=[s for s in ds_states if c in ds_sections[s]])
            for c in ds_cultures}
@@ -303,11 +339,15 @@ for s, no in new_owners.items():
 
 
 def ds_targets(s, culture):
-    """[(Class 3 tag, share)] that a state's pops of this culture go to."""
+    """[(Class 3 tag, share)] that a state's pops of this culture go to. In a split state a
+    culture goes to the sections its `pops` entry lists, else its own section, else the `*`
+    entry, else the majority culture's section, else all sections; shares are by province count."""
     sec = ds_sections[s]
     if len(sec) == 1:
         return [(ds_of_culture[next(iter(sec))], 1.0)]
-    to = STATE_SPLITS[s].get("pops", {}).get(culture) or ([culture] if culture in sec else list(sec))
+    pm = STATE_SPLITS[s].get("pops", {})
+    to = pm.get(culture) or ([culture] if culture in sec else None) or pm.get("*") or \
+        ([majority[s]] if majority.get(s) in sec else list(sec))
     to = [c for c in to if c in sec] or list(sec)
     n = sum(len(sec[c]) for c in to)
     return [(ds_of_culture[c], len(sec[c]) / n) for c in to]

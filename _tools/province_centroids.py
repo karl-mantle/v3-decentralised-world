@@ -1,4 +1,5 @@
-"""Write _tools/province_centroids.csv: province id -> centre (x, y) in provinces.png pixels, and size.
+"""Write _tools/province_centroids.csv (province id -> centre (x, y) in provinces.png pixels, and size)
+and _tools/province_adjacency.csv (pairs of neighbouring provinces).
 
 The generator reads the CSV (stdlib only) to split states geographically. Rerun this only if
 the game's map changes. Needs Pillow and numpy (the _tools/.venv Python has them):
@@ -24,3 +25,16 @@ with open(out, "w", newline="\n") as f:
     for i, x, y, c in zip(ids, xs, ys, n):
         f.write("x%06X,%d,%d,%d\n" % (i, round(x), round(y), c))
 print("%d provinces, map %dx%d -> %s" % (len(ids), w, h, out))
+
+# neighbouring provinces (sharing a pixel edge) -> _tools/province_adjacency.csv
+pairs = set()
+for a, b in ((key[:, 1:], key[:, :-1]), (key[1:, :], key[:-1, :])):
+    m = a != b
+    lo, hi = np.minimum(a[m], b[m]), np.maximum(a[m], b[m])
+    pairs |= set(zip(*np.unique(np.stack([lo, hi]), axis=1).tolist()))
+out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "province_adjacency.csv")
+with open(out, "w", newline="\n") as f:
+    f.write("a,b\n")
+    for x, y in sorted(pairs):
+        f.write("x%06X,x%06X\n" % (x, y))
+print("%d adjacent pairs -> %s" % (len(pairs), out))

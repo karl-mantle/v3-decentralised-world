@@ -563,11 +563,6 @@ DS113 = {
 	color1 = hsv360 { 154 64 67 }
 }
 
-DS114 = {
-	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 21 69 78 }
-}
-
 DS115 = {
 	pattern = "pattern_solid.tga"
 	color1 = hsv360 { 358 52 78 }

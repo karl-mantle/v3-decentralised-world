@@ -827,7 +827,7 @@ DS104 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { salish }
-	capital = STATE_OREGON
+	capital = STATE_BRITISH_COLUMBIA
 }
 
 DS105 = {
@@ -900,14 +900,6 @@ DS113 = {
 	tier = principality
 	cultures = { cree }
 	capital = STATE_ONTARIO
-}
-
-DS114 = {
-	color = { 200 111 62 }
-	country_type = decentralized
-	tier = principality
-	cultures = { metis }
-	capital = STATE_MANITOBA
 }
 
 DS115 = {
@@ -1747,7 +1739,7 @@ DS219 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { iroquoian }
-	capital = STATE_ONTARIO
+	capital = STATE_NEW_YORK
 }
 
 DS220 = {
