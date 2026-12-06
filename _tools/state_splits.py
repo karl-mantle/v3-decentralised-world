@@ -8,13 +8,15 @@ sections: culture -> anchor points (x, y) in provinces.png pixels (see province_
         provinces   fixed provinces ("x1A2B3C")
         releasable  a tag in country_creation that lists provinces: its provinces in this state
         hub_ring    True: the state's hubs (city, port, farm, mine, wood) and their neighbours
-    Fixed provinces (provinces, releasable, hub_ring) are taken first, in section order. Every
+        pocket      [(x, y, n)]: the n provinces nearest each point (a small enclave)
+    Fixed provinces (provinces, releasable, hub_ring, pocket) are taken first, in section order. Every
     other province goes to the culture of its nearest anchor; add anchors to shape a section.
     The culture's Class 3 tag gets that land (a tag is created if the culture isn't the
     majority anywhere). A Class 1/2 capital province in the state stays theirs.
 pops: vanilla pop culture -> section culture(s) its pops move to, split by province count.
     A culture not listed goes to its own section if it has one, else to the "*" entry if
     given, else to the vanilla majority culture's section, else spread over all sections.
+    A dict instead of a list gives the shares: {"afro_american": 0.8, "dixie": 0.2}.
 convert: vanilla pop culture -> culture it becomes in this state (before pops are placed).
 
 To check a split, regenerate and then render it (writes _previews/<STATE>.png):
@@ -126,6 +128,331 @@ STATE_SPLITS = {
             "anglo_canadian": {"hub_ring": True},
             "salish": [(1180, 860), (1230, 830), (1280, 850), (1150, 810)],     # coast, Fraser, southern interior
             "athabaskan": [(1100, 600), (1200, 600), (1250, 700), (1150, 700), (1300, 780)],
+        },
+    },
+
+    # ---------------------------------------------------------------- the American West
+    "STATE_WASHINGTON": {
+        "sections": {
+            # Puget Sound, the coast and the lower Columbia, west of the Cascades
+            "salish": [(1309, 931), (1296, 948), (1275, 951), (1304, 897), (1274, 925), (1321, 934),
+                       (1303, 985), (1319, 971), (1327, 905)],
+            # the Columbia plateau: Yakama, Spokane, Walla Walla, Okanogan
+            "nez_perce": [(1353, 934), (1351, 960), (1422, 930), (1401, 975), (1371, 908)],
+        },
+        "pops": {
+            "yankee": ["salish"],                # Fort Vancouver and the Puget Sound settlers
+        },
+    },
+    "STATE_OREGON": {
+        "sections": {
+            "yankee": {"pocket": [(1303, 995, 3)]},  # Oregon City and the lower Willamette
+            "salish": [(1301, 991), (1294, 1008), (1292, 1032), (1271, 1019), (1286, 1055), (1297, 1080),
+                       (1275, 971)],
+            # east of the Cascades: the Great Basin and the Blue Mountains
+            "paiute": [(1386, 1044), (1322, 1083), (1357, 1083), (1433, 1033), (1391, 986), (1334, 1032),
+                       (1335, 988)],
+        },
+        "pops": {
+            "nez_perce": ["paiute"],             # the Wallowa country, north-east
+        },
+    },
+    "STATE_IDAHO": {
+        "sections": {
+            # the panhandle, the Clearwater and the Salmon River country
+            "nez_perce": [(1432, 966), (1435, 928), (1452, 980), (1467, 1000), (1453, 1008), (1503, 1000)],
+            # the Snake River plain (Shoshone-Bannock and Northern Paiute)
+            "paiute": [(1451, 1044), (1492, 1073), (1537, 1065), (1547, 1048), (1495, 1042)],
+        },
+        "pops": {
+            "yankee": ["paiute"],                # the Oregon Trail, south
+            "anglo_canadian": ["nez_perce"],     # Hudson's Bay posts, north
+        },
+    },
+    "STATE_MONTANA": {
+        "sections": {
+            "salish": [(1500, 952), (1497, 926), (1498, 972), (1492, 914)],          # Flathead, Bitterroot
+            "siouan": [(1546, 960), (1561, 935), (1626, 984), (1604, 948), (1596, 904), (1569, 987),
+                       (1533, 1000)],                                                # Blackfoot and Crow
+            "dakota": [(1691, 918), (1685, 967), (1696, 995)],                       # Fort Peck, Powder River
+        },
+    },
+    "STATE_WYOMING": {
+        "sections": {
+            "salish": {"pocket": [(1579, 1025, 5)]},                                  # Yellowstone
+            "paiute": [(1623, 1067), (1612, 1100), (1572, 1109), (1582, 1094), (1597, 1065)],  # Shoshone
+            "siouan": [(1677, 1066), (1661, 1012), (1712, 1113), (1614, 1020), (1658, 1095), (1695, 1026)],
+        },
+    },
+    "STATE_NORTH_DAKOTA": {
+        "sections": {
+            # Mandan, Hidatsa and Arikara on the upper Missouri, Assiniboine to the north-west
+            "siouan": [(1798, 956), (1763, 933), (1734, 917), (1753, 953), (1740, 973), (1785, 915)],
+            "dakota": [(1845, 954), (1887, 954), (1839, 919), (1881, 925)],
+        },
+    },
+    "STATE_NEBRASKA": {
+        "sections": {
+            "caddoan": [(1859, 1120), (1879, 1106), (1841, 1125), (1857, 1128), (1830, 1106)],  # Pawnee, Platte and Loup
+            "siouan": [(1910, 1110), (1895, 1122), (1914, 1126), (1880, 1074), (1879, 1090)],   # Omaha, Ponca, Otoe
+            "dakota": [(1737, 1093), (1752, 1068), (1807, 1066), (1803, 1114), (1782, 1114), (1808, 1138)],  # Lakota
+        },
+    },
+    "STATE_KANSAS": {
+        "sections": {
+            # Kansa and Osage in the east, the plains to the north-west
+            "siouan": [(1918, 1169), (1939, 1168), (1901, 1179), (1928, 1214), (1899, 1165), (1874, 1155),
+                       (1876, 1174), (1838, 1173), (1783, 1161)],
+            # Wichita on the Arkansas River and the south-west
+            "caddoan": [(1883, 1204), (1822, 1203), (1802, 1221), (1851, 1206), (1802, 1197)],
+        },
+    },
+    "STATE_MINNESOTA": {
+        "sections": {
+            "algonquian": [(1991, 958), (1928, 937), (1959, 974), (1926, 926), (1960, 906), (2030, 931),
+                           (1946, 970), (1907, 898)],                                # Ojibwe north woods
+            "dakota": [(1968, 1009), (1953, 1031), (1902, 1035), (1887, 954), (1947, 992), (1928, 1004),
+                       (1986, 1036), (1919, 982)],                                   # the south and the prairie
+        },
+    },
+    "STATE_WISCONSIN": {
+        "sections": {
+            "yankee": [(2089, 1063), (2056, 1062), (2085, 1023), (2065, 1072), (2015, 1042), (2017, 1062),
+                       (2075, 1037)],
+            "algonquian": [(1992, 960), (2041, 981), (2049, 1010), (2007, 1014), (2071, 1012), (2018, 964),
+                           (2053, 992), (2006, 980)],                                # Ojibwe and Menominee
+        },
+    },
+    "STATE_MICHIGAN": {
+        "sections": {
+            "yankee": [(2197, 1083), (2163, 1072), (2138, 1066), (2141, 1084), (2175, 1053), (2210, 1066),
+                       (2176, 1048), (2125, 1058)],                                  # the southern Lower Peninsula
+            "algonquian": [(2137, 1016), (2185, 1008), (2158, 986), (2095, 966), (2162, 968), (2104, 988),
+                           (2069, 950), (2082, 986), (2143, 1030), (2120, 1038)],    # the north and the Upper Peninsula
+        },
+        "pops": {
+            "siouan": ["algonquian"],
+        },
+    },
+    "STATE_IOWA": {
+        "sections": {
+            "dakota": [(1901, 1077), (1929, 1052), (1950, 1077), (1927, 1073), (1924, 1090)],  # the north-west
+            "yankee": [(1964, 1101), (2031, 1104), (2028, 1077), (2010, 1100), (2020, 1123), (1914, 1110),
+                       (1971, 1059), (1991, 1118), (1991, 1077), (1947, 1116), (2002, 1055)],
+        },
+        "pops": {
+            "algonquian": ["dakota"],            # Sauk and Meskwaki
+        },
+    },
+    "STATE_UTAH": {
+        "sections": {
+            "navajo": [(1592, 1222), (1604, 1214), (1606, 1206)],                    # the San Juan country
+            "paiute": [(1551, 1122), (1537, 1220), (1557, 1202), (1606, 1131), (1605, 1181)],  # Ute and Paiute
+        },
+    },
+    "STATE_CALIFORNIA": {
+        "sections": {
+            "mexican": {"pocket": [(1402, 1297, 8)]},                                 # Los Angeles and the missions
+            "hokan": [(1307, 1202)],
+        },
+    },
+    "STATE_ARIZONA": {
+        "sections": {
+            "pueblo": {"pocket": [(1580, 1251, 3)]},                                  # the Hopi mesas
+            "navajo": [(1616, 1256), (1566, 1245), (1604, 1243), (1588, 1229), (1590, 1275)],
+            "apache": [(1594, 1302), (1582, 1314), (1608, 1347), (1563, 1292)],
+            "oodham": [(1569, 1343), (1549, 1315), (1548, 1350), (1526, 1338), (1486, 1330)],  # with Yuma
+            "paiute": [(1525, 1229), (1501, 1268), (1532, 1242), (1494, 1294), (1536, 1284)],  # Paiute, Hualapai, Yavapai
+        },
+        "pops": {
+            "mexican": ["oodham"],               # Tucson and Tubac
+        },
+    },
+    "STATE_NEW_MEXICO": {
+        "sections": {
+            "mexican": {"pocket": [(1668, 1280, 6)]},                                 # Albuquerque to Socorro
+            "pueblo": [(1687, 1255), (1695, 1237), (1649, 1273), (1620, 1271), (1703, 1258)],
+            "navajo": [(1635, 1229), (1623, 1259), (1636, 1255), (1672, 1224)],
+            "apache": [(1690, 1319), (1634, 1325), (1643, 1341), (1666, 1340), (1718, 1313), (1725, 1337),
+                       (1663, 1232)],                                                # Mescalero, Gila, Jicarilla
+            "siouan": [(1749, 1288), (1738, 1268), (1722, 1224)],                    # the eastern plains
+        },
+        "pops": {
+            "paiute": ["navajo"],                # the Ute border
+        },
+    },
+    "STATE_COLORADO": {
+        "sections": {
+            "paiute": [(1627, 1168), (1643, 1215), (1664, 1181), (1666, 1130), (1650, 1130), (1679, 1163)],  # Ute
+            "apache": [(1720, 1217), (1688, 1209)],                                   # Jicarilla, San Luis valley
+            "siouan": [(1708, 1150), (1706, 1128), (1718, 1189), (1738, 1163), (1763, 1194), (1749, 1127)],  # Cheyenne, Arapaho
+        },
+        "pops": {
+            "mexican": ["apache"],
+            "yankee": ["siouan"],
+        },
+    },
+    "STATE_TEXAS": {
+        "sections": {
+            "mexican": {"pocket": [(1854, 1409, 6)]},                                 # San Antonio de Bexar
+            # Austin's colony and east Texas: the Brazos, Colorado and Trinity, Galveston to Nacogdoches
+            "dixie": [(1942, 1357), (1924, 1364), (1922, 1378), (1925, 1401), (1920, 1418), (1909, 1400),
+                      (1872, 1389), (1954, 1393), (1887, 1423)],
+            "caddoan": [(1928, 1339), (1956, 1312), (1923, 1306), (1894, 1328), (1887, 1318), (1882, 1329),
+                        (1886, 1358)],                                               # Caddo and Wichita
+            "siouan": [(1856, 1300)],                                                 # the Red River
+            "comanche": [(1779, 1308), (1780, 1268), (1827, 1336), (1811, 1360), (1773, 1347), (1817, 1287),
+                         (1844, 1354)],                                              # Comancheria
+            "apache": [(1746, 1412), (1799, 1410), (1824, 1414), (1840, 1394), (1829, 1454), (1873, 1490)],  # Lipan
+            "oodham": [(1672, 1353), (1741, 1361), (1755, 1374), (1736, 1387)],      # the Trans-Pecos
+        },
+        "pops": {
+            "afro_american": ["dixie"],
+        },
+    },
+    "STATE_OKLAHOMA": {
+        "sections": {
+            "cherokee": [(1936, 1250), (1927, 1254), (1913, 1244), (1918, 1275), (1903, 1298), (1897, 1279),
+                         (1939, 1300)],                                              # the Five Tribes, east
+            "siouan": [(1905, 1231), (1888, 1230), (1836, 1237), (1789, 1230), (1765, 1229), (1836, 1263),
+                       (1870, 1237)],                                                # Osage, Ponca, the western plains
+            "caddoan": [(1862, 1271), (1858, 1283), (1837, 1282), (1868, 1285)],     # Wichita and Caddo
+        },
+        "pops": {
+            "afro_american": ["cherokee"],
+        },
+    },
+
+    # ---------------------------------------------------------------- the border states and the South
+    "STATE_MISSOURI": {
+        "sections": {
+            # north of the Missouri, St Louis and Hermann
+            "yankee": [(2042, 1180), (2015, 1152), (1988, 1139), (1937, 1150), (1966, 1149), (1944, 1168),
+                       (2014, 1178)],
+            # Little Dixie, the Ozarks and the Bootheel
+            "dixie": [(1986, 1167), (1994, 1172), (1998, 1182), (1974, 1178), (1973, 1217), (1946, 1220),
+                      (2007, 1198), (2058, 1215), (2054, 1238)],
+        },
+        "pops": {
+            "afro_american": ["dixie"],
+            "cajun": ["dixie"],
+        },
+    },
+    "STATE_KENTUCKY": {
+        "sections": {
+            # the Ohio River towns: Louisville, Covington, Maysville, Owensboro, Ashland
+            "yankee": [(2141, 1191), (2168, 1169), (2185, 1181), (2111, 1203), (2100, 1201), (2209, 1185),
+                       (2122, 1197), (2132, 1195), (2150, 1186), (2158, 1180), (2176, 1175)],
+            # the Bluegrass, the Pennyroyal, the Purchase and Appalachia
+            "dixie": [(2169, 1198), (2126, 1223), (2078, 1221), (2103, 1226), (2198, 1217),
+                      (2167, 1221)],
+        },
+        "pops": {
+            "afro_american": ["dixie"],
+        },
+    },
+    # The Black Belt: one band of Afro-American land from Southside Virginia through the Carolina
+    # and Georgia plantation country, the Alabama Black Belt and the Mississippi Delta, to the
+    # Arkansas and Louisiana river country (and Middle Florida). Most Afro-Americans move there.
+    "STATE_VIRGINIA": {
+        "sections": {
+            "afro_american": [(2325, 1219), (2343, 1232), (2310, 1231), (2303, 1216), (2282, 1234),
+                              (2341, 1217), (2324, 1210)],                           # Tidewater and Southside
+            "dixie": [(2332, 1178), (2323, 1191), (2301, 1197), (2287, 1213), (2270, 1217), (2225, 1231),
+                      (2307, 1168)],
+        },
+        "pops": {
+            "afro_american": {"afro_american": 0.8, "dixie": 0.2},
+        },
+    },
+    "STATE_NORTH_CAROLINA": {
+        "sections": {
+            "afro_american": [(2322, 1242), (2310, 1239), (2324, 1252), (2344, 1248), (2335, 1272),
+                              (2316, 1294), (2294, 1273)],                           # the coastal plain
+            "dixie": [(2299, 1255), (2274, 1247), (2251, 1268), (2213, 1259)],       # Piedmont and mountains
+        },
+        "pops": {
+            "afro_american": {"afro_american": 0.8, "dixie": 0.2},
+        },
+    },
+    "STATE_SOUTH_CAROLINA": {
+        "sections": {
+            "afro_american": [(2272, 1329), (2256, 1337), (2251, 1311), (2247, 1299), (2286, 1315),
+                              (2263, 1301), (2275, 1294), (2227, 1304)],             # Lowcountry and Midlands
+            "dixie": [(2217, 1278), (2227, 1275), (2211, 1286), (2247, 1276), (2217, 1294)],  # the Upcountry
+        },
+        "pops": {
+            "afro_american": {"afro_american": 0.8, "dixie": 0.2},
+            "cherokee": ["dixie"],
+        },
+    },
+    "STATE_GEORGIA": {
+        "sections": {
+            "afro_american": [(2227, 1312), (2209, 1305), (2199, 1321), (2190, 1327), (2177, 1346),
+                              (2178, 1358), (2160, 1336), (2159, 1322), (2182, 1375), (2246, 1346)],
+            "dixie": [(2173, 1305), (2195, 1300), (2156, 1292), (2160, 1279), (2218, 1367), (2198, 1376),
+                      (2206, 1335), (2231, 1337), (2237, 1368)],                     # north Georgia and the wiregrass
+        },
+        "pops": {
+            "afro_american": {"afro_american": 0.8, "dixie": 0.2},
+        },
+    },
+    "STATE_ALABAMA": {
+        "sections": {
+            "afro_american": [(2130, 1338), (2114, 1338), (2096, 1335), (2156, 1350), (2144, 1337),
+                              (2088, 1333), (2151, 1332)],                           # the Black Belt
+            "dixie": [(2119, 1310), (2124, 1280), (2091, 1379), (2151, 1366), (2102, 1318), (2137, 1298),
+                      (2099, 1278), (2141, 1307), (2126, 1364)],
+        },
+        "pops": {
+            "afro_american": {"afro_american": 0.8, "dixie": 0.2},
+        },
+    },
+    "STATE_MISSISSIPPI": {
+        "sections": {
+            # the black prairie, across the middle to the Delta and the river down to Natchez
+            "afro_american": [(2083, 1311), (2080, 1320), (2074, 1312), (2057, 1321), (2047, 1332),
+                              (2039, 1327), (2043, 1340), (2043, 1310), (2035, 1293), (2024, 1313),
+                              (2028, 1339), (2016, 1358), (2018, 1369), (2039, 1281)],
+            "dixie": [(2077, 1292), (2058, 1289), (2077, 1339), (2063, 1363), (2067, 1386)],
+        },
+        "pops": {
+            "afro_american": {"afro_american": 0.8, "dixie": 0.2},
+        },
+    },
+    "STATE_ARKANSAS": {
+        "sections": {
+            "cherokee": [(1954, 1246), (1949, 1263), (1977, 1266), (1978, 1242)],    # the Arkansas valley, north-west
+            "afro_american": [(2034, 1285), (2019, 1315), (2013, 1286), (2003, 1292), (2043, 1270),
+                              (2007, 1307)],                                         # the Delta
+            "dixie": [(1996, 1279), (2032, 1252), (1988, 1318), (1957, 1312), (1979, 1286), (2011, 1254)],
+        },
+        "pops": {
+            "afro_american": {"afro_american": 0.8, "dixie": 0.2},
+            "cajun": ["dixie"],
+        },
+    },
+    "STATE_LOUISIANA": {
+        "sections": {
+            # New Orleans, the lower river and the bayous west to Acadiana
+            "cajun": [(2045, 1396), (2030, 1405), (2028, 1400), (2056, 1409), (2001, 1390), (2000, 1383)],
+            "afro_american": [(2021, 1328), (2018, 1350), (2010, 1340)],             # the north-east river parishes
+            "dixie": [(1963, 1335), (1992, 1364), (2000, 1335), (1978, 1353), (1988, 1335), (2020, 1384),
+                      (2052, 1389), (2037, 1383), (1974, 1390)],
+        },
+        "pops": {
+            "afro_american": {"afro_american": 0.6, "dixie": 0.4},
+            "afro_antillean": ["cajun"],
+        },
+    },
+    "STATE_FLORIDA": {
+        "sections": {
+            "muskogean": {"provinces": ["xF41CC0", "x7FA347", "x3CDD1A", "x552AD8", "xE740E5"]},  # vanilla Seminole (SML)
+            "afro_american": [(2175, 1385), (2195, 1384), (2154, 1377)],             # Middle Florida
+            "dixie": [(2109, 1385), (2234, 1388), (2219, 1404), (2215, 1443), (2265, 1493), (2223, 1414)],
+        },
+        "pops": {
+            "afro_american": {"afro_american": 0.8, "dixie": 0.2},
         },
     },
 }

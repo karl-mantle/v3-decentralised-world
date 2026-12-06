@@ -795,7 +795,7 @@ DS100 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { afro_american }
-	capital = STATE_SOUTH_CAROLINA
+	capital = STATE_VIRGINIA
 }
 
 DS101 = {
@@ -1747,5 +1747,45 @@ DS220 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { algonquian }
-	capital = STATE_ONTARIO
+	capital = STATE_MINNESOTA
+}
+
+DS221 = {
+	color = { 129 168 70 }
+	country_type = decentralized
+	tier = principality
+	cultures = { pueblo }
+	capital = STATE_NEW_MEXICO
+}
+
+DS222 = {
+	color = { 99 201 88 }
+	country_type = decentralized
+	tier = principality
+	cultures = { apache }
+	capital = STATE_ARIZONA
+}
+
+DS223 = {
+	color = { 75 209 195 }
+	country_type = decentralized
+	tier = principality
+	cultures = { comanche }
+	capital = STATE_TEXAS
+}
+
+DS224 = {
+	color = { 211 122 161 }
+	country_type = decentralized
+	tier = principality
+	cultures = { cajun }
+	capital = STATE_LOUISIANA
+}
+
+DS225 = {
+	color = { 101 113 191 }
+	country_type = decentralized
+	tier = principality
+	cultures = { muskogean }
+	capital = STATE_FLORIDA
 }
