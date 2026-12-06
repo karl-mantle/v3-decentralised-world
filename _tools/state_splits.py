@@ -15,6 +15,7 @@ sections: culture -> anchor points (x, y) in provinces.png pixels (see province_
 pops: vanilla pop culture -> section culture(s) its pops move to, split by province count.
     A culture not listed goes to its own section if it has one, else to the "*" entry if
     given, else to the vanilla majority culture's section, else spread over all sections.
+convert: vanilla pop culture -> culture it becomes in this state (before pops are placed).
 
 To check a split, regenerate and then render it (writes _previews/<STATE>.png):
     _tools/.venv/Scripts/python.exe _tools/preview_splits.py "<game folder>"
@@ -75,10 +76,10 @@ STATE_SPLITS = {
             "franco_canadian": [(2520, 915), (2540, 935)],
             "yankee": [(2500, 960), (2540, 970), (2510, 1010)],
         },
-        "pops": {
+        "convert": {
             # vanilla Maine has no Franco-Canadian pops; its Anglo-Canadians (the disputed
-            # territory's settlers) live in the north instead
-            "anglo_canadian": ["franco_canadian"],
+            # territory's settlers) become the Madawaska Franco-Canadians
+            "anglo_canadian": "franco_canadian",
         },
     },
     "STATE_NEW_YORK": {

@@ -42,7 +42,7 @@ After regenerating, check the diff of the output and the report.
 - Aim: history-inspired, not exact. Divide states into chunks for the main peoples. Small pops are spread into other sections rather than given their own, to keep the number of split states (and the game's load) down.
 - Most states go whole to their majority culture's Class 3 tag. A state in `STATE_SPLITS` is divided into culture sections instead. A section can be fixed provinces (`provinces`), a releasable's provinces (`releasable`, from `common/country_creation`), or the state's hubs plus their neighbours (`hub_ring`). Every other province goes to the culture of its nearest anchor point. Anchors are (x, y) in `provinces.png` pixels; province centres and neighbours are in `_tools/province_centroids.csv` and `province_adjacency.csv`, both committed and regenerated only if the map changes.
 - Each section belongs to that culture's single worldwide Class 3 tag, which is created if needed. Tag numbers are stable: they follow vanilla majority order, then split-only cultures. A culture left with no land (the Métis, DS114) loses its tag and leaves a gap.
-- Pops follow their culture to its section. Other cultures go to the sections listed in `pops` (split by province count), else to `*`, else to the majority culture's section, else are spread over all sections.
+- Pops follow their culture to its section. Other cultures go to the sections listed in `pops` (split by province count), else to `*`, else to the majority culture's section, else are spread over all sections. `convert` changes a culture's pops to another culture in that state first.
 - After regenerating, run `_tools/.venv/Scripts/python.exe _tools/preview_splits.py "<game>" [STATE ...]` and look at `_previews/<STATE>.png`, which shows owners, anchors, hubs, water and a coordinate ruler. It works for unsplit states too.
 - Done so far:
   - **Ontario**: Anglo-Canadians in the south-east and north of Lake Huron, with the Franco-Canadians; Iroquoians in the Grand River valley (4 provinces); Algonquians from the Minnesota border along the whole Lake Superior north shore; Cree in the north; Métis and Sioux as pockets.
@@ -50,7 +50,7 @@ After regenerating, check the diff of the output and the report.
   - **Quebec**: Franco-Canadians in the St Lawrence valley and Gaspé, with the Anglo-Canadians; Cree in the interior and the Gulf north shore; Inuit in Nunavik.
   - **Newfoundland**: Inuit in Labrador; Anglo-Canadians on the island, with the Irish.
   - **New Brunswick** (the Maritimes state): Franco-Canadians in the north of New Brunswick; everything else Anglo-Canadian.
-  - **Maine**: Franco-Canadians in the Upper St John valley (3 provinces). Vanilla Maine has no Franco-Canadian pops, so its 16k Anglo-Canadians live there.
+  - **Maine**: Franco-Canadians in the Upper St John valley (3 provinces). Vanilla Maine has no Franco-Canadian pops, so its 16k Anglo-Canadians are converted to Franco-Canadians (`convert`) and live there.
   - **Alberta, Saskatchewan, Manitoba, British Columbia**: Anglo-Canadians on the hub rings; native peoples on the rural land (Alberta: Blackfoot/Sioux south, Cree north; Saskatchewan: Cree, Sioux south; Manitoba: Dene/Athabaskans far north, Cree, Sioux south-west; British Columbia: Salish south, Athabaskans north); Métis spread across the native sections.
 
 ## Decisions (common/decisions/zz_dw_decisions.txt, on_actions in zz_dw_on_actions.txt)

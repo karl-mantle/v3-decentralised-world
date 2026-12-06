@@ -408,6 +408,9 @@ for f in sorted(glob.glob(os.path.join(H, "pops", "*.txt"))):
 
         def to_ds(pb, f=1.0):
             cu = re.search(r"culture\s*=\s*(\w+)", pb).group(1)
+            new = STATE_SPLITS.get(s, {}).get("convert", {}).get(cu)
+            if new:     # state_splits.py `convert`: these pops change culture
+                pb, cu = re.sub(r"culture\s*=\s*\w+", "culture = " + new, pb), new
             for target, share in ds_targets(s, cu):
                 part = pb if f * share == 1.0 else scale_pop(pb, f * share)
                 if part:

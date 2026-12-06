@@ -871,7 +871,7 @@
 	s:STATE_MAINE = {
 		region_state:DS112 = {
 			create_pop = {
-				culture = anglo_canadian
+				culture = franco_canadian
 				size = 16000
 			}
 		}
