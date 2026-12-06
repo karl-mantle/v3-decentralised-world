@@ -207,6 +207,18 @@
 		}
 	}
 	s:STATE_LOWER_SILESIA = {
+		region_state:DS246 = {
+			create_pop = {
+				culture = sorb
+				religion = catholic
+				size = 7600
+			}
+			create_pop = {
+				culture = sorb
+				religion = protestant
+				size = 68400
+			}
+		}
 		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
@@ -240,20 +252,10 @@
 				religion = protestant
 				size = 2625
 			}
-			create_pop = {
-				culture = sorb
-				religion = catholic
-				size = 7600
-			}
-			create_pop = {
-				culture = sorb
-				religion = protestant
-				size = 68400
-			}
 		}
 	}
 	s:STATE_UPPER_SILESIA = {
-		region_state:DS46 = {
+		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
 				religion = catholic
@@ -263,6 +265,8 @@
 				culture = north_german
 				size = 128996
 			}
+		}
+		region_state:DS46 = {
 			create_pop = {
 				culture = ashkenazi
 				size = 13153

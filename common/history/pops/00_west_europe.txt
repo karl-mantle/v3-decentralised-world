@@ -1230,12 +1230,40 @@
 		}
 	}
 	s:STATE_MORAVIA = {
-		region_state:DS20 = {
+		region_state:DS22 = {
+			create_pop = {
+				culture = north_german
+				religion = catholic
+				size = 131778
+			}
+			create_pop = {
+				culture = north_german
+				size = 55800
+			}
+		}
+		region_state:DS46 = {
+			create_pop = {
+				culture = polish
+				size = 181679
+			}
+			create_pop = {
+				culture = polish
+				religion = protestant
+				size = 1777
+			}
+		}
+		region_state:DS19 = {
 			create_pop = {
 				culture = south_german
 				size = 10000
 				pop_type = aristocrats
 			}
+			create_pop = {
+				culture = south_german
+				size = 470408
+			}
+		}
+		region_state:DS20 = {
 			create_pop = {
 				culture = czech
 				size = 3500
@@ -1275,10 +1303,6 @@
 				size = 5000
 			}
 			create_pop = {
-				culture = south_german
-				size = 470408
-			}
-			create_pop = {
 				culture = czech
 				religion = catholic
 				size = 1158496
@@ -1293,48 +1317,34 @@
 				religion = jewish
 				size = 21896
 			}
-			create_pop = {
-				culture = polish
-				size = 181679
-			}
-			create_pop = {
-				culture = polish
-				religion = protestant
-				size = 1777
-			}
-			create_pop = {
-				culture = north_german
-				religion = catholic
-				size = 131778
-			}
-			create_pop = {
-				culture = north_german
-				size = 55800
-			}
 		}
 	}
 	s:STATE_STYRIA = {
-		region_state:DS19 = {
-			create_pop = {
-				culture = south_german
-				size = 664796
-			}
+		region_state:DS36 = {
 			create_pop = {
 				culture = slovene
 				size = 72000
 			}
 		}
-	}
-	s:STATE_TYROL = {
 		region_state:DS19 = {
 			create_pop = {
 				culture = south_german
-				size = 429286
+				size = 664796
 			}
+		}
+	}
+	s:STATE_TYROL = {
+		region_state:DS14 = {
 			create_pop = {
 				culture = alemannic
 				religion = catholic
 				size = 130018
+			}
+		}
+		region_state:DS19 = {
+			create_pop = {
+				culture = south_german
+				size = 429286
 			}
 		}
 	}
@@ -1573,10 +1583,21 @@
 		}
 	}
 	s:STATE_BRANDENBURG = {
+		region_state:DS246 = {
+			create_pop = {
+				culture = sorb
+				size = 46761
+			}
+			create_pop = {
+				culture = sorb
+				religion = catholic
+				size = 1320
+			}
+		}
 		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
-				size = 1558704
+				size = 1511943
 			}
 			create_pop = {
 				culture = ashkenazi
@@ -1585,7 +1606,7 @@
 			create_pop = {
 				culture = north_german
 				religion = catholic
-				size = 44000
+				size = 42680
 			}
 			create_pop = {
 				culture = polish
@@ -1594,6 +1615,16 @@
 		}
 	}
 	s:STATE_SCHLESWIG_HOLSTEIN = {
+		region_state:DS02 = {
+			create_pop = {
+				culture = danish
+				size = 20000
+			}
+			create_pop = {
+				culture = danish
+				size = 136404
+			}
+		}
 		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
@@ -1609,10 +1640,6 @@
 				size = 8000
 			}
 			create_pop = {
-				culture = danish
-				size = 20000
-			}
-			create_pop = {
 				culture = north_german
 				size = 82396
 			}
@@ -1624,10 +1651,6 @@
 			create_pop = {
 				culture = north_german
 				size = 200000
-			}
-			create_pop = {
-				culture = danish
-				size = 136404
 			}
 		}
 	}
@@ -1658,10 +1681,25 @@
 		}
 	}
 	s:STATE_BADEN = {
+		region_state:DS14 = {
+			create_pop = {
+				culture = alemannic
+				size = 271574
+			}
+			create_pop = {
+				culture = alemannic
+				religion = protestant
+				size = 75300
+			}
+			create_pop = {
+				culture = alemannic
+				size = 143154
+			}
+		}
 		region_state:DS19 = {
 			create_pop = {
 				culture = south_german
-				size = 905246
+				size = 633672
 			}
 			create_pop = {
 				culture = ashkenazi
@@ -1670,11 +1708,7 @@
 			create_pop = {
 				culture = south_german
 				religion = protestant
-				size = 251000
-			}
-			create_pop = {
-				culture = alemannic
-				size = 143154
+				size = 175700
 			}
 		}
 	}
@@ -1769,6 +1803,17 @@
 		}
 	}
 	s:STATE_SAXONY = {
+		region_state:DS246 = {
+			create_pop = {
+				culture = sorb
+				size = 150106
+			}
+			create_pop = {
+				culture = sorb
+				religion = protestant
+				size = 50106
+			}
+		}
 		region_state:DS22 = {
 			create_pop = {
 				culture = north_german
@@ -1782,15 +1827,6 @@
 			create_pop = {
 				culture = ashkenazi
 				size = 5072
-			}
-			create_pop = {
-				culture = sorb
-				size = 150106
-			}
-			create_pop = {
-				culture = sorb
-				religion = protestant
-				size = 50106
 			}
 			create_pop = {
 				culture = north_german

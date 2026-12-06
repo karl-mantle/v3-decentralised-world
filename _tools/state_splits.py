@@ -29,7 +29,7 @@ To check a split, regenerate and then render it (writes _previews/<STATE>.png):
 SPLIT_CULTURE_ORDER = [
     "iroquoian", "algonquian", "pueblo", "apache", "comanche", "cajun", "muskogean", "zapotec", "miskito",
     "nordestino", "tupinamba", "amazonic", "sami", "karelian", "east_german", "ashkenazi", "szekely",
-    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro",
+    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro", "sorb",
 ]
 
 STATE_SPLITS = {
@@ -1431,6 +1431,68 @@ STATE_SPLITS = {
             "north_italian": [(4274, 1006), (4308, 1021), (4286, 993)],
         },
         "convert": {"french": "francoprovencal"},          # Aosta's French-writing, Franco-Provencal-speaking people
+    },
+
+    # Central Europe region, reviewed against 1836
+    "STATE_SCHLESWIG_HOLSTEIN": {
+        "sections": {
+            "danish": {"provinces": ["x78B203", "xE3C876"]},                          # Danish-speaking North Schleswig
+            "north_german": [(4329, 730), (4302, 715), (4338, 739)],
+        },
+    },
+    # Lusatia: the Sorbs of Cottbus (Lower Lusatia), Hoyerswerda and Bautzen (Upper Lusatia)
+    "STATE_SAXONY": {
+        "sections": {
+            "sorb": {"provinces": ["x43CE26"]},
+            "north_german": [(4422, 827), (4381, 825), (4343, 839)],
+        },
+    },
+    "STATE_LOWER_SILESIA": {
+        "sections": {
+            "sorb": {"provinces": ["x614121"]},
+            "north_german": [(4487, 827), (4443, 825), (4469, 823)],
+        },
+    },
+    "STATE_BRANDENBURG": {
+        "sections": {
+            "sorb": {"provinces": ["xDF4020"]},
+            "north_german": [(4406, 779), (4396, 792), (4454, 768)],
+        },
+        "convert": {"north_german": {"sorb": 0.03}},   # vanilla has no Lower Lusatian Sorbs
+    },
+    "STATE_UPPER_SILESIA": {
+        "sections": {
+            "north_german": {"provinces": ["x88194B"]},                               # Neisse, German-speaking
+            "polish": [(4509, 839), (4506, 852), (4522, 843)],
+        },
+    },
+    "STATE_MORAVIA": {
+        "sections": {
+            # Austrian Silesia and the Moravian Sudetes (Troppau, Jagerndorf, Freiwaldau), Silesian German
+            "north_german": {"provinces": ["x4B3444", "xF0E080"]},
+            "polish": {"provinces": ["x71E080"]},                                     # Teschen
+            "south_german": {"provinces": ["x12778D"]},                               # Znaim and Iglau, joining the Bohemian rim
+            "czech": [(4471, 883), (4492, 870), (4484, 885)],
+        },
+    },
+    "STATE_STYRIA": {
+        "sections": {
+            "slovene": {"provinces": ["xB4D292"]},                                    # southern Carinthia, Slovene-speaking
+            "south_german": [(4443, 948), (4414, 934), (4455, 944)],
+        },
+    },
+    "STATE_TYROL": {
+        "sections": {
+            "alemannic": {"provinces": ["xD0C0E0"]},                                  # Vorarlberg
+            "south_german": [(4348, 943), (4381, 950), (4397, 928)],
+        },
+    },
+    "STATE_BADEN": {
+        "sections": {
+            "alemannic": {"provinces": ["xB08061", "xAEBA2A"]},                       # the Breisgau, the Black Forest and Lake Constance
+            "south_german": [(4290, 888), (4304, 877)],
+        },
+        "convert": {"south_german": {"alemannic": 0.3}},   # southern Baden spoke Alemannic
     },
 
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies

@@ -1941,3 +1941,11 @@ DS245 = {
 	cultures = { guajiro }
 	capital = STATE_ANTIOQUIA
 }
+
+DS246 = {
+	color = { 147 47 112 }
+	country_type = decentralized
+	tier = principality
+	cultures = { sorb }
+	capital = STATE_SAXONY
+}

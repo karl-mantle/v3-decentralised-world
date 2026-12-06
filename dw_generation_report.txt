@@ -2,7 +2,7 @@ Decentralised World - generation report
 
 Class 1 (recognised): ENG
 Class 2 (unrecognised): CHI
-Class 3 (decentralised, one per majority culture): 243 (DS01 .. DS245), covering 676 states
+Class 3 (decentralised, one per majority culture): 244 (DS01 .. DS246), covering 676 states
 
 Class 1/2 tags (tag, class, capital state, province, claims):
   ENG  class 1  STATE_HOME_COUNTIES          x7543C8  6 claims (defined formation states): EAST_ANGLIA HOME_COUNTIES LANCASHIRE MIDLANDS WEST_COUNTRY YORKSHIRE
@@ -12,7 +12,7 @@ Stripped from vanilla global history: add_contextless_journal_entry x6, add_invo
 
 Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS01  Swedes                   swedish              132 158 224  STATE_SVEALAND  [SVEALAND GOTALAND SCANIA NORRLAND GOTLAND UUSIMAA OSTROBOTHNIA ALAND]
-  DS02  Danes                    danish               106 82 142   STATE_ZEALAND  [JUTLAND ZEALAND]
+  DS02  Danes                    danish               106 82 142   STATE_ZEALAND  [JUTLAND ZEALAND SCHLESWIG_HOLSTEIN]
   DS03  Norwegians               norwegian            135 69 100   STATE_WESTERN_NORWAY  [WESTERN_NORWAY NORTHERN_NORWAY EASTERN_NORWAY]
   DS04  Icelanders               icelandic            110 173 122  STATE_ICELAND  [ICELAND]
   DS05  Inuit                    inuit                140 43 49    STATE_ALASKA  [GREENLAND ALASKA QUEBEC NEWFOUNDLAND YUKON_TERRITORY NORTHWEST_TERRITORIES NUNAVUT]
@@ -24,15 +24,15 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS11  French                   french               76 118 155   STATE_NORMANDY  [ILE_DE_FRANCE NORMANDY FRENCH_LOW_COUNTRIES PICARDY ALSACE_LORRAINE POITOU AUVERGNE_LIMOUSIN BRITTANY BURGUNDY CHAMPAGNE FRANCHE_COMTE LORRAINE ORLEANS MAINE_ANJOU]
   DS12  Occitans                 occitan              164 193 223  STATE_LANGUEDOC  [PROVENCE LANGUEDOC RHONE GUYENNE AUVERGNE_LIMOUSIN AQUITAINE]
   DS13  Franco-Provençals        francoprovencal      158 41 12    STATE_RHONE  [RHONE FRANCHE_COMTE WEST_SWITZERLAND PIEDMONT SAVOY]
-  DS14  Alemannics               alemannic            212 226 138  STATE_ALSACE_LORRAINE  [ALSACE_LORRAINE EAST_SWITZERLAND WEST_SWITZERLAND]
+  DS14  Alemannics               alemannic            212 226 138  STATE_ALSACE_LORRAINE  [ALSACE_LORRAINE TYROL EAST_SWITZERLAND WEST_SWITZERLAND BADEN]
   DS15  Bretons                  breton               117 196 154  STATE_BRITTANY  [BRITTANY]
   DS16  Dutch                    dutch                84 179 196   STATE_HOLLAND  [HOLLAND FRIESLAND GELRE]
   DS17  Walloons                 wallonian            204 118 154  STATE_WALLONIA  [WALLONIA]
   DS18  Flemish                  flemish              43 141 172   STATE_FLANDERS  [FRENCH_LOW_COUNTRIES FLANDERS]
-  DS19  South Germans            south_german         127 183 97   STATE_AUSTRIA  [AUSTRIA BOHEMIA STYRIA TYROL SOUTH_TYROL RHINELAND WURTTEMBERG BADEN BAVARIA FRANCONIA TRANSDANUBIA]
+  DS19  South Germans            south_german         127 183 97   STATE_AUSTRIA  [AUSTRIA BOHEMIA MORAVIA STYRIA TYROL SOUTH_TYROL RHINELAND WURTTEMBERG BADEN BAVARIA FRANCONIA TRANSDANUBIA]
   DS20  Czechs                   czech                124 153 70   STATE_BOHEMIA  [BOHEMIA MORAVIA]
   DS21  North Italians           north_italian        96 140 74    STATE_LOMBARDY  [PROVENCE SOUTH_TYROL EAST_SWITZERLAND LOMBARDY PIEDMONT EMILIA TUSCANY ROMAGNA VENETIA ISTRIA]
-  DS22  North Germans            north_german         62 77 100    STATE_SAXONY  [ALSACE_LORRAINE WALLONIA POMERANIA ELBE WESTPHALIA ANHALT RHINELAND NORTH_RHINE BRANDENBURG SCHLESWIG_HOLSTEIN HANNOVER BRUNSWICK SAXONY HESSE MECKLENBURG LOWER_SILESIA WEST_PRUSSIA EAST_PRUSSIA RUHR]
+  DS22  North Germans            north_german         62 77 100    STATE_SAXONY  [ALSACE_LORRAINE WALLONIA MORAVIA POMERANIA ELBE WESTPHALIA ANHALT RHINELAND NORTH_RHINE BRANDENBURG SCHLESWIG_HOLSTEIN HANNOVER BRUNSWICK SAXONY HESSE MECKLENBURG LOWER_SILESIA WEST_PRUSSIA EAST_PRUSSIA RUHR UPPER_SILESIA]
   DS23  South Italians           south_italian        97 77 117    STATE_CAMPANIA  [SARDINIA UMBRIA CAMPANIA CALABRIA APULIA ABRUZZO LAZIO SICILY]
   DS24  Maltese                  maltese              153 61 126   STATE_MALTA  [MALTA]
   DS25  Corsicans                corsican             123 206 121  STATE_CORSICA  [CORSICA]
@@ -46,7 +46,7 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS33  Bulgarians               bulgarian            85 170 150   STATE_BULGARIA  [DOBRUDJA NORTHERN_THRACE BULGARIA SKOPIA]
   DS34  Albanians                albanian             118 102 209  STATE_ALBANIA  [ALBANIA KOSOVO]
   DS35  Serbs                    serb                 97 163 58    STATE_WESTERN_SERBIA  [BOSNIA SLAVONIA MONTENEGRO WESTERN_SERBIA EASTERN_SERBIA DELVIDEK BANAT]
-  DS36  Slovenes                 slovene              159 174 96   STATE_SLOVENIA  [SLOVENIA ISTRIA]
+  DS36  Slovenes                 slovene              159 174 96   STATE_SLOVENIA  [STYRIA SLOVENIA ISTRIA]
   DS37  Croats                   croat                129 186 68   STATE_CROATIA  [DALMATIA CROATIA SLAVONIA ISTRIA]
   DS38  Greeks                   greek                80 119 224   STATE_THESSALIA  [EASTERN_THRACE CRETE WEST_AEGEAN_ISLANDS ATTICA THESSALIA MACEDONIA WESTERN_THRACE IONIAN_ISLANDS PELOPONNESE CYPRUS AYDIN TRABZON EAST_AEGEAN_ISLANDS]
   DS39  Russians                 russian              175 54 76    STATE_TAMBOV  [INGRIA MOSCOW ORYOL SMOLENSK EAST_KARELIA ARKHANGELSK NOVGOROD KURSK TVER VOLOGDA ROSTOV PERM ALASKA SAMARA SARATOV URAL TOMSK TOBOLSK TULA TRANS_BAIKAL IRKUTSK ASTRAKHAN KOLA TAMBOV RYAZAN PSKOV YAROSLAVL NIZHNY_NOVGOROD VYATKA KRASNOYARSK CHELYABINSK KOSTROMA STAVROPOL CHERNIHIV]
@@ -56,7 +56,7 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS43  Estonians                estonian             97 173 130   STATE_TARTU  [INGRIA TALINN TARTU]
   DS44  Latvians                 latvian              50 153 113   STATE_RIGA  [RIGA COURLAND]
   DS45  Lithuanians              lithuanian           71 170 216   STATE_LITHUANIA  [LITHUANIA VILNIUS]
-  DS46  Poles                    polish               113 87 214   STATE_GREATER_POLAND  [MAZOVIA GREATER_POLAND LESSER_POLAND POSEN WEST_GALICIA UPPER_SILESIA]
+  DS46  Poles                    polish               113 87 214   STATE_GREATER_POLAND  [MORAVIA MAZOVIA GREATER_POLAND LESSER_POLAND POSEN WEST_GALICIA UPPER_SILESIA]
   DS47  Hungarians               hungarian            53 120 168   STATE_TRANSDANUBIA  [CENTRAL_HUNGARY TRANSDANUBIA DELVIDEK RUTHENIA]
   DS48  Romanians                romanian             79 104 142   STATE_WALLACHIA  [DOBRUDJA BEKES BANAT SOUTHERN_TRANSYLVANIA NORTHERN_TRANSYLVANIA MOLDAVIA WALLACHIA BESSARABIA BUKOVINA]
   DS49  Slovaks                  slovak               102 131 165  STATE_SLOVAKIA  [SLOVAKIA]
@@ -254,3 +254,4 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS243  Haratins                 haratin              103 219 136  STATE_MAURITANIA  [MAURITANIA INNER_MAURITANIA]
   DS244  Mixtecs                  mixtec               115 196 131  STATE_MEXICO  [MEXICO OAXACA]
   DS245  Guajiros                 guajiro              153 104 97   STATE_ANTIOQUIA  [ZULIA ANTIOQUIA]
+  DS246  Sorbs                    sorb                 147 47 112   STATE_SAXONY  [BRANDENBURG SAXONY LOWER_SILESIA]
