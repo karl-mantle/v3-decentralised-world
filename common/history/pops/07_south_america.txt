@@ -751,13 +751,11 @@
 		region_state:DS132 = {
 			create_pop = {
 				culture = guarani
-				size = 35996
-			}
-		}
-		region_state:DS136 = {
-			create_pop = {
-				culture = brazilian
 				size = 16004
+			}
+			create_pop = {
+				culture = guarani
+				size = 35996
 			}
 		}
 		region_state:DS131 = {
@@ -777,10 +775,20 @@
 		}
 	}
 	s:STATE_TUCUMAN = {
+		region_state:DS126 = {
+			create_pop = {
+				culture = quechua
+				size = 9129
+			}
+			create_pop = {
+				culture = quechua
+				size = 2600
+			}
+		}
 		region_state:DS131 = {
 			create_pop = {
 				culture = platinean
-				size = 76078
+				size = 66949
 			}
 			create_pop = {
 				culture = afro_caribeno
@@ -790,10 +798,6 @@
 				pop_type = slaves
 				culture = afro_caribeno
 				size = 80
-			}
-			create_pop = {
-				culture = quechua
-				size = 2600
 			}
 		}
 	}
@@ -931,31 +935,7 @@
 		}
 	}
 	s:STATE_MATO_GROSSO = {
-		region_state:DS128 = {
-			create_pop = {
-				culture = amazonian
-				size = 44000
-			}
-			create_pop = {
-				culture = amazonian
-				size = 2560
-			}
-		}
-		region_state:DS126 = {
-			create_pop = {
-				culture = quechua
-				size = 2300
-			}
-			create_pop = {
-				culture = south_andean
-				size = 500
-			}
-		}
 		region_state:DS135 = {
-			create_pop = {
-				culture = platinean
-				size = 4000
-			}
 			create_pop = {
 				culture = paulista
 				size = 4278
@@ -981,6 +961,10 @@
 				size = 6700
 			}
 			create_pop = {
+				culture = platinean
+				size = 4000
+			}
+			create_pop = {
 				culture = guarani
 				size = 30000
 			}
@@ -989,8 +973,37 @@
 				size = 2500
 			}
 		}
+		region_state:DS128 = {
+			create_pop = {
+				culture = amazonian
+				size = 44000
+			}
+			create_pop = {
+				culture = quechua
+				size = 2300
+			}
+			create_pop = {
+				culture = south_andean
+				size = 500
+			}
+			create_pop = {
+				culture = amazonian
+				size = 2560
+			}
+		}
 	}
 	s:STATE_RIO_GRANDE_DO_SUL = {
+		region_state:DS31 = {
+			create_pop = {
+				pop_type = slaves
+				culture = afro_brazilian
+				size = 21088
+			}
+			create_pop = {
+				culture = afro_brazilian
+				size = 2043
+			}
+		}
 		region_state:DS132 = {
 			create_pop = {
 				culture = guarani
@@ -1005,11 +1018,11 @@
 			create_pop = {
 				pop_type = slaves
 				culture = afro_brazilian
-				size = 42176
+				size = 21088
 			}
 			create_pop = {
 				culture = afro_brazilian
-				size = 4086
+				size = 2043
 			}
 		}
 	}
@@ -1022,11 +1035,11 @@
 			create_pop = {
 				pop_type = slaves
 				culture = afro_brazilian
-				size = 2091
+				size = 3719
 			}
 			create_pop = {
 				culture = afro_brazilian
-				size = 3414
+				size = 6070
 			}
 		}
 		region_state:DS134 = {
@@ -1037,11 +1050,17 @@
 			create_pop = {
 				pop_type = slaves
 				culture = afro_brazilian
-				size = 4034
+				size = 2406
 			}
 			create_pop = {
 				culture = afro_brazilian
-				size = 6583
+				size = 3927
+			}
+		}
+		region_state:DS132 = {
+			create_pop = {
+				culture = guarani
+				size = 10000
 			}
 		}
 	}
@@ -1061,13 +1080,15 @@
 				size = 13159
 			}
 		}
+		region_state:DS132 = {
+			create_pop = {
+				culture = guarani
+				size = 5000
+			}
+		}
 	}
 	s:STATE_SAO_PAULO = {
-		region_state:DS135 = {
-			create_pop = {
-				culture = paulista
-				size = 172879
-			}
+		region_state:DS31 = {
 			create_pop = {
 				pop_type = slaves
 				culture = afro_brazilian
@@ -1077,18 +1098,26 @@
 				culture = afro_brazilian
 				size = 66265
 			}
+		}
+		region_state:DS135 = {
+			create_pop = {
+				culture = paulista
+				size = 172879
+			}
+		}
+		region_state:DS128 = {
 			create_pop = {
 				culture = tupinamba
 				size = 8000
 			}
+			create_pop = {
+				culture = amazonian
+				size = 5000
+			}
 		}
 	}
 	s:STATE_MINAS_GERAIS = {
-		region_state:DS136 = {
-			create_pop = {
-				culture = brazilian
-				size = 367304
-			}
+		region_state:DS31 = {
 			create_pop = {
 				pop_type = slaves
 				culture = afro_brazilian
@@ -1099,13 +1128,27 @@
 				size = 181300
 			}
 		}
+		region_state:DS136 = {
+			create_pop = {
+				culture = brazilian
+				size = 367304
+			}
+		}
+		region_state:DS128 = {
+			create_pop = {
+				culture = amazonian
+				size = 10000
+			}
+		}
 	}
 	s:STATE_RIO_DE_JANEIRO = {
-		region_state:DS31 = {
+		region_state:DS136 = {
 			create_pop = {
 				culture = brazilian
 				size = 205392
 			}
+		}
+		region_state:DS31 = {
 			create_pop = {
 				pop_type = slaves
 				culture = afro_brazilian
@@ -1285,15 +1328,23 @@
 		}
 	}
 	s:STATE_GOIAS = {
-		region_state:DS136 = {
-			create_pop = {
-				culture = brazilian
-				size = 21921
-			}
+		region_state:DS128 = {
 			create_pop = {
 				culture = tupinamba
 				size = 994
 			}
+			create_pop = {
+				culture = amazonian
+				size = 20000
+			}
+		}
+		region_state:DS228 = {
+			create_pop = {
+				culture = nordestino
+				size = 21921
+			}
+		}
+		region_state:DS31 = {
 			create_pop = {
 				pop_type = slaves
 				culture = afro_brazilian

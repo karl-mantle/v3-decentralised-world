@@ -725,12 +725,14 @@ STATE_SPLITS = {
     },
     "STATE_CORRIENTES": {
         "sections": {
-            "guarani": [(2845, 2718), (2862, 2706)],                                     # Misiones
-            "brazilian": [(2817, 2748), (2828, 2755)],                                   # the Uruguay river border
+            "guarani": [(2845, 2718), (2862, 2706), (2817, 2748), (2828, 2755)],     # Misiones and the old mission lands on the Uruguay
             "platinean": [(2765, 2760), (2759, 2775), (2745, 2805), (2785, 2770), (2800, 2775)],
         },
         "pops": {
             "afro_caribeno": ["platinean"],
+        },
+        "convert": {
+            "brazilian": "guarani",              # vanilla's "Brazilians" here were the mission Guarani; no Brazilians settled
         },
     },
     "STATE_SANTA_FE": {
@@ -750,41 +752,55 @@ STATE_SPLITS = {
     },
     "STATE_RIO_GRANDE_DO_SUL": {
         "sections": {
+            "afro_brazilian": {"pocket": [(2905, 2868, 3)]},                           # the Pelotas charqueadas
             "guarani": [(2840, 2760), (2860, 2770)],                      # the Missoes
             "sulista": [(2890, 2760), (2925, 2775), (2890, 2793), (2940, 2805), (2900, 2830), (2880, 2815), (2830, 2790)],
         },
         "pops": {
-            "afro_brazilian": ["sulista"],
+            "afro_brazilian": {"afro_brazilian": 0.5, "sulista": 0.5},
         },
     },
     "STATE_PARANA": {
         "sections": {
-            "paulista": [(2916, 2636), (2880, 2640), (2940, 2650)],                     # the north, towards Sao Paulo
-            "sulista": [(2901, 2699), (2870, 2700), (2930, 2710), (2950, 2690)],        # Curitiba and the south
+            "paulista": [(2916, 2636), (2940, 2650), (2925, 2665)],                  # Castro, Ponta Grossa, the Campos Gerais
+            "sulista": [(2930, 2705), (2950, 2690), (2945, 2715)],                   # Curitiba and Paranagua
+            "guarani": [(2860, 2660), (2865, 2700), (2880, 2680), (2875, 2640)],     # Guarapuava and the forests to the Parana
+        },
+        "pops": {
+            "afro_brazilian": ["paulista", "sulista"],
+        },
+        "add_pops": {
+            "guarani": 10000,                    # the Kaingang and Guarani, absent from vanilla
         },
     },
 
     # ---------------------------------------------------------------- Brazil
     "STATE_MATO_GROSSO": {
         "sections": {
-            "amazonian": [(2650, 2310), (2720, 2320), (2800, 2320), (2880, 2320), (2920, 2360), (2700, 2370),
-                          (2780, 2380), (2860, 2390)],                               # the northern forest
-            "quechua": {"owners": ["BOL"], "anchors": [(2732, 2445), (2735, 2470)]},                                 # the Bolivian border
-            "paulista": [(2885, 2450), (2905, 2510), (2895, 2580), (2925, 2470), (2875, 2625)],  # the east, by Sao Paulo and Goias
-            "guarani": {"owners": ["PRG"], "anchors": [(2765, 2450), (2775, 2500), (2785, 2560), (2800, 2620), (2810, 2480), (2820, 2540)]},  # the Pantanal and the Paraguay border
+            "paulista": {"pocket": [(2825, 2465, 6)]},                               # Cuiaba, the only real settlement
+            "guarani": {"owners": ["PRG"], "anchors": [(2780, 2560), (2800, 2600), (2760, 2530), (2840, 2620), (2870, 2600)]},  # Guaicuru and Terena, the south
+            "amazonian": [(2650, 2310), (2720, 2320), (2800, 2320), (2880, 2320), (2920, 2400), (2900, 2470), (2700, 2420),
+                          (2740, 2470), (2930, 2530)],                               # Paresi, Bororo, Xavante and the rest
         },
         "pops": {
-            "south_andean": ["quechua"],
             "afro_brazilian": ["paulista"],
-            "platinean": ["paulista"],
+            "platinean": ["guarani"],
+            "quechua": ["amazonian"],
+            "south_andean": ["amazonian"],
         },
     },
     "STATE_GOIAS": {
         "sections": {
-            "brazilian": [(2950, 2400)],
+            # the Araguaia and the north-west: Karaja, Xavante, Kayapo and other Ge peoples
+            "amazonian": [(2955, 2300), (2960, 2380), (2955, 2440), (2980, 2330), (2975, 2270)],
+            "nordestino": [(3010, 2290), (3020, 2350), (3000, 2400), (3030, 2420)],  # cattle settlers up the Tocantins
+            "afro_brazilian": [(2975, 2475), (3000, 2490), (3020, 2460), (2990, 2520)],  # the mining towns: Vila Boa, Meia Ponte
         },
-        "convert": {
-            "nordestino": "brazilian",
+        "pops": {
+            "tupinamba": ["amazonian"],
+        },
+        "add_pops": {
+            "amazonian": 20000,                  # vanilla has no Ge peoples here
         },
     },
     # The north-east: Afro-Brazilians on the plantation coast, Nordestinos in the sertao
@@ -1788,6 +1804,59 @@ STATE_SPLITS = {
         "sections": {
             "south_andean": [(2440, 2945), (2460, 2960), (2445, 2980)],              # Concepcion and the Chilean north
             "patagonian": [(2450, 3010), (2440, 3040), (2465, 3025)],                # the Mapuche south of the Biobio
+        },
+    },
+
+    # ---------------------------------------------------------------- Brazil's south-east, reviewed against 1836
+    "STATE_MINAS_GERAIS": {
+        "sections": {
+            # the gold and diamond districts and the Zona da Mata: Brazil's largest slave population
+            "afro_brazilian": [(3060, 2560), (3080, 2580), (3110, 2590), (3120, 2565), (3045, 2545), (3095, 2555)],
+            "brazilian": [(3050, 2470), (3100, 2470), (2960, 2540), (2990, 2580), (3030, 2615), (3000, 2500)],  # the sertao, the Triangulo, the south
+            "amazonian": [(3150, 2500), (3165, 2480), (3140, 2525)],                 # the Botocudo forests of the Rio Doce
+        },
+        "add_pops": {
+            "amazonian": 10000,                  # vanilla has no Botocudo
+        },
+    },
+    "STATE_RIO_DE_JANEIRO": {   # Rio de Janeiro and Espirito Santo
+        "sections": {
+            "brazilian": {"pocket": [(3106, 2624, 2)]},                                  # the Corte, Rio city
+            "afro_brazilian": [(3150, 2580), (3170, 2540), (3190, 2520), (3110, 2620)],  # the coffee and sugar country
+        },
+    },
+    "STATE_SAO_PAULO": {
+        "sections": {
+            "afro_brazilian": [(3050, 2610), (3065, 2625), (3040, 2600), (3005, 2610)],  # the Paraiba valley and Campinas
+            "paulista": [(3015, 2635), (2990, 2650), (3030, 2650), (2985, 2620)],    # Sao Paulo, Sorocaba and the coast
+            "amazonian": [(2940, 2600), (2950, 2580), (2945, 2630), (2960, 2610)],   # the Kaingang and Oti west
+        },
+        "pops": {
+            "tupinamba": ["amazonian"],
+        },
+        "add_pops": {
+            "amazonian": 5000,
+        },
+    },
+    "STATE_SANTA_CATARINA": {
+        "sections": {
+            "sulista": [(2970, 2735), (2960, 2760), (2950, 2720), (2975, 2770)],     # Desterro and the Azorean coast, Lages
+            "guarani": [(2900, 2740), (2920, 2760), (2895, 2725)],                   # the Kaingang and Xokleng forests
+        },
+        "add_pops": {
+            "guarani": 5000,
+        },
+    },
+    "STATE_TUCUMAN": {
+        "sections": {
+            "quechua": {"pocket": [(2600, 2775, 6)]},                                 # Quichua-speaking Santiago del Estero
+            "platinean": [(2540, 2760)],
+        },
+        "pops": {
+            "afro_caribeno": ["platinean"],
+        },
+        "convert": {
+            "platinean": {"quechua": 0.12},      # the Santiagueno countryside spoke Quichua
         },
     },
 }

@@ -518,6 +518,9 @@ for f in sorted(glob.glob(os.path.join(H, "pops", "*.txt"))):
                     to_ds(pb)
                 else:
                     bucket[next(iter(bucket))].append(pb)
+        if has_ds:      # state_splits.py `add_pops`: peoples vanilla leaves out entirely
+            for cu, n in STATE_SPLITS.get(s, {}).get("add_pops", {}).items():
+                to_ds("\n\t\t\t\tculture = %s\n\t\t\t\tsize = %d\n\t\t\t" % (cu, n))
         # a Class 1/2 tag with no vanilla pops here takes a share of its cultures' pops
         for t in CENTRAL:
             if cap_state[t] != s or bucket[t] or not has_ds:
