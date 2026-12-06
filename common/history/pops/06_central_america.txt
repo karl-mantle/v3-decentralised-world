@@ -8,15 +8,7 @@
 		}
 	}
 	s:STATE_GUATEMALA = {
-		region_state:DS118 = {
-			create_pop = {
-				culture = central_american
-				size = 164404
-			}
-			create_pop = {
-				culture = mayan
-				size = 312000
-			}
+		region_state:DS125 = {
 			create_pop = {
 				culture = afro_caribbean
 				size = 7104
@@ -24,6 +16,18 @@
 			create_pop = {
 				culture = british
 				size = 104
+			}
+		}
+		region_state:DS118 = {
+			create_pop = {
+				culture = mayan
+				size = 312000
+			}
+		}
+		region_state:DS121 = {
+			create_pop = {
+				culture = central_american
+				size = 164404
 			}
 		}
 	}
@@ -40,11 +44,7 @@
 		}
 	}
 	s:STATE_NICARAGUA = {
-		region_state:DS121 = {
-			create_pop = {
-				culture = central_american
-				size = 284000
-			}
+		region_state:DS227 = {
 			create_pop = {
 				culture = miskito
 				size = 4000
@@ -63,11 +63,17 @@
 				size = 20000
 			}
 			create_pop = {
-				culture = afro_caribeno
+				culture = british
 				size = 500
 			}
+		}
+		region_state:DS121 = {
 			create_pop = {
-				culture = british
+				culture = central_american
+				size = 284000
+			}
+			create_pop = {
+				culture = afro_caribeno
 				size = 500
 			}
 			create_pop = {

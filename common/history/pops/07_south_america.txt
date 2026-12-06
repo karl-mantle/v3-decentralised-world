@@ -1,6 +1,6 @@
 ﻿POPS = {
 	s:STATE_ECUADOR = {
-		region_state:DS126 = {
+		region_state:DS127 = {
 			create_pop = {
 				culture = north_andean
 				size = 332100
@@ -10,6 +10,13 @@
 				size = 72600
 			}
 			create_pop = {
+				pop_type = slaves
+				culture = afro_caribeno
+				size = 84429
+			}
+		}
+		region_state:DS126 = {
+			create_pop = {
 				culture = quechua
 				size = 427596
 			}
@@ -17,14 +24,31 @@
 				culture = amazonian
 				size = 12000
 			}
-			create_pop = {
-				pop_type = slaves
-				culture = afro_caribeno
-				size = 84429
-			}
 		}
 	}
 	s:STATE_GUAYANA = {
+		region_state:DS122 = {
+			create_pop = {
+				culture = amazonian
+				size = 1299
+			}
+			create_pop = {
+				culture = french
+				size = 1592
+			}
+			create_pop = {
+				culture = amazonian
+				size = 667
+			}
+			create_pop = {
+				culture = afro_antillean
+				size = 14400
+			}
+			create_pop = {
+				culture = amazonian
+				size = 1333
+			}
+		}
 		region_state:DS125 = {
 			create_pop = {
 				culture = afro_caribbean
@@ -37,23 +61,15 @@
 			}
 			create_pop = {
 				culture = amazonian
-				size = 7796
+				size = 6497
 			}
 			create_pop = {
 				culture = afro_caribbean
 				size = 12000
 			}
 			create_pop = {
-				culture = french
-				size = 1592
-			}
-			create_pop = {
 				culture = amazonian
-				size = 4000
-			}
-			create_pop = {
-				culture = afro_antillean
-				size = 14400
+				size = 3333
 			}
 			create_pop = {
 				culture = afro_caribbean
@@ -65,7 +81,7 @@
 			}
 			create_pop = {
 				culture = amazonian
-				size = 8000
+				size = 6667
 			}
 		}
 	}
@@ -166,11 +182,7 @@
 		}
 	}
 	s:STATE_GUAVIARE = {
-		region_state:DS128 = {
-			create_pop = {
-				culture = amazonian
-				size = 88000
-			}
+		region_state:DS127 = {
 			create_pop = {
 				culture = afro_caribeno
 				size = 9996
@@ -183,6 +195,12 @@
 			create_pop = {
 				culture = north_andean
 				size = 27996
+			}
+		}
+		region_state:DS128 = {
+			create_pop = {
+				culture = amazonian
+				size = 88000
 			}
 		}
 	}
@@ -215,14 +233,6 @@
 				size = 164400
 			}
 			create_pop = {
-				culture = muisca
-				size = 12000
-			}
-			create_pop = {
-				culture = quechua
-				size = 68000
-			}
-			create_pop = {
 				culture = afro_caribeno
 				size = 32000
 			}
@@ -230,6 +240,16 @@
 				pop_type = slaves
 				culture = afro_caribeno
 				size = 8000
+			}
+		}
+		region_state:DS126 = {
+			create_pop = {
+				culture = muisca
+				size = 12000
+			}
+			create_pop = {
+				culture = quechua
+				size = 68000
 			}
 		}
 	}

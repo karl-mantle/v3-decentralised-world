@@ -939,7 +939,7 @@ DS119 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { nahua }
-	capital = STATE_ZACATECAS
+	capital = STATE_MEXICO
 }
 
 DS120 = {
@@ -947,7 +947,7 @@ DS120 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { oodham }
-	capital = STATE_BAJA_CALIFORNIA
+	capital = STATE_JALISCO
 }
 
 DS121 = {
@@ -1763,7 +1763,7 @@ DS222 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { apache }
-	capital = STATE_ARIZONA
+	capital = STATE_CHIHUAHUA
 }
 
 DS223 = {
@@ -1788,4 +1788,20 @@ DS225 = {
 	tier = principality
 	cultures = { muskogean }
 	capital = STATE_FLORIDA
+}
+
+DS226 = {
+	color = { 198 164 85 }
+	country_type = decentralized
+	tier = principality
+	cultures = { zapotec }
+	capital = STATE_MEXICO
+}
+
+DS227 = {
+	color = { 120 107 206 }
+	country_type = decentralized
+	tier = principality
+	cultures = { miskito }
+	capital = STATE_NICARAGUA
 }

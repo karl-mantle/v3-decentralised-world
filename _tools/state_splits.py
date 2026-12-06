@@ -461,4 +461,182 @@ STATE_SPLITS = {
             "afro_american": {"afro_american": 0.8, "dixie": 0.2},
         },
     },
+
+    # ---------------------------------------------------------------- Mexico
+    "STATE_SONORA": {
+        "sections": {
+            # the Pimeria Alta: the north-west desert and the border
+            "oodham": [(1495, 1350), (1520, 1365), (1545, 1380), (1567, 1372), (1540, 1400)],
+            "mexican": [(1575, 1426), (1570, 1444), (1597, 1471), (1586, 1412), (1610, 1422), (1603, 1375),
+                        (1610, 1450)],
+        },
+    },
+    "STATE_CHIHUAHUA": {
+        "sections": {
+            "apache": [(1620, 1370), (1635, 1380), (1645, 1365), (1625, 1395)],      # Janos and Casas Grandes
+            "oodham": [(1625, 1460), (1640, 1475), (1650, 1490), (1615, 1445)],      # Raramuri of the Sierra Madre
+            "mexican": [(1667, 1364), (1680, 1425), (1702, 1470), (1710, 1440), (1720, 1410), (1690, 1395),
+                        (1660, 1445), (1725, 1480), (1695, 1495)],
+        },
+    },
+    "STATE_RIO_GRANDE": {
+        "sections": {
+            # the Coahuila desert, the Bolson and the upper Rio Grande
+            "oodham": [(1745, 1430), (1745, 1470), (1745, 1505), (1770, 1450), (1790, 1425), (1770, 1485)],
+            # Saltillo, Monterrey and Tamaulipas
+            "mexican": [(1807, 1498), (1869, 1503), (1865, 1592), (1841, 1542), (1831, 1462), (1850, 1480),
+                        (1799, 1511)],
+        },
+        "pops": {
+            "afro_caribeno": ["mexican"],
+        },
+    },
+    "STATE_JALISCO": {      # Jalisco, Nayarit, Colima and western Michoacan
+        "sections": {
+            "oodham": [(1700, 1572), (1718, 1578), (1735, 1585)],                     # Huichol and Cora sierra
+            "mexican": [(1696, 1600), (1702, 1621), (1745, 1622), (1773, 1605), (1724, 1663), (1760, 1650),
+                        (1790, 1660), (1805, 1670), (1750, 1600), (1740, 1640)],
+        },
+    },
+    "STATE_BAJIO": {
+        "sections": {
+            # Morelia and the Tarascan plateau, Queretaro's Sierra Gorda and the Huasteca rim
+            "nahua": [(1783, 1640), (1795, 1632), (1815, 1625), (1835, 1615), (1848, 1605), (1845, 1595)],
+            "mexican": [(1800, 1609), (1814, 1609), (1824, 1595), (1790, 1590), (1800, 1560), (1815, 1545),
+                        (1785, 1575), (1825, 1575)],
+        },
+        "pops": {
+            "tarascan": ["nahua"],
+            "afro_caribeno": ["mexican"],
+        },
+    },
+    "STATE_MEXICO": {
+        "sections": {
+            "nahua": [(1835, 1625), (1850, 1622), (1862, 1635), (1820, 1632)],      # Hidalgo and the Puebla sierra
+            "mexican": [(1825, 1648), (1838, 1652), (1856, 1651), (1875, 1665), (1835, 1675), (1815, 1660)],
+            "zapotec": [(1868, 1683), (1885, 1680), (1855, 1692)],                  # southern Puebla, towards Oaxaca
+        },
+        "pops": {
+            "mixtec": ["zapotec"],
+            "afro_caribeno": ["mexican"],
+        },
+    },
+    "STATE_GUERRERO": {
+        "sections": {
+            "tarascan": [(1770, 1675), (1782, 1685), (1795, 1700), (1799, 1695)],   # Tierra Caliente, the Michoacan coast
+            "mexican": [(1814, 1694), (1824, 1715), (1834, 1682), (1840, 1705)],    # Chilpancingo, Acapulco, Costa Chica
+        },
+        "pops": {
+            "nahua": ["tarascan"],
+            "zapotec": ["tarascan"],
+            "afro_caribeno": ["mexican"],
+        },
+    },
+    "STATE_OAXACA": {
+        "sections": {
+            "tarascan": [(1850, 1690), (1858, 1696), (1865, 1715), (1855, 1720), (1872, 1692)],  # the Mixteca and the sierra
+            "mexican": [(1882, 1713), (1900, 1733), (1922, 1728), (1945, 1720), (1900, 1700), (1960, 1725)],  # the valleys, Tehuantepec
+        },
+        "pops": {
+            "nahua": ["tarascan"],
+            "zapotec": ["tarascan"],
+            "afro_caribeno": ["mexican"],
+        },
+    },
+    "STATE_YUCATAN": {
+        "sections": {
+            "mexican": [(2061, 1619), (2034, 1651), (2003, 1679), (2045, 1625), (2020, 1665)],  # Merida, Campeche, Carmen
+            "mayan": [(2098, 1634), (2075, 1680), (2100, 1660), (2060, 1670), (2090, 1610)],    # the east and the south
+        },
+        "pops": {
+            "afro_caribeno": ["mexican"],
+        },
+    },
+    "STATE_CHIAPAS": {
+        "sections": {
+            "mexican": [(1972, 1710), (1963, 1728), (1982, 1753), (1993, 1757), (1965, 1700)],  # Tuxtla, the coast, Soconusco
+            "mayan": [(2000, 1715), (2015, 1730), (2025, 1705), (1995, 1735), (2005, 1700)],    # the highlands and the Lacandon
+        },
+        "pops": {
+            "central_american": ["mexican"],
+        },
+    },
+
+    # ---------------------------------------------------------------- Central America and the Guianas
+    "STATE_GUATEMALA": {
+        "sections": {
+            "afro_caribbean": {"provinces": ["xD0B040", "x02073E", "x7D333F"]},   # Belize (British in vanilla)
+            "mayan": [(2010, 1760), (2015, 1740), (2040, 1710), (2055, 1700), (2030, 1730), (2057, 1727),
+                      (2005, 1775)],                                                # the highlands and Peten
+            "central_american": [(2032, 1780), (2045, 1775), (2055, 1760), (2068, 1745), (2050, 1748)],  # Guatemala City, the Oriente
+        },
+        "pops": {
+            "british": ["afro_caribbean"],
+        },
+    },
+    "STATE_NICARAGUA": {
+        "sections": {
+            # the Mosquito Coast: vanilla's Miskito (MKT) provinces and the rest of the Caribbean shore
+            "miskito": {"provinces": ["x17F33B", "x6C22F2", "x59D231", "xAD9EE8"],
+                        "anchors": [(2185, 1780), (2190, 1800), (2187, 1820), (2185, 1840), (2175, 1800)]},
+            "central_american": [(2150, 1790), (2140, 1810), (2125, 1820), (2135, 1835), (2155, 1830), (2115, 1800),
+                                 (2155, 1810)],
+        },
+        "pops": {
+            "afro_caribbean": ["miskito"],
+            "british": ["miskito"],
+        },
+    },
+    "STATE_GUAYANA": {
+        "sections": {
+            # French Guiana (French in vanilla)
+            "afro_antillean": {"provinces": ["x80C050", "x705AB9", "x439BC2", "x8C64ED", "x61BE2C", "xC591AC",
+                                             "x049E29", "x20DD27", "xA082D3", "xF23696", "xF20136", "x148FB5",
+                                             "x9F0090"]},
+            "afro_caribbean": [(2780, 1990)],
+        },
+        "pops": {
+            "french": ["afro_antillean"],
+            "amazonian": ["afro_caribbean", "afro_antillean"],  # some go east, by province count
+        },
+    },
+
+    # ---------------------------------------------------------------- Colombia and Ecuador
+    "STATE_CAUCA": {
+        "sections": {
+            # Cali, Popayan, the Cauca valley and the Pacific coast
+            "north_andean": [(2340, 2014), (2353, 2025), (2348, 2040), (2378, 2039), (2320, 2050), (2310, 2065),
+                             (2332, 2067)],
+            # Pasto and the southern highlands
+            "quechua": [(2355, 2082), (2372, 2068), (2345, 2093), (2340, 2080)],
+        },
+        "pops": {
+            "afro_caribeno": ["north_andean"],
+            "muisca": ["quechua"],
+        },
+    },
+    "STATE_GUAVIARE": {
+        "sections": {
+            # the Llanos of Casanare, Arauca and Meta, below the Andes
+            "north_andean": [(2420, 2011), (2440, 1985), (2480, 1965), (2530, 1960), (2551, 1967), (2400, 2025)],
+            "amazonian": [(2452, 2060), (2500, 2050), (2520, 2100), (2450, 2120), (2420, 2080), (2480, 2160),
+                          (2380, 2075), (2550, 2030)],
+        },
+        "pops": {
+            "afro_caribeno": ["north_andean"],
+        },
+    },
+    "STATE_ECUADOR": {
+        "sections": {
+            # the coast (Esmeraldas, Manabi, Guayaquil) and the Galapagos
+            "north_andean": [(2265, 2090), (2260, 2115), (2258, 2140), (2273, 2161), (2270, 2180), (2280, 2100)],
+            # the Sierra and the Oriente
+            "quechua": [(2302, 2101), (2298, 2084), (2301, 2146), (2289, 2170), (2295, 2200), (2330, 2110),
+                        (2350, 2120), (2330, 2150), (2310, 2125)],
+        },
+        "pops": {
+            "amazonian": ["quechua"],
+            "afro_caribeno": ["north_andean"],
+        },
+    },
 }

@@ -2,7 +2,7 @@ Decentralised World - generation report
 
 Class 1 (recognised): ENG
 Class 2 (unrecognised): CHI
-Class 3 (decentralised, one per majority culture): 224 (DS01 .. DS225), covering 676 states
+Class 3 (decentralised, one per majority culture): 226 (DS01 .. DS227), covering 676 states
 
 Class 1/2 tags (tag, class, capital state, province, claims):
   ENG  class 1  STATE_HOME_COUNTIES          x7543C8  6 claims (defined formation states): EAST_ANGLIA HOME_COUNTIES LANCASHIRE MIDLANDS WEST_COUNTRY YORKSHIRE
@@ -125,18 +125,18 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS112  Franco-Canadians         franco_canadian      87 120 181   STATE_QUEBEC  [MAINE NEW_BRUNSWICK QUEBEC]
   DS113  Crees                    cree                 61 170 123   STATE_ONTARIO  [ONTARIO QUEBEC ALBERTA SASKATCHEWAN MANITOBA]
   DS115  Navajo                   navajo               198 95 98    STATE_ARIZONA  [UTAH ARIZONA NEW_MEXICO]
-  DS116  Mexicans                 mexican              82 155 120   STATE_JALISCO  [TEXAS NEW_MEXICO CALIFORNIA SONORA CHIHUAHUA RIO_GRANDE DURANGO MEXICO GUERRERO JALISCO VERACRUZ SINALOA BAJIO]
+  DS116  Mexicans                 mexican              82 155 120   STATE_JALISCO  [TEXAS NEW_MEXICO CALIFORNIA SONORA CHIHUAHUA RIO_GRANDE DURANGO YUCATAN MEXICO GUERRERO JALISCO CHIAPAS VERACRUZ SINALOA BAJIO OAXACA]
   DS117  Hokan Peoples            hokan                142 105 82   STATE_CALIFORNIA  [CALIFORNIA]
   DS118  Maya                     mayan                142 181 81   STATE_YUCATAN  [YUCATAN CHIAPAS GUATEMALA]
-  DS119  Nahuas                   nahua                201 117 68   STATE_ZACATECAS  [ZACATECAS]
-  DS120  O’odhams                 oodham               140 158 50   STATE_BAJA_CALIFORNIA  [TEXAS ARIZONA BAJA_CALIFORNIA]
-  DS121  Central Americans        central_american     193 188 91   STATE_SAN_SALVADOR  [SAN_SALVADOR HONDURAS NICARAGUA COSTA_RICA PANAMA]
-  DS122  Afro-Antilleans          afro_antillean       130 109 168  STATE_HAITI  [HAITI INDIAN_OCEAN_TERRITORY]
+  DS119  Nahuas                   nahua                201 117 68   STATE_MEXICO  [MEXICO ZACATECAS BAJIO]
+  DS120  O’odhams                 oodham               140 158 50   STATE_JALISCO  [TEXAS ARIZONA SONORA CHIHUAHUA RIO_GRANDE JALISCO BAJA_CALIFORNIA]
+  DS121  Central Americans        central_american     193 188 91   STATE_SAN_SALVADOR  [SAN_SALVADOR GUATEMALA HONDURAS NICARAGUA COSTA_RICA PANAMA]
+  DS122  Afro-Antilleans          afro_antillean       130 109 168  STATE_HAITI  [HAITI GUAYANA INDIAN_OCEAN_TERRITORY]
   DS123  Caribeños                caribeno             204 149 108  STATE_SANTO_DOMINGO  [SANTO_DOMINGO]
   DS124  Afro-Caribeños           afro_caribeno        121 150 78   STATE_WESTERN_CUBA  [PUERTO_RICO WESTERN_CUBA EASTERN_CUBA CENTRAL_CUBA]
-  DS125  Afro-Caribbeans          afro_caribbean       94 84 140    STATE_JAMAICA  [BAHAMAS WEST_INDIES JAMAICA GUAYANA]
-  DS126  Quechua                  quechua              102 204 175  STATE_ECUADOR  [ECUADOR SANTA_CRUZ LA_PAZ CAJAMARCA ICA AREQUIPA JUJUY]
-  DS127  North Andeans            north_andean         161 117 183  STATE_CUNDINAMARCA  [ZULIA MIRANDA BOLIVAR ANTIOQUIA CUNDINAMARCA CAUCA]
+  DS125  Afro-Caribbeans          afro_caribbean       94 84 140    STATE_JAMAICA  [GUATEMALA BAHAMAS WEST_INDIES JAMAICA GUAYANA]
+  DS126  Quechua                  quechua              102 204 175  STATE_ECUADOR  [ECUADOR CAUCA SANTA_CRUZ LA_PAZ CAJAMARCA ICA AREQUIPA JUJUY]
+  DS127  North Andeans            north_andean         161 117 183  STATE_CUNDINAMARCA  [ECUADOR ZULIA MIRANDA BOLIVAR ANTIOQUIA GUAVIARE CUNDINAMARCA CAUCA]
   DS128  Amazonians               amazonian            168 118 53   STATE_GUAVIARE  [GUAVIARE PASTAZA AMAZONAS ACRE]
   DS129  Aymara                   aimara               173 93 145   STATE_POTOSI  [TARAPACA ANTOFAGASTA POTOSI]
   DS130  South Andeans            south_andean         92 168 170   STATE_SANTIAGO  [LIMA SANTIAGO LOS_RIOS ARAUCANIA]
@@ -219,7 +219,7 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS207  Chukchi                  chukchi              72 142 126   STATE_KAMCHATKA  [KAMCHATKA]
   DS208  Yakuts                   yakut                118 193 187  STATE_YAKUTSK  [YAKUTSK KOLYMA]
   DS209  Tuvans                   tuvan                140 185 206  STATE_TUVA  [TUVA]
-  DS210  Tarascans                tarascan             110 173 76   STATE_OAXACA  [OAXACA]
+  DS210  Tarascans                tarascan             110 173 76   STATE_OAXACA  [GUERRERO OAXACA]
   DS211  Asturleonese             asturleonese         186 137 117  STATE_LEON  [ASTURIAS LEON]
   DS212  Kalmyks                  kalmyk               250 182 3    STATE_KALMYKIA  [KALMYKIA]
   DS213  Chechens                 chechen              12 61 45     STATE_NORTH_CAUCASUS  [NORTH_CAUCASUS]
@@ -231,7 +231,9 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS219  Iroquoians               iroquoian            233 116 10   STATE_NEW_YORK  [NEW_YORK ONTARIO]
   DS220  Algonquians              algonquian           191 118 224  STATE_MINNESOTA  [MINNESOTA WISCONSIN MICHIGAN ONTARIO]
   DS221  Pueblos                  pueblo               129 168 70   STATE_NEW_MEXICO  [ARIZONA NEW_MEXICO]
-  DS222  Apaches                  apache               99 201 88    STATE_ARIZONA  [COLORADO TEXAS ARIZONA NEW_MEXICO]
+  DS222  Apaches                  apache               99 201 88    STATE_CHIHUAHUA  [COLORADO TEXAS ARIZONA NEW_MEXICO CHIHUAHUA]
   DS223  Comanches                comanche             75 209 195   STATE_TEXAS  [TEXAS]
   DS224  Cajuns                   cajun                211 122 161  STATE_LOUISIANA  [LOUISIANA]
   DS225  Muskogeans               muskogean            101 113 191  STATE_FLORIDA  [FLORIDA]
+  DS226  Zapotecs                 zapotec              198 164 85   STATE_MEXICO  [MEXICO]
+  DS227  Miskitos                 miskito              120 107 206  STATE_NICARAGUA  [NICARAGUA]

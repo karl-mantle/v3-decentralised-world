@@ -1638,39 +1638,41 @@
 		}
 	}
 	s:STATE_SONORA = {
-		region_state:DS116 = {
-			create_pop = {
-				culture = mexican
-				size = 69087
-			}
+		region_state:DS120 = {
 			create_pop = {
 				culture = oodham
 				size = 43637
 			}
 		}
-	}
-	s:STATE_CHIHUAHUA = {
 		region_state:DS116 = {
 			create_pop = {
 				culture = mexican
-				size = 139895
+				size = 69087
 			}
-			create_pop = {
-				culture = oodham
-				size = 8000
-			}
+		}
+	}
+	s:STATE_CHIHUAHUA = {
+		region_state:DS222 = {
 			create_pop = {
 				culture = apache
 				size = 16000
 			}
 		}
-	}
-	s:STATE_RIO_GRANDE = {
+		region_state:DS120 = {
+			create_pop = {
+				culture = oodham
+				size = 8000
+			}
+		}
 		region_state:DS116 = {
 			create_pop = {
 				culture = mexican
-				size = 121499
+				size = 139895
 			}
+		}
+	}
+	s:STATE_RIO_GRANDE = {
+		region_state:DS120 = {
 			create_pop = {
 				culture = oodham
 				size = 27000
@@ -1679,6 +1681,12 @@
 				culture = oodham
 				religion = catholic
 				size = 70004
+			}
+		}
+		region_state:DS116 = {
+			create_pop = {
+				culture = mexican
+				size = 121499
 			}
 			create_pop = {
 				culture = afro_caribeno
@@ -1727,11 +1735,7 @@
 		}
 	}
 	s:STATE_BAJIO = {
-		region_state:DS116 = {
-			create_pop = {
-				culture = mexican
-				size = 594909
-			}
+		region_state:DS119 = {
 			create_pop = {
 				culture = nahua
 				size = 266461
@@ -1740,6 +1744,12 @@
 				culture = tarascan
 				size = 85162
 			}
+		}
+		region_state:DS116 = {
+			create_pop = {
+				culture = mexican
+				size = 594909
+			}
 			create_pop = {
 				culture = afro_caribeno
 				size = 3801
@@ -1747,52 +1757,54 @@
 		}
 	}
 	s:STATE_YUCATAN = {
-		region_state:DS118 = {
+		region_state:DS116 = {
 			create_pop = {
 				culture = mexican
 				size = 226764
-			}
-			create_pop = {
-				culture = mayan
-				size = 388804
 			}
 			create_pop = {
 				culture = afro_caribeno
 				size = 1400
 			}
 		}
+		region_state:DS118 = {
+			create_pop = {
+				culture = mayan
+				size = 388804
+			}
+		}
 	}
 	s:STATE_MEXICO = {
+		region_state:DS119 = {
+			create_pop = {
+				culture = nahua
+				size = 689604
+			}
+		}
 		region_state:DS116 = {
 			create_pop = {
 				culture = mexican
 				size = 763486
 			}
 			create_pop = {
+				culture = afro_caribeno
+				size = 54000
+			}
+		}
+		region_state:DS226 = {
+			create_pop = {
 				culture = mixtec
 				religion = catholic
 				size = 39996
 			}
 			create_pop = {
-				culture = nahua
-				size = 689604
-			}
-			create_pop = {
 				culture = zapotec
 				size = 264004
-			}
-			create_pop = {
-				culture = afro_caribeno
-				size = 54000
 			}
 		}
 	}
 	s:STATE_GUERRERO = {
-		region_state:DS116 = {
-			create_pop = {
-				culture = mexican
-				size = 114874
-			}
+		region_state:DS210 = {
 			create_pop = {
 				culture = zapotec
 				size = 13183
@@ -1805,6 +1817,12 @@
 				culture = nahua
 				size = 27381
 			}
+		}
+		region_state:DS116 = {
+			create_pop = {
+				culture = mexican
+				size = 114874
+			}
 			create_pop = {
 				culture = afro_caribeno
 				size = 15036
@@ -1813,10 +1831,6 @@
 	}
 	s:STATE_OAXACA = {
 		region_state:DS210 = {
-			create_pop = {
-				culture = mexican
-				size = 143903
-			}
 			create_pop = {
 				culture = zapotec
 				size = 40532
@@ -1829,6 +1843,12 @@
 				culture = nahua
 				size = 84182
 			}
+		}
+		region_state:DS116 = {
+			create_pop = {
+				culture = mexican
+				size = 143903
+			}
 			create_pop = {
 				culture = afro_caribeno
 				size = 23984
@@ -1836,11 +1856,7 @@
 		}
 	}
 	s:STATE_JALISCO = {
-		region_state:DS116 = {
-			create_pop = {
-				culture = mexican
-				size = 1011710
-			}
+		region_state:DS120 = {
 			create_pop = {
 				culture = oodham
 				religion = catholic
@@ -1849,6 +1865,12 @@
 			create_pop = {
 				culture = oodham
 				size = 26373
+			}
+		}
+		region_state:DS116 = {
+			create_pop = {
+				culture = mexican
+				size = 1011710
 			}
 		}
 	}
@@ -1865,14 +1887,10 @@
 		}
 	}
 	s:STATE_CHIAPAS = {
-		region_state:DS118 = {
+		region_state:DS116 = {
 			create_pop = {
 				culture = mexican
 				size = 57846
-			}
-			create_pop = {
-				culture = mayan
-				size = 72164
 			}
 			create_pop = {
 				culture = mexican
@@ -1881,6 +1899,12 @@
 			create_pop = {
 				culture = central_american
 				size = 1854
+			}
+		}
+		region_state:DS118 = {
+			create_pop = {
+				culture = mayan
+				size = 72164
 			}
 			create_pop = {
 				culture = mayan
