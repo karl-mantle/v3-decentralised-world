@@ -95,17 +95,6 @@
 		}
 	}
 	s:STATE_VIRGINIA = {
-		region_state:DS100 = {
-			create_pop = {
-				culture = afro_american
-				size = 28096
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = afro_american
-				size = 249663
-			}
-		}
 		region_state:DS99 = {
 			create_pop = {
 				culture = dixie
@@ -118,16 +107,32 @@
 			}
 			create_pop = {
 				culture = afro_american
-				size = 7024
+				size = 35120
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = afro_american
-				size = 62416
+				size = 312079
 			}
 		}
 	}
 	s:STATE_ALASKA = {
+		region_state:DS39 = {
+			create_pop = {
+				culture = russian
+				size = 1000
+			}
+		}
+		region_state:DS05 = {
+			create_pop = {
+				culture = inuit
+				size = 1968
+			}
+			create_pop = {
+				culture = inuit
+				size = 16000
+			}
+		}
 		region_state:DS102 = {
 			create_pop = {
 				culture = athabaskan
@@ -139,20 +144,8 @@
 				religion = orthodox
 			}
 			create_pop = {
-				culture = russian
-				size = 1000
-			}
-			create_pop = {
-				culture = inuit
-				size = 1968
-			}
-			create_pop = {
 				culture = athabaskan
 				size = 28000
-			}
-			create_pop = {
-				culture = inuit
-				size = 16000
 			}
 		}
 	}
@@ -674,20 +667,14 @@
 		}
 	}
 	s:STATE_TENNESSEE = {
-		region_state:DS108 = {
-			create_pop = {
-				culture = cherokee
-				size = 7200
-			}
-			create_pop = {
-				culture = cherokee
-				size = 2528
-			}
-		}
 		region_state:DS99 = {
 			create_pop = {
 				culture = dixie
 				size = 369604
+			}
+			create_pop = {
+				culture = cherokee
+				size = 7200
 			}
 			create_pop = {
 				culture = yankee
@@ -705,6 +692,10 @@
 			create_pop = {
 				culture = irish
 				size = 39996
+			}
+			create_pop = {
+				culture = cherokee
+				size = 2528
 			}
 		}
 	}
@@ -805,12 +796,6 @@
 		}
 	}
 	s:STATE_GEORGIA = {
-		region_state:DS108 = {
-			create_pop = {
-				culture = cherokee
-				size = 8946
-			}
-		}
 		region_state:DS100 = {
 			create_pop = {
 				culture = afro_american
@@ -831,6 +816,10 @@
 				culture = dixie
 				religion = jewish
 				size = 1000
+			}
+			create_pop = {
+				culture = cherokee
+				size = 8946
 			}
 			create_pop = {
 				culture = afro_american
@@ -1031,12 +1020,6 @@
 		}
 	}
 	s:STATE_NORTH_CAROLINA = {
-		region_state:DS108 = {
-			create_pop = {
-				culture = cherokee
-				size = 3644
-			}
-		}
 		region_state:DS100 = {
 			create_pop = {
 				culture = afro_american
@@ -1061,6 +1044,10 @@
 				pop_type = slaves
 				culture = afro_american
 				size = 44572
+			}
+			create_pop = {
+				culture = cherokee
+				size = 3644
 			}
 		}
 	}
@@ -1486,22 +1473,38 @@
 		}
 	}
 	s:STATE_YUKON_TERRITORY = {
+		region_state:DS05 = {
+			create_pop = {
+				culture = inuit
+				size = 275
+			}
+			create_pop = {
+				culture = inuit
+				size = 325
+			}
+		}
 		region_state:DS102 = {
 			create_pop = {
 				culture = athabaskan
-				size = 5500
+				size = 5225
 			}
 			create_pop = {
 				culture = athabaskan
-				size = 6500
+				size = 6175
 			}
 		}
 	}
 	s:STATE_NORTHWEST_TERRITORIES = {
+		region_state:DS05 = {
+			create_pop = {
+				culture = inuit
+				size = 4000
+			}
+		}
 		region_state:DS102 = {
 			create_pop = {
 				culture = athabaskan
-				size = 16000
+				size = 12000
 			}
 		}
 	}
@@ -1566,13 +1569,11 @@
 		region_state:DS222 = {
 			create_pop = {
 				culture = apache
-				size = 4000
-			}
-		}
-		region_state:DS120 = {
-			create_pop = {
-				culture = oodham
 				size = 12000
+			}
+			create_pop = {
+				culture = apache
+				size = 4000
 			}
 		}
 	}
@@ -1629,34 +1630,10 @@
 		}
 	}
 	s:STATE_NEW_MEXICO = {
-		region_state:DS221 = {
-			create_pop = {
-				culture = mexican
-				size = 8093
-			}
-			create_pop = {
-				culture = pueblo
-				size = 18000
-			}
-		}
-		region_state:DS115 = {
-			create_pop = {
-				culture = mexican
-				size = 3167
-			}
-			create_pop = {
-				culture = navajo
-				size = 6000
-			}
-			create_pop = {
-				culture = paiute
-				size = 2000
-			}
-		}
 		region_state:DS222 = {
 			create_pop = {
 				culture = mexican
-				size = 12315
+				size = 11611
 			}
 			create_pop = {
 				culture = apache
@@ -1671,6 +1648,30 @@
 			create_pop = {
 				culture = comanche
 				size = 3000
+			}
+		}
+		region_state:DS115 = {
+			create_pop = {
+				culture = mexican
+				size = 3518
+			}
+			create_pop = {
+				culture = navajo
+				size = 6000
+			}
+			create_pop = {
+				culture = paiute
+				size = 2000
+			}
+		}
+		region_state:DS221 = {
+			create_pop = {
+				culture = mexican
+				size = 8444
+			}
+			create_pop = {
+				culture = pueblo
+				size = 18000
 			}
 		}
 	}

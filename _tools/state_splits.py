@@ -220,9 +220,9 @@ STATE_SPLITS = {
     },
     "STATE_KANSAS": {
         "sections": {
-            "caddoan": {"owners": ["PWN"], "anchors": [(1855, 1180), (1860, 1198), (1872, 1210)]},  # Pawnee north, Wichita south
+            "caddoan": {"owners": ["PWN"]},                                            # Pawnee country on the Republican
             "comanche": {"owners": ["COM"]},                                           # Comancheria south of the Arkansas
-            "siouan": [(1918, 1169), (1939, 1168), (1928, 1214), (1912, 1192), (1800, 1180), (1783, 1165)],  # Kansa and Osage, the plains
+            "siouan": [(1918, 1169), (1939, 1168), (1928, 1214), (1912, 1192), (1870, 1200), (1840, 1195), (1800, 1185)],  # Kansa, Osage, the plains
         },
         "convert": {
             "siouan": {"comanche": 0.15},
@@ -288,11 +288,14 @@ STATE_SPLITS = {
     },
     "STATE_NEW_MEXICO": {
         "sections": {
-            "pueblo": [(1687, 1255), (1695, 1237), (1649, 1273), (1620, 1271), (1703, 1258)],
-            "navajo": [(1635, 1229), (1623, 1259), (1636, 1255), (1672, 1224)],
-            "apache": {"provinces": ["x0DAC3E"], "anchors": [(1690, 1319), (1634, 1325), (1643, 1341), (1666, 1340), (1718, 1313), (1725, 1337),
-                       (1663, 1232)]},
+            "apache": {"provinces": ["x0DAC3E"],                                       # the Jicarilla province
+                       "anchors": [(1690, 1319), (1634, 1325), (1643, 1341), (1666, 1340), (1718, 1313), (1725, 1337),
+                                   (1650, 1310)]},                                    # Mescalero, Gila and Mimbres
             "comanche": {"owners": ["COM"]},                                           # Comancheria, the eastern plains
+            "navajo": {"owners": ["NVJ"], "anchors": [(1635, 1229), (1623, 1259)]},  # Dinetah
+            # the Rio Grande pueblos from Taos to Socorro, and Acoma, Laguna and Zuni
+            "pueblo": [(1695, 1237), (1687, 1255), (1678, 1268), (1670, 1282), (1666, 1298), (1649, 1273), (1620, 1271),
+                       (1703, 1258)],
         },
         "pops": {
             "paiute": ["navajo"],                # the Ute border
@@ -323,12 +326,15 @@ STATE_SPLITS = {
                         (1886, 1358)],                                               # Caddo and Wichita
             "comanche": {"owners": ["COM"], "anchors": [(1779, 1308), (1780, 1268), (1827, 1336), (1811, 1360), (1773, 1347), (1817, 1287),
                          (1844, 1354)]},                                              # Comancheria
-            "apache": [(1746, 1412), (1799, 1410), (1824, 1414), (1840, 1394), (1829, 1454), (1873, 1490)],  # Lipan
-            "oodham": [(1672, 1353), (1741, 1361), (1755, 1374), (1736, 1387)],      # the Trans-Pecos
+            "apache": [(1746, 1412), (1799, 1410), (1824, 1414), (1840, 1394), (1829, 1454), (1873, 1490), (1672, 1353),
+                       (1741, 1361), (1755, 1380)],                                  # Lipan and Mescalero, with the Trans-Pecos
         },
         "pops": {
             "afro_american": ["dixie"],
             "siouan": ["comanche"],              # Kiowa, allied with the Comanche
+        },
+        "convert": {
+            "oodham": "apache",                  # the Trans-Pecos peoples were Apache, not O'odham
         },
     },
     "STATE_OKLAHOMA": {
@@ -376,23 +382,11 @@ STATE_SPLITS = {
     # The Black Belt: one band of Afro-American land from Southside Virginia through the Carolina
     # and Georgia plantation country, the Alabama Black Belt and the Mississippi Delta, to the
     # Arkansas and Louisiana river country (and Middle Florida). Most Afro-Americans move there.
-    "STATE_VIRGINIA": {
-        "sections": {
-            "afro_american": [(2325, 1219), (2343, 1232), (2310, 1231), (2303, 1216), (2282, 1234),
-                              (2341, 1217), (2324, 1210)],                           # Tidewater and Southside
-            "dixie": [(2332, 1178), (2323, 1191), (2301, 1197), (2287, 1213), (2270, 1217), (2225, 1231),
-                      (2307, 1168)],
-        },
-        "pops": {
-            "afro_american": {"afro_american": 0.8, "dixie": 0.2},
-        },
-    },
     "STATE_NORTH_CAROLINA": {
         "sections": {
-            "cherokee": {"pocket": [(2196, 1262, 2)]},                               # the Cherokee mountains
-            "afro_american": [(2322, 1242), (2310, 1239), (2324, 1252), (2344, 1248), (2335, 1272),
-                              (2316, 1294), (2294, 1273)],                           # the coastal plain
-            "dixie": [(2299, 1255), (2274, 1247), (2251, 1268), (2213, 1259)],       # Piedmont and mountains
+            "afro_american": [(2335, 1272), (2316, 1294), (2294, 1273)],             # New Bern, Wilmington, the Cape Fear
+            "dixie": [(2299, 1255), (2274, 1247), (2251, 1268), (2213, 1259), (2322, 1242), (2310, 1239),
+                      (2324, 1250), (2344, 1248)],                                   # the north, the Piedmont and the mountains
         },
         "pops": {
             "afro_american": {"afro_american": 0.8, "dixie": 0.2},
@@ -411,7 +405,6 @@ STATE_SPLITS = {
     },
     "STATE_GEORGIA": {
         "sections": {
-            "cherokee": {"pocket": [(2163, 1285, 4)]},                               # the Cherokee Nation, New Echota
             "afro_american": {"pocket": [(2158, 1330, 3)], "anchors": [(2227, 1312), (2209, 1305), (2199, 1321), (2190, 1327), (2177, 1346),
                               (2178, 1358), (2160, 1336), (2159, 1322), (2182, 1375), (2246, 1346)]},  # the Chattahoochee side joins Alabama's belt
             "dixie": [(2173, 1305), (2195, 1300), (2156, 1292), (2160, 1279), (2218, 1367), (2198, 1376),
@@ -471,8 +464,10 @@ STATE_SPLITS = {
     },
     "STATE_FLORIDA": {
         "sections": {
-            "muskogean": {"provinces": ["xF41CC0", "x7FA347", "x3CDD1A", "x552AD8", "xE740E5"]},  # vanilla Seminole (SML)
-            "dixie": [(2109, 1385), (2234, 1388), (2219, 1404), (2215, 1443), (2265, 1493), (2223, 1414)],
+            # the Seminole country of the Second Seminole War: the peninsula from the Withlacoochee south
+            "muskogean": {"owners": ["SML"], "anchors": [(2223, 1418), (2232, 1438), (2245, 1458), (2255, 1478),
+                                                         (2262, 1495), (2215, 1445)]},
+            "dixie": [(2109, 1385), (2150, 1385), (2234, 1388), (2219, 1404), (2195, 1384)],  # north Florida and the panhandle
         },
     },
 
@@ -1692,10 +1687,36 @@ STATE_SPLITS = {
             "bidan": [(3880, 1600)],
         },
     },
-    "STATE_TENNESSEE": {
+    "STATE_ALASKA": {
         "sections": {
-            "cherokee": {"pocket": [(2185, 1262, 2)]},                               # the Hiwassee, south-east
-            "dixie": [(2114, 1243)],
+            "russian": {"pocket": [(1035, 614, 2)]},                                  # Novo-Arkhangelsk (Sitka)
+            # Inupiat on the North Slope and Kotzebue Sound, Yupik on the Bering coast,
+            # Aleut and Alutiiq on the Alaska Peninsula, the Aleutians and Kodiak
+            "inuit": [(500, 150), (650, 150), (800, 150), (350, 170), (290, 230), (300, 330), (320, 420), (340, 480),
+                      (420, 560), (360, 620), (300, 680), (230, 730), (440, 620)],
+            # the interior, Cook Inlet, and Tlingit country in the south-east
+            "athabaskan": [(550, 330), (700, 330), (800, 260), (500, 420), (650, 450), (800, 420), (690, 520),
+                           (1000, 580), (1050, 650)],
+        },
+    },
+    "STATE_YUKON_TERRITORY": {
+        "sections": {
+            "inuit": [(950, 190), (1050, 200)],                                       # Inuvialuit on the Beaufort coast
+            "athabaskan": [(1000, 350), (950, 450), (1100, 450), (1050, 280)],
+        },
+        "convert": {
+            "athabaskan": {"inuit": 0.05},       # vanilla has no Inuit here
+        },
+    },
+    "STATE_NORTHWEST_TERRITORIES": {
+        "sections": {
+            # Inuvialuit and Copper Inuit: the Arctic coast and the islands
+            "inuit": [(1150, 170), (1250, 190), (1400, 200), (1550, 210), (1700, 230), (1300, 80), (1450, 70),
+                      (1600, 80), (1750, 130)],
+            "athabaskan": [(1250, 350), (1400, 380), (1550, 420), (1700, 450), (1300, 480), (1200, 300)],  # the Dene
+        },
+        "convert": {
+            "athabaskan": {"inuit": 0.25},
         },
     },
 }

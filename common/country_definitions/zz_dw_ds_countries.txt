@@ -35,7 +35,7 @@ DS05 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { inuit }
-	capital = STATE_NUNAVUT
+	capital = STATE_ALASKA
 }
 
 DS06 = {
@@ -795,7 +795,7 @@ DS100 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { afro_american }
-	capital = STATE_VIRGINIA
+	capital = STATE_SOUTH_CAROLINA
 }
 
 DS101 = {
