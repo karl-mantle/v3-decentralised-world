@@ -596,29 +596,36 @@
 		}
 	}
 	s:STATE_BEKES = {
-		region_state:DS48 = {
+		region_state:DS47 = {
 			create_pop = {
 				culture = hungarian
 				pop_type = aristocrats
 				size = 12000
 			}
 			create_pop = {
-				culture = romanian
-				pop_type = aristocrats
-				size = 2000
-			}
-			create_pop = {
 				culture = hungarian
 				size = 176292
-			}
-			create_pop = {
-				culture = ashkenazi
-				size = 19996
 			}
 			create_pop = {
 				culture = hungarian
 				religion = protestant
 				size = 288000
+			}
+			create_pop = {
+				culture = hungarian
+				religion = jewish
+				size = 16004
+			}
+		}
+		region_state:DS48 = {
+			create_pop = {
+				culture = romanian
+				pop_type = aristocrats
+				size = 2000
+			}
+			create_pop = {
+				culture = ashkenazi
+				size = 19996
 			}
 			create_pop = {
 				culture = south_german
@@ -635,11 +642,6 @@
 			create_pop = {
 				culture = croat
 				size = 20000
-			}
-			create_pop = {
-				culture = hungarian
-				religion = jewish
-				size = 16004
 			}
 		}
 	}
@@ -765,13 +767,25 @@
 		}
 	}
 	s:STATE_SLOVAKIA = {
-		region_state:DS49 = {
+		region_state:DS47 = {
 			create_pop = {
 				culture = hungarian
 				pop_type = aristocrats
 				religion = catholic
 				size = 15000
 			}
+			create_pop = {
+				culture = hungarian
+				religion = catholic
+				size = 186040
+			}
+			create_pop = {
+				culture = hungarian
+				religion = protestant
+				size = 126302
+			}
+		}
+		region_state:DS49 = {
 			create_pop = {
 				culture = slovak
 				pop_type = aristocrats
@@ -792,16 +806,6 @@
 				culture = slovak
 				religion = protestant
 				size = 273012
-			}
-			create_pop = {
-				culture = hungarian
-				religion = catholic
-				size = 186040
-			}
-			create_pop = {
-				culture = hungarian
-				religion = protestant
-				size = 126302
 			}
 			create_pop = {
 				culture = south_german

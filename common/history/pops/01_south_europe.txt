@@ -590,14 +590,16 @@
 		}
 	}
 	s:STATE_ALBANIA = {
+		region_state:DS38 = {
+			create_pop = {
+				culture = greek
+				size = 40000
+			}
+		}
 		region_state:DS34 = {
 			create_pop = {
 				culture = albanian
 				size = 1004808
-			}
-			create_pop = {
-				culture = greek
-				size = 40000
 			}
 			create_pop = {
 				culture = albanian
@@ -634,11 +636,13 @@
 		}
 	}
 	s:STATE_NORTHERN_THRACE = {
-		region_state:DS33 = {
+		region_state:DS32 = {
 			create_pop = {
 				culture = turkish
 				size = 273408
 			}
+		}
+		region_state:DS33 = {
 			create_pop = {
 				culture = bulgarian
 				size = 497600
@@ -659,11 +663,13 @@
 		}
 	}
 	s:STATE_BULGARIA = {
-		region_state:DS33 = {
+		region_state:DS32 = {
 			create_pop = {
 				culture = turkish
 				size = 210404
 			}
+		}
+		region_state:DS33 = {
 			create_pop = {
 				culture = bulgarian
 				size = 660000
@@ -687,14 +693,16 @@
 		}
 	}
 	s:STATE_DALMATIA = {
+		region_state:DS35 = {
+			create_pop = {
+				culture = serb
+				size = 80000
+			}
+		}
 		region_state:DS37 = {
 			create_pop = {
 				culture = croat
 				size = 297796
-			}
-			create_pop = {
-				culture = serb
-				size = 80000
 			}
 			create_pop = {
 				culture = north_italian
@@ -703,6 +711,12 @@
 		}
 	}
 	s:STATE_CROATIA = {
+		region_state:DS35 = {
+			create_pop = {
+				culture = serb
+				size = 176000
+			}
+		}
 		region_state:DS37 = {
 			create_pop = {
 				culture = croat
@@ -720,10 +734,6 @@
 			create_pop = {
 				culture = south_german
 				size = 40396
-			}
-			create_pop = {
-				culture = serb
-				size = 176000
 			}
 		}
 	}
@@ -862,18 +872,30 @@
 		}
 	}
 	s:STATE_EASTERN_SERBIA = {
-		region_state:DS35 = {
-			create_pop = {
-				culture = serb
-				size = 203567
-			}
+		region_state:DS48 = {
 			create_pop = {
 				culture = romanian
 				size = 75573
 			}
 			create_pop = {
+				culture = romanian
+				size = 5845
+			}
+		}
+		region_state:DS34 = {
+			create_pop = {
 				culture = albanian
 				size = 2031
+			}
+			create_pop = {
+				culture = albanian
+				size = 43839
+			}
+		}
+		region_state:DS35 = {
+			create_pop = {
+				culture = serb
+				size = 203567
 			}
 			create_pop = {
 				culture = sephardic
@@ -884,16 +906,8 @@
 				size = 175355
 			}
 			create_pop = {
-				culture = albanian
-				size = 43839
-			}
-			create_pop = {
 				culture = turkish
 				size = 29226
-			}
-			create_pop = {
-				culture = romanian
-				size = 5845
 			}
 			create_pop = {
 				culture = sephardic
@@ -902,6 +916,12 @@
 		}
 	}
 	s:STATE_KOSOVO = {
+		region_state:DS35 = {
+			create_pop = {
+				culture = serb
+				size = 85010
+			}
+		}
 		region_state:DS34 = {
 			create_pop = {
 				culture = albanian
@@ -911,10 +931,6 @@
 				culture = albanian
 				religion = catholic
 				size = 23010
-			}
-			create_pop = {
-				culture = serb
-				size = 85010
 			}
 			create_pop = {
 				culture = turkish
@@ -975,14 +991,21 @@
 		}
 	}
 	s:STATE_THESSALIA = {
+		region_state:DS34 = {
+			create_pop = {
+				culture = albanian
+				size = 12000
+			}
+			create_pop = {
+				culture = albanian
+				religion = orthodox
+				size = 104000
+			}
+		}
 		region_state:DS38 = {
 			create_pop = {
 				culture = turkish
 				size = 76208
-			}
-			create_pop = {
-				culture = albanian
-				size = 12000
 			}
 			create_pop = {
 				culture = greek
@@ -992,14 +1015,15 @@
 				culture = sephardic
 				size = 3796
 			}
-			create_pop = {
-				culture = albanian
-				religion = orthodox
-				size = 104000
-			}
 		}
 	}
 	s:STATE_SKOPIA = {
+		region_state:DS34 = {
+			create_pop = {
+				culture = albanian
+				size = 95600
+			}
+		}
 		region_state:DS33 = {
 			create_pop = {
 				culture = turkish
@@ -1016,10 +1040,6 @@
 			create_pop = {
 				culture = greek
 				size = 92000
-			}
-			create_pop = {
-				culture = albanian
-				size = 95600
 			}
 		}
 	}
@@ -1054,11 +1074,13 @@
 		}
 	}
 	s:STATE_WESTERN_THRACE = {
-		region_state:DS38 = {
+		region_state:DS32 = {
 			create_pop = {
 				culture = turkish
 				size = 274808
 			}
+		}
+		region_state:DS38 = {
 			create_pop = {
 				culture = greek
 				size = 376000

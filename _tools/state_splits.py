@@ -1566,6 +1566,85 @@ STATE_SPLITS = {
         },
     },
 
+    # Balkans region, reviewed against 1836
+    "STATE_CROATIA": {
+        "sections": {
+            "serb": {"provinces": ["xB339EC", "x71A0C0", "x70DF00"]},                # the Military Frontier: Lika, Otocac, Kordun and Banija
+            "croat": [(4459, 980), (4442, 996), (4476, 992)],
+        },
+    },
+    "STATE_DALMATIA": {
+        "sections": {
+            "serb": {"provinces": ["xEFA0C0"]},                                       # Knin and the Dalmatian Zagora
+            "croat": [(4474, 1044), (4492, 1061)],
+        },
+    },
+    "STATE_ALBANIA": {
+        "sections": {
+            "greek": {"provinces": ["x7BE071"]},                                      # Northern Epirus: Gjirokaster, Delvine
+            "albanian": [(4555, 1109), (4543, 1105), (4553, 1080)],
+        },
+    },
+    "STATE_SKOPIA": {
+        "sections": {
+            "albanian": {"provinces": ["x596DE2", "x800FE7"]},                        # Tetovo, Gostivar, Debar
+            "bulgarian": [(4594, 1084), (4606, 1095), (4593, 1100)],
+        },
+    },
+    "STATE_KOSOVO": {
+        "sections": {
+            "serb": {"provinces": ["xB852BB"]},                                       # the north, towards the Ibar
+            "albanian": [(4583, 1075), (4566, 1076), (4575, 1065)],
+        },
+    },
+    "STATE_EASTERN_SERBIA": {
+        "sections": {
+            "romanian": {"provinces": ["x40AF95"]},                                   # the Timok Vlachs, Negotin
+            "albanian": {"provinces": ["xD021E0"]},                                   # Toplica, Albanian until 1878
+            "serb": [(4598, 1051), (4589, 1037), (4602, 1035)],
+        },
+    },
+    "STATE_BULGARIA": {
+        "sections": {
+            "turkish": {"provinces": ["xB55757", "x2038F6", "xEC96F3", "x64275F"]},   # the Deliorman, Razgrad and Shumen
+            "bulgarian": [(4620, 1065), (4656, 1051), (4669, 1060)],
+        },
+    },
+    "STATE_NORTHERN_THRACE": {
+        "sections": {
+            "turkish": {"provinces": ["xC7D441", "xF021A0", "x0DE556"]},              # Kardzhali, Haskovo, towards Edirne
+            "bulgarian": [(4654, 1076), (4640, 1079), (4689, 1081), (4720, 1081)],
+        },
+    },
+    "STATE_WESTERN_THRACE": {
+        "sections": {
+            "turkish": {"provinces": ["xBE51B7", "x6181D2", "x0261AB"]},              # Komotini, Xanthi, Soufli: a Muslim majority
+            "greek": [(4646, 1110), (4629, 1107), (4687, 1112)],
+        },
+        "pops": {
+            "bulgarian": ["greek"],
+        },
+    },
+    "STATE_THESSALIA": {
+        "sections": {
+            "albanian": {"provinces": ["x18C9AD"]},                                   # Chameria, the Cham Albanians
+            "greek": [(4588, 1150), (4605, 1153), (4564, 1155)],
+        },
+    },
+    "STATE_SLOVAKIA": {
+        "sections": {
+            # the Hungarian south: Csallokoz, Komarom, Hont and Gomor
+            "hungarian": {"provinces": ["x516161", "xD06161", "xB386BA", "x20C000"]},
+            "slovak": [(4517, 886), (4537, 899), (4581, 898), (4491, 901)],
+        },
+    },
+    "STATE_BEKES": {
+        "sections": {
+            "hungarian": {"provinces": ["xEAAEFA", "x134D95"]},                       # the Bekes and Bihar plain, Szatmar
+            "romanian": [(4600, 960), (4618, 942), (4586, 962)],
+        },
+    },
+
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
     # Ashkenazi and East German pockets in the states of the old Russian and Austrian empires where
     # they are at least 1.5% of the pops, sized by that share (states split above have theirs there).
