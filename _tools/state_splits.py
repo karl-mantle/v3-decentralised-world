@@ -30,7 +30,7 @@ SPLIT_CULTURE_ORDER = [
     "iroquoian", "algonquian", "pueblo", "apache", "comanche", "cajun", "muskogean", "zapotec", "miskito",
     "nordestino", "tupinamba", "amazonic", "sami", "karelian", "east_german", "ashkenazi", "szekely",
     "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro", "sorb", "mari", "udmurt", "mordvin", "bashkir", "ossetian", "ainu", "abkhazian", "kho", "nuer", "luo",
-    "swahili", "yao", "nyamwezi", "sukuma", "maasai", "rundi", "chewa", "sena", "nguni", "kikuyu", "afar", "sidama",
+    "swahili", "yao", "nyamwezi", "sukuma", "maasai", "rundi", "chewa", "sena", "nguni", "kikuyu", "afar", "sidama", "boer", "griqua", "kavango_bantu",
 ]
 
 # Class 3 capitals: by default the state with most of the culture's pops. Pin one here when that state
@@ -2309,6 +2309,86 @@ STATE_SPLITS = {
             "somali": {"owners": ["OGD"]},                                            # the Ogaden
         },
         "convert": {"kikuyu": "oromo"},
+    },
+
+    # Southern Africa region, reviewed against 1836: vanilla's 1836 nations are the record, including the
+    # trekker states (ORA, TRN), the Griqua (PHL, WBL), Mzilikazi's Ndebele (MTB) and the Ovambo (OVB)
+    "STATE_CAPE_COLONY": {
+        "sections": {
+            "british": {"pocket": [(4522, 2908, 2)]},                                 # Cape Town
+            "khoisan": {"owners": ["NAM"], "anchors": [(4520, 2840)]},                # Namaqualand and the Cederberg
+            "boer": [(4545, 2895), (4595, 2908), (4580, 2870), (4560, 2850)],        # the Boland, Swellendam, George, the Karoo
+        },
+        "pops": {
+            "sotho": ["khoisan"], "griqua": ["khoisan"],
+        },
+    },
+    "STATE_EASTERN_CAPE": {
+        "sections": {
+            "xhosa": {"owners": ["XHO"]},
+            "british": {"pocket": [(4696, 2894, 2), (4679, 2896, 2)]},                # Albany's 1820 settlers: Grahamstown, Port Elizabeth
+            "boer": [(4656, 2879), (4645, 2850), (4670, 2860)],                       # Graaff-Reinet and Somerset
+        },
+        "pops": {
+            "khoisan": ["boer"],
+        },
+    },
+    "STATE_NORTHERN_CAPE": {
+        "sections": {
+            "griqua": {"owners": ["WBL"]},                                            # Griqualand
+            "tswana": {"owners": ["TSW"]},
+            "khoisan": {"owners": ["SAN"]},
+            "boer": {"owners": ["SAF"]},                                              # the northern trekboer frontier
+        },
+        "pops": {
+            "british": ["boer"], "xhosa": ["tswana"], "sotho": ["tswana"],
+        },
+    },
+    "STATE_VRYSTAAT": {
+        "sections": {
+            "boer": {"owners": ["ORA"]},                                              # the trekkers beyond the Orange
+            "griqua": {"owners": ["PHL"]},                                            # Philippolis
+            "sotho": {"owners": ["BST"]},                                             # Moshoeshoe's Basotho
+        },
+        "pops": {
+            "nguni": ["sotho"], "tswana": ["sotho"],
+        },
+    },
+    "STATE_TRANSVAAL": {
+        "sections": {
+            "nguni": {"owners": ["MTB", "SWZ"]},                                      # Mzilikazi's Ndebele, Swaziland
+            "boer": {"owners": ["TRN"]},
+            "sotho": {"owners": ["PDI", "VND"]},                                      # the Pedi and Venda
+        },
+        "pops": {
+            "zulu": ["nguni"], "shona": ["sotho"], "khoisan": ["sotho"],
+        },
+    },
+    "STATE_ZULULAND": {
+        "sections": {
+            "zulu": {"owners": ["ZUL"]},
+            "sotho": {"owners": ["BST"]},
+        },
+        "pops": {
+            "xhosa": ["zulu"], "boer": ["zulu"],
+        },
+    },
+    "STATE_HEREROLAND": {
+        "sections": {
+            "herero": {"owners": ["HRO"]},
+            "khoisan": {"owners": ["SAN"]},
+            "kavango_bantu": {"owners": ["OVB"]},                                     # the Ovambo kingdoms
+        },
+    },
+    "STATE_BOTSWANA": {
+        "sections": {
+            "tswana": {"owners": ["TSW"]},
+            "khoisan": {"owners": ["SAN"]},
+            "kavango_bantu": {"owners": ["LZO"]},                                     # Barotse land on the Chobe
+        },
+        "pops": {
+            "herero": ["tswana"], "nguni": ["tswana"],
+        },
     },
 
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies

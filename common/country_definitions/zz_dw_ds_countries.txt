@@ -2125,3 +2125,27 @@ DS268 = {
 	cultures = { sidama }
 	capital = STATE_AMHARA
 }
+
+DS269 = {
+	color = { 139 74 158 }
+	country_type = decentralized
+	tier = principality
+	cultures = { boer }
+	capital = STATE_CAPE_COLONY
+}
+
+DS270 = {
+	color = { 92 123 131 }
+	country_type = decentralized
+	tier = principality
+	cultures = { griqua }
+	capital = STATE_NORTHERN_CAPE
+}
+
+DS271 = {
+	color = { 115 163 101 }
+	country_type = decentralized
+	tier = principality
+	cultures = { kavango_bantu }
+	capital = STATE_HEREROLAND
+}

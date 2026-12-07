@@ -2857,35 +2857,39 @@
 				size = 83996
 			}
 			create_pop = {
+				pop_type = slaves
+				culture = lunda
+				size = 2000
+			}
+			create_pop = {
+				culture = lunda
+				size = 2000
+			}
+		}
+		region_state:DS92 = {
+			create_pop = {
 				culture = khoisan
 				size = 24000
 			}
 			create_pop = {
 				pop_type = slaves
-				culture = lunda
-				size = 2000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = kavango_bantu
+				culture = khoisan
 				size = 10000
 			}
 			create_pop = {
-				pop_type = slaves
 				culture = khoisan
+				size = 14000
+			}
+		}
+		region_state:DS271 = {
+			create_pop = {
+				pop_type = slaves
+				culture = kavango_bantu
 				size = 10000
 			}
 			create_pop = {
 				culture = kavango_bantu
 				size = 47440
-			}
-			create_pop = {
-				culture = lunda
-				size = 2000
-			}
-			create_pop = {
-				culture = khoisan
-				size = 14000
 			}
 		}
 	}
@@ -2908,6 +2912,8 @@
 				culture = xhosa
 				size = 16000
 			}
+		}
+		region_state:DS95 = {
 			create_pop = {
 				culture = sotho
 				size = 100096
@@ -2920,14 +2926,26 @@
 		}
 	}
 	s:STATE_VRYSTAAT = {
+		region_state:DS269 = {
+			create_pop = {
+				culture = boer
+				size = 8000
+			}
+			create_pop = {
+				culture = boer
+				size = 1200
+			}
+		}
+		region_state:DS270 = {
+			create_pop = {
+				culture = griqua
+				size = 12080
+			}
+		}
 		region_state:DS95 = {
 			create_pop = {
 				culture = sotho
 				size = 15220
-			}
-			create_pop = {
-				culture = boer
-				size = 8000
 			}
 			create_pop = {
 				culture = nguni
@@ -2937,10 +2955,6 @@
 				pop_type = slaves
 				culture = nguni
 				size = 10000
-			}
-			create_pop = {
-				culture = griqua
-				size = 12080
 			}
 			create_pop = {
 				culture = tswana
@@ -2951,44 +2965,48 @@
 				size = 12000
 			}
 			create_pop = {
-				culture = boer
-				size = 1200
-			}
-			create_pop = {
 				culture = sotho
 				size = 27100
 			}
 		}
 	}
 	s:STATE_TRANSVAAL = {
-		region_state:DS95 = {
-			create_pop = {
-				culture = sotho
-				size = 156804
-			}
+		region_state:DS265 = {
 			create_pop = {
 				culture = nguni
 				size = 54996
-			}
-			create_pop = {
-				culture = tswana
-				size = 68000
 			}
 			create_pop = {
 				culture = zulu
 				size = 28000
 			}
 			create_pop = {
-				culture = sotho
-				size = 320000
+				culture = nguni
+				size = 30000
 			}
+			create_pop = {
+				culture = nguni
+				size = 64396
+			}
+		}
+		region_state:DS269 = {
 			create_pop = {
 				culture = boer
 				size = 10192
 			}
+		}
+		region_state:DS95 = {
 			create_pop = {
-				culture = nguni
-				size = 30000
+				culture = sotho
+				size = 156804
+			}
+			create_pop = {
+				culture = tswana
+				size = 68000
+			}
+			create_pop = {
+				culture = sotho
+				size = 320000
 			}
 			create_pop = {
 				culture = khoisan
@@ -2998,10 +3016,6 @@
 				pop_type = slaves
 				culture = khoisan
 				size = 10000
-			}
-			create_pop = {
-				culture = nguni
-				size = 64396
 			}
 			create_pop = {
 				culture = shona
@@ -3020,24 +3034,34 @@
 				size = 32200
 			}
 			create_pop = {
-				culture = british
-				size = 48000
-			}
-			create_pop = {
 				culture = nguni
 				size = 8000
-			}
-			create_pop = {
-				culture = khoisan
-				size = 27996
 			}
 			create_pop = {
 				culture = xhosa
 				size = 152200
 			}
 		}
+		region_state:DS07 = {
+			create_pop = {
+				culture = british
+				size = 48000
+			}
+		}
+		region_state:DS269 = {
+			create_pop = {
+				culture = khoisan
+				size = 27996
+			}
+		}
 	}
 	s:STATE_CAPE_COLONY = {
+		region_state:DS07 = {
+			create_pop = {
+				culture = british
+				size = 44100
+			}
+		}
 		region_state:DS92 = {
 			create_pop = {
 				culture = khoisan
@@ -3053,14 +3077,6 @@
 				size = 95852
 			}
 			create_pop = {
-				culture = british
-				size = 44100
-			}
-			create_pop = {
-				culture = boer
-				size = 95508
-			}
-			create_pop = {
 				culture = griqua
 				size = 12148
 			}
@@ -3069,32 +3085,32 @@
 				size = 15300
 			}
 		}
+		region_state:DS269 = {
+			create_pop = {
+				culture = boer
+				size = 95508
+			}
+		}
 	}
 	s:STATE_NORTHERN_CAPE = {
+		region_state:DS270 = {
+			create_pop = {
+				culture = griqua
+				size = 25790
+			}
+			create_pop = {
+				culture = griqua
+				size = 17000
+			}
+		}
 		region_state:DS97 = {
 			create_pop = {
 				culture = sotho
 				size = 7836
 			}
 			create_pop = {
-				culture = british
-				size = 3500
-			}
-			create_pop = {
-				culture = boer
-				size = 21000
-			}
-			create_pop = {
-				culture = khoisan
-				size = 13737
-			}
-			create_pop = {
 				culture = xhosa
 				size = 1137
-			}
-			create_pop = {
-				culture = griqua
-				size = 25790
 			}
 			create_pop = {
 				culture = tswana
@@ -3106,14 +3122,6 @@
 				size = 12000
 			}
 			create_pop = {
-				culture = griqua
-				size = 17000
-			}
-			create_pop = {
-				culture = khoisan
-				size = 3000
-			}
-			create_pop = {
 				culture = tswana
 				size = 38000
 			}
@@ -3121,9 +3129,29 @@
 				culture = tswana
 				size = 6000
 			}
+		}
+		region_state:DS92 = {
+			create_pop = {
+				culture = khoisan
+				size = 13737
+			}
+			create_pop = {
+				culture = khoisan
+				size = 3000
+			}
 			create_pop = {
 				culture = khoisan
 				size = 12000
+			}
+		}
+		region_state:DS269 = {
+			create_pop = {
+				culture = british
+				size = 3500
+			}
+			create_pop = {
+				culture = boer
+				size = 21000
 			}
 		}
 	}
@@ -3142,13 +3170,17 @@
 				culture = nguni
 				size = 4000
 			}
-			create_pop = {
-				culture = kavango_bantu
-				size = 14560
-			}
+		}
+		region_state:DS92 = {
 			create_pop = {
 				culture = khoisan
 				size = 8000
+			}
+		}
+		region_state:DS271 = {
+			create_pop = {
+				culture = kavango_bantu
+				size = 14560
 			}
 		}
 	}
