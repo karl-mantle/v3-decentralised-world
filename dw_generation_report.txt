@@ -1,7 +1,7 @@
 Decentralised World - generation report
 
 Decentralised tags (one per majority culture): 299 (DS01 .. DS301), covering 676 states
-Placed from the spawn panel: 37 potential nations, 10 singles
+Placed from the spawn panel: 52 potential nations, 10 singles
 
 Spawn panel rows (id, tab, tag, kind, capital, capital province, states, provinces, ~pops, claims):
   GER_RELEASE    rec    GER  recognised   STATE_BRANDENBURG        xF8D457   31 states  293 provinces  41.8M  31 claims
@@ -31,6 +31,17 @@ Spawn panel rows (id, tab, tag, kind, capital, capital province, states, provinc
   NEJ_SAUDI      rec    NEJ  recognised   STATE_NEJD               xEB66C8    3 states  463 provinces  705k  20 claims
   UNL_1815       rec    UNL  recognised   STATE_HOLLAND            x777732    5 states   28 provinces  7.0M  5 claims
   PAP_ROMAN_REPUBLIC rec    PAP  recognised   STATE_LAZIO              xB5726E    3 states   14 provinces  2.6M  17 claims
+  SCH_1848       rec    SCH  recognised   STATE_SCHLESWIG_HOLSTEIN x64824C    1 states    8 provinces  825k  21 claims
+  SAF_UNION      rec    SAF  recognised   STATE_CAPE_COLONY        x826376    8 states  461 provinces  2.6M  10 claims
+  TRN_COLONY     rec    TRN  recognised   STATE_TRANSVAAL          x04FA29    1 states   67 provinces  841k  4 claims
+  TAS_VDL        rec    TAS  recognised   STATE_TASMANIA           x4BBCDF    1 states   21 provinces  41k  9 claims
+  TUS_ETRURIA    rec    TUS  recognised   STATE_TUSCANY            xFAFCD4    1 states    6 provinces  1.6M  9 claims
+  UKR_FREE_TERRITORY rec    UKR  recognised   STATE_TAURIDA            xCFBD13    2 states   56 provinces  2.1M  13 claims
+  SCA_KALMAR     rec    SCA  recognised   STATE_ZEALAND            x7F0BF0   19 states 1195 provinces  7.6M  16 claims
+  SAV_LYON       rec    SAV  recognised   STATE_RHONE              xB04060    5 states   17 provinces  3.0M  3 claims
+  SAV_ROMANDY    rec    SAV  recognised   STATE_WEST_SWITZERLAND   xD08060    1 states    3 provinces  321k  3 claims
+  PNI_RIOGRANDENSE rec    PNI  recognised   STATE_RIO_GRANDE_DO_SUL  xC7E5A1    1 states   60 provinces  203k  4 claims
+  CTR_JULIANA    rec    CTR  recognised   STATE_SANTA_CATARINA     x8A5C63    1 states   15 provinces  46k  4 claims
   AZB_SHIRVAN    unrec  AZB  unrecognised STATE_AZERBAIJAN         x6EB08E    1 states   11 provinces  285k  5 claims
   MSH_ROZVI      unrec  MSH  unrecognised STATE_ZAMBEZI            x2A4E0D    1 states   80 provinces  424k  3 claims
   MSH_1836       unrec  MSH  unrecognised STATE_ZAMBEZI            x24BDE2    1 states   60 provinces  318k  3 claims
@@ -39,6 +50,10 @@ Spawn panel rows (id, tab, tag, kind, capital, capital province, states, provinc
   ORA_WINBURG    unrec  ORA  unrecognised STATE_VRYSTAAT           xF95B36    1 states   17 provinces  58k  4 claims
   LAN_BONI       unrec  LAN  unrecognised STATE_WEST_BORNEO        xFFE074    3 states  140 provinces  1.1M  4 claims
   PAN_SIKH       unrec  PAN  unrecognised STATE_PUNJAB             xCD3E9A    4 states  103 provinces  8.3M  2 claims
+  SUD_MAHDIST    unrec  SUD  unrecognised STATE_BLUE_NILE          x058803    5 states  473 provinces  3.1M  20 claims
+  SUD_FUNJ       unrec  SUD  unrecognised STATE_BLUE_NILE          x058803    3 states  179 provinces  1.5M  20 claims
+  ZAI_QASIMID    unrec  ZAI  unrecognised STATE_YEMEN              x319060    2 states   90 provinces  1.2M  20 claims
+  ALD_BARBARY    unrec  ALD  unrecognised STATE_ALGIERS            x713C2F    5 states  532 provinces  4.2M  3 claims
   SAK_SUMATRA    unrec  SAK  unrecognised STATE_NORTH_SUMATRA      xAE71B4    3 states   88 provinces  1.4M  3 claims
   KLT_KALIMANTAN unrec  KLT  unrecognised STATE_WEST_BORNEO        xFFE074    3 states  140 provinces  1.1M  3 claims
   GBR_single     single GBR  recognised   STATE_HOME_COUNTIES      x7543C8    1 states    1 provinces  312k  11 claims

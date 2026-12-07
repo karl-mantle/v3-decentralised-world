@@ -936,6 +936,255 @@ POTENTIAL_NATIONS = [
          "law_land_based_taxation",           # taxation
          "law_protectionism",                 # trade_policy
      ]},
+    {"id": "SCH_1848", "tag": "SCH", "name": "Schleswig-Holstein", "subtitle": "Provisional Government at Kiel, 1848",
+     "description": "When Denmark moved to absorb Schleswig in 1848, the German duchies rose and set up a provisional government at Kiel under a liberal constitution, fighting the Danes for three years with the German Confederation's help until the powers restored Danish rule in 1851.",
+     "flag": "SCH", "kind": "recognised", "territory": {"states": ["STATE_SCHLESWIG_HOLSTEIN"]},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_census_voting",                 # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_right_of_assembly",             # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
+    {"id": "SAF_UNION", "tag": "SAF", "name": "Union of South Africa", "subtitle": "British dominion, 1910",
+     "description": "After the Boer War, Britain joined the Cape, Natal and the two conquered Boer republics into one self-governing dominion in 1910, ruled by a white electorate. It took German South West Africa in 1915 and governed it as a mandate.",
+     "flag": "SAF", "variables": ["highest_on_highveld"], "overlord": "GBR", "subject_type": "dominion",
+     "kind": "recognised", "capital_state": "STATE_CAPE_COLONY",
+     "territory": {"states": ["STATE_CAPE_COLONY", "STATE_EASTERN_CAPE", "STATE_NORTHERN_CAPE", "STATE_VRYSTAAT",
+                              "STATE_TRANSVAAL", "STATE_ZULULAND", "STATE_NAMAQUALAND", "STATE_HEREROLAND"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_wealth_voting",                 # distribution_of_power
+         "law_interventionism",               # economic_system
+         "law_public_schools",                # education_system
+         "law_right_of_assembly",             # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_dedicated_police",              # policing
+         "law_slavery_banned",                # slavery
+         "law_per_capita_based_taxation",     # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
+    {"id": "TRN_COLONY", "tag": "TRN", "name": "Transvaal Colony", "subtitle": "Crown colony, 1902",
+     "description": "Britain annexed the South African Republic in the Boer War and ruled it as a crown colony from Pretoria under Lord Milner, rebuilding the gold mines of the Rand with imported Chinese labour, until it joined the Union in 1910.",
+     "flag": "TRN_subject_GBR", "overlord": "GBR", "subject_type": "colony",
+     "kind": "recognised", "territory": {"states": ["STATE_TRANSVAAL"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_laissez_faire",                 # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_dedicated_police",              # policing
+         "law_slavery_banned",                # slavery
+         "law_per_capita_based_taxation",     # taxation
+         "law_free_trade",                    # trade_policy
+     ]},
+    {"id": "TAS_VDL", "tag": "TAS", "name": "Van Diemen’s Land", "subtitle": "Penal colony, 1825",
+     "description": "Separated from New South Wales in 1825, Van Diemen's Land was Britain's harshest penal colony, run by Governor Arthur with convict labour and a police state, while settlers dispossessed the Palawa in the Black War. It took the name Tasmania in 1856.",
+     "flag": "TAS", "overlord": "GBR", "subject_type": "colony",
+     "kind": "recognised", "capital_state": "STATE_TASMANIA", "territory": {"states": ["STATE_TASMANIA"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_interventionism",               # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_secret_police",                 # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_no_migration_controls",         # migration
+         "law_dedicated_police",              # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "TUS_ETRURIA", "tag": "TUS", "name": "Etruria", "subtitle": "Napoleonic kingdom, 1801",
+     "description": "Napoleon turned the Grand Duchy of Tuscany into the Kingdom of Etruria in 1801 and gave it to the Bourbon princes of Parma in exchange for Louisiana, a French client until he annexed it outright in 1807.",
+     "flag": "TUS", "overlord": "FRA", "subject_type": "puppet",
+     "kind": "recognised", "territory": {"states": ["STATE_TUSCANY"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
+    {"id": "UKR_FREE_TERRITORY", "tag": "UKR", "name": "Free Territory", "subtitle": "Makhnovshchina, 1918",
+     "description": "Nestor Makhno's Revolutionary Insurgent Army held the steppe around Huliaipole from 1918 to 1921 as a stateless territory of free soviets and peasant communes, fighting Whites, nationalists and finally the Bolsheviks who destroyed it.",
+     "flag": "UKR_free_state", "kind": "recognised", "capital_state": "STATE_TAURIDA",
+     "territory": {"states": ["STATE_TAURIDA"], "sections": {"STATE_CHERSON": "ukrainian"}},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_elected_bureaucrats",           # bureaucracy
+         "law_total_separation",              # church_and_state
+         "law_multicultural",                 # citizenship
+         "law_anarchy",                       # distribution_of_power
+         "law_cooperative_ownership",         # economic_system
+         "law_public_schools",                # education_system
+         "law_protected_speech",              # free_speech
+         "law_council_republic",              # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_peasant_proprietorship",        # land_reform
+         "law_no_migration_controls",         # migration
+         "law_local_police",                  # policing
+         "law_women_in_the_workplace",        # rights_of_women
+         "law_slavery_banned",                # slavery
+         "law_proportional_taxation",         # taxation
+         "law_free_trade",                    # trade_policy
+     ]},
+    {"id": "SCA_KALMAR", "tag": "SCA", "name": "Kalmar Union", "subtitle": "Union of the three crowns, 1397",
+     "description": "Queen Margaret of Denmark united the crowns of Denmark, Norway and Sweden at Kalmar in 1397, ruling from Copenhagen over Scandinavia, Finland, Iceland and Greenland. Swedish revolts strained it for a century until Gustav Vasa broke away in 1523.",
+     "flag": "SCA_kalmar_union", "kind": "recognised", "capital_state": "STATE_ZEALAND",
+     "territory": {"states": ["STATE_ZEALAND", "STATE_JUTLAND", "STATE_SCANIA", "STATE_GOTLAND", "STATE_GOTALAND",
+                              "STATE_SVEALAND", "STATE_NORRLAND", "STATE_EASTERN_NORWAY", "STATE_WESTERN_NORWAY",
+                              "STATE_NORTHERN_NORWAY", "STATE_ICELAND", "STATE_GREENLAND", "STATE_UUSIMAA",
+                              "STATE_OSTROBOTHNIA", "STATE_KUOPIO", "STATE_OULU", "STATE_ALAND", "STATE_WEST_KARELIA",
+                              "STATE_SCHLESWIG_HOLSTEIN"]},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_oligarchy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_professional_navy",             # navy_model
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "SAV_LYON", "tag": "SAV", "name": "Lyon", "subtitle": "The Franco-Provençal lands",
+     "description": "The Franco-Provençal country between the Saône, the Alps and Lake Geneva once formed the Kingdom of Burgundy, but never a nation of its own. Here it is one republic around Lyon, the silk capital of Europe, with Savoy, the Aosta valley and French Switzerland.",
+     "flag": "SAV", "kind": "recognised", "capital_state": "STATE_RHONE",
+     "territory": {"states": ["STATE_SAVOY"],
+                   "sections": {"STATE_RHONE": "francoprovencal", "STATE_PIEDMONT": "francoprovencal",
+                                "STATE_WEST_SWITZERLAND": "francoprovencal", "STATE_FRANCHE_COMTE": "francoprovencal"}},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_wealth_voting",                 # distribution_of_power
+         "law_laissez_faire",                 # economic_system
+         "law_religious_schools",             # education_system
+         "law_right_of_assembly",             # free_speech
+         "law_parliamentary_republic",        # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_dedicated_police",              # policing
+         "law_slavery_banned",                # slavery
+         "law_per_capita_based_taxation",     # taxation
+         "law_free_trade",                    # trade_policy
+     ]},
+    {"id": "SAV_ROMANDY", "tag": "SAV", "name": "Romandy", "subtitle": "Lemanic Republic, 1798",
+     "description": "In January 1798 the Vaudois threw off the rule of Bern and, with French troops at hand, proclaimed the Lemanic Republic on the shores of Lake Geneva. It lasted three months before joining the Helvetic Republic as the canton of Léman.",
+     "flag": "SAV", "kind": "recognised", "capital_state": "STATE_WEST_SWITZERLAND",
+     "territory": {"sections": {"STATE_WEST_SWITZERLAND": "francoprovencal"}},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_elected_bureaucrats",           # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_census_voting",                 # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_right_of_assembly",             # free_speech
+         "law_parliamentary_republic",        # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
+    {"id": "PNI_RIOGRANDENSE", "tag": "PNI", "name": "Riograndense Republic", "subtitle": "Ragamuffin War, 1836",
+     "description": "The ranchers of Rio Grande do Sul rose against the Empire in the Ragamuffin War and declared a republic at Piratini in 1836 under Bento Gonçalves. With freedmen lancers and Garibaldi at sea, it held out for nearly ten years until the peace of Ponche Verde in 1845.",
+     "flag": "PNI", "kind": "recognised", "territory": {"states": ["STATE_RIO_GRANDE_DO_SUL"]},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_landed_voting",                 # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_right_of_assembly",             # free_speech
+         "law_presidential_republic",         # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_legacy_slavery",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_free_trade",                    # trade_policy
+     ]},
+    {"id": "CTR_JULIANA", "tag": "CTR", "name": "Catharinense Republic", "subtitle": "Juliana Republic, 1839",
+     "description": "In July 1839 the Ragamuffins and Garibaldi took the port of Laguna and proclaimed the Juliana Republic, confederated with Rio Grande, over the Santa Catarina coast. Imperial forces retook Laguna that November.",
+     "flag": "CTR", "kind": "recognised", "territory": {"sections": {"STATE_SANTA_CATARINA": "sulista"}},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_landed_voting",                 # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_right_of_assembly",             # free_speech
+         "law_presidential_republic",         # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_legacy_slavery",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_free_trade",                    # trade_policy
+     ]},
     # ---- unrecognised
     {"id": "AZB_SHIRVAN", "tag": "AZB", "name": "Shirvan", "subtitle": "Realm of the Shirvanshahs",
      "flag": "AZB_shirvan",
@@ -1110,6 +1359,101 @@ POTENTIAL_NATIONS = [
          "law_local_police",                  # policing
          "law_no_womens_rights",              # rights_of_women
          "law_debt_slavery",                  # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "SUD_MAHDIST", "tag": "SUD", "name": "Mahdist State", "subtitle": "Mahdiyya, 1885",
+     "description": "Muhammad Ahmad proclaimed himself the Mahdi in 1881, destroyed Egyptian armies and took Khartoum from Gordon in 1885. His successor the Khalifa Abdallahi ruled the Sudan from Omdurman as a holy state until Kitchener's guns broke it in 1898.",
+     "flag": "SUD_theocracy", "kind": "unrecognised",
+     "territory": {"states": ["STATE_BLUE_NILE", "STATE_DONGOLA", "STATE_KORDOFAN", "STATE_DARFUR"],
+                   "sections": {"STATE_EQUATORIA": ["fur", "dinka", "nuer", "luo", "nilotic"]}},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_outlawed_dissent",              # free_speech
+         "law_theocracy",                     # governance_principles
+         "law_secret_police",                 # internal_security
+         "law_serfdom",                       # land_reform
+         "law_closed_borders",                # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_slave_trade",                   # slavery
+         "law_land_based_taxation",           # taxation
+         "law_isolationism",                  # trade_policy
+     ]},
+    {"id": "SUD_FUNJ", "tag": "SUD", "name": "Funj", "subtitle": "Sultanate of Sennar, c. 1750",
+     "description": "The Funj sultans of Sennar ruled the Nile between the Ethiopian highlands and the third cataract from 1504, a Muslim kingdom of horsemen, slaves and caravan trade that took Kordofan from Darfur in 1748, before Egypt conquered it in 1821.",
+     "flag": "SUD", "kind": "unrecognised",
+     "territory": {"sections": {"STATE_BLUE_NILE": ["sudanese", "bedouin", "nuba"], "STATE_KORDOFAN": "sudanese",
+                                "STATE_DONGOLA": "sudanese"}},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_oligarchy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_slave_trade",                   # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "ZAI_QASIMID", "tag": "ZAI", "name": "Qasimid State", "subtitle": "Zaydi Imamate, c. 1660",
+     "description": "The Zaydi imams of the Qasimid line drove the Ottomans out of Yemen in 1635 and by the 1660s ruled the whole of the south-west of Arabia, from Asir and the coffee port of Mocha to Aden and the Hadramawt.",
+     "flag": "YEM", "kind": "unrecognised",
+     "territory": {"states": ["STATE_YEMEN"], "sections": {"STATE_HEDJAZ": "yemenite"}},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_theocracy",                     # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_legacy_slavery",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "ALD_BARBARY", "tag": "ALD", "name": "Barbary", "subtitle": "Amazigh Algeria",
+     "description": "Vanilla's Berber restoration of Algeria: the Amazigh of Kabylia and the Aurès take Algiers, set the Arab past aside and claim all of the Maghreb, heirs to the corsairs of the Barbary Coast.",
+     "flag": "ALD_barbary", "variables": ["algeria_barbary_restored"], "cultures": ["berber"],
+     "kind": "unrecognised", "capital_state": "STATE_ALGIERS", "territory": {"releasable": "ALD"},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_professional_navy",             # navy_model
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_slave_trade",                   # slavery
          "law_land_based_taxation",           # taxation
          "law_mercantilism",                  # trade_policy
      ]},
