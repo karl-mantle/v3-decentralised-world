@@ -32,6 +32,7 @@ SPLIT_CULTURE_ORDER = [
     "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro", "sorb", "mari", "udmurt", "mordvin", "bashkir", "ossetian", "ainu", "abkhazian", "kho", "nuer", "luo",
     "swahili", "yao", "nyamwezi", "sukuma", "maasai", "rundi", "chewa", "sena", "nguni", "kikuyu", "afar", "sidama", "boer", "griqua", "kavango_bantu",
     "bassa", "senufo", "dyula", "ewe", "tiv", "ibibio",
+    "luba", "fang", "baguirmi", "sara",
 ]
 
 # Class 3 capitals: by default the state with most of the culture's pops. Pin one here when that state
@@ -44,6 +45,7 @@ SPLIT_CAPITALS = {
     "dyula": "STATE_IVORY_COAST",         # Kong, not the Bobo-Dioulasso land of Volta
     "tiv": "STATE_NIGERIA",               # the Benue valley, not vanilla's Igala and Idoma "Tiv"
     "equatorial_bantu": "STATE_SOUTH_CAMEROON",   # not the Niger Delta's Ijaw
+    "herero": "STATE_HEREROLAND",         # not the Kuvale of southern Angola
 }
 
 STATE_SPLITS = {
@@ -2615,6 +2617,87 @@ STATE_SPLITS = {
         "convert": {"fulbe": {"edo": 0.5, "tiv": 0.5}},   # no Fulbe settled south of Nupe in 1836
     },
 
+    # Equatorial Africa region, reviewed against 1836: vanilla's 1836 nations are the record (Kongo,
+    # Loango and Teke Bakongo; Bobangi Mongo; Kuba, Mangbetu and Lega Fluvian Bantu; the Luba empire and
+    # the Hemba Luba; Lunda, Kazembe and the Chokwe Lunda; Kasanje's Imbangala and Luanda's Mbundu as
+    # vanilla's Kavango Bantu; Fang, Duala, Bamum, Bagirmi and Wadai)
+    "STATE_BAS_CONGO": {
+        "sections": {
+            "bakongo": {"owners": ["KON"], "anchors": [(4478, 2225), (4470, 2250)]},  # Kongo, and the Yaka on the Kwango
+            "fluvian_bantu": [(4520, 2221), (4494, 2189), (4535, 2245)],                # the Kwilu: Mbala, Pende, Yansi
+        },
+        "pops": {"lunda": ["bakongo"]},          # the Yaka's Lunda-descended rulers
+    },
+    "STATE_CONGO": {
+        "sections": {
+            "mongo": {"owners": ["BOB"]},                                               # the Bobangi river traders
+            "bakongo": {"owners": ["LNG", "TKE"]},                                      # Loango, the Teke
+        },
+        "pops": {"fluvian_bantu": ["mongo"]},
+    },
+    "STATE_KASAI": {
+        "sections": {
+            "luba": {"owners": ["LBA"]},
+            "fluvian_bantu": {"owners": ["KBA"]},                                       # the Kuba kingdom
+        },
+        "pops": {"lunda": ["luba"]},
+    },
+    "STATE_CONGO_ORIENTALE": {
+        "sections": {
+            "azande": {"owners": ["ZND"]},
+            "luba": {"owners": ["LBA", "HMB"]},                                         # the Luba empire's north, the Hemba
+            "fluvian_bantu": {"owners": ["MNB", "LGA"]},                                # Mangbetu, Lega
+        },
+    },
+    "STATE_KATANGA": {
+        "sections": {
+            "luba": {"owners": ["LBA"]},                                                # the Luba heartland, Upemba
+            "lunda": {"owners": ["KZM", "LND"]},                                        # Kazembe, the Mwata Yamvo's Musumba
+        },
+        "pops": {"fluvian_bantu": {"luba": 0.5, "lunda": 0.5}},
+    },
+    "STATE_UBANGI_SHARI": {
+        "sections": {
+            "azande": {"owners": ["ZND"]},
+            "equatorial_bantu": {"owners": ["DAK"]},                                    # vanilla's Banda, Gbaya and Ngbaka
+        },
+        "pops": {"sara": ["equatorial_bantu"]},
+    },
+    "STATE_NORTH_ANGOLA": {
+        "sections": {
+            "kavango_bantu": {"owners": ["POR"]},                                       # Luanda and the Mbundu of the Bengo, with the Portuguese
+            "bakongo": {"owners": ["KON"]},
+        },
+    },
+    "STATE_EAST_ANGOLA": {
+        "sections": {
+            "kavango_bantu": {"owners": ["KSN", "LZO"], "anchors": [(4520, 2460), (4580, 2440), (4560, 2490)]},  # Kasanje's Imbangala; Ngangela and Mbunda
+            "lunda": {"owners": ["LND"], "anchors": [(4559, 2300), (4540, 2340), (4580, 2370)]},  # Lunda, and the Chokwe
+            "ovimbundu": [(4499, 2384), (4480, 2410), (4490, 2440)],                    # Bie (Viye)
+        },
+    },
+    "STATE_SOUTH_ANGOLA": {
+        "sections": {
+            "herero": {"owners": ["HRO"]},                                              # Kuvale and Herero of the Namib
+            "kavango_bantu": {"owners": ["OVB"]},                                       # the Kwanyama Ovambo
+            "ovimbundu": {"owners": ["OVM", "POR"]},                                    # Bailundo, Huambo; Benguela
+        },
+    },
+    "STATE_GABON": {
+        "sections": {
+            "bakongo": {"owners": ["LNG"]},                                             # the Vili of Mayumba
+            "fang": [(4395, 2086), (4360, 2070), (4385, 2110)],                         # Woleu-Ntem, the Ivindo
+            "equatorial_bantu": [(4318, 2088), (4313, 2118), (4335, 2145), (4370, 2145)],  # Mpongwe, Orungu, the Ogooue and Ngounie
+        },
+        "convert": {"wolof": "equatorial_bantu"},  # no Senegalese lived here before the French
+    },
+    "STATE_SOUTH_CAMEROON": {
+        "sections": {
+            "equatorial_bantu": {"owners": ["DLA", "SIL", "POR"], "anchors": [(4418, 2038), (4405, 2010), (4300, 2030)]},  # Duala, Bioko, the Maka and Gbaya east
+            "fang": [(4349, 2024), (4351, 2051), (4375, 2050), (4330, 2060)],          # Beti and Bulu: Yaounde, Ebolowa
+        },
+    },
+
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
     # Ashkenazi and East German pockets in the states of the old Russian and Austrian empires where
     # they are at least 1.5% of the pops, sized by that share (states split above have theirs there).
@@ -2878,14 +2961,19 @@ STATE_SPLITS = {
                                     "xAEED98", "xB08C7E", "xB56846", "xB6CA51", "xC04D21", "xC78AC9",
                                     "xCA5315", "xD04469", "xD3A1E4", "xEC4EA1", "xF1E8A3", "xF87030",
                                     "xFB24F5", "xFDD8D2", "xFE3A82"]},   # Batha (Wadai's, 1836)
-            "teda": [(4500, 1640), (4440, 1780)],                                    # Tibesti, Borkou, Ennedi and Kanem
+            "kanuri": {"owners": ["BOR"]},                                            # the Kanembu by the lake, Bornu's in 1836
+            "teda": [(4500, 1640), (4440, 1760)],                                    # Tibesti, Borkou, Ennedi and Kanem
         },
+        "pops": {"fur": ["bedouin"], "equatorial_bantu": ["bedouin"]},            # Batha's Bulala and Kouka
     },
     "STATE_WADDAI": {
         "sections": {
             "bedouin": {"pocket": [(4470, 1825, 6)]},   # Salamat and Missiriya, by Batha
-            "equatorial_bantu": [(4441, 1843)],
+            "baguirmi": {"owners": ["BOR"], "anchors": [(4446, 1860), (4441, 1843), (4455, 1875)]},  # Bagirmi (Massenya), the Kotoko towns
+            "fur": [(4588, 1816), (4545, 1830), (4520, 1855)],                       # Wadai's Maba
+            "sara": [(4494, 1890), (4465, 1912), (4530, 1905)],                      # the Sara, Bagirmi's raiding ground
         },
+        "pops": {"equatorial_bantu": ["sara"]},
     },
     "STATE_DARFUR": {
         "sections": {
@@ -2912,8 +3000,10 @@ STATE_SPLITS = {
     "STATE_NORTH_CAMEROON": {    # by Lake Chad
         "sections": {
             "bedouin": {"pocket": [(4408, 1874, 1)]},
-            "equatorial_bantu": [(4401, 1889)],
+            "fulbe": {"pocket": [(4401, 1893, 6)]},                                  # the Ngaoundere lamidate (Garoua and Maroua lie in Nigeria's Adamawa)
+            "equatorial_bantu": [(4423, 1905), (4403, 1920), (4380, 1930), (4340, 1960)],  # Gbaya, Tikar, Bamum, the Kirdi
         },
+        "pops": {"kanuri": ["fulbe"]},
     },
 
     # ---------------------------------------------------------------- Sudan

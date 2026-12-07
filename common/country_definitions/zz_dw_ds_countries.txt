@@ -667,7 +667,7 @@ DS84 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { azande }
-	capital = STATE_EQUATORIA
+	capital = STATE_CONGO_ORIENTALE
 }
 
 DS85 = {
@@ -2147,7 +2147,7 @@ DS271 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { kavango_bantu }
-	capital = STATE_HEREROLAND
+	capital = STATE_EAST_ANGOLA
 }
 
 DS272 = {
@@ -2196,4 +2196,36 @@ DS277 = {
 	tier = principality
 	cultures = { ibibio }
 	capital = STATE_NIGER_DELTA
+}
+
+DS278 = {
+	color = { 170 112 97 }
+	country_type = decentralized
+	tier = principality
+	cultures = { luba }
+	capital = STATE_KASAI
+}
+
+DS279 = {
+	color = { 174 196 66 }
+	country_type = decentralized
+	tier = principality
+	cultures = { fang }
+	capital = STATE_SOUTH_CAMEROON
+}
+
+DS280 = {
+	color = { 67 138 188 }
+	country_type = decentralized
+	tier = principality
+	cultures = { baguirmi }
+	capital = STATE_WADDAI
+}
+
+DS281 = {
+	color = { 72 219 175 }
+	country_type = decentralized
+	tier = principality
+	cultures = { sara }
+	capital = STATE_WADDAI
 }

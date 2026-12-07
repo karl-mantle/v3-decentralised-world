@@ -2160,11 +2160,19 @@
 				size = 12000
 			}
 		}
-		region_state:DS72 = {
+		region_state:DS280 = {
+			create_pop = {
+				culture = baguirmi
+				size = 31992
+			}
+		}
+		region_state:DS54 = {
 			create_pop = {
 				culture = fur
 				size = 108004
 			}
+		}
+		region_state:DS281 = {
 			create_pop = {
 				culture = equatorial_bantu
 				size = 49996
@@ -2173,10 +2181,6 @@
 				pop_type = slaves
 				culture = equatorial_bantu
 				size = 12000
-			}
-			create_pop = {
-				culture = baguirmi
-				size = 31992
 			}
 			create_pop = {
 				culture = equatorial_bantu
@@ -2209,11 +2213,7 @@
 				size = 20000
 			}
 		}
-		region_state:DS72 = {
-			create_pop = {
-				culture = equatorial_bantu
-				size = 568000
-			}
+		region_state:DS60 = {
 			create_pop = {
 				culture = kanuri
 				size = 16004
@@ -2224,22 +2224,28 @@
 			}
 			create_pop = {
 				pop_type = slaves
+				culture = fulbe
+				size = 10000
+			}
+			create_pop = {
+				culture = fulbe
+				size = 12000
+			}
+		}
+		region_state:DS72 = {
+			create_pop = {
 				culture = equatorial_bantu
-				size = 90180
+				size = 568000
 			}
 			create_pop = {
 				pop_type = slaves
-				culture = fulbe
-				size = 10000
+				culture = equatorial_bantu
+				size = 90180
 			}
 			create_pop = {
 				culture = equatorial_bantu
 				religion = sunni
 				size = 100400
-			}
-			create_pop = {
-				culture = fulbe
-				size = 12000
 			}
 			create_pop = {
 				pop_type = slaves
@@ -2255,26 +2261,12 @@
 				size = 42
 			}
 			create_pop = {
-				culture = fang
-				religion = protestant
-				size = 510
-			}
-			create_pop = {
-				culture = fang
-				size = 515
-			}
-			create_pop = {
 				culture = equatorial_bantu
 				size = 4510
 			}
 			create_pop = {
 				culture = afro_caribbean
 				size = 1021
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fang
-				size = 6020
 			}
 			create_pop = {
 				pop_type = slaves
@@ -2290,17 +2282,8 @@
 				size = 510
 			}
 			create_pop = {
-				culture = fang
-				size = 388000
-			}
-			create_pop = {
 				culture = equatorial_bantu
 				size = 149992
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fang
-				size = 28000
 			}
 			create_pop = {
 				pop_type = slaves
@@ -2317,8 +2300,39 @@
 				size = 80000
 			}
 		}
+		region_state:DS279 = {
+			create_pop = {
+				culture = fang
+				religion = protestant
+				size = 510
+			}
+			create_pop = {
+				culture = fang
+				size = 515
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = fang
+				size = 6020
+			}
+			create_pop = {
+				culture = fang
+				size = 388000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = fang
+				size = 28000
+			}
+		}
 	}
 	s:STATE_UBANGI_SHARI = {
+		region_state:DS84 = {
+			create_pop = {
+				culture = azande
+				size = 28000
+			}
+		}
 		region_state:DS72 = {
 			create_pop = {
 				culture = equatorial_bantu
@@ -2343,10 +2357,6 @@
 				size = 18000
 			}
 			create_pop = {
-				culture = azande
-				size = 28000
-			}
-			create_pop = {
 				pop_type = slaves
 				culture = equatorial_bantu
 				size = 6000
@@ -2354,11 +2364,7 @@
 		}
 	}
 	s:STATE_CONGO = {
-		region_state:DS86 = {
-			create_pop = {
-				culture = bakongo
-				size = 20200
-			}
+		region_state:DS88 = {
 			create_pop = {
 				culture = fluvian_bantu
 				size = 21600
@@ -2367,10 +2373,6 @@
 				pop_type = slaves
 				culture = fluvian_bantu
 				size = 2400
-			}
-			create_pop = {
-				culture = bakongo
-				size = 36200
 			}
 			create_pop = {
 				culture = fluvian_bantu
@@ -2382,10 +2384,6 @@
 				size = 9000
 			}
 			create_pop = {
-				culture = bakongo
-				size = 29000
-			}
-			create_pop = {
 				culture = fluvian_bantu
 				size = 10000
 			}
@@ -2393,6 +2391,20 @@
 				pop_type = slaves
 				culture = fluvian_bantu
 				size = 2000
+			}
+		}
+		region_state:DS86 = {
+			create_pop = {
+				culture = bakongo
+				size = 20200
+			}
+			create_pop = {
+				culture = bakongo
+				size = 36200
+			}
+			create_pop = {
+				culture = bakongo
+				size = 29000
 			}
 			create_pop = {
 				pop_type = slaves
@@ -2402,6 +2414,28 @@
 		}
 	}
 	s:STATE_CONGO_ORIENTALE = {
+		region_state:DS84 = {
+			create_pop = {
+				culture = azande
+				size = 381006
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = azande
+				size = 28506
+			}
+		}
+		region_state:DS278 = {
+			create_pop = {
+				culture = luba
+				size = 96012
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = luba
+				size = 12000
+			}
+		}
 		region_state:DS87 = {
 			create_pop = {
 				culture = fluvian_bantu
@@ -2411,15 +2445,6 @@
 				pop_type = slaves
 				culture = fluvian_bantu
 				size = 34500
-			}
-			create_pop = {
-				culture = azande
-				size = 381006
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = azande
-				size = 28506
 			}
 			create_pop = {
 				culture = fluvian_bantu
@@ -2439,31 +2464,13 @@
 				culture = fluvian_bantu
 				size = 15000
 			}
-			create_pop = {
-				culture = luba
-				size = 96012
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = luba
-				size = 12000
-			}
 		}
 	}
 	s:STATE_KASAI = {
-		region_state:DS87 = {
-			create_pop = {
-				culture = fluvian_bantu
-				size = 720000
-			}
+		region_state:DS278 = {
 			create_pop = {
 				culture = lunda
 				size = 6000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fluvian_bantu
-				size = 72000
 			}
 			create_pop = {
 				pop_type = slaves
@@ -2473,6 +2480,17 @@
 			create_pop = {
 				culture = luba
 				size = 120000
+			}
+		}
+		region_state:DS87 = {
+			create_pop = {
+				culture = fluvian_bantu
+				size = 720000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = fluvian_bantu
+				size = 72000
 			}
 			create_pop = {
 				culture = fluvian_bantu
@@ -2497,15 +2515,6 @@
 				size = 42000
 			}
 			create_pop = {
-				culture = fluvian_bantu
-				size = 184000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fluvian_bantu
-				size = 20000
-			}
-			create_pop = {
 				pop_type = slaves
 				culture = bakongo
 				size = 30000
@@ -2527,6 +2536,17 @@
 				pop_type = slaves
 				culture = lunda
 				size = 10500
+			}
+		}
+		region_state:DS87 = {
+			create_pop = {
+				culture = fluvian_bantu
+				size = 184000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = fluvian_bantu
+				size = 20000
 			}
 		}
 	}
@@ -2553,15 +2573,7 @@
 		}
 	}
 	s:STATE_NORTH_ANGOLA = {
-		region_state:DS86 = {
-			create_pop = {
-				culture = portuguese
-				size = 3368
-			}
-			create_pop = {
-				culture = bakongo
-				size = 70562
-			}
+		region_state:DS271 = {
 			create_pop = {
 				culture = kavango_bantu
 				religion = catholic
@@ -2570,6 +2582,25 @@
 			create_pop = {
 				culture = kavango_bantu
 				size = 46402
+			}
+			create_pop = {
+				culture = kavango_bantu
+				religion = catholic
+				size = 10438
+			}
+			create_pop = {
+				culture = kavango_bantu
+				size = 69602
+			}
+		}
+		region_state:DS86 = {
+			create_pop = {
+				culture = portuguese
+				size = 3368
+			}
+			create_pop = {
+				culture = bakongo
+				size = 70562
 			}
 			create_pop = {
 				culture = bakongo
@@ -2581,15 +2612,6 @@
 				size = 105842
 			}
 			create_pop = {
-				culture = kavango_bantu
-				religion = catholic
-				size = 10438
-			}
-			create_pop = {
-				culture = kavango_bantu
-				size = 69602
-			}
-			create_pop = {
 				culture = bakongo
 				religion = catholic
 				size = 96000
@@ -2597,22 +2619,16 @@
 		}
 	}
 	s:STATE_SOUTH_ANGOLA = {
-		region_state:DS89 = {
-			create_pop = {
-				culture = ovimbundu
-				size = 116000
-			}
-			create_pop = {
-				culture = kavango_bantu
-				size = 116004
-			}
+		region_state:DS93 = {
 			create_pop = {
 				culture = herero
 				size = 116000
 			}
+		}
+		region_state:DS271 = {
 			create_pop = {
-				culture = ovimbundu
-				size = 209996
+				culture = kavango_bantu
+				size = 116004
 			}
 			create_pop = {
 				pop_type = slaves
@@ -2624,9 +2640,19 @@
 				size = 28100
 			}
 		}
+		region_state:DS89 = {
+			create_pop = {
+				culture = ovimbundu
+				size = 116000
+			}
+			create_pop = {
+				culture = ovimbundu
+				size = 209996
+			}
+		}
 	}
 	s:STATE_EAST_ANGOLA = {
-		region_state:DS89 = {
+		region_state:DS271 = {
 			create_pop = {
 				culture = kavango_bantu
 				size = 90000
@@ -2637,51 +2663,13 @@
 				size = 10000
 			}
 			create_pop = {
-				culture = bakongo
-				size = 8000
-			}
-			create_pop = {
-				culture = lunda
-				size = 20000
-			}
-			create_pop = {
-				culture = ovimbundu
-				size = 80200
-			}
-			create_pop = {
-				culture = lunda
-				size = 103996
-			}
-			create_pop = {
 				culture = kavango_bantu
 				size = 14400
-			}
-			create_pop = {
-				culture = ovimbundu
-				size = 40000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = kavango_bantu
 				size = 10000
-			}
-			create_pop = {
-				culture = lunda
-				size = 40000
-			}
-			create_pop = {
-				culture = ovimbundu
-				size = 111196
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = lunda
-				size = 4000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = ovimbundu
-				size = 9000
 			}
 			create_pop = {
 				culture = kavango_bantu
@@ -2692,30 +2680,59 @@
 				size = 3400
 			}
 		}
-	}
-	s:STATE_KATANGA = {
 		region_state:DS90 = {
 			create_pop = {
 				culture = lunda
-				size = 120400
-			}
-			create_pop = {
-				culture = fluvian_bantu
-				size = 200000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fluvian_bantu
-				size = 15604
+				size = 20000
 			}
 			create_pop = {
 				culture = lunda
-				size = 268400
+				size = 103996
+			}
+			create_pop = {
+				culture = lunda
+				size = 40000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = lunda
-				size = 12000
+				size = 4000
+			}
+		}
+		region_state:DS89 = {
+			create_pop = {
+				culture = bakongo
+				size = 8000
+			}
+			create_pop = {
+				culture = ovimbundu
+				size = 80200
+			}
+			create_pop = {
+				culture = ovimbundu
+				size = 40000
+			}
+			create_pop = {
+				culture = ovimbundu
+				size = 111196
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = ovimbundu
+				size = 9000
+			}
+		}
+	}
+	s:STATE_KATANGA = {
+		region_state:DS278 = {
+			create_pop = {
+				culture = fluvian_bantu
+				size = 100000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = fluvian_bantu
+				size = 7802
 			}
 			create_pop = {
 				culture = luba
@@ -2727,38 +2744,47 @@
 				size = 16000
 			}
 		}
+		region_state:DS90 = {
+			create_pop = {
+				culture = lunda
+				size = 120400
+			}
+			create_pop = {
+				culture = fluvian_bantu
+				size = 100000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = fluvian_bantu
+				size = 7802
+			}
+			create_pop = {
+				culture = lunda
+				size = 268400
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = lunda
+				size = 12000
+			}
+		}
 	}
 	s:STATE_GABON = {
-		region_state:DS72 = {
+		region_state:DS86 = {
+			create_pop = {
+				culture = bakongo
+				size = 32000
+			}
+		}
+		region_state:DS279 = {
 			create_pop = {
 				culture = fang
 				size = 56000
 			}
 			create_pop = {
-				culture = equatorial_bantu
-				size = 60800
-			}
-			create_pop = {
 				pop_type = slaves
 				culture = fang
 				size = 15000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = equatorial_bantu
-				size = 20000
-			}
-			create_pop = {
-				culture = bakongo
-				size = 32000
-			}
-			create_pop = {
-				culture = wolof
-				size = 3000
-			}
-			create_pop = {
-				culture = equatorial_bantu
-				size = 105200
 			}
 			create_pop = {
 				culture = fang
@@ -2766,18 +2792,37 @@
 			}
 			create_pop = {
 				pop_type = slaves
-				culture = wolof
+				culture = fang
+				size = 2000
+			}
+		}
+		region_state:DS72 = {
+			create_pop = {
+				culture = equatorial_bantu
+				size = 60800
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = equatorial_bantu
+				size = 20000
+			}
+			create_pop = {
+				culture = equatorial_bantu
+				size = 3000
+			}
+			create_pop = {
+				culture = equatorial_bantu
+				size = 105200
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = equatorial_bantu
 				size = 1000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = equatorial_bantu
 				size = 15000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = fang
-				size = 2000
 			}
 		}
 	}

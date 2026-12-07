@@ -1405,16 +1405,6 @@
 				size = 42000
 			}
 			create_pop = {
-				culture = bedouin
-				size = 20000
-			}
-			create_pop = {
-				culture = bedouin
-				size = 42000
-			}
-		}
-		region_state:DS62 = {
-			create_pop = {
 				culture = equatorial_bantu
 				size = 49000
 			}
@@ -1423,13 +1413,39 @@
 				size = 32060
 			}
 			create_pop = {
-				culture = tuareg
-				size = 3000
+				pop_type = slaves
+				culture = equatorial_bantu
+				size = 8000
+			}
+			create_pop = {
+				culture = bedouin
+				size = 20000
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = equatorial_bantu
-				size = 8000
+				size = 6000
+			}
+			create_pop = {
+				culture = bedouin
+				size = 42000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = equatorial_bantu
+				size = 7000
+			}
+		}
+		region_state:DS73 = {
+			create_pop = {
+				culture = kanuri
+				size = 28000
+			}
+		}
+		region_state:DS62 = {
+			create_pop = {
+				culture = tuareg
+				size = 3000
 			}
 			create_pop = {
 				culture = teda
@@ -1441,22 +1457,8 @@
 				size = 5000
 			}
 			create_pop = {
-				pop_type = slaves
-				culture = equatorial_bantu
-				size = 6000
-			}
-			create_pop = {
-				culture = kanuri
-				size = 28000
-			}
-			create_pop = {
 				culture = tuareg
 				size = 5000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = equatorial_bantu
-				size = 7000
 			}
 		}
 	}
