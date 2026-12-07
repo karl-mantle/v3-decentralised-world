@@ -1531,7 +1531,7 @@ DS193 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { dayak }
-	capital = STATE_NORTH_BORNEO
+	capital = STATE_EAST_BORNEO
 }
 
 DS194 = {
@@ -2244,4 +2244,44 @@ DS283 = {
 	tier = principality
 	cultures = { kachin }
 	capital = STATE_EASTERN_HIMALAYAS
+}
+
+DS284 = {
+	color = { 61 150 57 }
+	country_type = decentralized
+	tier = principality
+	cultures = { hakka }
+	capital = STATE_WEST_BORNEO
+}
+
+DS285 = {
+	color = { 102 147 57 }
+	country_type = decentralized
+	tier = principality
+	cultures = { batak }
+	capital = STATE_ACEH
+}
+
+DS286 = {
+	color = { 221 73 107 }
+	country_type = decentralized
+	tier = principality
+	cultures = { balinese }
+	capital = STATE_SUNDA_ISLANDS
+}
+
+DS287 = {
+	color = { 175 156 79 }
+	country_type = decentralized
+	tier = principality
+	cultures = { moro }
+	capital = STATE_MINDANAO
+}
+
+DS288 = {
+	color = { 122 193 180 }
+	country_type = decentralized
+	tier = principality
+	cultures = { ilocano }
+	capital = STATE_LUZON
 }

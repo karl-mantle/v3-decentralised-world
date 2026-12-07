@@ -72,6 +72,38 @@
 		}
 	}
 	s:STATE_NORTH_BORNEO = {
+		region_state:DS287 = {
+			create_pop = {
+				culture = bornean
+				size = 20039
+			}
+			create_pop = {
+				culture = moro
+				size = 3231
+			}
+			create_pop = {
+				culture = bornean
+				size = 3040
+			}
+			create_pop = {
+				culture = bornean
+				size = 200
+			}
+		}
+		region_state:DS194 = {
+			create_pop = {
+				culture = bornean
+				size = 80157
+			}
+			create_pop = {
+				culture = bornean
+				size = 12160
+			}
+			create_pop = {
+				culture = bornean
+				size = 800
+			}
+		}
 		region_state:DS193 = {
 			create_pop = {
 				culture = dayak
@@ -92,16 +124,8 @@
 				size = 7196
 			}
 			create_pop = {
-				culture = bornean
-				size = 100196
-			}
-			create_pop = {
 				culture = dayak
 				size = 14000
-			}
-			create_pop = {
-				culture = moro
-				size = 3231
 			}
 			create_pop = {
 				culture = dayak
@@ -112,10 +136,6 @@
 				pop_type = slaves
 				culture = dayak
 				size = 2000
-			}
-			create_pop = {
-				culture = bornean
-				size = 15200
 			}
 			create_pop = {
 				culture = yue
@@ -135,30 +155,27 @@
 				religion = sunni
 				size = 4000
 			}
-			create_pop = {
-				culture = bornean
-				size = 1000
-			}
 		}
 	}
 	s:STATE_WEST_BORNEO = {
+		region_state:DS284 = {
+			create_pop = {
+				culture = hakka
+				size = 26000
+			}
+			create_pop = {
+				culture = hakka
+				size = 1000
+			}
+			create_pop = {
+				culture = hakka
+				size = 1200
+			}
+		}
 		region_state:DS194 = {
 			create_pop = {
 				culture = bornean
 				size = 32000
-			}
-			create_pop = {
-				culture = dayak
-				size = 9000
-			}
-			create_pop = {
-				culture = dayak
-				religion = sunni
-				size = 6700
-			}
-			create_pop = {
-				culture = hakka
-				size = 26000
 			}
 			create_pop = {
 				culture = bornean
@@ -168,6 +185,44 @@
 				pop_type = slaves
 				culture = bornean
 				size = 4000
+			}
+			create_pop = {
+				culture = bornean
+				size = 60000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = bornean
+				size = 6000
+			}
+			create_pop = {
+				culture = bornean
+				size = 78000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = bornean
+				size = 6100
+			}
+			create_pop = {
+				culture = bornean
+				size = 20000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = bornean
+				size = 1400
+			}
+		}
+		region_state:DS193 = {
+			create_pop = {
+				culture = dayak
+				size = 9000
+			}
+			create_pop = {
+				culture = dayak
+				religion = sunni
+				size = 6700
 			}
 			create_pop = {
 				culture = dayak
@@ -184,15 +239,6 @@
 				size = 2000
 			}
 			create_pop = {
-				culture = bornean
-				size = 60000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = bornean
-				size = 6000
-			}
-			create_pop = {
 				culture = dayak
 				size = 11000
 			}
@@ -202,19 +248,6 @@
 				size = 1000
 			}
 			create_pop = {
-				culture = hakka
-				size = 1000
-			}
-			create_pop = {
-				culture = bornean
-				size = 78000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = bornean
-				size = 6100
-			}
-			create_pop = {
 				culture = dayak
 				size = 25000
 			}
@@ -222,19 +255,6 @@
 				culture = dayak
 				religion = sunni
 				size = 4900
-			}
-			create_pop = {
-				culture = hakka
-				size = 1200
-			}
-			create_pop = {
-				culture = bornean
-				size = 20000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = bornean
-				size = 1400
 			}
 			create_pop = {
 				culture = dayak
@@ -264,6 +284,29 @@
 				size = 30000
 			}
 			create_pop = {
+				culture = yue
+				size = 800
+			}
+			create_pop = {
+				culture = bornean
+				size = 34000
+			}
+			create_pop = {
+				culture = bornean
+				size = 70000
+			}
+			create_pop = {
+				culture = bornean
+				size = 10200
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = bornean
+				size = 2000
+			}
+		}
+		region_state:DS193 = {
+			create_pop = {
 				culture = dayak
 				size = 11200
 			}
@@ -273,16 +316,8 @@
 				size = 10000
 			}
 			create_pop = {
-				culture = yue
-				size = 800
-			}
-			create_pop = {
 				culture = dayak
 				size = 42000
-			}
-			create_pop = {
-				culture = bornean
-				size = 34000
 			}
 			create_pop = {
 				culture = dayak
@@ -307,19 +342,6 @@
 				pop_type = slaves
 				culture = dayak
 				size = 9000
-			}
-			create_pop = {
-				culture = bornean
-				size = 70000
-			}
-			create_pop = {
-				culture = bornean
-				size = 10200
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = bornean
-				size = 2000
 			}
 			create_pop = {
 				culture = dayak
@@ -457,20 +479,7 @@
 		}
 	}
 	s:STATE_NORTH_SUMATRA = {
-		region_state:DS196 = {
-			create_pop = {
-				culture = sumatran
-				size = 130123
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = sumatran
-				size = 12422
-			}
-			create_pop = {
-				culture = dutch
-				size = 800
-			}
+		region_state:DS285 = {
 			create_pop = {
 				culture = batak
 				size = 34978
@@ -486,6 +495,39 @@
 				size = 5200
 			}
 			create_pop = {
+				culture = batak
+				size = 10200
+			}
+			create_pop = {
+				culture = batak
+				religion = sunni
+				size = 3928
+			}
+			create_pop = {
+				culture = batak
+				size = 7032
+			}
+			create_pop = {
+				culture = batak
+				religion = sunni
+				size = 1928
+			}
+		}
+		region_state:DS196 = {
+			create_pop = {
+				culture = sumatran
+				size = 130123
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = sumatran
+				size = 12422
+			}
+			create_pop = {
+				culture = dutch
+				size = 800
+			}
+			create_pop = {
 				culture = yue
 				size = 5120
 			}
@@ -499,15 +541,6 @@
 				size = 26000
 			}
 			create_pop = {
-				culture = batak
-				size = 10200
-			}
-			create_pop = {
-				culture = batak
-				religion = sunni
-				size = 3928
-			}
-			create_pop = {
 				culture = yue
 				size = 15200
 			}
@@ -519,15 +552,6 @@
 				pop_type = slaves
 				culture = sumatran
 				size = 6000
-			}
-			create_pop = {
-				culture = batak
-				size = 7032
-			}
-			create_pop = {
-				culture = batak
-				religion = sunni
-				size = 1928
 			}
 			create_pop = {
 				culture = yue
@@ -551,16 +575,16 @@
 				size = 300
 			}
 			create_pop = {
-				culture = batak
+				culture = sumatran
 				size = 18072
 			}
 			create_pop = {
-				culture = batak
+				culture = sumatran
 				religion = sunni
 				size = 6388
 			}
 			create_pop = {
-				culture = batak
+				culture = sumatran
 				religion = protestant
 				size = 2200
 			}
@@ -571,15 +595,7 @@
 		}
 	}
 	s:STATE_ACEH = {
-		region_state:DS196 = {
-			create_pop = {
-				culture = sumatran
-				size = 255996
-			}
-			create_pop = {
-				culture = yue
-				size = 9800
-			}
+		region_state:DS285 = {
 			create_pop = {
 				culture = batak
 				size = 62309
@@ -595,14 +611,6 @@
 				size = 14002
 			}
 			create_pop = {
-				culture = sumatran
-				size = 116019
-			}
-			create_pop = {
-				culture = yue
-				size = 3600
-			}
-			create_pop = {
 				culture = batak
 				size = 22012
 			}
@@ -615,14 +623,6 @@
 				culture = batak
 				religion = sunni
 				size = 8402
-			}
-			create_pop = {
-				culture = sumatran
-				size = 12040
-			}
-			create_pop = {
-				culture = yue
-				size = 200
 			}
 			create_pop = {
 				culture = batak
@@ -643,6 +643,32 @@
 				religion = protestant
 				size = 160
 			}
+		}
+		region_state:DS196 = {
+			create_pop = {
+				culture = sumatran
+				size = 255996
+			}
+			create_pop = {
+				culture = yue
+				size = 9800
+			}
+			create_pop = {
+				culture = sumatran
+				size = 116019
+			}
+			create_pop = {
+				culture = yue
+				size = 3600
+			}
+			create_pop = {
+				culture = sumatran
+				size = 12040
+			}
+			create_pop = {
+				culture = yue
+				size = 200
+			}
 			create_pop = {
 				culture = dutch
 				size = 210
@@ -650,14 +676,16 @@
 		}
 	}
 	s:STATE_WESTERN_NEW_GUINEA = {
+		region_state:DS198 = {
+			create_pop = {
+				culture = moluccan
+				size = 20404
+			}
+		}
 		region_state:DS197 = {
 			create_pop = {
 				culture = melanesian
 				size = 351996
-			}
-			create_pop = {
-				culture = moluccan
-				size = 20404
 			}
 			create_pop = {
 				culture = melanesian
@@ -797,7 +825,7 @@
 		}
 	}
 	s:STATE_SUNDA_ISLANDS = {
-		region_state:DS198 = {
+		region_state:DS286 = {
 			create_pop = {
 				culture = balinese
 				religion = hindu
@@ -812,6 +840,8 @@
 				culture = balinese
 				size = 61504
 			}
+		}
+		region_state:DS198 = {
 			create_pop = {
 				culture = moluccan
 				size = 144400
@@ -874,7 +904,30 @@
 		}
 	}
 	s:STATE_MINDANAO = {
-		region_state:DS199 = {
+		region_state:DS287 = {
+			create_pop = {
+				culture = moro
+				size = 206000
+			}
+			create_pop = {
+				culture = bornean
+				size = 20004
+			}
+			create_pop = {
+				culture = moro
+				size = 50123
+			}
+			create_pop = {
+				culture = moro
+				religion = sunni
+				size = 60400
+			}
+			create_pop = {
+				culture = bornean
+				size = 9600
+			}
+		}
+		region_state:DS201 = {
 			create_pop = {
 				culture = spanish
 				size = 12
@@ -888,6 +941,16 @@
 				size = 50323
 			}
 			create_pop = {
+				culture = filipino_mestizo
+				size = 5800
+			}
+			create_pop = {
+				culture = visayan
+				size = 4801
+			}
+		}
+		region_state:DS199 = {
+			create_pop = {
 				culture = lumad
 				religion = catholic
 				size = 6002
@@ -895,14 +958,6 @@
 			create_pop = {
 				culture = lumad
 				size = 41463
-			}
-			create_pop = {
-				culture = moro
-				size = 206000
-			}
-			create_pop = {
-				culture = filipino_mestizo
-				size = 5800
 			}
 			create_pop = {
 				culture = lumad
@@ -915,29 +970,8 @@
 				size = 10020
 			}
 			create_pop = {
-				culture = bornean
-				size = 20004
-			}
-			create_pop = {
 				culture = lumad
 				size = 451311
-			}
-			create_pop = {
-				culture = moro
-				size = 50123
-			}
-			create_pop = {
-				culture = visayan
-				size = 4801
-			}
-			create_pop = {
-				culture = moro
-				religion = sunni
-				size = 60400
-			}
-			create_pop = {
-				culture = bornean
-				size = 9600
 			}
 			create_pop = {
 				culture = lumad
@@ -955,6 +989,40 @@
 		}
 	}
 	s:STATE_LUZON = {
+		region_state:DS287 = {
+			create_pop = {
+				culture = moro
+				religion = sunni
+				size = 31000
+			}
+		}
+		region_state:DS199 = {
+			create_pop = {
+				culture = lumad
+				size = 37801
+			}
+			create_pop = {
+				culture = lumad
+				religion = animist
+				size = 11795
+			}
+			create_pop = {
+				culture = lumad
+				religion = animist
+				size = 12000
+			}
+		}
+		region_state:DS288 = {
+			create_pop = {
+				culture = ilocano
+				size = 340205
+			}
+			create_pop = {
+				culture = ilocano
+				religion = animist
+				size = 106156
+			}
+		}
 		region_state:DS200 = {
 			create_pop = {
 				culture = spanish
@@ -969,10 +1037,6 @@
 				size = 862014
 			}
 			create_pop = {
-				culture = ilocano
-				size = 378006
-			}
-			create_pop = {
 				culture = visayan
 				size = 20301
 			}
@@ -980,21 +1044,6 @@
 				culture = tagalog
 				religion = animist
 				size = 7694
-			}
-			create_pop = {
-				culture = ilocano
-				religion = animist
-				size = 117951
-			}
-			create_pop = {
-				culture = moro
-				religion = sunni
-				size = 31000
-			}
-			create_pop = {
-				culture = lumad
-				religion = animist
-				size = 12000
 			}
 			create_pop = {
 				culture = yue

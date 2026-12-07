@@ -2,7 +2,7 @@ Decentralised World - generation report
 
 Class 1 (recognised): ENG
 Class 2 (unrecognised): CHI
-Class 3 (decentralised, one per majority culture): 281 (DS01 .. DS283), covering 676 states
+Class 3 (decentralised, one per majority culture): 286 (DS01 .. DS288), covering 676 states
 
 Class 1/2 tags (tag, class, capital state, province, claims):
   ENG  class 1  STATE_HOME_COUNTIES          x7543C8  6 claims (defined formation states): EAST_ANGLIA HOME_COUNTIES LANCASHIRE MIDLANDS WEST_COUNTRY YORKSHIRE
@@ -202,15 +202,15 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS190  Japanese                 japanese             123 160 80   STATE_KANTO  [HOKKAIDO TOHOKU KANTO TOKAI KANSAI KYUSHU CHUGOKU SHIKOKU KYOTO HOKUSHINETSU]
   DS191  Koreans                  korean               152 69 158   STATE_YANGHO  [SEOUL BUSAN SARIWON PYONGYANG YANGHO]
   DS192  Malay                    malay                51 60 165    STATE_MALAYA  [MALAYA]
-  DS193  Dayaks                   dayak                72 186 87    STATE_NORTH_BORNEO  [NORTH_BORNEO]
-  DS194  Borneans                 bornean              183 108 99   STATE_EAST_BORNEO  [WEST_BORNEO EAST_BORNEO]
+  DS193  Dayaks                   dayak                72 186 87    STATE_EAST_BORNEO  [NORTH_BORNEO WEST_BORNEO EAST_BORNEO]
+  DS194  Borneans                 bornean              183 108 99   STATE_EAST_BORNEO  [NORTH_BORNEO WEST_BORNEO EAST_BORNEO]
   DS195  Javanese                 javan                193 72 206   STATE_WEST_JAVA  [WEST_JAVA EAST_JAVA CENTRAL_JAVA]
   DS196  Sumatrans                sumatran             127 82 191   STATE_NORTH_SUMATRA  [NORTH_SUMATRA ACEH SOUTH_SUMATRA]
   DS197  Melanesians              melanesian           209 89 117   STATE_WESTERN_NEW_GUINEA  [WESTERN_NEW_GUINEA EASTERN_NEW_GUINEA SOLOMON_ISLANDS FIJI VANUATU KANAK BOUGAINVILLE NAURU]
-  DS198  Moluccans                moluccan             144 158 221  STATE_SUNDA_ISLANDS  [MOLUCCAS SUNDA_ISLANDS CELEBES]
-  DS199  Lumads                   lumad                121 97 216   STATE_MINDANAO  [MINDANAO]
+  DS198  Moluccans                moluccan             144 158 221  STATE_SUNDA_ISLANDS  [WESTERN_NEW_GUINEA MOLUCCAS SUNDA_ISLANDS CELEBES]
+  DS199  Lumads                   lumad                121 97 216   STATE_MINDANAO  [MINDANAO LUZON]
   DS200  Tagalogs                 tagalog              163 156 65   STATE_LUZON  [LUZON]
-  DS201  Visayans                 visayan              116 178 193  STATE_VISAYAS  [VISAYAS]
+  DS201  Visayans                 visayan              116 178 193  STATE_VISAYAS  [MINDANAO VISAYAS]
   DS202  Micronesians             micronesian          178 98 80    STATE_WEST_MICRONESIA  [WEST_MICRONESIA EAST_MICRONESIA]
   DS203  Polynesians              polynesian           130 104 186  STATE_TAHITI  [TAHITI TONGA]
   DS204  Aboriginals              aborigine            178 71 121   STATE_SOUTH_AUSTRALIA  [NEW_SOUTH_WALES VICTORIA QUEENSLAND SOUTH_AUSTRALIA WESTERN_AUSTRALIA NORTHERN_TERRITORY]
@@ -292,3 +292,8 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS281  Saras                    sara                 72 219 175   STATE_WADDAI  [WADDAI]
   DS282  Nagas                    naga                 74 200 214   STATE_EASTERN_HIMALAYAS  [EASTERN_HIMALAYAS]
   DS283  Kachins                  kachin               100 224 156  STATE_EASTERN_HIMALAYAS  [EASTERN_HIMALAYAS]
+  DS284  Hakkas                   hakka                61 150 57    STATE_WEST_BORNEO  [WEST_BORNEO]
+  DS285  Bataks                   batak                102 147 57   STATE_ACEH  [NORTH_SUMATRA ACEH]
+  DS286  Balinese                 balinese             221 73 107   STATE_SUNDA_ISLANDS  [SUNDA_ISLANDS]
+  DS287  Moros                    moro                 175 156 79   STATE_MINDANAO  [NORTH_BORNEO MINDANAO LUZON]
+  DS288  Ilocanos                 ilocano              122 193 180  STATE_LUZON  [LUZON]

@@ -33,6 +33,7 @@ SPLIT_CULTURE_ORDER = [
     "swahili", "yao", "nyamwezi", "sukuma", "maasai", "rundi", "chewa", "sena", "nguni", "kikuyu", "afar", "sidama", "boer", "griqua", "kavango_bantu",
     "bassa", "senufo", "dyula", "ewe", "tiv", "ibibio",
     "luba", "fang", "baguirmi", "sara", "naga", "kachin",
+    "hakka", "batak", "balinese", "moro", "ilocano",
 ]
 
 # Class 3 capitals: by default the state with most of the culture's pops. Pin one here when that state
@@ -2741,6 +2742,79 @@ STATE_SPLITS = {
         },
         "convert": {"nepali": "tibetan", "tibetan": {"naga": 0.12, "kachin": 0.04}},  # Nepali settlers came from the 1860s
         "pops": {"assamese": ["naga"]},
+    },
+
+    # Indonesia region, reviewed against 1836 (no Dutch or Portuguese land: their pops live with the peoples
+    # around them): Batak in the Toba, Karo, Simalungun and Mandailing highlands; Malay sultanates on the
+    # Borneo coasts and the Dayak inland; the Lanfang kongsi Hakka; Bali and Lombok Balinese; the Moro
+    # sultanates, the Lumad and the unconquered Igorot; Ilocos and Cagayan Ilocano
+    "STATE_ACEH": {
+        "sections": {
+            "batak": {"provinces": ["x4F7793", "x30AED9", "x616150", "x9A7E0B", "x388ABB", "xE3CB2E", "x60E050"]},  # Simalungun, Toba, Tapanuli
+            "sumatran": [(6290, 1995), (6348, 2025)],                                   # Aceh, Deli and Langkat
+        },
+    },
+    "STATE_NORTH_SUMATRA": {
+        "sections": {
+            "batak": {"provinces": ["xA0CEED", "x4E9BC1", "xD2D88C"]},                  # Mandailing and Angkola
+            "sumatran": [(6410, 2110)],                                                 # Minangkabau, Siak, Jambi
+        },
+    },
+    "STATE_SOUTH_SUMATRA": {
+        "sections": {"sumatran": [(6480, 2190)]},
+        "convert": {"batak": "sumatran"},          # vanilla's Batak here are Palembang's and Lampung's highlanders
+    },
+    "STATE_WEST_BORNEO": {
+        "sections": {
+            "hakka": {"owners": ["LAN"]},                                               # the Lanfang kongsi at Mandor
+            "bornean": {"owners": ["SMB", "PON"], "provinces": ["x76E306", "xA67A6E", "xC29C28", "xD735DB"]},  # Sambas, Pontianak, Sukadana
+            "dayak": [(6646, 2116), (6640, 2145), (6620, 2090)],                        # the Kapuas interior
+        },
+    },
+    "STATE_EAST_BORNEO": {
+        "sections": {
+            "bornean": {"provinces": ["xEA35E9", "xDB778E", "xE9E984", "xDF0BCF", "x496AEF", "x9C48FE", "x9B7A4D", "xD5155A", "x4D4D9B",
+                                      "x13DD1D", "xC03A53", "xA57C37", "xCC69E2", "xF6BB4E", "xAC440F", "x9F4941", "xDFE51D", "x018070"]},  # Banjar, Kutai, Bulungan coasts
+            "dayak": [(6720, 2120), (6700, 2060), (6740, 2080)],                        # Ngaju, Kenyah, Kayan
+        },
+    },
+    "STATE_NORTH_BORNEO": {
+        "sections": {
+            "moro": {"owners": ["SUL"]},                                                # Sulu's Sandakan coast
+            "bornean": {"provinces": ["x91B40F", "x278E1E", "x762FBA", "xC65120", "x6FEE71", "xFC8025", "xF2BC79", "x9E0616", "x800170",
+                                      "xFB18B8", "x965EF0", "x763646", "xB689E6", "xC531AE"]},  # Brunei's coast, Kuching to Sabah
+            "dayak": [(6660, 2040), (6720, 2020), (6750, 1990)],                        # Iban, Kayan, Kadazan, Murut
+        },
+        "pops": {"bornean": {"bornean": 0.8, "moro": 0.2}},
+    },
+    "STATE_SUNDA_ISLANDS": {
+        "sections": {
+            "balinese": {"owners": ["BAL"]},                                            # Bali, and Lombok under Karangasem
+            "moluccan": [(6850, 2320), (6930, 2310)],
+        },
+    },
+    "STATE_WESTERN_NEW_GUINEA": {
+        "sections": {
+            "moluccan": {"pocket": [(7072, 2130, 3)]},                                  # Tidore's rajas of Raja Ampat
+            "melanesian": [(7150, 2200)],
+        },
+    },
+    "STATE_MINDANAO": {
+        "sections": {
+            "moro": {"owners": ["MGD", "SUL"]},                                         # Maguindanao, the Lanao sultanates, Sulu
+            "visayan": {"owners": ["PHI"]},                                             # Misamis, Butuan, Zamboanga
+            "lumad": {"owners": ["MND"]},
+        },
+        "pops": {"filipino_mestizo": ["visayan"], "spanish": ["visayan"], "bornean": ["moro"]},
+    },
+    "STATE_LUZON": {
+        "sections": {
+            "moro": {"owners": ["SUL"]},                                                # southern Palawan
+            "lumad": {"provinces": ["xECF5E9", "x63FA56", "xE173C4"]},                  # the Igorot of the Cordillera, unconquered
+            "ilocano": {"provinces": ["x5ED347", "xD2AEEB", "x1C8BCF", "xF4CD9C", "xCDE626", "x795BD8", "xEB310E", "x95102A"]},  # Ilocos, Cagayan
+            "tagalog": [(6865, 1768)],
+        },
+        "convert": {"ilocano": {"lumad": 0.1}},   # vanilla's 12k Lumad undercount the Igorot
     },
 
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
