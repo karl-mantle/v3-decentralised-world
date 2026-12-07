@@ -1635,7 +1635,7 @@ DS206 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { ugrian }
-	capital = STATE_NENETSIA
+	capital = STATE_VOLOGDA
 }
 
 DS207 = {
@@ -1948,4 +1948,44 @@ DS246 = {
 	tier = principality
 	cultures = { sorb }
 	capital = STATE_SAXONY
+}
+
+DS247 = {
+	color = { 139 98 193 }
+	country_type = decentralized
+	tier = principality
+	cultures = { mari }
+	capital = STATE_CHUVASHIA
+}
+
+DS248 = {
+	color = { 82 12 12 }
+	country_type = decentralized
+	tier = principality
+	cultures = { udmurt }
+	capital = STATE_VYATKA
+}
+
+DS249 = {
+	color = { 222 147 226 }
+	country_type = decentralized
+	tier = principality
+	cultures = { mordvin }
+	capital = STATE_TAMBOV
+}
+
+DS250 = {
+	color = { 106 165 139 }
+	country_type = decentralized
+	tier = principality
+	cultures = { bashkir }
+	capital = STATE_UFA
+}
+
+DS251 = {
+	color = { 226 178 74 }
+	country_type = decentralized
+	tier = principality
+	cultures = { ossetian }
+	capital = STATE_NORTH_CAUCASUS
 }

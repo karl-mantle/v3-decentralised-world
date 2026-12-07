@@ -2,7 +2,7 @@ Decentralised World - generation report
 
 Class 1 (recognised): ENG
 Class 2 (unrecognised): CHI
-Class 3 (decentralised, one per majority culture): 244 (DS01 .. DS246), covering 676 states
+Class 3 (decentralised, one per majority culture): 249 (DS01 .. DS251), covering 676 states
 
 Class 1/2 tags (tag, class, capital state, province, claims):
   ENG  class 1  STATE_HOME_COUNTIES          x7543C8  6 claims (defined formation states): EAST_ANGLIA HOME_COUNTIES LANCASHIRE MIDLANDS WEST_COUNTRY YORKSHIRE
@@ -49,9 +49,9 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS36  Slovenes                 slovene              159 174 96   STATE_SLOVENIA  [STYRIA SLOVENIA ISTRIA]
   DS37  Croats                   croat                129 186 68   STATE_CROATIA  [DALMATIA CROATIA SLAVONIA ISTRIA]
   DS38  Greeks                   greek                80 119 224   STATE_THESSALIA  [EASTERN_THRACE ALBANIA CRETE WEST_AEGEAN_ISLANDS ATTICA THESSALIA MACEDONIA WESTERN_THRACE IONIAN_ISLANDS PELOPONNESE CYPRUS AYDIN TRABZON EAST_AEGEAN_ISLANDS]
-  DS39  Russians                 russian              175 54 76    STATE_TAMBOV  [INGRIA MOSCOW ORYOL SMOLENSK EAST_KARELIA ARKHANGELSK NOVGOROD KURSK TVER CHERSON VOLOGDA ROSTOV PERM ALASKA SAMARA SARATOV URAL TOMSK TOBOLSK TULA TRANS_BAIKAL IRKUTSK ASTRAKHAN KOLA TAMBOV RYAZAN PSKOV YAROSLAVL NIZHNY_NOVGOROD VYATKA KRASNOYARSK CHELYABINSK KOSTROMA STAVROPOL CHERNIHIV]
+  DS39  Russians                 russian              175 54 76    STATE_TAMBOV  [INGRIA MOSCOW ORYOL SMOLENSK EAST_KARELIA ARKHANGELSK NOVGOROD KURSK TVER CHERSON VOLOGDA ROSTOV PERM ALASKA SAMARA SARATOV URAL TOMSK TOBOLSK TULA TRANS_BAIKAL IRKUTSK ASTRAKHAN KOLA TAMBOV RYAZAN PSKOV YAROSLAVL NIZHNY_NOVGOROD VYATKA UFA KRASNOYARSK CHELYABINSK KOSTROMA STAVROPOL CHERNIHIV]
   DS40  Byelorussians            byelorussian         135 204 95   STATE_MINSK  [BREST MOGILEV MINSK MAZOVIA VILNIUS VITEBSK]
-  DS41  Ukrainians               ukrainian            201 158 84   STATE_KIEV  [BREST VOLHYNIA KIEV KHARKOV KURSK CHERSON ROSTOV LESSER_POLAND WEST_GALICIA EAST_GALICIA RUTHENIA BESSARABIA TAURIDA CHERNIHIV BUKOVINA]
+  DS41  Ukrainians               ukrainian            201 158 84   STATE_KIEV  [BREST VOLHYNIA KIEV KHARKOV KURSK CHERSON ROSTOV LESSER_POLAND WEST_GALICIA EAST_GALICIA RUTHENIA BESSARABIA KUBAN TAURIDA CHERNIHIV BUKOVINA]
   DS42  Crimean Tatars           crimean_tatar        193 68 62    STATE_CRIMEA  [CRIMEA]
   DS43  Estonians                estonian             97 173 130   STATE_TARTU  [INGRIA TALINN TARTU]
   DS44  Latvians                 latvian              50 153 113   STATE_RIGA  [RIGA COURLAND]
@@ -155,11 +155,11 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS143  Azerbaijani              azerbaijani          145 211 124  STATE_TABRIZ  [TABRIZ AZERBAIJAN ELIZAVETPOL]
   DS144  Luri                     luri                 89 85 201    STATE_LURISTAN  [LURISTAN]
   DS145  Dagestani                dagestani            200 70 40    STATE_DAGESTAN  [DAGESTAN]
-  DS146  Circassians              circassian           62 86 55     STATE_KUBAN  [KUBAN]
+  DS146  Circassians              circassian           62 86 55     STATE_KUBAN  [KUBAN NORTH_CAUCASUS]
   DS147  Armenians                armenian             101 160 151  STATE_ERZURUM  [ERZURUM ARMENIA KARS]
   DS148  Georgians                georgian             99 152 206   STATE_GREATER_CAUCASUS  [GREATER_CAUCASUS KARS]
   DS149  Tatars                   tatar                216 69 138   STATE_KAZAN  [KAZAN UFA]
-  DS150  Kazakhs                  kazak                150 70 118   STATE_SYRDARYA  [URALSK SEMIRECHE AKMOLINSK JETISY SYRDARYA AKTOBE]
+  DS150  Kazakhs                  kazak                150 70 118   STATE_SYRDARYA  [SAMARA URALSK SEMIRECHE AKMOLINSK JETISY SYRDARYA AKTOBE]
   DS151  Uzbeks                   uzbek                161 99 165   STATE_UZBEKIA  [KHIVA UZBEKIA FERGANA]
   DS152  Tajiks                   tajik                179 80 201   STATE_TAJIKISTAN  [TAJIKISTAN BALKH]
   DS153  Kyrgyz                   kirgiz               124 87 155   STATE_KIRGHIZIA  [KIRGHIZIA]
@@ -215,7 +215,7 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS203  Polynesians              polynesian           130 104 186  STATE_TAHITI  [TAHITI TONGA]
   DS204  Aboriginals              aborigine            178 71 121   STATE_SOUTH_AUSTRALIA  [NEW_SOUTH_WALES VICTORIA QUEENSLAND SOUTH_AUSTRALIA WESTERN_AUSTRALIA NORTHERN_TERRITORY]
   DS205  Māori                    maori                84 173 79    STATE_NORTH_ISLAND  [NORTH_ISLAND SOUTH_ISLAND]
-  DS206  Ugrians                  ugrian               100 91 147   STATE_NENETSIA  [OB NENETSIA SURGUT]
+  DS206  Ugrians                  ugrian               100 91 147   STATE_VOLOGDA  [VOLOGDA PERM OB NENETSIA SURGUT]
   DS207  Chukchi                  chukchi              72 142 126   STATE_KAMCHATKA  [KAMCHATKA]
   DS208  Yakuts                   yakut                118 193 187  STATE_YAKUTSK  [YAKUTSK KOLYMA]
   DS209  Tuvans                   tuvan                140 185 206  STATE_TUVA  [TUVA]
@@ -241,7 +241,7 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS229  Tupinambas               tupinamba            155 52 128   STATE_MARANHAO  [MARANHAO PARA]
   DS230  Amazonics                amazonic             211 211 105  STATE_PARA  [AMAZONAS MARANHAO PARA]
   DS231  Sámi                     sami                 108 198 216  STATE_NORTHERN_NORWAY  [NORRLAND NORTHERN_NORWAY OULU KOLA]
-  DS232  Karelians                karelian             99 168 137   STATE_EAST_KARELIA  [EAST_KARELIA WEST_KARELIA]
+  DS232  Karelians                karelian             99 168 137   STATE_EAST_KARELIA  [EAST_KARELIA TVER WEST_KARELIA]
   DS233  Eastern Germans          east_german          107 188 171  STATE_SARATOV  [SAMARA SARATOV]
   DS235  Szeklers                 szekely              118 216 88   STATE_NORTHERN_TRANSYLVANIA  [SOUTHERN_TRANSYLVANIA NORTHERN_TRANSYLVANIA]
   DS236  Bosniaks                 bosniak              81 153 135   STATE_BOSNIA  [BOSNIA]
@@ -255,3 +255,8 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS244  Mixtecs                  mixtec               115 196 131  STATE_MEXICO  [MEXICO OAXACA]
   DS245  Guajiros                 guajiro              153 104 97   STATE_ANTIOQUIA  [ZULIA ANTIOQUIA]
   DS246  Sorbs                    sorb                 147 47 112   STATE_SAXONY  [BRANDENBURG SAXONY LOWER_SILESIA]
+  DS247  Mari                     mari                 139 98 193   STATE_CHUVASHIA  [VYATKA CHUVASHIA]
+  DS248  Udmurts                  udmurt               82 12 12     STATE_VYATKA  [VYATKA]
+  DS249  Mordvins                 mordvin              222 147 226  STATE_TAMBOV  [TAMBOV NIZHNY_NOVGOROD]
+  DS250  Bashkirs                 bashkir              106 165 139  STATE_UFA  [PERM SAMARA UFA]
+  DS251  Ossetians                ossetian             226 178 74   STATE_NORTH_CAUCASUS  [NORTH_CAUCASUS]

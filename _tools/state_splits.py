@@ -29,8 +29,14 @@ To check a split, regenerate and then render it (writes _previews/<STATE>.png):
 SPLIT_CULTURE_ORDER = [
     "iroquoian", "algonquian", "pueblo", "apache", "comanche", "cajun", "muskogean", "zapotec", "miskito",
     "nordestino", "tupinamba", "amazonic", "sami", "karelian", "east_german", "ashkenazi", "szekely",
-    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro", "sorb",
+    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro", "sorb", "mari", "udmurt", "mordvin", "bashkir", "ossetian",
 ]
+
+# Class 3 capitals: by default the state with most of the culture's pops. Pin one here when that state
+# is only an outlying pocket (the Tver Karelians outnumber East Karelia's).
+SPLIT_CAPITALS = {
+    "karelian": "STATE_EAST_KARELIA",
+}
 
 STATE_SPLITS = {
     "STATE_ONTARIO": {
@@ -1645,6 +1651,81 @@ STATE_SPLITS = {
         },
     },
 
+    # Russia region, reviewed against 1836
+    "STATE_TVER": {
+        "sections": {
+            "karelian": {"pocket": [(4935, 612, 2)]},                                 # the Tver Karelians of Vesyegonsk and Bezhetsk
+            "russian": [(4918, 645), (4875, 667), (4860, 645)],
+        },
+    },
+    # the Volga-Ural peoples: Mordvins, Mari, Udmurts, Bashkirs, Komi
+    "STATE_TAMBOV": {
+        "sections": {
+            "mordvin": {"pocket": [(5115, 735, 5)]},                                  # Saransk, Insar, Krasnoslobodsk, Temnikov
+            "russian": [(5046, 780), (4996, 794), (5118, 764)],
+        },
+    },
+    "STATE_NIZHNY_NOVGOROD": {
+        "sections": {
+            "mordvin": {"pocket": [(5115, 705, 2)]},                                  # Lukoyanov and Ardatov
+            "russian": [(5090, 657), (5081, 692), (5099, 645)],
+        },
+    },
+    "STATE_CHUVASHIA": {
+        "sections": {
+            "mari": {"pocket": [(5170, 645, 3)]},                                     # the Mari north of the Volga
+            "chuvash": [(5185, 663), (5172, 705), (5163, 689)],
+        },
+    },
+    "STATE_VYATKA": {
+        "sections": {
+            "mari": {"pocket": [(5205, 640, 2)]},                                     # Yaransk and Urzhum
+            "udmurt": {"pocket": [(5285, 630, 10)]},                                  # Glazov, Sarapul, Izhevsk, Malmyzh
+            "russian": [(5242, 567), (5206, 600), (5280, 560), (5241, 610)],
+        },
+    },
+    "STATE_UFA": {
+        "sections": {
+            "russian": {"pocket": [(5370, 706, 2)]},                                  # Ufa
+            "bashkir": [(5400, 700), (5410, 740), (5390, 780), (5362, 749), (5420, 670)],   # the Urals and the south
+            "tatar": [(5330, 690), (5340, 720), (5325, 745)],                         # Birsk and the west
+        },
+    },
+    "STATE_PERM": {
+        "sections": {
+            "ugrian": [(5340, 480), (5400, 470), (5380, 500)],                        # the Komi-Permyaks and the Mansi
+            "bashkir": {"pocket": [(5400, 655, 3)]},                                  # Krasnoufimsk and Osa, joining Ufa's
+            "russian": [(5346, 598), (5354, 614), (5392, 640), (5333, 560)],
+        },
+    },
+    "STATE_VOLOGDA": {
+        "sections": {
+            "ugrian": [(5235, 495), (5300, 450), (5380, 420), (5250, 420), (5420, 380)],   # the Komi-Zyrians: Ust-Sysolsk, Yarensk
+            "russian": [(5016, 570), (5062, 539), (5146, 525), (5180, 560)],
+        },
+    },
+    # the North Caucasus: vanilla's 1836 nations (Circassia CIR, Chechnya CHC)
+    "STATE_KUBAN": {
+        "sections": {
+            "ukrainian": {"owners": ["RUS"]},                                         # the Black Sea Cossacks north of the Kuban
+            "circassian": {"owners": ["CIR"]},
+        },
+        "pops": {
+            "russian": ["ukrainian"], "greek": ["ukrainian"], "east_german": ["ukrainian"],
+            "abkhazian": ["circassian"], "caucasian_turk": ["circassian"],
+        },
+    },
+    "STATE_NORTH_CAUCASUS": {
+        "sections": {
+            "circassian": {"owners": ["CIR"], "provinces": ["xEE9B40", "x405080"]},   # Kabarda, Nalchik
+            "ossetian": {"provinces": ["x0BDBDA", "x41D080", "x205781"]},             # Vladikavkaz and Ossetia
+            "chechen": [(5142, 1042), (5139, 1052), (5127, 1040)],                    # Chechnya and Ingushetia, the Terek line
+        },
+        "pops": {
+            "caucasian_turk": ["circassian"], "kazak": ["chechen"],
+        },
+    },
+
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
     # Ashkenazi and East German pockets in the states of the old Russian and Austrian empires where
     # they are at least 1.5% of the pops, sized by that share (states split above have theirs there).
@@ -1661,6 +1742,8 @@ STATE_SPLITS = {
     "STATE_SAMARA": {
         "sections": {
             "east_german": {"pocket": [(5205, 796, 4)]},
+            "kazak": {"owners": ["KZH"]},                                             # the Junior Juz's land by Orenburg
+            "bashkir": {"pocket": [(5335, 775, 3)]},                                  # the Orenburg Bashkirs, joining Ufa's
             "russian": [(5234, 766)],
         },
     },

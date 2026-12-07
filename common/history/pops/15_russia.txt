@@ -629,15 +629,17 @@
 		}
 	}
 	s:STATE_VOLOGDA = {
-		region_state:DS39 = {
-			create_pop = {
-				culture = russian
-				size = 682176
-			}
+		region_state:DS206 = {
 			create_pop = {
 				culture = ugrian
 				religion = orthodox
 				size = 64328
+			}
+		}
+		region_state:DS39 = {
+			create_pop = {
+				culture = russian
+				size = 682176
 			}
 		}
 	}
@@ -1032,6 +1034,30 @@
 		}
 	}
 	s:STATE_NORTH_CAUCASUS = {
+		region_state:DS146 = {
+			create_pop = {
+				culture = caucasian_turk
+				size = 14000
+			}
+			create_pop = {
+				culture = circassian
+				size = 5050
+			}
+			create_pop = {
+				culture = circassian
+				size = 57809
+			}
+			create_pop = {
+				culture = caucasian_turk
+				size = 13000
+			}
+		}
+		region_state:DS251 = {
+			create_pop = {
+				culture = ossetian
+				size = 45030
+			}
+		}
 		region_state:DS213 = {
 			create_pop = {
 				culture = russian
@@ -1044,18 +1070,6 @@
 			create_pop = {
 				culture = chechen
 				size = 41197
-			}
-			create_pop = {
-				culture = ossetian
-				size = 45030
-			}
-			create_pop = {
-				culture = caucasian_turk
-				size = 14000
-			}
-			create_pop = {
-				culture = circassian
-				size = 5050
 			}
 			create_pop = {
 				culture = kazak
@@ -1072,14 +1086,6 @@
 			create_pop = {
 				culture = dagestani
 				size = 21000
-			}
-			create_pop = {
-				culture = circassian
-				size = 57809
-			}
-			create_pop = {
-				culture = caucasian_turk
-				size = 13000
 			}
 		}
 	}
@@ -1213,14 +1219,16 @@
 		}
 	}
 	s:STATE_TAMBOV = {
+		region_state:DS249 = {
+			create_pop = {
+				culture = mordvin
+				size = 218090
+			}
+		}
 		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 2383492
-			}
-			create_pop = {
-				culture = mordvin
-				size = 218090
 			}
 			create_pop = {
 				culture = tatar
@@ -1229,6 +1237,12 @@
 		}
 	}
 	s:STATE_NIZHNY_NOVGOROD = {
+		region_state:DS249 = {
+			create_pop = {
+				culture = mordvin
+				size = 58187
+			}
+		}
 		region_state:DS39 = {
 			create_pop = {
 				culture = russian
@@ -1239,16 +1253,18 @@
 				size = 34193
 			}
 			create_pop = {
-				culture = mordvin
-				size = 58187
-			}
-			create_pop = {
 				culture = tatar
 				size = 57838
 			}
 		}
 	}
 	s:STATE_CHUVASHIA = {
+		region_state:DS247 = {
+			create_pop = {
+				culture = mari
+				size = 87860
+			}
+		}
 		region_state:DS215 = {
 			create_pop = {
 				culture = russian
@@ -1257,10 +1273,6 @@
 			create_pop = {
 				culture = chuvash
 				size = 240262
-			}
-			create_pop = {
-				culture = mari
-				size = 87860
 			}
 			create_pop = {
 				culture = mordvin
@@ -1273,18 +1285,22 @@
 		}
 	}
 	s:STATE_VYATKA = {
-		region_state:DS39 = {
+		region_state:DS247 = {
 			create_pop = {
-				culture = russian
-				size = 1215648
+				culture = mari
+				size = 24192
 			}
+		}
+		region_state:DS248 = {
 			create_pop = {
 				culture = udmurt
 				size = 211680
 			}
+		}
+		region_state:DS39 = {
 			create_pop = {
-				culture = mari
-				size = 24192
+				culture = russian
+				size = 1215648
 			}
 			create_pop = {
 				culture = tatar
@@ -1293,15 +1309,19 @@
 		}
 	}
 	s:STATE_UFA = {
-		region_state:DS149 = {
-			create_pop = {
-				culture = bashkir
-				size = 140000
-			}
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 150000
 			}
+		}
+		region_state:DS250 = {
+			create_pop = {
+				culture = bashkir
+				size = 140000
+			}
+		}
+		region_state:DS149 = {
 			create_pop = {
 				culture = tatar
 				size = 160000

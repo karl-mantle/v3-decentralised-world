@@ -23,7 +23,7 @@ import os, re, sys, glob, colorsys, hashlib, collections, shutil, heapq, math
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from class_setup import CLASSES, CLASS_1_TAGS, CLASS_2_TAGS   # noqa: E402
-from state_splits import STATE_SPLITS, SPLIT_CULTURE_ORDER   # noqa: E402
+from state_splits import STATE_SPLITS, SPLIT_CULTURE_ORDER, SPLIT_CAPITALS   # noqa: E402
 
 # ----------------------------------------------------------------- settings
 DS_PREFIX = "DS"
@@ -405,8 +405,9 @@ ds_cultures = [c for c in numbering if c in landed]
 ds_tags = [ds_of_culture[c] for c in ds_cultures]
 ds_info = {ds_of_culture[c]: dict(culture=c, states=[s for s in ds_states if c in ds_sections[s]])
            for c in ds_cultures}
-for t, e in ds_info.items():   # capital: the state with most of the culture's pops
-    e["capital"] = max(e["states"], key=lambda s: state_culture_pops[s][e["culture"]])
+for t, e in ds_info.items():   # capital: the state with most of the culture's pops, unless pinned
+    e["capital"] = SPLIT_CAPITALS.get(e["culture"]) or max(e["states"], key=lambda s: state_culture_pops[s][e["culture"]])
+    assert e["capital"] in e["states"], "state_splits.py: SPLIT_CAPITALS %s is not held by %s" % (e["capital"], t)
 ds_set = set(ds_tags)
 for s, no in new_owners.items():
     if "@DS" in no:

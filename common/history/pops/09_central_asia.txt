@@ -52,15 +52,7 @@
 		}
 	}
 	s:STATE_KUBAN = {
-		region_state:DS146 = {
-			create_pop = {
-				culture = circassian
-				size = 149000
-			}
-			create_pop = {
-				culture = caucasian_turk
-				size = 22000
-			}
+		region_state:DS41 = {
 			create_pop = {
 				culture = greek
 				size = 10400
@@ -76,6 +68,16 @@
 			create_pop = {
 				culture = east_german
 				size = 9600
+			}
+		}
+		region_state:DS146 = {
+			create_pop = {
+				culture = circassian
+				size = 149000
+			}
+			create_pop = {
+				culture = caucasian_turk
+				size = 22000
 			}
 			create_pop = {
 				culture = circassian
@@ -239,6 +241,22 @@
 				size = 60000
 			}
 		}
+		region_state:DS150 = {
+			create_pop = {
+				culture = kazak
+				size = 42000
+			}
+		}
+		region_state:DS250 = {
+			create_pop = {
+				culture = bashkir
+				size = 30000
+			}
+			create_pop = {
+				culture = bashkir
+				size = 31000
+			}
+		}
 		region_state:DS39 = {
 			create_pop = {
 				culture = russian
@@ -261,10 +279,6 @@
 				size = 50000
 			}
 			create_pop = {
-				culture = bashkir
-				size = 30000
-			}
-			create_pop = {
 				culture = kalmyk
 				religion = orthodox
 				size = 3500
@@ -276,14 +290,6 @@
 			create_pop = {
 				culture = tatar
 				size = 12000
-			}
-			create_pop = {
-				culture = bashkir
-				size = 31000
-			}
-			create_pop = {
-				culture = kazak
-				size = 42000
 			}
 		}
 	}

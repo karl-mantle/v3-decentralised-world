@@ -97,14 +97,16 @@
 		}
 	}
 	s:STATE_TVER = {
+		region_state:DS232 = {
+			create_pop = {
+				culture = karelian
+				size = 82966
+			}
+		}
 		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 1149142
-			}
-			create_pop = {
-				culture = karelian
-				size = 82966
 			}
 		}
 	}
@@ -174,27 +176,31 @@
 		}
 	}
 	s:STATE_PERM = {
+		region_state:DS206 = {
+			create_pop = {
+				culture = ugrian
+				size = 5000
+			}
+			create_pop = {
+				culture = ugrian
+				religion = orthodox
+				size = 47000
+			}
+		}
+		region_state:DS250 = {
+			create_pop = {
+				culture = bashkir
+				size = 37000
+			}
+		}
 		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 682318
 			}
 			create_pop = {
-				culture = ugrian
-				size = 5000
-			}
-			create_pop = {
 				culture = tatar
 				size = 29000
-			}
-			create_pop = {
-				culture = bashkir
-				size = 37000
-			}
-			create_pop = {
-				culture = ugrian
-				religion = orthodox
-				size = 47000
 			}
 			create_pop = {
 				culture = mari
