@@ -1003,7 +1003,9 @@ for group, entries in (("potential", POTENTIAL_NATIONS), ("single", SINGLES)):
         if v.get("capital_province"):           # e.g. Venice instead of its state's city hub, Verona
             cap_p = norm(v["capital_province"])
             assert cap_p in by_state[cap], "%s: capital_province is not in its capital state" % vid
-        cults = defs[tag]["cultures"]
+        cults = v.get("cultures") or defs[tag]["cultures"]      # "cultures": its own primary cultures
+        bad = [c for c in cults + [v.get("ruler_culture") or cults[0]] if c not in culture_religion]
+        assert not bad, "%s: no such culture %s" % (vid, bad)
         rel = defs[tag]["religion"] or (culture_religion.get(cults[0]) if cults else None)
         pop = sum(sum(state_culture_pops[s].values()) * len(ps) / len(regions[s]["provinces"])
                   for s, ps in by_state.items())
@@ -1023,6 +1025,12 @@ for vid, e in panel_rows.items():
                   % GOV_ADMIN_LEVEL)
     on += ["s:%s = { add_claim = scope:dw_spawned }" % s for s in e["claims"]]
     on += ["set_variable = %s" % x for x in e["v"].get("variables", [])]   # e.g. for a dynamic name
+    if e["v"].get("cultures"):          # its own primary cultures instead of its tag's
+        own = defs[e["tag"]]["cultures"]
+        on += ["add_primary_culture = cu:%s" % c for c in e["cults"] if c not in own]
+        on += ["remove_primary_culture = cu:%s" % c for c in own if c not in e["cults"]]
+    if e["v"].get("ruler_culture"):     # a new ruler of that culture, e.g. Majapahit's Javan king
+        on.append("create_character = { ruler = yes culture = cu:%s }" % e["v"]["ruler_culture"])
     if e["group"] == "potential":     # which entry placed it, e.g. dw_nation_azb_commune, for AI tuning
         on.append("set_variable = dw_nation_%s" % vid.lower())
     for s, ps in e["by_state"].items():

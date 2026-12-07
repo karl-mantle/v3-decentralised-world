@@ -273,6 +273,8 @@ KINDS = {
 #                otherwise its state with the most provinces. It spawns on that state's city hub
 #                (or its first hub or province in its territory).
 #   "capital_province": optional, a province of its capital state to spawn on instead (Venice, not Verona)
+#   "cultures":  optional, its own primary cultures instead of its tag's (Courland's Eastern Germans)
+#   "ruler_culture": optional, a new ruler of that culture when placed (Majapahit needs a Javan king)
 # It gets its kind's technology, these laws, Frontier Colonisation, the Frontier Charter, an admin
 # building (if its kind has Bureaucracy) and claims on its capital and homelands.
 POTENTIAL_NATIONS = [
@@ -706,6 +708,234 @@ POTENTIAL_NATIONS = [
          "law_per_capita_based_taxation",     # taxation
          "law_mercantilism",                  # trade_policy
      ]},
+    {"id": "SAF_CAPE", "tag": "SAF", "name": "Cape Colony", "subtitle": "Colony of the Cape of Good Hope, 1895",
+     "description": "Taken from the Dutch in 1806, the Cape grew from Table Bay to the Orange River and beyond, a self-governing colony from 1872 with a franchise open to men of every colour who met its property test. By 1895 it had absorbed the Transkei, Griqualand West and British Bechuanaland.",
+     "flag": "SAF", "overlord": "GBR", "subject_type": "colony",
+     "kind": "recognised",
+     "territory": {"states": ["STATE_CAPE_COLONY", "STATE_EASTERN_CAPE", "STATE_NORTHERN_CAPE"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_cultural_exclusion",            # citizenship
+         "law_wealth_voting",                 # distribution_of_power
+         "law_laissez_faire",                 # economic_system
+         "law_religious_schools",             # education_system
+         "law_right_of_assembly",             # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_dedicated_police",              # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_free_trade",                    # trade_policy
+     ]},
+    {"id": "TRN_SUID_AFRIKA", "tag": "TRN", "name": "Suid-Afrika", "subtitle": "The Boer union of South Africa",
+     "description": "Had the Boers won the struggle for the highveld, the trekker republics might have united all of South Africa under one Afrikaner crown, from the Cape to the Limpopo, ruled by its burghers for themselves.",
+     "flag": "TRN_boer_state", "variables": ["highest_on_highveld"],
+     "kind": "recognised",
+     "territory": {"states": ["STATE_TRANSVAAL", "STATE_VRYSTAAT", "STATE_ZULULAND", "STATE_CAPE_COLONY",
+                              "STATE_EASTERN_CAPE", "STATE_NORTHERN_CAPE"]},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_landed_voting",                 # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
+    {"id": "ORA_SOVEREIGNTY", "tag": "ORA", "name": "Orange River Sovereignty", "subtitle": "British rule beyond the Orange, 1848",
+     "description": "Governor Harry Smith proclaimed British sovereignty over the land between the Orange and the Vaal in 1848 and beat the Boers at Boomplaats. Run by a British Resident at Bloemfontein, it was given up in 1854 to become the Orange Free State.",
+     "flag": "ORA_subject_GBR", "overlord": "GBR", "subject_type": "colony",
+     "kind": "recognised", "territory": {"states": ["STATE_VRYSTAAT"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_free_trade",                    # trade_policy
+     ]},
+    {"id": "ORG_COLUMBIA", "tag": "ORG", "name": "Columbia District", "subtitle": "Hudson's Bay Company department, 1821",
+     "description": "West of the Rockies, the Hudson's Bay Company ran the fur trade of the Oregon Country from Fort Vancouver on the Columbia under Chief Factor John McLoughlin, from the Snake River to New Caledonia, until the Oregon Treaty of 1846 split it at the 49th parallel.",
+     "flag": "ORG_subject_GBR", "overlord": "GBR", "subject_type": "colony",
+     "kind": "recognised", "territory": {"vanilla_1836": "ORG", "states": ["STATE_IDAHO"]},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_cultural_exclusion",            # citizenship
+         "law_oligarchy",                     # distribution_of_power
+         "law_interventionism",               # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_per_capita_based_taxation",     # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "IDN_MAJAPAHIT", "tag": "IDN", "name": "Majapahit", "subtitle": "Kingdom of Majapahit, c. 1350",
+     "description": "From Trowulan in East Java, the Hindu-Buddhist kings of Majapahit and their minister Gajah Mada brought Bali, Madura and Palembang under their rule in the 14th century and claimed tribute from across the archipelago.",
+     "flag": "IDN", "kind": "recognised", "capital_state": "STATE_EAST_JAVA", "ruler_culture": "javan",
+     "territory": {"states": ["STATE_EAST_JAVA", "STATE_CENTRAL_JAVA", "STATE_WEST_JAVA", "STATE_SUNDA_ISLANDS",
+                              "STATE_SOUTH_SUMATRA"]},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_debt_slavery",                  # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "IDN_SRIVIJAYA", "tag": "IDN", "name": "Srivijaya", "subtitle": "Thalassocracy of Srivijaya, c. 1000",
+     "description": "From Palembang, the Buddhist maharajas of Srivijaya commanded the Straits of Malacca and Sunda for four centuries, taxing the sea road between India and China and ruling Sumatra, western Java and the Malay peninsula up to the Isthmus of Kra.",
+     "flag": "IDN", "kind": "recognised", "capital_state": "STATE_SOUTH_SUMATRA", "ruler_culture": "malay",
+     "territory": {"states": ["STATE_SOUTH_SUMATRA", "STATE_NORTH_SUMATRA", "STATE_ACEH", "STATE_WEST_JAVA", "STATE_MALAYA"],
+                   "sections": {"STATE_TENASSERIM": ["malay", "thai"]}},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_debt_slavery",                  # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "LAT_COURLAND", "tag": "LAT", "name": "Courland", "subtitle": "Duchy of Courland and Semigallia",
+     "description": "The Baltic German dukes of Courland ruled the Latvian lands south and west of the Daugava from Mitau, a Polish fief from 1561 that even founded colonies on Tobago and the Gambia. In 1918 its German knighthood revived the duchy under the Kaiser.",
+     "flag": "LAT", "overlord": "GER", "subject_type": "puppet", "cultures": ["east_german", "latvian"],
+     "kind": "recognised", "territory": {"states": ["STATE_COURLAND"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_cultural_exclusion",            # citizenship
+         "law_oligarchy",                     # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
+    {"id": "NEJ_SAUDI", "tag": "NEJ", "name": "Saudi Arabia", "subtitle": "Kingdom of Saudi Arabia, 1932",
+     "description": "Ibn Saud took back Riyadh in 1902, then Hail and the Hejaz with its holy cities, and in 1932 joined his realms as the Kingdom of Saudi Arabia, an absolute monarchy bound to the Wahhabi clergy.",
+     "flag": "NEJ", "kind": "recognised",
+     "territory": {"states": ["STATE_NEJD", "STATE_HAIL", "STATE_HEDJAZ"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_outlawed_dissent",              # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_closed_borders",                # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_legacy_slavery",                # slavery
+         "law_per_capita_based_taxation",     # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "UNL_1815", "tag": "UNL", "name": "United Netherlands", "subtitle": "United Kingdom of the Netherlands, 1815",
+     "description": "The Congress of Vienna joined the Dutch Republic's heirs and the old Austrian Netherlands under William I, who ruled as a near-absolute king, founding banks and canals as the 'Merchant King', until the Belgian Revolution of 1830 broke the union.",
+     "flag": "UNL_burgundy", "kind": "recognised",
+     "territory": {"states": ["STATE_HOLLAND", "STATE_FRIESLAND", "STATE_GELRE", "STATE_FLANDERS", "STATE_WALLONIA"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_interventionism",               # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_national_guard",                # internal_security
+         "law_professional_navy",             # navy_model
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_dedicated_police",              # policing
+         "law_slavery_banned",                # slavery
+         "law_per_capita_based_taxation",     # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
+    {"id": "PAP_ROMAN_REPUBLIC", "tag": "PAP", "name": "Roman Republic", "subtitle": "Triumvirate of Mazzini, 1849",
+     "description": "After Pius IX fled Rome, an assembly elected by universal male suffrage proclaimed the Roman Republic in February 1849, ended the Pope's temporal power and granted freedom of worship. Led by Mazzini and defended by Garibaldi, it fell to a French army that July.",
+     "flag": "PAP_republic", "kind": "recognised", "territory": {"vanilla_1836": "PAP"},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_elected_bureaucrats",           # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_universal_suffrage",            # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_public_schools",                # education_system
+         "law_protected_speech",              # free_speech
+         "law_parliamentary_republic",        # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
     # ---- unrecognised
     {"id": "AZB_SHIRVAN", "tag": "AZB", "name": "Shirvan", "subtitle": "Realm of the Shirvanshahs",
      "flag": "AZB_shirvan",
@@ -796,6 +1026,92 @@ POTENTIAL_NATIONS = [
          "law_slavery_banned",                # slavery
          "law_land_based_taxation",           # taxation
          "law_protectionism",                 # trade_policy
+     ]},
+    {"id": "TRN_POTCHEFSTROOM", "tag": "TRN", "name": "Potchefstroom", "subtitle": "Potgieter's trekker republic, 1838",
+     "description": "Andries Potgieter's Voortrekkers crossed the Vaal and founded Potchefstroom on the Mooi River in 1838, the first town of the Transvaal, ruled by its own Volksraad of armed burghers far beyond British reach.",
+     "flag": "TRN_trek", "kind": "unrecognised", "territory": {"vanilla_1836": "TRN"},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_elected_bureaucrats",           # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_landed_voting",                 # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_right_of_assembly",             # free_speech
+         "law_parliamentary_republic",        # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_isolationism",                  # trade_policy
+     ]},
+    {"id": "ORA_WINBURG", "tag": "ORA", "name": "Winburg", "subtitle": "Voortrekker republic, 1837",
+     "description": "The first Voortrekker government was formed at Winburg, between the Vet and Vaal rivers, in 1837, a loose republic of trekker laagers that joined with Potchefstroom in 1844 before British rule reached it.",
+     "flag": "ORA_voortrekker", "kind": "unrecognised", "territory": {"vanilla_1836": "ORA"},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_elected_bureaucrats",           # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_landed_voting",                 # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_right_of_assembly",             # free_speech
+         "law_parliamentary_republic",        # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_isolationism",                  # trade_policy
+     ]},
+    {"id": "LAN_BONI", "tag": "LAN", "name": "Bo-Ni", "subtitle": "Lanfang's Borneo",
+     "description": "The Hakka gold miners of the Lanfang kongsi ruled Mandor in western Borneo as a self-governing republic from 1777, electing their leaders. Bo-Ni, the old Chinese name for Borneo's great kingdom, is what they might have built had they taken the whole island.",
+     "flag": "LAN", "kind": "unrecognised", "territory": {"releasable": "KLT"},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_elected_bureaucrats",           # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_cultural_exclusion",            # citizenship
+         "law_oligarchy",                     # distribution_of_power
+         "law_interventionism",               # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_presidential_republic",         # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_no_migration_controls",         # migration
+         "law_local_police",                  # policing
+         "law_debt_slavery",                  # slavery
+         "law_per_capita_based_taxation",     # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "PAN_SIKH", "tag": "PAN", "name": "Khalsa Raj", "subtitle": "Sikh Empire of Ranjit Singh, 1839",
+     "description": "Maharaja Ranjit Singh united the Sikh misls and built an empire from Lahore with a European-drilled army, taking Multan, Kashmir, Peshawar and Ladakh, and tolerating every faith at his court. It fell to the British a decade after his death in 1839.",
+     "flag": "PAN_absolute_monarchy", "kind": "unrecognised",
+     "territory": {"vanilla_1836": "PAN", "sections": {"STATE_KASHMIR": ["kashmiri", "tibetan"]}},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_debt_slavery",                  # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
      ]},
     {"id": "SAK_SUMATRA", "tag": "SAK", "name": "Sumatra", "subtitle": "The island united under Siak",
      "description": "Siak Sri Indrapura, the strongest Malay sultanate of Sumatra's east coast in the 18th century, held sway over the pepper and tin trade of the Straits. Here it unites the whole island, from Aceh to Lampung, under one sultan.",

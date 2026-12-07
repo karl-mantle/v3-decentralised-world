@@ -1,7 +1,7 @@
 Decentralised World - generation report
 
 Decentralised tags (one per majority culture): 299 (DS01 .. DS301), covering 676 states
-Placed from the spawn panel: 23 potential nations, 10 singles
+Placed from the spawn panel: 37 potential nations, 10 singles
 
 Spawn panel rows (id, tab, tag, kind, capital, capital province, states, provinces, ~pops, claims):
   GER_RELEASE    rec    GER  recognised   STATE_BRANDENBURG        xF8D457   31 states  293 provinces  41.8M  31 claims
@@ -21,10 +21,24 @@ Spawn panel rows (id, tab, tag, kind, capital, capital province, states, provinc
   SIC_TWO_SICILIES rec    SIC  recognised   STATE_CAMPANIA           x214415    5 states   29 provinces  7.0M  8 claims
   VEN_REPUBLIC   rec    VEN  recognised   STATE_VENETIA            xB001A0    7 states   25 provinces  3.9M  9 claims
   HBC_COMPANY    rec    HBC  recognised   STATE_MANITOBA           xED0D09   12 states 3738 provinces  1.1M  10 claims
+  SAF_CAPE       rec    SAF  recognised   STATE_CAPE_COLONY        x826376    3 states  165 provinces  1.0M  10 claims
+  TRN_SUID_AFRIKA rec    TRN  recognised   STATE_TRANSVAAL          x04FA29    6 states  291 provinces  2.4M  4 claims
+  ORA_SOVEREIGNTY rec    ORA  recognised   STATE_VRYSTAAT           xF95B36    1 states   30 provinces  102k  4 claims
+  ORG_COLUMBIA   rec    ORG  recognised   STATE_OREGON             x87ED27    4 states  421 provinces  157k  34 claims
+  IDN_MAJAPAHIT  rec    IDN  recognised   STATE_EAST_JAVA          x1D38B7    5 states   75 provinces  9.9M  14 claims
+  IDN_SRIVIJAYA  rec    IDN  recognised   STATE_SOUTH_SUMATRA      x3099D2    6 states  136 provinces  6.9M  14 claims
+  LAT_COURLAND   rec    LAT  recognised   STATE_COURLAND           xF4B54B    1 states   13 provinces  468k  2 claims
+  NEJ_SAUDI      rec    NEJ  recognised   STATE_NEJD               xEB66C8    3 states  463 provinces  705k  20 claims
+  UNL_1815       rec    UNL  recognised   STATE_HOLLAND            x777732    5 states   28 provinces  7.0M  5 claims
+  PAP_ROMAN_REPUBLIC rec    PAP  recognised   STATE_LAZIO              xB5726E    3 states   14 provinces  2.6M  17 claims
   AZB_SHIRVAN    unrec  AZB  unrecognised STATE_AZERBAIJAN         x6EB08E    1 states   11 provinces  285k  5 claims
   MSH_ROZVI      unrec  MSH  unrecognised STATE_ZAMBEZI            x2A4E0D    1 states   80 provinces  424k  3 claims
   MSH_1836       unrec  MSH  unrecognised STATE_ZAMBEZI            x24BDE2    1 states   60 provinces  318k  3 claims
   TPG_1853       unrec  TPG  unrecognised STATE_NANJING            x8111D0    5 states   95 provinces  85.3M  28 claims
+  TRN_POTCHEFSTROOM unrec  TRN  unrecognised STATE_TRANSVAAL          xCBC63D    1 states   11 provinces  138k  4 claims
+  ORA_WINBURG    unrec  ORA  unrecognised STATE_VRYSTAAT           xF95B36    1 states   17 provinces  58k  4 claims
+  LAN_BONI       unrec  LAN  unrecognised STATE_WEST_BORNEO        xFFE074    3 states  140 provinces  1.1M  4 claims
+  PAN_SIKH       unrec  PAN  unrecognised STATE_PUNJAB             xCD3E9A    4 states  103 provinces  8.3M  2 claims
   SAK_SUMATRA    unrec  SAK  unrecognised STATE_NORTH_SUMATRA      xAE71B4    3 states   88 provinces  1.4M  3 claims
   KLT_KALIMANTAN unrec  KLT  unrecognised STATE_WEST_BORNEO        xFFE074    3 states  140 provinces  1.1M  3 claims
   GBR_single     single GBR  recognised   STATE_HOME_COUNTIES      x7543C8    1 states    1 provinces  312k  11 claims
