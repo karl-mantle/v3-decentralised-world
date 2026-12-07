@@ -2251,7 +2251,7 @@ DS284 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { hakka }
-	capital = STATE_WEST_BORNEO
+	capital = STATE_JIANGXI
 }
 
 DS285 = {
@@ -2307,7 +2307,7 @@ DS291 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { zhuang }
-	capital = STATE_TONKIN
+	capital = STATE_GUANGXI
 }
 
 DS292 = {
@@ -2316,4 +2316,28 @@ DS292 = {
 	tier = principality
 	cultures = { champa }
 	capital = STATE_MEKONG
+}
+
+DS293 = {
+	color = { 186 181 94 }
+	country_type = decentralized
+	tier = principality
+	cultures = { miao }
+	capital = STATE_HUNAN
+}
+
+DS294 = {
+	color = { 173 104 145 }
+	country_type = decentralized
+	tier = principality
+	cultures = { yi }
+	capital = STATE_SICHUAN
+}
+
+DS295 = {
+	color = { 113 196 152 }
+	country_type = decentralized
+	tier = principality
+	cultures = { yuanzhumin }
+	capital = STATE_FORMOSA
 }

@@ -1447,3 +1447,18 @@ DS292 = {
 	pattern = "pattern_solid.tga"
 	color1 = hsv360 { 263 37 61 }
 }
+
+DS293 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 57 49 73 }
+}
+
+DS294 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 324 40 68 }
+}
+
+DS295 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 148 42 77 }
+}

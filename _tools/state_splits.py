@@ -33,7 +33,7 @@ SPLIT_CULTURE_ORDER = [
     "swahili", "yao", "nyamwezi", "sukuma", "maasai", "rundi", "chewa", "sena", "nguni", "kikuyu", "afar", "sidama", "boer", "griqua", "kavango_bantu",
     "bassa", "senufo", "dyula", "ewe", "tiv", "ibibio",
     "luba", "fang", "baguirmi", "sara", "naga", "kachin",
-    "hakka", "batak", "balinese", "moro", "ilocano", "lushai", "mon", "zhuang", "champa",
+    "hakka", "batak", "balinese", "moro", "ilocano", "lushai", "mon", "zhuang", "champa", "miao", "yi", "yuanzhumin",
 ]
 
 # Class 3 capitals: by default the state with most of the culture's pops. Pin one here when that state
@@ -2897,6 +2897,84 @@ STATE_SPLITS = {
     "STATE_ANNAM": {
         "sections": {"vietnamese": [(6520, 1700)]},
         "convert": {"miao": "champa"},            # vanilla's Annam Hmong stand for the Cham and the highlanders
+    },
+
+    # South China region, reviewed against 1836 (all Qing land; vanilla's minority pops place the peoples):
+    # Kham Tibetans and the independent Liangshan Yi in Sichuan; Yi, Dai and Zhuang in Yunnan; the Miao
+    # of Qiandongnan and Xiangxi and Guizhou's Bouyei; the Hakka of Gannan, western Fujian and Jiaying;
+    # Teochew and Hainanese Min; Guangxi's Zhuang; Taiwan's unconquered mountain peoples
+    "STATE_SICHUAN": {
+        "sections": {
+            "tibetan": [(6360, 1340), (6380, 1400), (6400, 1360), (6350, 1300)],       # Kham and Amdo: Garze, Ngawa
+            "yi": [(6419, 1456), (6440, 1470), (6400, 1470)],                           # Liangshan, the free Nuosu
+            "han": [(6473, 1383), (6490, 1420), (6460, 1350), (6450, 1415)],            # the Sichuan basin
+        },
+    },
+    "STATE_YUNNAN": {
+        "sections": {
+            "shan": {"pocket": [(6395, 1598, 4), (6332, 1540, 2)]},                     # the Tai Lue of Sipsongpanna, the Dehong Tai
+            "zhuang": [(6485, 1572)],                                                   # Wenshan
+            "yi": [(6415, 1525), (6430, 1565), (6400, 1550)],                           # Chuxiong, the Ailao and Honghe hills
+            "han": [(6444, 1529), (6375, 1514), (6450, 1505), (6367, 1469)],            # Kunming, Dali, Qujing, Lijiang
+        },
+        "convert": {"yue": "shan"},               # vanilla's Yunnan Cantonese stand for the Dai
+        "pops": {"miao": ["zhuang"]},
+    },
+    "STATE_GUIZHOU": {
+        "sections": {
+            "miao": [(6575, 1480), (6560, 1465)],                                       # Qiandongnan
+            "zhuang": [(6505, 1515), (6530, 1510), (6560, 1505)],                       # the Bouyei, and the Dong
+            "han": [(6525, 1486), (6520, 1450), (6490, 1460), (6461, 1473)],            # Guiyang, Zunyi, Zhaotong
+        },
+        "convert": {"yue": "zhuang", "han": {"miao": 0.1}},   # no Cantonese lived here; vanilla undercounts the Miao
+    },
+    "STATE_HUNAN": {
+        "sections": {
+            "miao": {"pocket": [(6600, 1440, 5)]},                                      # Xiangxi: Fenghuang, Jishou, Huayuan
+            "han": [(6676, 1455), (6629, 1425), (6650, 1480)],
+        },
+        "convert": {"yue": "han"},
+    },
+    "STATE_JIANGXI": {
+        "sections": {
+            "hakka": [(6722, 1516), (6740, 1500), (6705, 1500)],                        # Gannan
+            "han": [(6737, 1427), (6713, 1470), (6770, 1440)],
+        },
+    },
+    "STATE_FUJIAN": {
+        "sections": {
+            "hakka": [(6766, 1514), (6755, 1495)],                                      # Tingzhou and Longyan
+            "min": [(6797, 1517), (6796, 1453), (6779, 1541), (6800, 1490)],
+        },
+    },
+    "STATE_SHAOZHOU": {
+        "sections": {
+            "min": {"provinces": ["x242A48", "xF070E0", "xEA597E", "x40D43A", "xD2A4C7"]},  # Chaozhou, Shantou (Teochew), Haifeng and Lufeng (Hoklo)
+            "yue": {"provinces": ["xEAB2D0", "x845B19", "x31B061", "xE6F815", "x8D6A1E", "xB03161"]},  # Qingyuan, Zengcheng, Huizhou's coast, Xin'an
+            "hakka": [(6732, 1545), (6698, 1561), (6683, 1530)],                        # Jiaying, Heyuan, Shaoguan
+        },
+        "convert": {"han": "min"},                # vanilla's Han here stand for the Teochew
+    },
+    "STATE_GUANGDONG": {
+        "sections": {
+            "zhuang": {"provinces": ["xDC137A", "x62BF42"]},                            # the Li of inner Hainan
+            "min": {"provinces": ["xF0B061", "x85E0D4", "x156AC0", "xA92B88", "xCB457A", "x30B0E0"]},  # Leizhou and Hainan's coasts
+            "yue": [(6668, 1556), (6624, 1589), (6640, 1560)],
+        },
+        "pops": {"miao": {"zhuang": 0.3, "yue": 0.7}},
+    },
+    "STATE_GUANGXI": {
+        "sections": {
+            "han": [(6600, 1510), (6668, 1500), (6635, 1495)],                          # Guilin, and the Hunan border
+            "zhuang": [(6556, 1576), (6571, 1544), (6510, 1560), (6530, 1590), (6592, 1538)],  # Nanning, Hechi, Baise, Liuzhou
+            "yue": [(6630, 1570), (6610, 1590), (6650, 1555), (6625, 1545), (6650, 1530)],  # Wuzhou, Yulin, Pingle, the coast
+        },
+    },
+    "STATE_FORMOSA": {
+        "sections": {
+            "yuanzhumin": {"provinces": ["x7070E0", "x44797F"]},                        # the mountains and the east coast, outside Qing rule
+            "min": [(6845, 1560)],
+        },
     },
 
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
