@@ -1866,6 +1866,44 @@ STATE_SPLITS = {
         "convert": {"korean": "manchu"},   # Korean settlement north of the Tumen began only in the 1860s
     },
 
+    # North China region, reviewed against 1836 (vanilla has no Hui culture, so the Hui stay Han)
+    "STATE_GANSU": {
+        "sections": {
+            "tibetan": [(6411, 1230), (6380, 1250), (6440, 1245)],                    # Amdo: the Xining country
+            "han": [(6346, 1155), (6382, 1170), (6247, 1140), (6300, 1150)],          # the Hexi corridor
+        },
+        # vanilla's 1.7M Gansu "Mongols" stand for the Tibetans and Han of Amdo and the corridor;
+        # the Kazakhs came only in the 20th century
+        "convert": {"mongol": {"tibetan": 0.5, "han": 0.5}, "kazak": "han"},
+    },
+    "STATE_NINGXIA": {
+        "sections": {
+            "tibetan": {"pocket": [(6430, 1300, 4)]},                                 # Labrang and the Gannan grasslands
+            "han": [(6465, 1244), (6510, 1274), (6437, 1263), (6475, 1306)],
+        },
+        "add_pops": {"tibetan": 120000},                                               # vanilla has none here
+    },
+    "STATE_XIAN": {
+        "sections": {
+            "mongol": {"pocket": [(6560, 1185, 3)]},                                  # the southern Ordos banners
+            "han": [(6579, 1291), (6533, 1320), (6544, 1292), (6592, 1230)],
+        },
+        "convert": {"mongol": {"han": 0.9}},       # northern Shaanxi was Han; the Ordos Mongols were few
+    },
+    "STATE_HINGGAN": {
+        "sections": {
+            # Han farmers along the Great Wall by 1836: the Tumed plain at Guihua, south Chahar, and Rehe
+            "han": [(6640, 1135), (6690, 1105), (6760, 1075), (6800, 1040), (6720, 1090)],
+            "mongol": [(6541, 1123), (6599, 1155), (6700, 1000), (6850, 980), (6620, 1080)],
+        },
+    },
+    "STATE_ULIASTAI": {
+        "sections": {
+            "mongol": [(6389, 974)],
+        },
+        "convert": {"kazak": "mongol"},            # Kazakhs reached Kobdo only from the 1860s
+    },
+
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
     # Ashkenazi and East German pockets in the states of the old Russian and Austrian empires where
     # they are at least 1.5% of the pops, sized by that share (states split above have theirs there).
