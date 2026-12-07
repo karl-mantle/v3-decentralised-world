@@ -2120,6 +2120,62 @@ STATE_SPLITS = {
         },
     },
 
+    # Near East region, reviewed against 1836
+    "STATE_HUDAVENDIGAR": {
+        "sections": {
+            "greek": {"provinces": ["x34C810", "x31CD7B"]},                           # Kydonies-Edremit, and Kyzikos-Mudanya
+            "turkish": [(4747, 1139), (4725, 1152), (4785, 1119)],
+        },
+    },
+    "STATE_ANKARA": {
+        "sections": {
+            "kurdish": {"pocket": [(4965, 1155, 4)]},                                 # Dersim and the Malatya border
+            "turkish": [(4836, 1137), (4896, 1172), (4910, 1145), (4874, 1158)],
+        },
+    },
+    "STATE_ADANA": {
+        "sections": {
+            "armenian": {"provinces": ["x4DA0F1", "x7DD48B"]},                        # the autonomous mountaineers of Zeitun and Hadjin
+            "turkish": [(4903, 1219), (4927, 1202), (4942, 1202), (4868, 1229)],
+        },
+    },
+    "STATE_DIYARBAKIR": {
+        "sections": {
+            "armenian": {"provinces": ["x86D676", "x3CB54F", "xFB66D7"]},             # Kharput, Palu, Arapgir
+            # the Nestorian tribes of Hakkari, and the Syriac Tur Abdin
+            "assyrian": {"provinces": ["x510E91", "xC33C0F", "x00D000", "x9457C4"]},
+            "mashriqi": {"provinces": ["xA090E0"]},                                   # Mardin
+            "kurdish": [(5015, 1200), (4962, 1185), (4971, 1199), (5034, 1199)],
+        },
+        "convert": {"kurdish": {"assyrian": 0.1}},   # vanilla undercounts the Hakkari Nestorians
+    },
+    "STATE_PALESTINE": {
+        "sections": {
+            "bedouin": {"provinces": ["x136A0C", "xE0D060", "x0EC997"]},              # the Negev, joining Sinai's
+            "mashriqi": [(4898, 1346), (4889, 1353), (4899, 1329)],
+        },
+    },
+    "STATE_SYRIA": {
+        "sections": {
+            "bedouin": {"provinces": ["x3E0347", "xD1C9DA", "xE009D7", "x9AAC16"]},   # the Anazeh desert, Palmyra
+            "mashriqi": [(4922, 1309), (4932, 1280), (4956, 1263)],
+        },
+        "convert": {"mashriqi": {"bedouin": 0.05}},
+    },
+    "STATE_ALEPPO": {
+        "sections": {
+            "kurdish": {"provinces": ["x7B5D3F"]},                                    # the Kurd Dagh
+            "turkish": {"provinces": ["xECD96B", "x7125D6"]},                         # the Turkmen of Azaz, Kilis and Birecik
+            "mashriqi": [(4951, 1244), (4921, 1271), (4918, 1249)],
+        },
+    },
+    "STATE_BAGHDAD": {
+        "sections": {
+            "bedouin": [(5040, 1305), (5050, 1330), (5060, 1290), (5035, 1295)],     # the Shamiya and Anbar desert
+            "mashriqi": [(5107, 1321), (5094, 1352), (5101, 1364), (5126, 1329), (5098, 1279)],
+        },
+    },
+
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
     # Ashkenazi and East German pockets in the states of the old Russian and Austrian empires where
     # they are at least 1.5% of the pops, sized by that share (states split above have theirs there).

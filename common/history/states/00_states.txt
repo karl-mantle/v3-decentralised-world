@@ -4744,8 +4744,12 @@
 	}
 	s:STATE_PALESTINE = {
 		create_state = {
+			country = c:DS51
+			owned_provinces = { xE0D060 x136A0C x0EC997 }
+		}
+		create_state = {
 			country = c:DS138
-			owned_provinces = { xE0D060 x136A0C x0EC997 x60D060 x605060 xE05060 xC9CBC0 x365E8F }
+			owned_provinces = { x60D060 x605060 xE05060 xC9CBC0 x365E8F }
 		}
 
 		add_homeland = cu:mashriqi
@@ -4760,16 +4764,28 @@
 	}
 	s:STATE_SYRIA = {
 		create_state = {
+			country = c:DS51
+			owned_provinces = { xD1C9DA xE009D7 x9AAC16 x3E0347 }
+		}
+		create_state = {
 			country = c:DS138
-			owned_provinces = { x80B020 x9A258F xCB0113 xD1C9DA x186A43 x499A08 xE011E0 x6905BC x99646E x8EF895 xE009D7 x2FDA89 x9AAC16 x3E0347 xE2C7D1 x7A1679 x0F0BCB xE09060 }
+			owned_provinces = { x80B020 x9A258F xCB0113 x186A43 x499A08 xE011E0 x6905BC x99646E x8EF895 x2FDA89 xE2C7D1 x7A1679 x0F0BCB xE09060 }
 		}
 
 		add_homeland = cu:mashriqi
 	}
 	s:STATE_ALEPPO = {
 		create_state = {
+			country = c:DS139
+			owned_provinces = { x7B5D3F }
+		}
+		create_state = {
+			country = c:DS32
+			owned_provinces = { xECD96B x7125D6 }
+		}
+		create_state = {
 			country = c:DS138
-			owned_provinces = { x7A47D7 xECD96B x7B5D3F xE01160 x14AB01 x619060 x7125D6 x68D9E3 }
+			owned_provinces = { x7A47D7 xE01160 x14AB01 x619060 x68D9E3 }
 		}
 
 		add_homeland = cu:mashriqi
@@ -4778,8 +4794,12 @@
 	}
 	s:STATE_BAGHDAD = {
 		create_state = {
+			country = c:DS51
+			owned_provinces = { x7F8783 x1D7CB1 x7AD6CB x803872 x523252 x4FD1AE x281DD3 x79A258 xA05060 x13CEE0 x50D95C xBB57AC x81730A }
+		}
+		create_state = {
 			country = c:DS138
-			owned_provinces = { x7F8783 x1D7CB1 x7AD6CB x803872 x523252 x4FD1AE x281DD3 x79A258 xA05060 x13CEE0 x50D95C xDC55AB x54DF0B x679B60 xBB57AC x20D060 x81730A xC375C0 x1EC145 x205060 xAE7D6F x34A371 x4F90CC x0748CD x0CA064 x312AA2 xA4A407 xE090E0 x1EDF69 x0B769F x5F9550 x396DB2 x92702E xEE1814 }
+			owned_provinces = { xDC55AB x54DF0B x679B60 x20D060 xC375C0 x1EC145 x205060 xAE7D6F x34A371 x4F90CC x0748CD x0CA064 x312AA2 xA4A407 xE090E0 x1EDF69 x0B769F x5F9550 x396DB2 x92702E xEE1814 }
 		}
 
 		add_homeland = cu:mashriqi
@@ -5089,8 +5109,12 @@
 	}
 	s:STATE_HUDAVENDIGAR = {
 		create_state = {
+			country = c:DS38
+			owned_provinces = { x31CD7B x34C810 }
+		}
+		create_state = {
 			country = c:DS32
-			owned_provinces = { x31CD7B x3020E0 xB8FEBB x13886D x2F78D7 xB0A060 x809000 x3F1505 xB4D60B x34C810 x30A060 }
+			owned_provinces = { x3020E0 xB8FEBB x13886D x2F78D7 xB0A060 x809000 x3F1505 xB4D60B x30A060 }
 		}
 
 		add_homeland = cu:turkish
@@ -5205,8 +5229,12 @@
 	}
 	s:STATE_ANKARA = {
 		create_state = {
+			country = c:DS139
+			owned_provinces = { x964F97 x8713CE xCB8C83 x1A75C7 }
+		}
+		create_state = {
 			country = c:DS32
-			owned_provinces = { x39B060 x409000 x098D9C x29D9AF x5F00C0 x25499A xE17847 x66B13B xCAF12B x15BC1F x5D2F75 x7DD19B x8E9935 x895D6B x0BD6EC xB556A0 x785849 x967F78 x17B19B xC09000 xF470A0 xA8674E x3041CC x3E9653 x431F60 x30A0E0 xC29DFD x180265 xEB1F97 x04F350 x03F8EA x62FAA8 x401080 x964F97 x8713CE xCB8C83 x1A75C7 x465D69 x0D1D4E }
+			owned_provinces = { x39B060 x409000 x098D9C x29D9AF x5F00C0 x25499A xE17847 x66B13B xCAF12B x15BC1F x5D2F75 x7DD19B x8E9935 x895D6B x0BD6EC xB556A0 x785849 x967F78 x17B19B xC09000 xF470A0 xA8674E x3041CC x3E9653 x431F60 x30A0E0 xC29DFD x180265 xEB1F97 x04F350 x03F8EA x62FAA8 x401080 x465D69 x0D1D4E }
 		}
 
 		add_homeland = cu:turkish
@@ -5326,8 +5354,20 @@
 	}
 	s:STATE_DIYARBAKIR = {
 		create_state = {
+			country = c:DS147
+			owned_provinces = { x3CB54F x86D676 xFB66D7 }
+		}
+		create_state = {
+			country = c:DS241
+			owned_provinces = { x00D000 x510E91 xC33C0F x9457C4 }
+		}
+		create_state = {
+			country = c:DS138
+			owned_provinces = { xA090E0 }
+		}
+		create_state = {
 			country = c:DS139
-			owned_provinces = { x3CB54F x86D676 x0FD328 x5E4B3A xFB66D7 x95EA60 xC9CF24 x00D000 x6E2D49 x510E91 xC33C0F x9E2132 xA090E0 x31F004 x9457C4 x55EC85 x47DD99 x1D287B xA57AFA x8A4F16 xD8B670 x60D4AE x665380 x319F6B xF3EE0A x376F7A }
+			owned_provinces = { x0FD328 x5E4B3A x95EA60 xC9CF24 x6E2D49 x9E2132 x31F004 x55EC85 x47DD99 x1D287B xA57AFA x8A4F16 xD8B670 x60D4AE x665380 x319F6B xF3EE0A x376F7A }
 		}
 
 		add_homeland = cu:turkish
@@ -7353,8 +7393,12 @@
 	}
 	s:STATE_ADANA = {
 		create_state = {
+			country = c:DS147
+			owned_provinces = { x7DD48B x4DA0F1 }
+		}
+		create_state = {
 			country = c:DS32
-			owned_provinces = { x2111E0 x39CBF7 x909463 x63E9DB x7DD48B x4DA0F1 xA4523A xF657D8 xB0E060 xCCBD19 x8517E9 xDAD836 xFA9C84 xE8DCC5 xA09060 }
+			owned_provinces = { x2111E0 x39CBF7 x909463 x63E9DB xA4523A xF657D8 xB0E060 xCCBD19 x8517E9 xDAD836 xFA9C84 xE8DCC5 xA09060 }
 		}
 
 		add_homeland = cu:turkish
