@@ -303,15 +303,19 @@
 		}
 	}
 	s:STATE_KAMCHATKA = {
-		region_state:DS207 = {
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 2003
 			}
+		}
+		region_state:DS05 = {
 			create_pop = {
 				culture = inuit
 				size = 1310
 			}
+		}
+		region_state:DS207 = {
 			create_pop = {
 				culture = chukchi
 				size = 15710
@@ -319,6 +323,12 @@
 		}
 	}
 	s:STATE_OKHOTSK = {
+		region_state:DS39 = {
+			create_pop = {
+				culture = russian
+				size = 1170
+			}
+		}
 		region_state:DS180 = {
 			create_pop = {
 				culture = evenki
@@ -328,10 +338,6 @@
 				culture = evenki
 				religion = orthodox
 				size = 4900
-			}
-			create_pop = {
-				culture = russian
-				size = 1170
 			}
 		}
 	}

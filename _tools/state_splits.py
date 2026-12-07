@@ -29,7 +29,7 @@ To check a split, regenerate and then render it (writes _previews/<STATE>.png):
 SPLIT_CULTURE_ORDER = [
     "iroquoian", "algonquian", "pueblo", "apache", "comanche", "cajun", "muskogean", "zapotec", "miskito",
     "nordestino", "tupinamba", "amazonic", "sami", "karelian", "east_german", "ashkenazi", "szekely",
-    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro", "sorb", "mari", "udmurt", "mordvin", "bashkir", "ossetian",
+    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro", "sorb", "mari", "udmurt", "mordvin", "bashkir", "ossetian", "ainu",
 ]
 
 # Class 3 capitals: by default the state with most of the culture's pops. Pin one here when that state
@@ -1812,6 +1812,58 @@ STATE_SPLITS = {
             "yakut": [(7382, 282), (7381, 344), (7598, 270), (7250, 200)],
         },
         "convert": {"yakut": {"chukchi": 0.15, "evenki": 0.15}},
+    },
+
+    # Northeast Asia region, reviewed against 1836
+    "STATE_HOKKAIDO": {
+        "sections": {
+            "japanese": {"owners": ["JAP"]},                                          # the Matsumae domain in the south-west
+            "ainu": [(7318, 1062), (7335, 1035), (7387, 1051)],                       # Ezochi
+        },
+    },
+    "STATE_SAKHALIN": {
+        "sections": {
+            "ainu": {"owners": ["AIN", "EZO", "ALK"]},                                # southern Sakhalin and the Kurils
+            "evenki": {"owners": ["SKH", "ULT"]},                                     # the Nivkh and Uilta of the north
+        },
+        "pops": {
+            "inuit": ["ainu"], "japanese": ["ainu"], "russian": ["evenki"],
+        },
+    },
+    "STATE_KAMCHATKA": {
+        "sections": {
+            # Petropavlovsk, and the Kamchatka valley forts: Nizhnekamchatsk and Ust-Kamchatsk
+            "russian": {"pocket": [(7711, 765, 2), (7785, 658, 2)]},
+            "inuit": {"pocket": [(110, 360, 4)]},                                     # the Yupik of the Chukotka coast
+            "chukchi": [(7853, 448), (7717, 719), (8100, 300), (7900, 600)],         # Chukchi, Koryaks and Itelmens
+        },
+    },
+    "STATE_OKHOTSK": {
+        "sections": {
+            "russian": {"pocket": [(7350, 556, 2)]},                                  # Okhotsk
+            "evenki": [(7531, 553), (7171, 707), (7649, 435)],
+        },
+    },
+    "STATE_SHENGJING": {
+        "sections": {
+            "manchu": [(6930, 1100), (6925, 1080), (6935, 1130)],                     # the eastern hills: Xingjing, Fenghuang
+            "han": [(6870, 1096), (6869, 1165), (6886, 1124), (6898, 1093), (6850, 1080)],   # the Liao plain and Liaodong
+        },
+    },
+    "STATE_NORTHERN_MANCHURIA": {
+        "sections": {
+            "mongol": [(6750, 900), (6770, 850), (6760, 960)],                       # the Barga Mongols of Hulunbuir
+            "evenki": [(6850, 800), (6950, 790), (6800, 800)],                       # the Orochen, Evenk and Daur of the Khingan
+            "manchu": [(6914, 944), (6975, 975), (6960, 911), (7030, 900)],
+        },
+    },
+    "STATE_SOUTHERN_MANCHURIA": {
+        "sections": {
+            "mongol": {"pocket": [(6920, 985, 2)]},                                   # the Khorchin banners
+            "han": [(6923, 1052), (6940, 1090), (6930, 1030)],                       # Han settlers on the south-west plain, Changchun
+            "manchu": [(6981, 1049), (7026, 991), (7100, 1000), (7050, 1060)],
+        },
+        "convert": {"korean": "manchu"},   # Korean settlement north of the Tumen began only in the 1860s
     },
 
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies

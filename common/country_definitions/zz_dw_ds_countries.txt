@@ -1989,3 +1989,11 @@ DS251 = {
 	cultures = { ossetian }
 	capital = STATE_NORTH_CAUCASUS
 }
+
+DS252 = {
+	color = { 153 62 178 }
+	country_type = decentralized
+	tier = principality
+	cultures = { ainu }
+	capital = STATE_HOKKAIDO
+}

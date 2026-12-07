@@ -366,6 +366,12 @@
 		}
 	}
 	s:STATE_SHENGJING = {
+		region_state:DS181 = {
+			create_pop = {
+				culture = manchu
+				size = 801994
+			}
+		}
 		region_state:DS176 = {
 			create_pop = {
 				culture = han
@@ -381,18 +387,16 @@
 				religion = sunni
 				size = 80000
 			}
-			create_pop = {
-				culture = manchu
-				size = 801994
-			}
 		}
 	}
 	s:STATE_SOUTHERN_MANCHURIA = {
-		region_state:DS181 = {
+		region_state:DS179 = {
 			create_pop = {
-				culture = manchu
-				size = 5210800
+				culture = mongol
+				size = 80412
 			}
+		}
+		region_state:DS176 = {
 			create_pop = {
 				culture = han
 				size = 2511992
@@ -402,29 +406,35 @@
 				size = 511992
 				religion = mahayana
 			}
+		}
+		region_state:DS181 = {
 			create_pop = {
-				culture = korean
-				size = 504000
+				culture = manchu
+				size = 5210800
 			}
 			create_pop = {
-				culture = mongol
-				size = 80412
+				culture = manchu
+				size = 504000
 			}
 		}
 	}
 	s:STATE_NORTHERN_MANCHURIA = {
-		region_state:DS181 = {
+		region_state:DS179 = {
 			create_pop = {
-				culture = manchu
-				size = 2821200
+				culture = mongol
+				size = 236404
 			}
+		}
+		region_state:DS180 = {
 			create_pop = {
 				culture = evenki
 				size = 32000
 			}
+		}
+		region_state:DS181 = {
 			create_pop = {
-				culture = mongol
-				size = 236404
+				culture = manchu
+				size = 2821200
 			}
 		}
 	}
@@ -1653,46 +1663,22 @@
 		}
 	}
 	s:STATE_SAKHALIN = {
-		region_state:DS180 = {
-			create_pop = {
-				culture = evenki
-				size = 1731
-			}
-			create_pop = {
-				culture = evenki
-				size = 3462
-			}
+		region_state:DS252 = {
 			create_pop = {
 				culture = ainu
 				size = 95
-			}
-			create_pop = {
-				culture = evenki
-				size = 612
 			}
 			create_pop = {
 				culture = ainu
 				size = 475
 			}
 			create_pop = {
-				culture = evenki
-				size = 3060
-			}
-			create_pop = {
 				culture = ainu
 				size = 2184
 			}
 			create_pop = {
-				culture = evenki
-				size = 243
-			}
-			create_pop = {
 				culture = ainu
 				size = 4368
-			}
-			create_pop = {
-				culture = evenki
-				size = 486
 			}
 			create_pop = {
 				culture = ainu
@@ -1704,18 +1690,9 @@
 				size = 204
 			}
 			create_pop = {
-				culture = russian
-				size = 170
-			}
-			create_pop = {
 				culture = inuit
 				religion = orthodox
 				size = 126
-			}
-			create_pop = {
-				culture = evenki
-				religion = orthodox
-				size = 101
 			}
 			create_pop = {
 				culture = ainu
@@ -1724,6 +1701,41 @@
 			create_pop = {
 				culture = japanese
 				size = 39
+			}
+		}
+		region_state:DS180 = {
+			create_pop = {
+				culture = evenki
+				size = 1731
+			}
+			create_pop = {
+				culture = evenki
+				size = 3462
+			}
+			create_pop = {
+				culture = evenki
+				size = 612
+			}
+			create_pop = {
+				culture = evenki
+				size = 3060
+			}
+			create_pop = {
+				culture = evenki
+				size = 243
+			}
+			create_pop = {
+				culture = evenki
+				size = 486
+			}
+			create_pop = {
+				culture = russian
+				size = 170
+			}
+			create_pop = {
+				culture = evenki
+				religion = orthodox
+				size = 101
 			}
 		}
 	}
@@ -1821,20 +1833,22 @@
 	s:STATE_HOKKAIDO = {
 		region_state:DS190 = {
 			create_pop = {
-				culture = ainu
-				size = 102
-			}
-			create_pop = {
 				culture = japanese
 				size = 31102
 			}
 			create_pop = {
-				culture = ainu
-				size = 29500
-			}
-			create_pop = {
 				culture = japanese
 				size = 1731
+			}
+		}
+		region_state:DS252 = {
+			create_pop = {
+				culture = ainu
+				size = 102
+			}
+			create_pop = {
+				culture = ainu
+				size = 29500
 			}
 		}
 	}
