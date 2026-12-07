@@ -2391,6 +2391,69 @@ STATE_SPLITS = {
         },
     },
 
+    # Oceania region, reviewed against 1836: settlers only on vanilla's 1836 colony land (NSW, the Swan
+    # River's WAS, South Australia's SAS); the Aboriginal nations hold the rest
+    "STATE_NEW_SOUTH_WALES": {
+        "sections": {
+            "australian": {"owners": ["NSW"]},                                          # Sydney, the Hunter, Bathurst
+            "aborigine": [(7312, 2819), (7368, 2913), (7413, 2791), (7462, 2820)],
+        },
+        "pops": {
+            "irish": ["australian"], "scottish": ["australian"],
+        },
+    },
+    "STATE_VICTORIA": {
+        "sections": {
+            "australian": {"owners": ["NSW"]},                                          # Port Phillip
+            "aborigine": [(7312, 2914), (7335, 3015), (7365, 2952), (7417, 3028)],
+        },
+        "pops": {
+            "irish": ["australian"], "scottish": ["australian"],
+        },
+    },
+    "STATE_QUEENSLAND": {
+        "sections": {
+            "australian": {"owners": ["NSW"]},                                          # Moreton Bay
+            "aborigine": [(7243, 2598), (7326, 2730), (7379, 2475), (7448, 2610)],
+        },
+        "pops": {
+            "irish": ["australian"], "scottish": ["australian"],
+        },
+    },
+    "STATE_SOUTH_AUSTRALIA": {
+        "sections": {
+            "australian": {"owners": ["SAS"]},                                          # Adelaide, founded 1836
+            "aborigine": [(7038, 2746), (7128, 2774), (7199, 2745), (7268, 2728)],
+        },
+        "pops": {
+            "irish": ["australian"], "scottish": ["australian"],
+        },
+    },
+    "STATE_WESTERN_AUSTRALIA": {
+        "sections": {
+            "australian": {"owners": ["WAS"]},                                          # the Swan River colony
+            "aborigine": [(6687, 2710), (6804, 2764), (6886, 2744), (6960, 2625)],
+        },
+        "pops": {
+            "irish": ["australian"], "scottish": ["australian"],
+        },
+    },
+    "STATE_NORTHERN_TERRITORY": {
+        "sections": {
+            "australian": {"owners": ["NSW"]},                                          # the Cobourg outposts
+            "aborigine": [(7037, 2596), (7087, 2580), (7133, 2637), (7182, 2712)],
+        },
+        "pops": {
+            "irish": ["australian"], "scottish": ["australian"],
+        },
+    },
+    "STATE_HAWAIIAN_ISLANDS": {
+        "sections": {
+            "hawaiian": [(495, 1605)],
+        },
+        "convert": {"han": "hawaiian"},          # Chinese settlement in Hawaii began in the 1850s
+    },
+
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
     # Ashkenazi and East German pockets in the states of the old Russian and Austrian empires where
     # they are at least 1.5% of the pops, sized by that share (states split above have theirs there).

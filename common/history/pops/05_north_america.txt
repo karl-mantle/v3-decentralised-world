@@ -1145,7 +1145,7 @@
 				size = 8500
 			}
 			create_pop = {
-				culture = han
+				culture = hawaiian
 				size = 50000
 			}
 		}

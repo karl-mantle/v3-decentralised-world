@@ -1,10 +1,6 @@
 ﻿POPS = {
 	s:STATE_NEW_SOUTH_WALES = {
-		region_state:DS204 = {
-			create_pop = {
-				culture = aborigine
-				size = 27756
-			}
+		region_state:DS217 = {
 			create_pop = {
 				culture = australian
 				size = 77117
@@ -16,6 +12,12 @@
 			create_pop = {
 				culture = scottish
 				size = 128
+			}
+		}
+		region_state:DS204 = {
+			create_pop = {
+				culture = aborigine
+				size = 27756
 			}
 			create_pop = {
 				culture = aborigine
@@ -44,11 +46,7 @@
 		}
 	}
 	s:STATE_VICTORIA = {
-		region_state:DS204 = {
-			create_pop = {
-				culture = aborigine
-				size = 21783
-			}
+		region_state:DS217 = {
 			create_pop = {
 				culture = australian
 				size = 32824
@@ -60,6 +58,12 @@
 			create_pop = {
 				culture = scottish
 				size = 52
+			}
+		}
+		region_state:DS204 = {
+			create_pop = {
+				culture = aborigine
+				size = 21783
 			}
 			create_pop = {
 				culture = aborigine
@@ -84,11 +88,7 @@
 		}
 	}
 	s:STATE_QUEENSLAND = {
-		region_state:DS204 = {
-			create_pop = {
-				culture = aborigine
-				size = 3746
-			}
+		region_state:DS217 = {
 			create_pop = {
 				culture = australian
 				size = 10452
@@ -100,6 +100,12 @@
 			create_pop = {
 				culture = scottish
 				size = 34
+			}
+		}
+		region_state:DS204 = {
+			create_pop = {
+				culture = aborigine
+				size = 3746
 			}
 			create_pop = {
 				culture = aborigine
@@ -136,7 +142,7 @@
 		}
 	}
 	s:STATE_SOUTH_AUSTRALIA = {
-		region_state:DS204 = {
+		region_state:DS217 = {
 			create_pop = {
 				culture = australian
 				size = 6467
@@ -146,16 +152,18 @@
 				size = 3436
 			}
 			create_pop = {
-				culture = aborigine
-				size = 32000
-			}
-			create_pop = {
 				culture = scottish
 				size = 300
 			}
 			create_pop = {
 				culture = australian
 				size = 300
+			}
+		}
+		region_state:DS204 = {
+			create_pop = {
+				culture = aborigine
+				size = 32000
 			}
 			create_pop = {
 				culture = aborigine
@@ -188,11 +196,7 @@
 		}
 	}
 	s:STATE_WESTERN_AUSTRALIA = {
-		region_state:DS204 = {
-			create_pop = {
-				culture = aborigine
-				size = 4014
-			}
+		region_state:DS217 = {
 			create_pop = {
 				culture = australian
 				size = 11703
@@ -204,6 +208,12 @@
 			create_pop = {
 				culture = scottish
 				size = 484
+			}
+		}
+		region_state:DS204 = {
+			create_pop = {
+				culture = aborigine
+				size = 4014
 			}
 			create_pop = {
 				culture = aborigine
@@ -236,14 +246,16 @@
 		}
 	}
 	s:STATE_NORTHERN_TERRITORY = {
+		region_state:DS217 = {
+			create_pop = {
+				culture = australian
+				size = 3600
+			}
+		}
 		region_state:DS204 = {
 			create_pop = {
 				culture = aborigine
 				size = 2165
-			}
-			create_pop = {
-				culture = australian
-				size = 3600
 			}
 			create_pop = {
 				culture = aborigine

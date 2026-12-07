@@ -1723,7 +1723,7 @@ DS217 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { australian }
-	capital = STATE_TASMANIA
+	capital = STATE_NEW_SOUTH_WALES
 }
 
 DS218 = {

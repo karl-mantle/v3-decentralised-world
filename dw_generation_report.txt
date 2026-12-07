@@ -226,7 +226,7 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS214  Buryats                  buryat               203 198 52   STATE_BURYATIA  [TRANS_BAIKAL IRKUTSK BURYATIA]
   DS215  Chuvash                  chuvash              249 125 4    STATE_CHUVASHIA  [CHUVASHIA]
   DS216  Bundeli                  bundeli              151 136 216  STATE_BUNDELKHAND  [BUNDELKHAND]
-  DS217  Australians              australian           109 163 73   STATE_TASMANIA  [TASMANIA]
+  DS217  Australians              australian           109 163 73   STATE_NEW_SOUTH_WALES  [NEW_SOUTH_WALES VICTORIA QUEENSLAND SOUTH_AUSTRALIA WESTERN_AUSTRALIA NORTHERN_TERRITORY TASMANIA]
   DS218  Ryukyuans                ryukyuan             90 181 59    STATE_RYUKYU_ISLANDS  [RYUKYU_ISLANDS]
   DS219  Iroquoians               iroquoian            233 116 10   STATE_NEW_YORK  [NEW_YORK ONTARIO]
   DS220  Algonquians              algonquian           191 118 224  STATE_MINNESOTA  [MINNESOTA WISCONSIN MICHIGAN ONTARIO]
