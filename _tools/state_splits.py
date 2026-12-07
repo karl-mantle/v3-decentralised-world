@@ -1726,6 +1726,83 @@ STATE_SPLITS = {
         },
     },
 
+    # Siberia region, reviewed against 1836: Russians along the Siberian road and the southern river
+    # valleys; the native peoples held the taiga, the tundra and the steppe edges
+    "STATE_URAL": {
+        "sections": {
+            "ugrian": [(5480, 510), (5540, 520), (5500, 530)],                        # the Mansi north of Verkhoturye
+            "bashkir": {"pocket": [(5442, 680, 3)]},                                  # the Ekaterinburg Bashkirs, joining Ufa's
+            "russian": [(5475, 642), (5460, 615), (5551, 676), (5475, 584)],
+        },
+    },
+    "STATE_CHELYABINSK": {
+        "sections": {
+            "kazak": {"owners": ["KZH", "OZH"]},                                      # the Junior and Middle Juz
+            "bashkir": [(5420, 740), (5441, 748), (5420, 720)],                       # the Trans-Ural Bashkir steppe
+            "russian": [(5490, 704), (5441, 706), (5434, 828), (5480, 740)],          # Chelyabinsk, Zlatoust, the Orenburg line
+        },
+    },
+    "STATE_TOMSK": {
+        "sections": {
+            "ugrian": [(5900, 560), (6000, 570), (6080, 580), (5850, 580)],           # Narym: the Selkups and Khanty
+            "tatar": {"pocket": [(6090, 765, 6)]},                                    # the Shors and Teleuts of the Kuznetsk Alatau
+            "kazak": {"pocket": [(5840, 812, 3)]},                                    # the Kulunda steppe
+            "russian": [(5982, 703), (6004, 752), (6020, 658), (6085, 716), (5900, 700)],
+        },
+        "add_pops": {"ugrian": 6000},                                                  # vanilla has no Narym Selkups or Khanty
+    },
+    "STATE_KRASNOYARSK": {
+        "sections": {
+            "tatar": {"pocket": [(6225, 740, 10)], "provinces": ["x06EE0F"]},                                 # the Khakas of the Minusinsk basin
+            "russian": [(6270, 645), (6165, 644), (6312, 647)],
+        },
+    },
+    "STATE_UPPER_YENISEYSK": {
+        "sections": {
+            "russian": {"pocket": [(6248, 538, 4)]},                                  # Yeniseisk
+            "ugrian": [(6200, 80), (6400, 100), (6050, 100), (6300, 180)],            # Taymyr: the Nganasan, Enets and Nenets
+            "evenki": [(6248, 400), (6400, 450), (6100, 400), (6500, 300), (6000, 550)],
+        },
+        "convert": {"evenki": {"ugrian": 0.15}},
+    },
+    "STATE_IRKUTSK": {
+        "sections": {
+            "buryat": {"pocket": [(6530, 755, 8)]},                                   # Ust-Orda and the Kuda steppe
+            "russian": [(6486, 780), (6405, 705), (6369, 689), (6562, 600)],          # the Siberian road and the upper Lena
+            "evenki": [(6400, 500), (6550, 480), (6700, 500), (6680, 650), (6760, 700)],   # the taiga: the Lower Tunguska, Vitim
+        },
+        "add_pops": {"evenki": 6000},
+    },
+    "STATE_BURYATIA": {
+        "sections": {
+            "russian": {"pocket": [(6547, 811, 2), (6526, 828, 1)]},                  # Verkhneudinsk and Kyakhta
+            "buryat": [(6443, 810), (6608, 753), (6500, 760)],
+        },
+    },
+    "STATE_TRANS_BAIKAL": {
+        "sections": {
+            "buryat": {"pocket": [(6679, 840, 6)]},                                   # the Aga steppe
+            "russian": [(6690, 798), (6742, 809), (6800, 825)],                       # Chita and the Nerchinsk mines
+            "evenki": [(6650, 650), (6800, 650), (6925, 691), (6900, 760), (6620, 700)],   # the taiga and the upper Amur
+        },
+    },
+    "STATE_YAKUTSK": {
+        "sections": {
+            "russian": {"pocket": [(7035, 466, 2)]},                                  # Yakutsk
+            "evenki": [(6600, 400), (6600, 200), (6700, 600), (6945, 614), (7100, 640)],   # the Vilyuy, Olenyok, Aldan and Okhotsk taiga
+            "yakut": [(6869, 404), (6861, 510), (6900, 300), (7050, 200), (7000, 420)],
+        },
+        "convert": {"yakut": {"evenki": 0.1}},
+    },
+    "STATE_KOLYMA": {
+        "sections": {
+            "chukchi": [(7700, 200), (7750, 350), (7650, 100)],                      # Chukotka, independent in 1836
+            "evenki": [(7266, 481), (7400, 500), (7550, 520)],                       # the Evens of the Okhotsk mountains
+            "yakut": [(7382, 282), (7381, 344), (7598, 270), (7250, 200)],
+        },
+        "convert": {"yakut": {"chukchi": 0.15, "evenki": 0.15}},
+    },
+
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
     # Ashkenazi and East German pockets in the states of the old Russian and Austrian empires where
     # they are at least 1.5% of the pops, sized by that share (states split above have theirs there).
