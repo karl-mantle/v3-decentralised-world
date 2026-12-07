@@ -1,4 +1,4 @@
-"""States divided between several Class 3 culture tags instead of going whole to the majority culture.
+"""States divided between several decentralised culture tags instead of going whole to the majority culture.
 
 Hand-edited data, read by generate_decentralised_world.py.
 
@@ -11,8 +11,8 @@ sections: culture -> anchor points (x, y) in provinces.png pixels (see province_
         pocket      [(x, y, n)]: the n provinces nearest each point (a small enclave)
     Fixed provinces (provinces, releasable, hub_ring, pocket) are taken first, in section order. Every
     other province goes to the culture of its nearest anchor; add anchors to shape a section.
-    The culture's Class 3 tag gets that land (a tag is created if the culture isn't the
-    majority anywhere). A Class 1/2 capital province in the state stays theirs.
+    The culture's decentralised tag gets that land (a tag is created if the culture isn't the
+    majority anywhere).
 pops: vanilla pop culture -> section culture(s) its pops move to, split by province count.
     A culture not listed goes to its own section if it has one, else to the "*" entry if
     given, else to the vanilla majority culture's section, else spread over all sections.
@@ -23,7 +23,7 @@ To check a split, regenerate and then render it (writes _previews/<STATE>.png):
     _tools/.venv/Scripts/python.exe _tools/preview_splits.py "<game folder>"
 """
 
-# Cultures that are the majority in no vanilla state get Class 3 tags after the vanilla-majority ones,
+# Cultures that are the majority in no vanilla state get decentralised tags after the vanilla-majority ones,
 # numbered in this order (DS219 onwards). Append-only: a culture that loses all its land keeps its
 # place here so the tags after it are not renumbered (ashkenazi's DS234 is now a gap).
 SPLIT_CULTURE_ORDER = [
@@ -36,7 +36,7 @@ SPLIT_CULTURE_ORDER = [
     "hakka", "batak", "balinese", "moro", "ilocano", "lushai", "mon", "zhuang", "champa", "miao", "yi", "yuanzhumin", "gondi", "chhattisgarhi", "bageli", "pahari", "manipuri", "deccani",
 ]
 
-# Class 3 capitals: by default the state with most of the culture's pops. Pin one here when that state
+# Decentralised capitals: by default the state with most of the culture's pops. Pin one here when that state
 # is only an outlying pocket (the Tver Karelians outnumber East Karelia's).
 SPLIT_CAPITALS = {
     "karelian": "STATE_EAST_KARELIA",

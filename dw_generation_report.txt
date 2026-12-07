@@ -1,26 +1,31 @@
 Decentralised World - generation report
 
-Start nation: JMY (Jan Mayen) on x31968A in STATE_NORTHERN_NORWAY
-Class 1 (recognised, spawnable): ENG, FRA, NET, RUS, AUS
-Class 2 (unrecognised, spawnable): CHI, TUR, PER, NEJ, KON, SIA
-Class 3 (decentralised, one per majority culture): 299 (DS01 .. DS301), covering 676 states
+Decentralised tags (one per majority culture): 299 (DS01 .. DS301), covering 676 states
+Placed from the spawn panel: 8 potential nations, 10 singles
 
-Class 1/2 nations, spawned from the start nation (tag, class, capital state, province, claims):
-  ENG  class 1  STATE_HOME_COUNTIES          x7543C8  6 claims (defined formation states): EAST_ANGLIA HOME_COUNTIES LANCASHIRE MIDLANDS WEST_COUNTRY YORKSHIRE
-  FRA  class 1  STATE_ILE_DE_FRANCE          x906000  18 claims (defined formation states): ALSACE_LORRAINE AQUITAINE AUVERGNE_LIMOUSIN BRITTANY BURGUNDY CHAMPAGNE FRANCHE_COMTE FRENCH_LOW_COUNTRIES GUYENNE ILE_DE_FRANCE LANGUEDOC LORRAINE NORMANDY ORLEANS PICARDY POITOU PROVENCE RHONE
-  NET  class 1  STATE_HOLLAND                x777732  3 claims (homelands of dutch): FRIESLAND GELRE HOLLAND
-  RUS  class 1  STATE_MOSCOW                 x13D91C  49 claims (homelands of russian): ALTAI ARKHANGELSK ASTRAKHAN BURYATIA CHELYABINSK CHERNIHIV CHUVASHIA CRIMEA EAST_KARELIA INGRIA IRKUTSK KAZAN KHARKOV KOLA KOLYMA KOSTROMA KRASNOYARSK KURSK MINSK MOGILEV MOSCOW NENETSIA NIZHNY_NOVGOROD NOVGOROD OKHOTSK ORYOL PERM PSKOV ROSTOV RYAZAN SAMARA SARATOV SMOLENSK STAVROPOL SURGUT TAMBOV TAURIDA TOBOLSK TOMSK TRANS_BAIKAL TULA TVER UFA UPPER_YENISEYSK URAL VOLOGDA VYATKA YAKUTSK YAROSLAVL
-  AUS  class 1  STATE_AUSTRIA                x316141  12 claims (homelands of south_german): ALSACE_LORRAINE AUSTRIA BADEN BAVARIA BOHEMIA FRANCONIA MORAVIA SLOVENIA SOUTH_TYROL STYRIA TYROL WURTTEMBERG
-  CHI  class 2  STATE_BEIJING                x9BB46B  31 claims (homelands of manchu, han): BEIJING CHONGQING EASTERN_HUBEI FORMOSA FUJIAN GANSU GUANGDONG GUANGXI GUIZHOU HENAN HUNAN JIANGSU JIANGXI NANJING NINGXIA NORTHERN_ANHUI NORTHERN_MANCHURIA OUTER_MANCHURIA SHANDONG SHANXI SHAOZHOU SHENGJING SICHUAN SOUTHERN_ANHUI SOUTHERN_MANCHURIA SUZHOU WESTERN_HUBEI XIAN YUNNAN ZHEJIANG ZHILI
-  TUR  class 2  STATE_EASTERN_THRACE         xF0A020  22 claims (homelands of turkish): ADANA ALEPPO ANKARA AYDIN BULGARIA CRETE CYPRUS DIYARBAKIR DOBRUDJA EASTERN_THRACE EAST_AEGEAN_ISLANDS ERZURUM HUDAVENDIGAR KARS KASTAMONU KONYA MACEDONIA MOSUL NORTHERN_THRACE SKOPIA TRABZON WESTERN_THRACE
-  PER  class 2  STATE_IRAKAJEMI              xC0F0A0  15 claims (homelands of persian): FARS HERAT IRAKAJEMI ISFAHAN KERMAN KHORASAN KHUZESTAN LARISTAN LURISTAN MAZANDARAN PERSIAN_KURDISTAN SEMNAN SISTAN TABRIZ URMIA
-  NEJ  class 2  STATE_NEJD                   xEB66C8  20 claims (homelands of bedouin): ABU_DHABI BAGHDAD BASRA BLUE_NILE CHAD DONGOLA EGYPTIAN_DESERT HAIL HEDJAZ KORDOFAN LARISTAN LIBYA LIBYAN_DESERT MATRUH NEJD OMAN TRANSJORDAN TRIPOLI UPPER_EGYPT YEMEN
-  KON  class 2  STATE_BAS_CONGO              xF4AA39  4 claims (homelands of bakongo): BAS_CONGO CONGO GABON NORTH_ANGOLA
-  SIA  class 2  STATE_BANGKOK                x10AFE0  4 claims (homelands of thai): BANGKOK CHIANG_MAI NAKHON_RATCHASIMA TENASSERIM
+Spawn panel rows (id, tab, tag, kind, capital, capital province, states, provinces, ~pops, claims):
+  GER_RELEASE    rec    GER  recognised   STATE_BRANDENBURG        xF8D457   31 states  293 provinces  41.8M  31 claims
+  WAL_1859       rec    WAL  recognised   STATE_WALLACHIA          xD11E19    2 states   38 provinces  3.6M  9 claims
+  AZB_COMMUNE    rec    AZB  recognised   STATE_AZERBAIJAN         x6EB08E    1 states   11 provinces  285k  5 claims
+  AZB_CENTROCASPIAN rec    AZB  recognised   STATE_AZERBAIJAN         x6EB08E    1 states    2 provinces  52k  5 claims
+  AZB_ADR        rec    AZB  recognised   STATE_AZERBAIJAN         x6EB08E    3 states   24 provinces  618k  5 claims
+  AZB_SHIRVAN    unrec  AZB  unrecognised STATE_AZERBAIJAN         x6EB08E    1 states   11 provinces  285k  5 claims
+  MSH_ROZVI      unrec  MSH  unrecognised STATE_ZAMBEZI            x2A4E0D    1 states   80 provinces  424k  3 claims
+  MSH_1836       unrec  MSH  unrecognised STATE_ZAMBEZI            x24BDE2    1 states   60 provinces  318k  3 claims
+  GBR_single     single GBR  recognised   STATE_HOME_COUNTIES      x7543C8    1 states    1 provinces  312k  11 claims
+  USA_single     single USA  recognised   STATE_DISTRICT_OF_COLUMBIA x700080    1 states    1 provinces  61k  33 claims
+  NET_single     single NET  recognised   STATE_HOLLAND            x777732    1 states    1 provinces  310k  3 claims
+  FRA_single     single FRA  recognised   STATE_ILE_DE_FRANCE      x906000    1 states    1 provinces  471k  18 claims
+  RUS_single     single RUS  recognised   STATE_MOSCOW             x13D91C    1 states    1 provinces  103k  49 claims
+  UKR_single     single UKR  recognised   STATE_KIEV               x8CE323    1 states    1 provinces  75k  13 claims
+  CHI_single     single CHI  unrecognised STATE_BEIJING            x9BB46B    1 states    1 provinces  228k  31 claims
+  PER_single     single PER  unrecognised STATE_IRAKAJEMI          xC0F0A0    1 states    1 provinces  47k  15 claims
+  MUG_single     single MUG  unrecognised STATE_DELHI              xE0EFA0    1 states    1 provinces  311k  2 claims
+  SIA_single     single SIA  unrecognised STATE_BANGKOK            x10AFE0    1 states    1 provinces  82k  4 claims
 
 Stripped from vanilla global history: add_contextless_journal_entry x6, add_involvement x1, add_journal_entry x1, add_modifier x10, add_radicals x7, add_radicals_in_state x32, add_treasury x6, create_bidirectional_truce x2, trigger_event x3
 
-Class 3 tags (tag, name, culture, flag/map colour, capital, states):
+Decentralised tags (tag, name, culture, flag/map colour, capital, states):
   DS01  Swedes                   swedish              68 82 158    STATE_SVEALAND  [SVEALAND GOTALAND SCANIA NORRLAND GOTLAND UUSIMAA OSTROBOTHNIA ALAND]
   DS02  Danes                    danish               219 107 107  STATE_ZEALAND  [JUTLAND ZEALAND SCHLESWIG_HOLSTEIN]
   DS03  Norwegians               norwegian            135 69 100   STATE_WESTERN_NORWAY  [WESTERN_NORWAY NORTHERN_NORWAY EASTERN_NORWAY]

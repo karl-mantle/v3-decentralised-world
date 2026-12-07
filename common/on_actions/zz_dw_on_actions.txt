@@ -12,8 +12,9 @@ on_country_released_as_company_subject = {
 }
 
 # Root = releasing country, scope:target = released country.
-# A country released by a centralised (Class 1/2-descended) country gets the dw decisions and,
-# if the releaser has it, the Frontier Charter. It starts with its own unused decisions.
+# A country released by a placed (recognised or unrecognised) country, or one descended from it,
+# gets the dw decisions and, if the releaser has one, its Frontier Charter. It starts with its own
+# unused decisions.
 dw_on_country_released = {
 	effect = {
 		if = {
@@ -26,6 +27,13 @@ dw_on_country_released = {
 				scope:target ?= { NOT = { has_modifier = dw_frontier_charter } }
 			}
 			scope:target ?= { add_modifier = { name = dw_frontier_charter } }
+		}
+		if = {
+			limit = {
+				has_modifier = dw_frontier_charter_unrecognised
+				scope:target ?= { NOT = { has_modifier = dw_frontier_charter_unrecognised } }
+			}
+			scope:target ?= { add_modifier = { name = dw_frontier_charter_unrecognised } }
 		}
 	}
 }

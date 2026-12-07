@@ -1,40 +1,28 @@
 """
-The start nation, the nations it can spawn, and each class's starting technology and laws.
-Edit these lists, then regenerate.
+The nations the spawn panel can place, and each kind's starting technology and laws.
+Edit these lists, then rerun _tools/render_flags.py (if panel entries changed) and the generator.
 
-  Class 1 - recognised centralised states (technology based on vanilla Great Britain)
-  Class 2 - unrecognised centralised states (technology based on vanilla Great Qing)
-  Class 3 - the decentralised culture-based states made by the generator
-            (based on vanilla decentralised African nations such as Hehe and Maasai)
+  recognised    - recognised centralised states (technology based on vanilla Great Britain)
+  unrecognised  - unrecognised centralised states (technology based on vanilla Great Qing, about half
+                  as much); they colonise twice as fast as recognised ones
+  decentralised - the culture-based tags made by the generator, the only countries on the map at
+                  game start (based on vanilla decentralised African nations such as Hehe and Maasai)
 
-At game start only START_NATION (Jan Mayen) and the Class 3 tags are on the map. Jan Mayen's
-decisions spawn the Class 1 and 2 nations in NATIONS, each on one province of its capital state.
+The game is played as an observer: the panel opened by the button under the Ledger places the
+POTENTIAL_NATIONS (with their own borders) and the SINGLES (one province, to colonise the world).
 
-"technologies": every technology a class starts with researched (Class 1 and 2 nations get theirs
-        when they spawn).
+"technologies": every technology a kind starts with researched (recognised and unrecognised nations
+        get theirs when they are placed). A potential nation can give its own list instead.
 "laws": the law in each law group (one per group; the comment names the group). A group left out
-        keeps the game's default. Class 1 and 2 laws are per nation, in NATIONS.
-"effects": extra vanilla scripted effects run at start or spawn (e.g. native conscription).
+        keeps the game's default. Potential nations give their own laws; singles use SINGLE_LAWS.
+"effects": extra vanilla scripted effects run at start or when placed (e.g. native conscription).
 "tax_level": very_low / low / medium / high / very_high, or None for the game default.
 """
 
-# The only centralised country at game start: a control nation on one province, with just
-# enough pops to function. Its decisions spawn the NATIONS below (player only; never the AI).
-START_NATION = {
-    "tag": "JMY",
-    "name": "Jan Mayen",
-    "province": "x31968A",
-    "culture": "norwegian",
-    "pops": 5000,
-    "color": "200 215 230",
-}
-
-# Class 1 and 2 nations Jan Mayen can spawn. Each gets one province in its vanilla capital state
-# ("capital_state" overrides it), its class's technology, these laws and Frontier Colonisation;
-# "label" overrides the vanilla name on its spawn option.
-NATIONS = {
-    # ---- Class 1
-    "ENG": {"class": 1, "laws": [               # vanilla Great Britain
+# Laws of singles, by kind (potential nations give their own laws). SINGLE_REPUBLICS and the slavery
+# rules below adjust them per tag.
+SINGLE_LAWS = {
+    "recognised": {"laws": [
         "law_professional_army",             # army_model
         "law_appointed_bureaucrats",         # bureaucracy
         "law_freedom_of_conscience",         # church_and_state
@@ -54,90 +42,9 @@ NATIONS = {
         "law_per_capita_based_taxation",     # taxation
         "law_protectionism",                 # trade_policy
         "law_poor_laws",                     # welfare
-    ]},
-    "FRA": {"class": 1, "laws": [               # a post-revolutionary secular republic
-        "law_national_militia",              # army_model
-        "law_appointed_bureaucrats",         # bureaucracy
-        "law_total_separation",              # church_and_state
-        "law_cultural_exclusion",            # citizenship
-        "law_census_voting",                 # distribution_of_power
-        "law_interventionism",               # economic_system
-        "law_public_schools",                # education_system
-        "law_right_of_assembly",             # free_speech
-        "law_presidential_republic",         # governance_principles
-        "law_charitable_health_system",      # health_system
-        "law_national_guard",                # internal_security
-        "law_combination_acts",              # labour_associations
-        "law_peasant_proprietorship",        # land_reform
-        "law_migration_controls",            # migration
-        "law_professional_navy",             # navy_model
-        "law_dedicated_police",              # policing
-        "law_women_own_property",            # rights_of_women
         "law_slavery_banned",                # slavery
-        "law_per_capita_based_taxation",     # taxation
-        "law_protectionism",                 # trade_policy
-        "law_poor_laws",                     # welfare
     ]},
-    "NET": {"class": 1, "laws": [               # a liberal trading republic
-        "law_professional_army",             # army_model
-        "law_elected_bureaucrats",           # bureaucracy
-        "law_freedom_of_conscience",         # church_and_state
-        "law_national_supremacy",            # citizenship
-        "law_wealth_voting",                 # distribution_of_power
-        "law_laissez_faire",                 # economic_system
-        "law_private_schools",               # education_system
-        "law_right_of_assembly",             # free_speech
-        "law_parliamentary_republic",        # governance_principles
-        "law_charitable_health_system",      # health_system
-        "law_guaranteed_liberties",          # internal_security
-        "law_right_to_associate",            # labour_associations
-        "law_peasant_proprietorship",        # land_reform
-        "law_no_migration_controls",         # migration
-        "law_diplomatic_navy",               # navy_model
-        "law_local_police",                  # policing
-        "law_women_own_property",            # rights_of_women
-        "law_slavery_banned",                # slavery
-        "law_per_capita_based_taxation",     # taxation
-        "law_free_trade",                    # trade_policy
-        "law_poor_laws",                     # welfare
-    ]},
-    "RUS": {"class": 1, "capital_state": "STATE_MOSCOW", "tax_level": "low", "laws": [   # vanilla Russia: autocratic tsardom
-        "law_peasant_levies",                # army_model
-        "law_military_bureaucrats",          # bureaucracy
-        "law_caesaropapism",                 # church_and_state
-        "law_official_nationality",          # citizenship
-        "law_autocracy",                     # distribution_of_power
-        "law_traditionalism",                # economic_system
-        "law_censorship",                    # free_speech
-        "law_monarchy",                      # governance_principles
-        "law_third_section",                 # internal_security
-        "law_serfdom",                       # land_reform
-        "law_closed_borders",                # migration
-        "law_professional_navy",             # navy_model
-        "law_women_own_property",            # rights_of_women
-        "law_land_based_taxation",           # taxation
-    ]},
-    "AUS": {"class": 1, "laws": [               # an average Balkan-style monarchy, a base for releases
-        "law_peasant_levies",                # army_model
-        "law_appointed_bureaucrats",         # bureaucracy
-        "law_state_religion",                # church_and_state
-        "law_national_supremacy",            # citizenship
-        "law_oligarchy",                     # distribution_of_power
-        "law_agrarianism",                   # economic_system
-        "law_religious_schools",             # education_system
-        "law_censorship",                    # free_speech
-        "law_monarchy",                      # governance_principles
-        "law_national_guard",                # internal_security
-        "law_guild_system",                  # labour_associations
-        "law_tenant_farmers",                # land_reform
-        "law_migration_controls",            # migration
-        "law_local_police",                  # policing
-        "law_slavery_banned",                # slavery
-        "law_land_based_taxation",           # taxation
-        "law_protectionism",                 # trade_policy
-    ]},
-    # ---- Class 2
-    "CHI": {"class": 2, "laws": [               # vanilla Great Qing
+    "unrecognised": {"laws": [
         "law_appointed_bureaucrats",         # bureaucracy
         "law_freedom_of_conscience",         # church_and_state
         "law_subjecthood",                   # citizenship
@@ -150,87 +57,57 @@ NATIONS = {
         "law_land_based_taxation",           # taxation
         "law_canton_system",                 # trade_policy
     ]},
-    "TUR": {"class": 2, "label": "Ottoman Empire", "tax_level": "medium", "laws": [   # vanilla Ottoman Empire, 1836
-        "law_millet_system",                 # church_and_state
-        "law_subjecthood",                   # citizenship
-        "law_autocracy",                     # distribution_of_power
-        "law_traditionalism",                # economic_system
-        "law_censorship",                    # free_speech
-        "law_monarchy",                      # governance_principles
-        "law_land_based_taxation",           # taxation
-        "law_slave_trade",                   # slavery
-    ]},
-    "PER": {"class": 2, "tax_level": "medium", "laws": [   # a somewhat liberal theocracy
-        "law_professional_army",             # army_model
-        "law_appointed_bureaucrats",         # bureaucracy
-        "law_people_of_the_book",            # church_and_state
-        "law_subjecthood",                   # citizenship
-        "law_oligarchy",                     # distribution_of_power
-        "law_traditionalism",                # economic_system
-        "law_religious_schools",             # education_system
-        "law_right_of_assembly",             # free_speech
-        "law_theocracy",                     # governance_principles
-        "law_tenant_farmers",                # land_reform
-        "law_migration_controls",            # migration
-        "law_legacy_slavery",                # slavery
-        "law_land_based_taxation",           # taxation
-        "law_mercantilism",                  # trade_policy
-    ]},
-    "NEJ": {"class": 2, "laws": [               # an oppressive theocracy
-        "law_peasant_levies",                # army_model
-        "law_hereditary_bureaucrats",        # bureaucracy
-        "law_state_religion",                # church_and_state
-        "law_subjecthood",                   # citizenship
-        "law_autocracy",                     # distribution_of_power
-        "law_traditionalism",                # economic_system
-        "law_no_schools",                    # education_system
-        "law_censorship",                    # free_speech
-        "law_theocracy",                     # governance_principles
-        "law_national_guard",                # internal_security
-        "law_serfdom",                       # land_reform
-        "law_closed_borders",                # migration
-        "law_no_womens_rights",              # rights_of_women
-        "law_slave_trade",                   # slavery
-        "law_land_based_taxation",           # taxation
-        "law_isolationism",                  # trade_policy
-    ]},
-    "KON": {"class": 2, "laws": [               # an oppressive slaving kingdom
-        "law_peasant_levies",                # army_model
-        "law_hereditary_bureaucrats",        # bureaucracy
-        "law_state_religion",                # church_and_state
-        "law_subjecthood",                   # citizenship
-        "law_autocracy",                     # distribution_of_power
-        "law_traditionalism",                # economic_system
-        "law_no_schools",                    # education_system
-        "law_censorship",                    # free_speech
-        "law_monarchy",                      # governance_principles
-        "law_national_guard",                # internal_security
-        "law_serfdom",                       # land_reform
-        "law_closed_borders",                # migration
-        "law_slave_trade",                   # slavery
-        "law_land_based_taxation",           # taxation
-        "law_mercantilism",                  # trade_policy
-    ]},
-    "SIA": {"class": 2, "laws": [               # a less oppressive kingdom without slavery
-        "law_professional_army",             # army_model
-        "law_appointed_bureaucrats",         # bureaucracy
-        "law_state_religion",                # church_and_state
-        "law_subjecthood",                   # citizenship
-        "law_oligarchy",                     # distribution_of_power
-        "law_traditionalism",                # economic_system
-        "law_religious_schools",             # education_system
-        "law_right_of_assembly",             # free_speech
-        "law_monarchy",                      # governance_principles
-        "law_tenant_farmers",                # land_reform
-        "law_migration_controls",            # migration
-        "law_slavery_banned",                # slavery
-        "law_land_based_taxation",           # taxation
-        "law_mercantilism",                  # trade_policy
-    ]},
 }
 
-CLASSES = {
-    1: {
+# Singles of these tags are republics, not monarchies: the law replaces their law set's governance law.
+# Seeded with every vanilla 1836 republic; add any tag a monarchy makes no sense for.
+SINGLE_REPUBLICS = {
+    "ARG": "law_presidential_republic",
+    "BHU": "law_presidential_republic",
+    "BOL": "law_presidential_republic",
+    "BRE": "law_presidential_republic",
+    "CHL": "law_presidential_republic",
+    "CIR": "law_parliamentary_republic",
+    "CLM": "law_presidential_republic",
+    "ECU": "law_presidential_republic",
+    "EZO": "law_presidential_republic",
+    "FRM": "law_presidential_republic",
+    "HAI": "law_presidential_republic",
+    "HAM": "law_presidential_republic",
+    "ION": "law_presidential_republic",
+    "IQU": "law_presidential_republic",
+    "KAU": "law_parliamentary_republic",
+    "KRA": "law_presidential_republic",
+    "LAN": "law_presidential_republic",
+    "LIB": "law_presidential_republic",
+    "LUB": "law_presidential_republic",
+    "MEX": "law_presidential_republic",
+    "NPU": "law_presidential_republic",
+    "ORA": "law_presidential_republic",
+    "ORG": "law_presidential_republic",
+    "PNI": "law_presidential_republic",
+    "PRA": "law_presidential_republic",
+    "PRG": "law_presidential_republic",
+    "SEQ": "law_presidential_republic",
+    "SPU": "law_presidential_republic",
+    "SWI": "law_parliamentary_republic",
+    "TEX": "law_presidential_republic",
+    "TRN": "law_presidential_republic",
+    "UCA": "law_presidential_republic",
+    "URU": "law_presidential_republic",
+    "USA": "law_presidential_republic",
+    "VNZ": "law_presidential_republic",
+}
+
+# Singles' slavery law: their tag's vanilla 1836 slavery law when vanilla sets one (about 250 tags,
+# from slave trade to banned), else their law set's. SLAVERY_OVERRIDES wins over both
+# (tag -> law_slave_trade / law_legacy_slavery / law_debt_slavery / law_slavery_banned).
+SINGLE_SLAVERY_FROM_VANILLA = True
+SLAVERY_OVERRIDES = {
+}
+
+KINDS = {
+    "recognised": {
         "technologies": [
             # era_1
             "academia",
@@ -292,7 +169,7 @@ CLASSES = {
         "effects": [],
         "tax_level": "medium",
     },
-    2: {
+    "unrecognised": {
         "technologies": [
             # era_1
             "academia",
@@ -324,7 +201,7 @@ CLASSES = {
         "effects": [],
         "tax_level": "low",
     },
-    3: {
+    "decentralised": {
         # African decentralised nations mostly start with no technology (vanilla tier 7);
         # about a third start with tier 6: enclosure, standing_army, urbanization.
         "technologies": [
@@ -350,3 +227,264 @@ CLASSES = {
         "tax_level": None,
     },
 }
+
+# ---------------------------------------------------------------- the spawn panel
+# The panel opened by the button under the Ledger lists these; clicking a row places it. Tabs:
+# Recognised and Unrecognised (POTENTIAL_NATIONS, by kind) and Singles (SINGLES).
+# One entry per variant, so a tag can be listed more than once (1836 Russia and the USSR). A row is
+# greyed out while its tag exists.
+#   "id":        unique key (letters, digits and _)
+#   "tag":       a vanilla tag
+#   "flag":      optional: the vanilla coat of arms drawn as its flag (common/coat_of_arms, e.g.
+#                "GER_monarchy"); by default the tag's untriggered flag_definitions entry. Flags are
+#                drawn by _tools/render_flags.py: rerun it, then the generator, after changing these.
+#   "name":      the name shown in the list
+#   "subtitle":  (POTENTIAL_NATIONS) any text shown under the name, and as the heading in its
+#                tooltip (e.g. "Meiji Restoration, 1868"). Singles show their capital state instead.
+#   "description": (POTENTIAL_NATIONS) a few sentences on its context, shown under that heading in
+#                its tooltip (singles' tooltips have no heading or description)
+#   "rank":      (POTENTIAL_NATIONS) optional: the rank shown in its tooltip, a common/country_ranks key;
+#                by default estimated from the 1836 population of its land
+#   "kind":      "recognised" or "unrecognised": its tab (potential nations), colonisation speed,
+#                and technology unless it gives "technologies". Singles take vanilla's by default.
+#   "laws", "tax_level": (POTENTIAL_NATIONS) its own laws and tax level, for its situation
+#   "technologies": (POTENTIAL_NATIONS) optional: its own technologies instead of its kind's list
+#                Singles take their kind's technology and SINGLE_LAWS, adjusted by SINGLE_REPUBLICS
+#                and the slavery rules.
+#   "territory": (POTENTIAL_NATIONS) the land it gets, whoever holds it. Any of:
+#       "vanilla_1836": tag      the provinces that vanilla tag held in 1836
+#       "releasable":   tag      the land vanilla releases or forms that tag with (country_creation,
+#                                then country_formation, then its cultures' homelands)
+#       "states":   [...]        whole state regions
+#       "provinces": [...]       single provinces ("x1A2B3C")
+#       "sections": {state: culture}   that culture's section of a split state (state_splits.py)
+#       "exclude_states": [...], "exclude_provinces": [...]
+#                Singles get one province instead: their own 1836 province in their capital state,
+#                city hub first (or "province": "x1A2B3C").
+#   "variables": optional country variables set when placed, e.g. ["ROM_united_principality"],
+#                which vanilla's dynamic names and flags of WAL test for "United Principalities"
+#   "overlord":  optional tag: the row is only usable while that tag exists, and the nation becomes
+#                its subject when placed ("subject_type", default "protectorate")
+#   A potential nation always gets the technology its laws need (and every prerequisite), and its
+#   kind's country type (so e.g. a recognised AZB is not named Shirvan).
+#   "capital_state": optional; defaults to the tag's vanilla capital if that is in its territory,
+#                otherwise its state with the most provinces. It spawns on that state's city hub
+#                (or its first hub or province in its territory).
+# It gets its kind's technology, these laws, Frontier Colonisation, the Frontier Charter, an admin
+# building (if its kind has Bureaucracy) and claims on its capital and homelands.
+POTENTIAL_NATIONS = [
+    # ---- recognised
+    {"id": "GER_RELEASE", "tag": "GER", "name": "Germany", "subtitle": "Frankfurt National Assembly, 1848",
+     "description": "The dream of the Frankfurt Parliament: one German nation from the North Sea to the Alps, Austria's Germans included, under liberal law and the black, red and gold.",
+     "kind": "recognised", "territory": {"releasable": "GER"},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_oligarchy",                     # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_national_guard",                # internal_security
+         "law_guild_system",                  # labour_associations
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
+    {"id": "WAL_1859", "tag": "WAL", "name": "United Principalities", "subtitle": "Union of Moldavia and Wallachia, 1859",
+     "description": "Moldavia and Wallachia both elect Alexandru Ioan Cuza as prince, uniting the Danubian principalities in all but name under Ottoman suzerainty: the birth of Romania.",
+     "flag": "ROM_united_principalities", "variables": ["ROM_united_principality"],
+     "kind": "recognised", "territory": {"states": ["STATE_WALLACHIA", "STATE_MOLDAVIA"]},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_oligarchy",                     # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_national_guard",                # internal_security
+         "law_guild_system",                  # labour_associations
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
+    {"id": "AZB_COMMUNE", "tag": "AZB", "name": "Baku Commune", "subtitle": "Baku Soviet, 1918",
+     "flag": "AZB_communist",
+     "description": "Bolsheviks and Left SRs took Baku in the spring of 1918 and ruled the oil city and its governorate as a soviet commune, nationalising the oil fields before the Turkish advance broke them that summer.",
+     "kind": "recognised", "territory": {"states": ["STATE_AZERBAIJAN"]},
+     "laws": [
+         "law_revolutionary_guard",           # army_model
+         "law_communal_administration",       # bureaucracy
+         "law_total_separation",              # church_and_state
+         "law_multicultural",                 # citizenship
+         "law_labour_suffrage",               # distribution_of_power
+         "law_council_republic",              # governance_principles
+         "law_cooperative_ownership",         # economic_system
+         "law_public_schools",                # education_system
+         "law_charitable_health_system",      # health_system
+         "law_extraordinary_commission",      # internal_security
+         "law_professional_navy",             # navy_model
+         "law_peasant_proprietorship",        # land_reform
+         "law_dedicated_police",              # policing
+         "law_graduated_taxation",            # taxation
+         "law_protectionism",                 # trade_policy
+         "law_restricted_child_labor",        # childrens_rights
+         "law_censorship",                    # free_speech
+         "law_worker_protections",            # labor_rights
+         "law_factory_councils",              # labour_associations
+         "law_migration_controls",            # migration
+         "law_women_in_the_workplace",        # rights_of_women
+         "law_slavery_banned",                # slavery
+         "law_wage_subsidies",                # welfare
+     ]},
+    {"id": "AZB_CENTROCASPIAN", "tag": "AZB", "name": "Centrocaspian Dictatorship", "subtitle": "British-backed Baku, 1918",
+     "flag": "AZB_dictatorship", "overlord": "GBR", "subject_type": "protectorate",
+     "description": "When the Commune fell in August 1918, the sailors of the Caspian fleet and the anti-Bolshevik parties ruled Baku as a dictatorship under British protection, until the Ottoman Army of Islam took the city in September.",
+     "kind": "recognised", "territory": {"provinces": ["x6EB08E", "x0E8C3E"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_interventionism",               # economic_system
+         "law_public_schools",                # education_system
+         "law_charitable_health_system",      # health_system
+         "law_secret_police",                 # internal_security
+         "law_professional_navy",             # navy_model
+         "law_tenant_farmers",                # land_reform
+         "law_dedicated_police",              # policing
+         "law_per_capita_based_taxation",     # taxation
+         "law_free_trade",                    # trade_policy
+         "law_censorship",                    # free_speech
+         "law_regulatory_bodies",             # labor_rights
+         "law_anti_strike_laws",              # labour_associations
+         "law_migration_controls",            # migration
+         "law_women_own_property",            # rights_of_women
+         "law_slavery_banned",                # slavery
+         "law_poor_laws",                     # welfare
+         "law_presidential_republic",         # governance_principles
+     ]},
+    {"id": "AZB_ADR", "tag": "AZB", "name": "Azerbaijan", "subtitle": "Azerbaijan Democratic Republic, 1918",
+     "flag": "AZB",
+     "description": "The first parliamentary republic of the Muslim world, declared at Ganja in May 1918 with votes for women, it held Baku, Ganja, Karabakh and Nakhchivan until the Red Army ended it in 1920.",
+     "kind": "recognised", "territory": {"states": ["STATE_AZERBAIJAN", "STATE_ELIZAVETPOL"], "sections": {"STATE_ARMENIA": "azerbaijani"}},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_elected_bureaucrats",           # bureaucracy
+         "law_total_separation",              # church_and_state
+         "law_multicultural",                 # citizenship
+         "law_universal_suffrage",            # distribution_of_power
+         "law_interventionism",               # economic_system
+         "law_public_schools",                # education_system
+         "law_charitable_health_system",      # health_system
+         "law_national_guard",                # internal_security
+         "law_diplomatic_navy",               # navy_model
+         "law_peasant_proprietorship",        # land_reform
+         "law_dedicated_police",              # policing
+         "law_proportional_taxation",         # taxation
+         "law_protectionism",                 # trade_policy
+         "law_restricted_child_labor",        # childrens_rights
+         "law_protected_speech",              # free_speech
+         "law_regulatory_bodies",             # labor_rights
+         "law_right_to_associate",            # labour_associations
+         "law_migration_controls",            # migration
+         "law_womens_suffrage",               # rights_of_women
+         "law_slavery_banned",                # slavery
+         "law_poor_laws",                     # welfare
+         "law_parliamentary_republic",        # governance_principles
+     ]},
+    # ---- unrecognised
+    {"id": "AZB_SHIRVAN", "tag": "AZB", "name": "Shirvan", "subtitle": "Realm of the Shirvanshahs",
+     "flag": "AZB_shirvan",
+     "description": "For a thousand years the Shirvanshahs ruled the land between the Kura and the Caucasus from Shamakhi and Baku, a crossroads of the silk and oil trades of the Caspian.",
+     "kind": "unrecognised", "territory": {"states": ["STATE_AZERBAIJAN"]},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_no_schools",                    # education_system
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_local_police",                  # policing
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+         "law_censorship",                    # free_speech
+         "law_migration_controls",            # migration
+         "law_no_womens_rights",              # rights_of_women
+         "law_debt_slavery",                  # slavery
+         "law_monarchy",                      # governance_principles
+     ]},
+    {"id": "MSH_ROZVI", "tag": "MSH", "name": "Rozvi", "subtitle": "Changamire Empire, c. 1700",
+     "description": "The Changamire dynasty drove the Portuguese from the gold fields of the Zimbabwe plateau in the 1690s and built the Rozvi Empire, the greatest Shona state since Great Zimbabwe.",
+     "kind": "unrecognised", "territory": {"states": ["STATE_ZAMBEZI"]},
+     "laws": [
+         "law_warrior_caste",                 # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_no_schools",                    # education_system
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_no_police",                     # policing
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+         "law_no_womens_rights",              # rights_of_women
+         "law_debt_slavery",                  # slavery
+         "law_chiefs_distribute_aid",         # welfare
+         "law_monarchy",                      # governance_principles
+     ]},
+    {"id": "MSH_1836", "tag": "MSH", "name": "Mashona", "subtitle": "Shona chiefdoms, 1836",
+     "description": "By 1836 the Rozvi Empire had broken up under the Nguni invasions, leaving the Shona of the plateau as a patchwork of chiefdoms, soon to face the Ndebele of Mzilikazi.",
+     "kind": "unrecognised", "territory": {"vanilla_1836": "MSH"},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_elder_council",                 # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_no_schools",                    # education_system
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_no_police",                     # policing
+         "law_land_based_taxation",           # taxation
+         "law_isolationism",                  # trade_policy
+         "law_no_womens_rights",              # rights_of_women
+         "law_debt_slavery",                  # slavery
+         "law_chiefs_distribute_aid",         # welfare
+         "law_chiefdom",                      # governance_principles
+     ]},
+]
+
+# Singles: one-province nations placed to colonise the world, in the same format (no territory).
+# Their kind is vanilla's (country_type: recognized or colonial -> recognised, else unrecognised);
+# give "kind" to override it.
+SINGLES = [
+    {"id": "GBR_single", "tag": "GBR", "name": "Great Britain"},
+    {"id": "USA_single", "tag": "USA", "name": "United States"},
+    {"id": "NET_single", "tag": "NET", "name": "Netherlands"},
+    {"id": "FRA_single", "tag": "FRA", "name": "France"},
+    {"id": "RUS_single", "tag": "RUS", "name": "Russia", "capital_state": "STATE_MOSCOW"},
+    {"id": "UKR_single", "tag": "UKR", "name": "Ukraine"},
+    {"id": "CHI_single", "tag": "CHI", "name": "Great Qing"},
+    {"id": "PER_single", "tag": "PER", "name": "Persia"},
+    {"id": "MUG_single", "tag": "MUG", "name": "Hindustan"},
+    {"id": "SIA_single", "tag": "SIA", "name": "Siam"},
+]

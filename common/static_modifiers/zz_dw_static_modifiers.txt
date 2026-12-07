@@ -4,6 +4,12 @@
 	state_colony_growth_speed_mult = 1.0
 	country_institution_cost_institution_colonial_affairs_mult = -1.0
 }
+dw_frontier_charter_unrecognised = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
+	state_colony_growth_creation_factor = 0.4
+	state_colony_growth_speed_mult = 3.0
+	country_institution_cost_institution_colonial_affairs_mult = -1.0
+}
 
 dw_prosperity_1 = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds

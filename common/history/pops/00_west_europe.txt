@@ -110,12 +110,6 @@
 		}
 	}
 	s:STATE_NORTHERN_NORWAY = {
-		region_state:JMY = {
-			create_pop = {
-				culture = norwegian
-				size = 5000
-			}
-		}
 		region_state:DS231 = {
 			create_pop = {
 				culture = sami
