@@ -33,7 +33,7 @@ SPLIT_CULTURE_ORDER = [
     "swahili", "yao", "nyamwezi", "sukuma", "maasai", "rundi", "chewa", "sena", "nguni", "kikuyu", "afar", "sidama", "boer", "griqua", "kavango_bantu",
     "bassa", "senufo", "dyula", "ewe", "tiv", "ibibio",
     "luba", "fang", "baguirmi", "sara", "naga", "kachin",
-    "hakka", "batak", "balinese", "moro", "ilocano", "lushai", "mon", "zhuang", "champa", "miao", "yi", "yuanzhumin",
+    "hakka", "batak", "balinese", "moro", "ilocano", "lushai", "mon", "zhuang", "champa", "miao", "yi", "yuanzhumin", "gondi", "chhattisgarhi", "bageli", "pahari", "manipuri",
 ]
 
 # Class 3 capitals: by default the state with most of the culture's pops. Pin one here when that state
@@ -2975,6 +2975,64 @@ STATE_SPLITS = {
             "yuanzhumin": {"provinces": ["x7070E0", "x44797F"]},                        # the mountains and the east coast, outside Qing rule
             "min": [(6845, 1560)],
         },
+    },
+
+    # North India region, reviewed against 1836: vanilla's 1836 states (Nagpur, Bastar, Berar, Rewah, Orchha,
+    # Jhansi, Surguja, Gwalior, Indore, Bhopal, Awadh, Garhwal, the Sikh hill country, Assam, Manipur, the
+    # Naga and Khasi hills, Tripura and the Kuki) and British land by language; no British sections
+    "STATE_CENTRAL_PROVINCES": {
+        "sections": {
+            "oriya": {"pocket": [(5982, 1612, 2)]},                                     # Sambalpur
+            "gondi": {"owners": ["BAS"], "anchors": [(5930, 1598), (5955, 1585), (5965, 1576)]},  # Bastar; Mandla, Seoni, Balaghat
+            "marathi": {"owners": ["HYD"], "anchors": [(5885, 1618), (5905, 1632), (5860, 1625)]},  # Berar; Nagpur, Wardha, Chanda
+            "chhattisgarhi": [(5946, 1622), (5962, 1605), (5975, 1628)],                # Raipur, Bilaspur
+            "bundeli": [(5880, 1545), (5910, 1560), (5930, 1573), (5860, 1590)],        # Saugor, Damoh, Jubbulpore, Hoshangabad
+        },
+        "pops": {"deccani": ["marathi"], "telegu": ["gondi"], "hindustani": ["bundeli"], "bageli": ["bundeli"]},
+    },
+    "STATE_BUNDELKHAND": {
+        "sections": {
+            "bageli": {"owners": ["BAG"]},                                              # Rewah
+            "chhattisgarhi": {"owners": ["SUR"]},                                       # Surguja
+            "bundeli": {"owners": ["BUN", "JHN"]},                                      # Orchha, Jhansi
+        },
+        "pops": {"avadhi": ["bundeli"], "hindustani": ["bundeli"], "gondi": ["chhattisgarhi"]},
+    },
+    "STATE_MALWA": {
+        "sections": {
+            "bundeli": [(5880, 1485), (5875, 1505)],                                    # Gwalior's Gird, Narwar, Chanderi
+            "rajput": [(5804, 1560), (5829, 1563), (5868, 1563), (5840, 1540)],         # the Malwa plateau: Ujjain, Indore, Bhopal
+        },
+        "pops": {"marathi": ["rajput"], "pathan": ["rajput"]},
+    },
+    "STATE_AWADH": {
+        "sections": {
+            "avadhi": {"owners": ["AWA"]},
+            "bihari": {"owners": ["BIC"]},                                              # Benares, Ghazipur, Azamgarh, Gorakhpur: Bhojpuri
+        },
+        "pops": {"hindustani": ["avadhi"]},
+    },
+    "STATE_AGRA": {
+        "sections": {
+            "pahari": {"owners": ["GAR"], "provinces": ["xAD283F", "x733AB7", "xF15B70"]},  # Garhwal and Kumaon
+            "hindustani": [(5914, 1443)],
+        },
+    },
+    "STATE_HILL_PUNJAB": {
+        "sections": {
+            "pahari": {"owners": ["GAR"], "provinces": ["x8FF69F", "x251424", "xF202E0", "x59BBCE", "xE0C455", "x572FB9", "xA98EF8",
+                                                      "xE31B4E", "xD52082", "x3264B7"]},  # Jammu, Kangra, Chamba, Kullu, Mandi, the Simla hills
+            "panjabi": [(5808, 1393)],
+        },
+    },
+    "STATE_ASSAM": {
+        "sections": {
+            "naga": {"owners": ["NGA", "MGH"]},                                         # the Naga hills, the Khasi and Garo hills
+            "manipuri": {"owners": ["MNP"]},
+            "lushai": {"owners": ["TIP", "KKI"]},                                       # Tripura, the Lushai hills
+            "assamese": {"owners": ["BIC", "ASM"]},                                     # Kamrup, Cachar; Purandar Singha's Upper Assam
+        },
+        "pops": {"bengali": {"assamese": 0.6, "lushai": 0.4}},
     },
 
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies

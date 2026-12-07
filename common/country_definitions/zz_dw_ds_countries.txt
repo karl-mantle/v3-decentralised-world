@@ -2235,7 +2235,7 @@ DS282 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { naga }
-	capital = STATE_EASTERN_HIMALAYAS
+	capital = STATE_ASSAM
 }
 
 DS283 = {
@@ -2291,7 +2291,7 @@ DS289 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { lushai }
-	capital = STATE_MANDALAY
+	capital = STATE_ASSAM
 }
 
 DS290 = {
@@ -2340,4 +2340,44 @@ DS295 = {
 	tier = principality
 	cultures = { yuanzhumin }
 	capital = STATE_FORMOSA
+}
+
+DS296 = {
+	color = { 70 204 219 }
+	country_type = decentralized
+	tier = principality
+	cultures = { gondi }
+	capital = STATE_CENTRAL_PROVINCES
+}
+
+DS297 = {
+	color = { 91 145 129 }
+	country_type = decentralized
+	tier = principality
+	cultures = { chhattisgarhi }
+	capital = STATE_CENTRAL_PROVINCES
+}
+
+DS298 = {
+	color = { 135 99 163 }
+	country_type = decentralized
+	tier = principality
+	cultures = { bageli }
+	capital = STATE_BUNDELKHAND
+}
+
+DS299 = {
+	color = { 68 97 142 }
+	country_type = decentralized
+	tier = principality
+	cultures = { pahari }
+	capital = STATE_HILL_PUNJAB
+}
+
+DS300 = {
+	color = { 108 160 59 }
+	country_type = decentralized
+	tier = principality
+	cultures = { manipuri }
+	capital = STATE_ASSAM
 }
