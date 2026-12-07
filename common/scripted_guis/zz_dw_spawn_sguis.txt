@@ -64,6 +64,168 @@ dw_spawn_AZB_ADR = {
 	}
 }
 
+dw_spawn_RHN_1806 = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:RHN }
+	}
+	is_valid = {
+		NOT = { exists = c:RHN }
+		exists = c:FRA
+	}
+	effect = {
+		trigger_event = { id = dw_panel.6 }
+	}
+}
+
+dw_spawn_CAU_1918 = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:CAU }
+	}
+	is_valid = {
+		NOT = { exists = c:CAU }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.7 }
+	}
+}
+
+dw_spawn_AFS_CONGO = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:AFS }
+	}
+	is_valid = {
+		NOT = { exists = c:AFS }
+		exists = c:BEL
+	}
+	effect = {
+		trigger_event = { id = dw_panel.8 }
+	}
+}
+
+dw_spawn_BIC_RAJ = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:BIC }
+	}
+	is_valid = {
+		NOT = { exists = c:BIC }
+		exists = c:GBR
+	}
+	effect = {
+		trigger_event = { id = dw_panel.9 }
+	}
+}
+
+dw_spawn_BIC_EIC = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:BIC }
+	}
+	is_valid = {
+		NOT = { exists = c:BIC }
+		exists = c:GBR
+	}
+	effect = {
+		trigger_event = { id = dw_panel.10 }
+	}
+}
+
+dw_spawn_BIC_BENGAL = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:BIC }
+	}
+	is_valid = {
+		NOT = { exists = c:BIC }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.11 }
+	}
+}
+
+dw_spawn_BNT_VOIVODESHIP = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:BNT }
+	}
+	is_valid = {
+		NOT = { exists = c:BNT }
+		exists = c:AUS
+	}
+	effect = {
+		trigger_event = { id = dw_panel.12 }
+	}
+}
+
+dw_spawn_CAM_KHMER = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:CAM }
+	}
+	is_valid = {
+		NOT = { exists = c:CAM }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.13 }
+	}
+}
+
+dw_spawn_SIC_REPUBLIC = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:SIC }
+	}
+	is_valid = {
+		NOT = { exists = c:SIC }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.14 }
+	}
+}
+
+dw_spawn_SIC_TWO_SICILIES = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:SIC }
+	}
+	is_valid = {
+		NOT = { exists = c:SIC }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.15 }
+	}
+}
+
+dw_spawn_VEN_REPUBLIC = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:VEN }
+	}
+	is_valid = {
+		NOT = { exists = c:VEN }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.16 }
+	}
+}
+
+dw_spawn_HBC_COMPANY = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:HBC }
+	}
+	is_valid = {
+		NOT = { exists = c:HBC }
+		exists = c:GBR
+	}
+	effect = {
+		trigger_event = { id = dw_panel.17 }
+	}
+}
+
 dw_spawn_AZB_SHIRVAN = {
 	scope = country
 	is_shown = {
@@ -73,7 +235,7 @@ dw_spawn_AZB_SHIRVAN = {
 		NOT = { exists = c:AZB }
 	}
 	effect = {
-		trigger_event = { id = dw_panel.6 }
+		trigger_event = { id = dw_panel.18 }
 	}
 }
 
@@ -86,7 +248,7 @@ dw_spawn_MSH_ROZVI = {
 		NOT = { exists = c:MSH }
 	}
 	effect = {
-		trigger_event = { id = dw_panel.7 }
+		trigger_event = { id = dw_panel.19 }
 	}
 }
 
@@ -99,7 +261,46 @@ dw_spawn_MSH_1836 = {
 		NOT = { exists = c:MSH }
 	}
 	effect = {
-		trigger_event = { id = dw_panel.8 }
+		trigger_event = { id = dw_panel.20 }
+	}
+}
+
+dw_spawn_TPG_1853 = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:TPG }
+	}
+	is_valid = {
+		NOT = { exists = c:TPG }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.21 }
+	}
+}
+
+dw_spawn_SAK_SUMATRA = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:SAK }
+	}
+	is_valid = {
+		NOT = { exists = c:SAK }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.22 }
+	}
+}
+
+dw_spawn_KLT_KALIMANTAN = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:KLT }
+	}
+	is_valid = {
+		NOT = { exists = c:KLT }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.23 }
 	}
 }
 
@@ -112,7 +313,7 @@ dw_spawn_GBR_single = {
 		NOT = { exists = c:GBR }
 	}
 	effect = {
-		trigger_event = { id = dw_panel.9 }
+		trigger_event = { id = dw_panel.24 }
 	}
 }
 
@@ -125,7 +326,7 @@ dw_spawn_USA_single = {
 		NOT = { exists = c:USA }
 	}
 	effect = {
-		trigger_event = { id = dw_panel.10 }
+		trigger_event = { id = dw_panel.25 }
 	}
 }
 
@@ -138,7 +339,7 @@ dw_spawn_NET_single = {
 		NOT = { exists = c:NET }
 	}
 	effect = {
-		trigger_event = { id = dw_panel.11 }
+		trigger_event = { id = dw_panel.26 }
 	}
 }
 
@@ -151,7 +352,7 @@ dw_spawn_FRA_single = {
 		NOT = { exists = c:FRA }
 	}
 	effect = {
-		trigger_event = { id = dw_panel.12 }
+		trigger_event = { id = dw_panel.27 }
 	}
 }
 
@@ -164,7 +365,7 @@ dw_spawn_RUS_single = {
 		NOT = { exists = c:RUS }
 	}
 	effect = {
-		trigger_event = { id = dw_panel.13 }
+		trigger_event = { id = dw_panel.28 }
 	}
 }
 
@@ -177,7 +378,7 @@ dw_spawn_UKR_single = {
 		NOT = { exists = c:UKR }
 	}
 	effect = {
-		trigger_event = { id = dw_panel.14 }
+		trigger_event = { id = dw_panel.29 }
 	}
 }
 
@@ -190,7 +391,7 @@ dw_spawn_CHI_single = {
 		NOT = { exists = c:CHI }
 	}
 	effect = {
-		trigger_event = { id = dw_panel.15 }
+		trigger_event = { id = dw_panel.30 }
 	}
 }
 
@@ -203,7 +404,7 @@ dw_spawn_PER_single = {
 		NOT = { exists = c:PER }
 	}
 	effect = {
-		trigger_event = { id = dw_panel.16 }
+		trigger_event = { id = dw_panel.31 }
 	}
 }
 
@@ -216,7 +417,7 @@ dw_spawn_MUG_single = {
 		NOT = { exists = c:MUG }
 	}
 	effect = {
-		trigger_event = { id = dw_panel.17 }
+		trigger_event = { id = dw_panel.32 }
 	}
 }
 
@@ -229,6 +430,6 @@ dw_spawn_SIA_single = {
 		NOT = { exists = c:SIA }
 	}
 	effect = {
-		trigger_event = { id = dw_panel.18 }
+		trigger_event = { id = dw_panel.33 }
 	}
 }

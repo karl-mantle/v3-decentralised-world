@@ -258,7 +258,8 @@ KINDS = {
 #                                then country_formation, then its cultures' homelands)
 #       "states":   [...]        whole state regions
 #       "provinces": [...]       single provinces ("x1A2B3C")
-#       "sections": {state: culture}   that culture's section of a split state (state_splits.py)
+#       "sections": {state: culture}   that culture's section of a split state (state_splits.py),
+#                                or {state: [culture, ...]} for several sections
 #       "exclude_states": [...], "exclude_provinces": [...]
 #                Singles get one province instead: their own 1836 province in their capital state,
 #                city hub first (or "province": "x1A2B3C").
@@ -271,6 +272,7 @@ KINDS = {
 #   "capital_state": optional; defaults to the tag's vanilla capital if that is in its territory,
 #                otherwise its state with the most provinces. It spawns on that state's city hub
 #                (or its first hub or province in its territory).
+#   "capital_province": optional, a province of its capital state to spawn on instead (Venice, not Verona)
 # It gets its kind's technology, these laws, Frontier Colonisation, the Frontier Charter, an admin
 # building (if its kind has Bureaucracy) and claims on its capital and homelands.
 POTENTIAL_NATIONS = [
@@ -406,6 +408,304 @@ POTENTIAL_NATIONS = [
          "law_poor_laws",                     # welfare
          "law_parliamentary_republic",        # governance_principles
      ]},
+    {"id": "RHN_1806", "tag": "RHN", "name": "Confederation of the Rhine", "subtitle": "Rheinbund, 1806",
+     "description": "Napoleon's league of German princes, founded in 1806 under his protection, ended the Holy Roman Empire. At its height it bound every German state outside Austria, Prussia and Holstein to France, from Westphalia and Saxony to a Bavaria that held the Tyrol, while France annexed the left bank of the Rhine.",
+     "flag": "RHN", "overlord": "FRA", "subject_type": "puppet",
+     "kind": "recognised",
+     "territory": {"states": ["STATE_HESSE", "STATE_SAXONY", "STATE_ANHALT", "STATE_FRANCONIA", "STATE_BAVARIA",
+                              "STATE_BRUNSWICK", "STATE_HANNOVER", "STATE_BADEN", "STATE_WURTTEMBERG", "STATE_RUHR",
+                              "STATE_WESTPHALIA", "STATE_ELBE", "STATE_MECKLENBURG", "STATE_TYROL", "STATE_SOUTH_TYROL"]},
+     "laws": [
+         "law_mass_conscription",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_secret_police",                 # internal_security
+         "law_guild_system",                  # labour_associations
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_dedicated_police",              # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
+    {"id": "CAU_1918", "tag": "CAU", "name": "Transcaucasia", "subtitle": "Transcaucasian Democratic Federative Republic, 1918",
+     "description": "When Russia left the war, the Seim at Tiflis declared Georgia, Armenia and Azerbaijan one federal republic in April 1918, led by Georgian Mensheviks. It claimed all of Russian Transcaucasia, Baku and Kars included, but the Ottoman advance broke it into its three nations after barely a month.",
+     "flag": "CAU",
+     "kind": "recognised", "territory": {"releasable": "CAU"},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_total_separation",              # church_and_state
+         "law_multicultural",                 # citizenship
+         "law_universal_suffrage",            # distribution_of_power
+         "law_interventionism",               # economic_system
+         "law_public_schools",                # education_system
+         "law_charitable_health_system",      # health_system
+         "law_national_guard",                # internal_security
+         "law_peasant_proprietorship",        # land_reform
+         "law_dedicated_police",              # policing
+         "law_proportional_taxation",         # taxation
+         "law_protectionism",                 # trade_policy
+         "law_restricted_child_labor",        # childrens_rights
+         "law_protected_speech",              # free_speech
+         "law_regulatory_bodies",             # labor_rights
+         "law_right_to_associate",            # labour_associations
+         "law_migration_controls",            # migration
+         "law_womens_suffrage",               # rights_of_women
+         "law_slavery_banned",                # slavery
+         "law_poor_laws",                     # welfare
+         "law_parliamentary_republic",        # governance_principles
+     ]},
+    {"id": "AFS_CONGO", "tag": "AFS", "name": "Congo Free State", "subtitle": "Leopold II's Free State, 1885",
+     "description": "The Berlin Conference recognised the Congo basin as the personal domain of Leopold II of the Belgians, a free-trade state in name. His Force Publique and the concession companies wrung rubber and ivory from its people by forced labour and mutilation, until an international outcry made Belgium annex it in 1908.",
+     "flag": "AFS", "kind": "recognised", "capital_state": "STATE_BAS_CONGO",
+     "overlord": "BEL", "subject_type": "personal_union",     # Leopold was king of both, as in vanilla's event
+     "territory": {"states": ["STATE_BAS_CONGO", "STATE_KASAI", "STATE_EQUATEUR", "STATE_CONGO_ORIENTALE", "STATE_KATANGA"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_interventionism",               # economic_system
+         "law_religious_schools",             # education_system
+         "law_outlawed_dissent",              # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_no_workers_rights",             # labor_rights
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_debt_slavery",                  # slavery
+         "law_per_capita_based_taxation",     # taxation
+         "law_free_trade",                    # trade_policy
+     ]},
+    {"id": "BIC_RAJ", "tag": "BIC", "name": "British Raj", "subtitle": "Indian Empire, 1858",
+     "description": "After the Rebellion of 1857 the Crown took India from the Company and ruled it through a Viceroy, directly or through the princely states. At its height it stretched from Baluchistan and the Khyber to Upper Burma, annexed in 1886.",
+     "flag": "BIC", "overlord": "GBR", "subject_type": "colony",
+     "kind": "recognised",
+     "territory": {"states": ["STATE_GUJARAT", "STATE_SINDH", "STATE_CENTRAL_PROVINCES", "STATE_AWADH", "STATE_MALWA",
+                              "STATE_AGRA", "STATE_BUNDELKHAND", "STATE_BIHAR", "STATE_EAST_BENGAL", "STATE_WEST_BENGAL",
+                              "STATE_ASSAM", "STATE_ORISSA", "STATE_PUNJAB", "STATE_HILL_PUNJAB", "STATE_DELHI",
+                              "STATE_RAJPUTANA", "STATE_CIRCARS", "STATE_MYSORE", "STATE_TRAVANCORE", "STATE_MADRAS",
+                              "STATE_HYDERABAD", "STATE_KURNOOL", "STATE_BOMBAY", "STATE_KASHMIR", "STATE_PASHTUNISTAN",
+                              "STATE_BALUCHISTAN", "STATE_QUETTA", "STATE_ARAKAN", "STATE_PEGU", "STATE_MANDALAY",
+                              "STATE_KACHIN", "STATE_SHAN_STATES"],
+                   "sections": {"STATE_TENASSERIM": ["mon", "karen", "burmese"]}},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_laissez_faire",                 # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_no_migration_controls",         # migration
+         "law_dedicated_police",              # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_free_trade",                    # trade_policy
+     ]},
+    {"id": "BIC_EIC", "tag": "BIC", "name": "East India Company", "subtitle": "Company rule, 1857",
+     "description": "A trading company with its own army and civil service, the Honourable East India Company ruled most of the subcontinent for the Crown by 1857, directly or through allied princes, from Sindh and the Punjab to Lower Burma. The Rebellion of that year ended its rule.",
+     "flag": "BIC", "overlord": "GBR", "subject_type": "chartered_company",
+     "kind": "recognised",
+     "territory": {"states": ["STATE_GUJARAT", "STATE_SINDH", "STATE_CENTRAL_PROVINCES", "STATE_AWADH", "STATE_MALWA",
+                              "STATE_AGRA", "STATE_BUNDELKHAND", "STATE_BIHAR", "STATE_EAST_BENGAL", "STATE_WEST_BENGAL",
+                              "STATE_ASSAM", "STATE_ORISSA", "STATE_PUNJAB", "STATE_HILL_PUNJAB", "STATE_DELHI",
+                              "STATE_RAJPUTANA", "STATE_CIRCARS", "STATE_MYSORE", "STATE_TRAVANCORE", "STATE_MADRAS",
+                              "STATE_HYDERABAD", "STATE_KURNOOL", "STATE_BOMBAY", "STATE_KASHMIR", "STATE_PASHTUNISTAN",
+                              "STATE_ARAKAN", "STATE_PEGU"],
+                   "sections": {"STATE_TENASSERIM": ["mon", "karen", "burmese"]}},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_interventionism",               # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "BIC_BENGAL", "tag": "BIC", "name": "Bengal Free State", "subtitle": "Independent British Bengal",
+     "description": "If Indian nationalists ever broke Company rule, the British of Calcutta might hold on to Bengal alone: an independent free state of merchants and planters over Bengal, Bihar, Assam and Arakan, cut loose from London.",
+     "flag": "BIC", "variables": ["bengal_free_state"],
+     "kind": "recognised",
+     "territory": {"states": ["STATE_WEST_BENGAL", "STATE_EAST_BENGAL", "STATE_BIHAR", "STATE_ASSAM", "STATE_ARAKAN"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_wealth_voting",                 # distribution_of_power
+         "law_laissez_faire",                 # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_parliamentary_republic",        # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_dedicated_police",              # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_free_trade",                    # trade_policy
+     ]},
+    {"id": "BNT_VOIVODESHIP", "tag": "BNT", "name": "Serbian Voivodship", "subtitle": "Voivodeship of Serbia and Banat of Temeschwar, 1849",
+     "description": "Proclaimed by the Serbs of southern Hungary in the revolution of 1848, the Voivodeship was made an Austrian crown land in 1849, ruled from Temeschwar over the Banat, the Batschka and Srem, until Vienna gave it back to Hungary in 1860.",
+     "flag": "BNT", "variables": ["serbian_voivoideship_var"], "overlord": "AUS", "subject_type": "crown_land",
+     "kind": "recognised", "capital_state": "STATE_BANAT",
+     "territory": {"states": ["STATE_BANAT", "STATE_DELVIDEK"], "sections": {"STATE_SLAVONIA": "serb"}},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_cultural_exclusion",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_interventionism",               # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_dedicated_police",              # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
+    {"id": "CAM_KHMER", "tag": "CAM", "name": "Khmer Empire", "subtitle": "Angkor, c. 1200",
+     "description": "From Angkor the god-kings of the Khmer ruled the Mekong and the Chao Phraya, building the greatest temples of Southeast Asia. Under Jayavarman VII, around 1200, the empire reached from the Mekong delta across the Khorat plateau and Laos to the plains of central Siam.",
+     "flag": "CAM", "kind": "recognised",
+     "territory": {"states": ["STATE_CAMBODIA", "STATE_MEKONG", "STATE_NAKHON_RATCHASIMA", "STATE_BANGKOK", "STATE_LAOS"]},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_legacy_slavery",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "SIC_REPUBLIC", "tag": "SIC", "name": "Sicily", "subtitle": "Sicilian Revolution, 1848",
+     "description": "Palermo rose against the Bourbons in January 1848, the first of that year's revolutions. The island restored its own parliament and national guard and declared the Bourbon king deposed, until Neapolitan troops retook it in 1849.",
+     "flag": "SIC_republic", "kind": "recognised",
+     "territory": {"states": ["STATE_SICILY"]},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_landed_voting",                 # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_right_of_assembly",             # free_speech
+         "law_parliamentary_republic",        # governance_principles
+         "law_national_guard",                # internal_security
+         "law_latifundias",                   # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
+    {"id": "SIC_TWO_SICILIES", "tag": "SIC", "name": "Two Sicilies", "subtitle": "Kingdom of the Two Sicilies, 1816",
+     "description": "The Bourbons of Naples joined their two crowns in 1816, ruling all of southern Italy and Sicily from Naples, the largest city in Italy. Reactionary and wary of reform, the kingdom fell to Garibaldi's Thousand in 1860.",
+     "flag": "SIC", "kind": "recognised",
+     "territory": {"states": ["STATE_SICILY", "STATE_CAMPANIA", "STATE_ABRUZZO", "STATE_CALABRIA", "STATE_APULIA"]},
+     "laws": [                                # vanilla's 1836 Two Sicilies (reactionary politics)
+         "law_professional_army",             # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_workers_rights",             # labor_rights
+         "law_guild_system",                  # labour_associations
+         "law_latifundias",                   # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "VEN_REPUBLIC", "tag": "VEN", "name": "Most Serene Republic of Venice", "subtitle": "Serenissima, c. 1500",
+     "description": "Ruled by its Doge, Great Council and the feared Council of Ten, Venice was the great sea power of the Mediterranean. Around 1500 it held the Terraferma from Friuli to Bergamo and Brescia, and a Stato da Mar of Istria, Dalmatia, the Ionian Islands, Crete and Cyprus.",
+     "flag": "VEN", "kind": "recognised", "capital_province": "xB001A0",
+     "territory": {"states": ["STATE_VENETIA", "STATE_DALMATIA", "STATE_IONIAN_ISLANDS", "STATE_CRETE", "STATE_CYPRUS"],
+                   "provinces": ["x867A90", "x4713EE", "x9AC196"],     # Brescia, Bergamo, Valcamonica
+                   "sections": {"STATE_ISTRIA": "north_italian"}},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_cultural_exclusion",            # citizenship
+         "law_oligarchy",                     # distribution_of_power
+         "law_interventionism",               # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_parliamentary_republic",        # governance_principles
+         "law_secret_police",                 # internal_security
+         "law_professional_navy",             # navy_model
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "HBC_COMPANY", "tag": "HBC", "name": "Hudson’s Bay Company", "subtitle": "Rupert's Land and the Columbia District, 1821",
+     "description": "Chartered in 1670 over every river draining into Hudson Bay, the Company absorbed its rival North West Company in 1821 and ran the fur trade from Labrador to the Pacific, Oregon included, under the British crown, until it sold Rupert's Land to Canada in 1870.",
+     "flag": "HBC", "overlord": "GBR", "subject_type": "chartered_company",
+     "kind": "recognised",
+     "territory": {"vanilla_1836": "HBC", "states": ["STATE_WASHINGTON", "STATE_OREGON", "STATE_IDAHO"]},
+     "laws": [
+         "law_national_militia",              # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_cultural_exclusion",            # citizenship
+         "law_oligarchy",                     # distribution_of_power
+         "law_interventionism",               # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_per_capita_based_taxation",     # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
     # ---- unrecognised
     {"id": "AZB_SHIRVAN", "tag": "AZB", "name": "Shirvan", "subtitle": "Realm of the Shirvanshahs",
      "flag": "AZB_shirvan",
@@ -471,6 +771,76 @@ POTENTIAL_NATIONS = [
          "law_debt_slavery",                  # slavery
          "law_chiefs_distribute_aid",         # welfare
          "law_chiefdom",                      # governance_principles
+     ]},
+    {"id": "TPG_1853", "tag": "TPG", "name": "Heavenly Kingdom", "subtitle": "Taiping Heavenly Kingdom, 1853",
+     "description": "Hong Xiuquan, who believed himself the younger brother of Jesus, raised the God Worshippers in Guangxi in 1851 and made Nanjing his Heavenly Capital in 1853. At its height his kingdom held the rich lower Yangtze from Jiangxi to the sea, until the Qing retook Nanjing in 1864 after the deadliest civil war of the century.",
+     "flag": "TPG",
+     "kind": "unrecognised",
+     "territory": {"states": ["STATE_NANJING", "STATE_SUZHOU", "STATE_ZHEJIANG", "STATE_SOUTHERN_ANHUI", "STATE_JIANGXI"]},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_outlawed_dissent",              # free_speech
+         "law_theocracy",                     # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_no_workers_rights",             # labor_rights
+         "law_peasant_proprietorship",        # land_reform
+         "law_no_migration_controls",         # migration
+         "law_local_police",                  # policing
+         "law_women_own_property",            # rights_of_women
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
+    {"id": "SAK_SUMATRA", "tag": "SAK", "name": "Sumatra", "subtitle": "The island united under Siak",
+     "description": "Siak Sri Indrapura, the strongest Malay sultanate of Sumatra's east coast in the 18th century, held sway over the pepper and tin trade of the Straits. Here it unites the whole island, from Aceh to Lampung, under one sultan.",
+     "flag": "SAK", "kind": "unrecognised",
+     "territory": {"states": ["STATE_ACEH", "STATE_NORTH_SUMATRA", "STATE_SOUTH_SUMATRA"]},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_debt_slavery",                  # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "KLT_KALIMANTAN", "tag": "KLT", "name": "Kalimantan", "subtitle": "The sultanates of Borneo united",
+     "description": "Borneo's coast was shared by Malay sultanates, Brunei, Sambas, Pontianak, Banjar and Kutai, trading with the Dayak peoples of the forest interior. Here one sultan rules the whole island.",
+     "kind": "unrecognised", "territory": {"releasable": "KLT"},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_debt_slavery",                  # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
      ]},
 ]
 

@@ -961,9 +961,10 @@ def territory(v):
     for s in spec.get("states", []):
         assert s in regions, "%s: no state %s" % (v["id"], s)
         provs += regions[s]["provinces"]
-    for s, cu in spec.get("sections", {}).items():     # a culture's section of a split state
-        assert cu in ds_sections.get(s, {}), "%s: %s has no %s section" % (v["id"], s, cu)
-        provs += ds_sections[s][cu]
+    for s, cus in spec.get("sections", {}).items():    # cultures' sections of a split state
+        for cu in ([cus] if isinstance(cus, str) else cus):
+            assert cu in ds_sections.get(s, {}), "%s: %s has no %s section" % (v["id"], s, cu)
+            provs += ds_sections[s][cu]
     provs += [norm(p) for p in spec.get("provinces", [])]
     drop = set(norm(p) for p in spec.get("exclude_provinces", []))
     drop |= set(p for s in spec.get("exclude_states", []) for p in regions[s]["provinces"])
@@ -999,6 +1000,9 @@ for group, entries in (("potential", POTENTIAL_NATIONS), ("single", SINGLES)):
             assert not v.get("capital_state"), "%s: capital_state %s is outside its territory" % (vid, cap)
             cap = max(by_state, key=lambda s: len(by_state[s]))
         cap_p = next(p for p in regions[cap]["hubs"] + by_state[cap] if p in by_state[cap])
+        if v.get("capital_province"):           # e.g. Venice instead of its state's city hub, Verona
+            cap_p = norm(v["capital_province"])
+            assert cap_p in by_state[cap], "%s: capital_province is not in its capital state" % vid
         cults = defs[tag]["cultures"]
         rel = defs[tag]["religion"] or (culture_religion.get(cults[0]) if cults else None)
         pop = sum(sum(state_culture_pops[s].values()) * len(ps) / len(regions[s]["provinces"])
@@ -1288,7 +1292,7 @@ for vid, e in panel_rows.items():
            concept("concept_state", "States"), len(e["by_state"]),
            concept("concept_province", "Provinces"), len(e["provs"]),
            ("\\n\\n#r Needs $%s$ on the map#!, and becomes its %s." % (
-               e["v"]["overlord"], concept("concept_subject", e["v"].get("subject_type", "protectorate"))))
+               e["v"]["overlord"], concept("concept_subject", e["v"].get("subject_type", "protectorate").replace("_", " "))))
            if e["v"].get("overlord") else ""),
     ]
 

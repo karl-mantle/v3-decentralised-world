@@ -1,7 +1,7 @@
 Decentralised World - generation report
 
 Decentralised tags (one per majority culture): 299 (DS01 .. DS301), covering 676 states
-Placed from the spawn panel: 8 potential nations, 10 singles
+Placed from the spawn panel: 23 potential nations, 10 singles
 
 Spawn panel rows (id, tab, tag, kind, capital, capital province, states, provinces, ~pops, claims):
   GER_RELEASE    rec    GER  recognised   STATE_BRANDENBURG        xF8D457   31 states  293 provinces  41.8M  31 claims
@@ -9,9 +9,24 @@ Spawn panel rows (id, tab, tag, kind, capital, capital province, states, provinc
   AZB_COMMUNE    rec    AZB  recognised   STATE_AZERBAIJAN         x6EB08E    1 states   11 provinces  285k  5 claims
   AZB_CENTROCASPIAN rec    AZB  recognised   STATE_AZERBAIJAN         x6EB08E    1 states    2 provinces  52k  5 claims
   AZB_ADR        rec    AZB  recognised   STATE_AZERBAIJAN         x6EB08E    3 states   24 provinces  618k  5 claims
+  RHN_1806       rec    RHN  recognised   STATE_HESSE              x11C0A0   15 states  126 provinces  19.1M  14 claims
+  CAU_1918       rec    CAU  recognised   STATE_GREATER_CAUCASUS   x3537D5    5 states   55 provinces  2.4M  5 claims
+  AFS_CONGO      rec    AFS  recognised   STATE_BAS_CONGO          xF4AA39    5 states  435 provinces  5.2M  4 claims
+  BIC_RAJ        rec    BIC  recognised   STATE_WEST_BENGAL        x89538D   33 states 1033 provinces  173.6M  10 claims
+  BIC_EIC        rec    BIC  recognised   STATE_WEST_BENGAL        x89538D   28 states  853 provinces  169.4M  10 claims
+  BIC_BENGAL     rec    BIC  recognised   STATE_WEST_BENGAL        x89538D    5 states  135 provinces  53.9M  10 claims
+  BNT_VOIVODESHIP rec    BNT  recognised   STATE_BANAT              x90E021    3 states   17 provinces  2.1M  22 claims
+  CAM_KHMER      rec    CAM  recognised   STATE_CAMBODIA           xD45279    5 states  168 provinces  6.4M  2 claims
+  SIC_REPUBLIC   rec    SIC  recognised   STATE_SICILY             xF0AF66    1 states    7 provinces  1.6M  8 claims
+  SIC_TWO_SICILIES rec    SIC  recognised   STATE_CAMPANIA           x214415    5 states   29 provinces  7.0M  8 claims
+  VEN_REPUBLIC   rec    VEN  recognised   STATE_VENETIA            xB001A0    7 states   25 provinces  3.9M  9 claims
+  HBC_COMPANY    rec    HBC  recognised   STATE_MANITOBA           xED0D09   12 states 3738 provinces  1.1M  10 claims
   AZB_SHIRVAN    unrec  AZB  unrecognised STATE_AZERBAIJAN         x6EB08E    1 states   11 provinces  285k  5 claims
   MSH_ROZVI      unrec  MSH  unrecognised STATE_ZAMBEZI            x2A4E0D    1 states   80 provinces  424k  3 claims
   MSH_1836       unrec  MSH  unrecognised STATE_ZAMBEZI            x24BDE2    1 states   60 provinces  318k  3 claims
+  TPG_1853       unrec  TPG  unrecognised STATE_NANJING            x8111D0    5 states   95 provinces  85.3M  28 claims
+  SAK_SUMATRA    unrec  SAK  unrecognised STATE_NORTH_SUMATRA      xAE71B4    3 states   88 provinces  1.4M  3 claims
+  KLT_KALIMANTAN unrec  KLT  unrecognised STATE_WEST_BORNEO        xFFE074    3 states  140 provinces  1.1M  3 claims
   GBR_single     single GBR  recognised   STATE_HOME_COUNTIES      x7543C8    1 states    1 provinces  312k  11 claims
   USA_single     single USA  recognised   STATE_DISTRICT_OF_COLUMBIA x700080    1 states    1 provinces  61k  33 claims
   NET_single     single NET  recognised   STATE_HOLLAND            x777732    1 states    1 provinces  310k  3 claims

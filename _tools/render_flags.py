@@ -127,6 +127,7 @@ def rgb(c):
     if isinstance(c, str):
         c = named.get(c, ("color", "rgb", [1, 0, 1]))       # unknown names show as magenta
     _, kind, v = c
+    v = [float(x) for x in v]                                # some named colours parse as text
     if kind == "hsv360":
         r = colorsys.hsv_to_rgb(v[0] / 360.0, min(v[1] / 100.0, 1), min(v[2] / 100.0, 1))
     elif kind == "hsv":

@@ -731,6 +731,1758 @@ types dw_spawn_panel_types {
 		}
 	}
 
+	type dw_row_RHN_1806 = widget {
+		size = { 530 56 }
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[Not(GetMetaPlayer.IsObserver)]"
+			enabled = "[GetScriptedGui('dw_spawn_RHN_1806').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[GetScriptedGui('dw_spawn_RHN_1806').Execute( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			tooltipwidget = {
+				dw_tooltip_RHN_1806 = {}
+			}
+		}
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
+			enabled = "[GetScriptedGui('dw_spawn_RHN_1806').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.6 DS01;event dw_panel.6 DS02;event dw_panel.6 DS03;event dw_panel.6 DS04;event dw_panel.6 DS05')]"
+			tooltipwidget = {
+				dw_tooltip_RHN_1806 = {}
+			}
+		}
+		widget = {
+			position = { 10 0 }
+			parentanchor = vcenter
+			size = { 57 38 }
+			alwaystransparent = yes
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/dw_flags/RHN_1806.dds"
+				using = flag_overlay
+				alwaystransparent = yes
+			}
+			button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 74 55 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+		}
+		textbox = {
+			position = { 80 6 }
+			size = { 360 24 }
+			align = nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			text = "dw_pn_RHN_1806"
+		}
+		textbox = {
+			position = { 80 29 }
+			size = { 360 20 }
+			align = nobaseline
+			elide = right
+			default_format = "#weak"
+			alwaystransparent = yes
+			text = "dw_pn_RHN_1806_sub"
+		}
+		textbox = {
+			position = { -12 6 }
+			parentanchor = right
+			size = { 80 24 }
+			align = right|nobaseline
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			raw_text = "15"
+			tooltip = "DW_STATES_TT"
+		}
+		widget = {
+			position = { -12 29 }
+			parentanchor = right
+			size = { 80 20 }
+			visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+			alwaystransparent = yes
+			textbox = {
+				size = { 100% 100% }
+				align = right|nobaseline
+				alwaystransparent = yes
+				visible = "[Not(GetScriptedGui('dw_spawn_RHN_1806').IsShown( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End ))]"
+				text = "DW_STATUS_ON_MAP"
+			}
+		}
+	}
+
+	type dw_tooltip_RHN_1806 = FancyTooltipWidgetType {
+		blockoverride "name" {
+			text = "dw_pn_RHN_1806"
+		}
+		blockoverride "type" {
+			text = "dw_pn_RHN_1806_tag"
+		}
+		blockoverride "color" {
+			color = { 0.302 0.647 0.502 1 }
+		}
+		blockoverride "icon_background_texture" {}
+		blockoverride "icon_frame" {}
+		blockoverride "tooltip_icon_position" {
+			position = { 11 3 }
+		}
+		blockoverride "header_text_margin_left" {
+			margin_left = 72
+		}
+		blockoverride "replace_icon" {
+			icon = {
+				size = { 48 32 }
+				parentanchor = center
+				texture = "gfx/interface/dw_flags/RHN_1806.dds"
+				using = flag_overlay
+				button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 62 46 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+			}
+		}
+		blockoverride "tooltip_content_before" {}
+		blockoverride "text" {
+			text = "dw_pn_RHN_1806_tt"
+		}
+		blockoverride "tooltip_content_after" {
+			tooltip_divider = {}
+			textbox = {
+				autoresize = yes
+				align = left|nobaseline
+				using = fontsize_large
+				default_format = "#bold"
+				text = "dw_pn_RHN_1806_sub"
+			}
+			textbox = {
+				autoresize = yes
+				multiline = yes
+				maximumsize = { 400 -1 }
+				margin_top = 4
+				align = left|nobaseline
+				text = "dw_pn_RHN_1806_desc"
+			}
+		}
+	}
+
+	type dw_row_CAU_1918 = widget {
+		size = { 530 56 }
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[Not(GetMetaPlayer.IsObserver)]"
+			enabled = "[GetScriptedGui('dw_spawn_CAU_1918').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[GetScriptedGui('dw_spawn_CAU_1918').Execute( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			tooltipwidget = {
+				dw_tooltip_CAU_1918 = {}
+			}
+		}
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
+			enabled = "[GetScriptedGui('dw_spawn_CAU_1918').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.7 DS01;event dw_panel.7 DS02;event dw_panel.7 DS03;event dw_panel.7 DS04;event dw_panel.7 DS05')]"
+			tooltipwidget = {
+				dw_tooltip_CAU_1918 = {}
+			}
+		}
+		widget = {
+			position = { 10 0 }
+			parentanchor = vcenter
+			size = { 57 38 }
+			alwaystransparent = yes
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/dw_flags/CAU_1918.dds"
+				using = flag_overlay
+				alwaystransparent = yes
+			}
+			button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 74 55 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+		}
+		textbox = {
+			position = { 80 6 }
+			size = { 360 24 }
+			align = nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			text = "dw_pn_CAU_1918"
+		}
+		textbox = {
+			position = { 80 29 }
+			size = { 360 20 }
+			align = nobaseline
+			elide = right
+			default_format = "#weak"
+			alwaystransparent = yes
+			text = "dw_pn_CAU_1918_sub"
+		}
+		textbox = {
+			position = { -12 6 }
+			parentanchor = right
+			size = { 80 24 }
+			align = right|nobaseline
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			raw_text = "5"
+			tooltip = "DW_STATES_TT"
+		}
+		widget = {
+			position = { -12 29 }
+			parentanchor = right
+			size = { 80 20 }
+			visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+			alwaystransparent = yes
+			textbox = {
+				size = { 100% 100% }
+				align = right|nobaseline
+				alwaystransparent = yes
+				visible = "[Not(GetScriptedGui('dw_spawn_CAU_1918').IsShown( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End ))]"
+				text = "DW_STATUS_ON_MAP"
+			}
+		}
+	}
+
+	type dw_tooltip_CAU_1918 = FancyTooltipWidgetType {
+		blockoverride "name" {
+			text = "dw_pn_CAU_1918"
+		}
+		blockoverride "type" {
+			text = "dw_pn_CAU_1918_tag"
+		}
+		blockoverride "color" {
+			color = { 0.784 0.392 0.216 1 }
+		}
+		blockoverride "icon_background_texture" {}
+		blockoverride "icon_frame" {}
+		blockoverride "tooltip_icon_position" {
+			position = { 11 3 }
+		}
+		blockoverride "header_text_margin_left" {
+			margin_left = 72
+		}
+		blockoverride "replace_icon" {
+			icon = {
+				size = { 48 32 }
+				parentanchor = center
+				texture = "gfx/interface/dw_flags/CAU_1918.dds"
+				using = flag_overlay
+				button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 62 46 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+			}
+		}
+		blockoverride "tooltip_content_before" {}
+		blockoverride "text" {
+			text = "dw_pn_CAU_1918_tt"
+		}
+		blockoverride "tooltip_content_after" {
+			tooltip_divider = {}
+			textbox = {
+				autoresize = yes
+				align = left|nobaseline
+				using = fontsize_large
+				default_format = "#bold"
+				text = "dw_pn_CAU_1918_sub"
+			}
+			textbox = {
+				autoresize = yes
+				multiline = yes
+				maximumsize = { 400 -1 }
+				margin_top = 4
+				align = left|nobaseline
+				text = "dw_pn_CAU_1918_desc"
+			}
+		}
+	}
+
+	type dw_row_AFS_CONGO = widget {
+		size = { 530 56 }
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[Not(GetMetaPlayer.IsObserver)]"
+			enabled = "[GetScriptedGui('dw_spawn_AFS_CONGO').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[GetScriptedGui('dw_spawn_AFS_CONGO').Execute( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			tooltipwidget = {
+				dw_tooltip_AFS_CONGO = {}
+			}
+		}
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
+			enabled = "[GetScriptedGui('dw_spawn_AFS_CONGO').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.8 DS01;event dw_panel.8 DS02;event dw_panel.8 DS03;event dw_panel.8 DS04;event dw_panel.8 DS05')]"
+			tooltipwidget = {
+				dw_tooltip_AFS_CONGO = {}
+			}
+		}
+		widget = {
+			position = { 10 0 }
+			parentanchor = vcenter
+			size = { 57 38 }
+			alwaystransparent = yes
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/dw_flags/AFS_CONGO.dds"
+				using = flag_overlay
+				alwaystransparent = yes
+			}
+			button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 74 55 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+		}
+		textbox = {
+			position = { 80 6 }
+			size = { 360 24 }
+			align = nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			text = "dw_pn_AFS_CONGO"
+		}
+		textbox = {
+			position = { 80 29 }
+			size = { 360 20 }
+			align = nobaseline
+			elide = right
+			default_format = "#weak"
+			alwaystransparent = yes
+			text = "dw_pn_AFS_CONGO_sub"
+		}
+		textbox = {
+			position = { -12 6 }
+			parentanchor = right
+			size = { 80 24 }
+			align = right|nobaseline
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			raw_text = "5"
+			tooltip = "DW_STATES_TT"
+		}
+		widget = {
+			position = { -12 29 }
+			parentanchor = right
+			size = { 80 20 }
+			visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+			alwaystransparent = yes
+			textbox = {
+				size = { 100% 100% }
+				align = right|nobaseline
+				alwaystransparent = yes
+				visible = "[Not(GetScriptedGui('dw_spawn_AFS_CONGO').IsShown( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End ))]"
+				text = "DW_STATUS_ON_MAP"
+			}
+		}
+	}
+
+	type dw_tooltip_AFS_CONGO = FancyTooltipWidgetType {
+		blockoverride "name" {
+			text = "dw_pn_AFS_CONGO"
+		}
+		blockoverride "type" {
+			text = "dw_pn_AFS_CONGO_tag"
+		}
+		blockoverride "color" {
+			color = { 0.510 0.090 0.184 1 }
+		}
+		blockoverride "icon_background_texture" {}
+		blockoverride "icon_frame" {}
+		blockoverride "tooltip_icon_position" {
+			position = { 11 3 }
+		}
+		blockoverride "header_text_margin_left" {
+			margin_left = 72
+		}
+		blockoverride "replace_icon" {
+			icon = {
+				size = { 48 32 }
+				parentanchor = center
+				texture = "gfx/interface/dw_flags/AFS_CONGO.dds"
+				using = flag_overlay
+				button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 62 46 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+			}
+		}
+		blockoverride "tooltip_content_before" {}
+		blockoverride "text" {
+			text = "dw_pn_AFS_CONGO_tt"
+		}
+		blockoverride "tooltip_content_after" {
+			tooltip_divider = {}
+			textbox = {
+				autoresize = yes
+				align = left|nobaseline
+				using = fontsize_large
+				default_format = "#bold"
+				text = "dw_pn_AFS_CONGO_sub"
+			}
+			textbox = {
+				autoresize = yes
+				multiline = yes
+				maximumsize = { 400 -1 }
+				margin_top = 4
+				align = left|nobaseline
+				text = "dw_pn_AFS_CONGO_desc"
+			}
+		}
+	}
+
+	type dw_row_BIC_RAJ = widget {
+		size = { 530 56 }
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[Not(GetMetaPlayer.IsObserver)]"
+			enabled = "[GetScriptedGui('dw_spawn_BIC_RAJ').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[GetScriptedGui('dw_spawn_BIC_RAJ').Execute( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			tooltipwidget = {
+				dw_tooltip_BIC_RAJ = {}
+			}
+		}
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
+			enabled = "[GetScriptedGui('dw_spawn_BIC_RAJ').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.9 DS01;event dw_panel.9 DS02;event dw_panel.9 DS03;event dw_panel.9 DS04;event dw_panel.9 DS05')]"
+			tooltipwidget = {
+				dw_tooltip_BIC_RAJ = {}
+			}
+		}
+		widget = {
+			position = { 10 0 }
+			parentanchor = vcenter
+			size = { 57 38 }
+			alwaystransparent = yes
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/dw_flags/BIC_RAJ.dds"
+				using = flag_overlay
+				alwaystransparent = yes
+			}
+			button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 74 55 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+		}
+		textbox = {
+			position = { 80 6 }
+			size = { 360 24 }
+			align = nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			text = "dw_pn_BIC_RAJ"
+		}
+		textbox = {
+			position = { 80 29 }
+			size = { 360 20 }
+			align = nobaseline
+			elide = right
+			default_format = "#weak"
+			alwaystransparent = yes
+			text = "dw_pn_BIC_RAJ_sub"
+		}
+		textbox = {
+			position = { -12 6 }
+			parentanchor = right
+			size = { 80 24 }
+			align = right|nobaseline
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			raw_text = "33"
+			tooltip = "DW_STATES_TT"
+		}
+		widget = {
+			position = { -12 29 }
+			parentanchor = right
+			size = { 80 20 }
+			visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+			alwaystransparent = yes
+			textbox = {
+				size = { 100% 100% }
+				align = right|nobaseline
+				alwaystransparent = yes
+				visible = "[Not(GetScriptedGui('dw_spawn_BIC_RAJ').IsShown( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End ))]"
+				text = "DW_STATUS_ON_MAP"
+			}
+		}
+	}
+
+	type dw_tooltip_BIC_RAJ = FancyTooltipWidgetType {
+		blockoverride "name" {
+			text = "dw_pn_BIC_RAJ"
+		}
+		blockoverride "type" {
+			text = "dw_pn_BIC_RAJ_tag"
+		}
+		blockoverride "color" {
+			color = { 0.737 0.443 0.239 1 }
+		}
+		blockoverride "icon_background_texture" {}
+		blockoverride "icon_frame" {}
+		blockoverride "tooltip_icon_position" {
+			position = { 11 3 }
+		}
+		blockoverride "header_text_margin_left" {
+			margin_left = 72
+		}
+		blockoverride "replace_icon" {
+			icon = {
+				size = { 48 32 }
+				parentanchor = center
+				texture = "gfx/interface/dw_flags/BIC_RAJ.dds"
+				using = flag_overlay
+				button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 62 46 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+			}
+		}
+		blockoverride "tooltip_content_before" {}
+		blockoverride "text" {
+			text = "dw_pn_BIC_RAJ_tt"
+		}
+		blockoverride "tooltip_content_after" {
+			tooltip_divider = {}
+			textbox = {
+				autoresize = yes
+				align = left|nobaseline
+				using = fontsize_large
+				default_format = "#bold"
+				text = "dw_pn_BIC_RAJ_sub"
+			}
+			textbox = {
+				autoresize = yes
+				multiline = yes
+				maximumsize = { 400 -1 }
+				margin_top = 4
+				align = left|nobaseline
+				text = "dw_pn_BIC_RAJ_desc"
+			}
+		}
+	}
+
+	type dw_row_BIC_EIC = widget {
+		size = { 530 56 }
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[Not(GetMetaPlayer.IsObserver)]"
+			enabled = "[GetScriptedGui('dw_spawn_BIC_EIC').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[GetScriptedGui('dw_spawn_BIC_EIC').Execute( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			tooltipwidget = {
+				dw_tooltip_BIC_EIC = {}
+			}
+		}
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
+			enabled = "[GetScriptedGui('dw_spawn_BIC_EIC').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.10 DS01;event dw_panel.10 DS02;event dw_panel.10 DS03;event dw_panel.10 DS04;event dw_panel.10 DS05')]"
+			tooltipwidget = {
+				dw_tooltip_BIC_EIC = {}
+			}
+		}
+		widget = {
+			position = { 10 0 }
+			parentanchor = vcenter
+			size = { 57 38 }
+			alwaystransparent = yes
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/dw_flags/BIC_EIC.dds"
+				using = flag_overlay
+				alwaystransparent = yes
+			}
+			button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 74 55 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+		}
+		textbox = {
+			position = { 80 6 }
+			size = { 360 24 }
+			align = nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			text = "dw_pn_BIC_EIC"
+		}
+		textbox = {
+			position = { 80 29 }
+			size = { 360 20 }
+			align = nobaseline
+			elide = right
+			default_format = "#weak"
+			alwaystransparent = yes
+			text = "dw_pn_BIC_EIC_sub"
+		}
+		textbox = {
+			position = { -12 6 }
+			parentanchor = right
+			size = { 80 24 }
+			align = right|nobaseline
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			raw_text = "28"
+			tooltip = "DW_STATES_TT"
+		}
+		widget = {
+			position = { -12 29 }
+			parentanchor = right
+			size = { 80 20 }
+			visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+			alwaystransparent = yes
+			textbox = {
+				size = { 100% 100% }
+				align = right|nobaseline
+				alwaystransparent = yes
+				visible = "[Not(GetScriptedGui('dw_spawn_BIC_EIC').IsShown( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End ))]"
+				text = "DW_STATUS_ON_MAP"
+			}
+		}
+	}
+
+	type dw_tooltip_BIC_EIC = FancyTooltipWidgetType {
+		blockoverride "name" {
+			text = "dw_pn_BIC_EIC"
+		}
+		blockoverride "type" {
+			text = "dw_pn_BIC_EIC_tag"
+		}
+		blockoverride "color" {
+			color = { 0.737 0.443 0.239 1 }
+		}
+		blockoverride "icon_background_texture" {}
+		blockoverride "icon_frame" {}
+		blockoverride "tooltip_icon_position" {
+			position = { 11 3 }
+		}
+		blockoverride "header_text_margin_left" {
+			margin_left = 72
+		}
+		blockoverride "replace_icon" {
+			icon = {
+				size = { 48 32 }
+				parentanchor = center
+				texture = "gfx/interface/dw_flags/BIC_EIC.dds"
+				using = flag_overlay
+				button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 62 46 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+			}
+		}
+		blockoverride "tooltip_content_before" {}
+		blockoverride "text" {
+			text = "dw_pn_BIC_EIC_tt"
+		}
+		blockoverride "tooltip_content_after" {
+			tooltip_divider = {}
+			textbox = {
+				autoresize = yes
+				align = left|nobaseline
+				using = fontsize_large
+				default_format = "#bold"
+				text = "dw_pn_BIC_EIC_sub"
+			}
+			textbox = {
+				autoresize = yes
+				multiline = yes
+				maximumsize = { 400 -1 }
+				margin_top = 4
+				align = left|nobaseline
+				text = "dw_pn_BIC_EIC_desc"
+			}
+		}
+	}
+
+	type dw_row_BIC_BENGAL = widget {
+		size = { 530 56 }
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[Not(GetMetaPlayer.IsObserver)]"
+			enabled = "[GetScriptedGui('dw_spawn_BIC_BENGAL').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[GetScriptedGui('dw_spawn_BIC_BENGAL').Execute( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			tooltipwidget = {
+				dw_tooltip_BIC_BENGAL = {}
+			}
+		}
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
+			enabled = "[GetScriptedGui('dw_spawn_BIC_BENGAL').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.11 DS01;event dw_panel.11 DS02;event dw_panel.11 DS03;event dw_panel.11 DS04;event dw_panel.11 DS05')]"
+			tooltipwidget = {
+				dw_tooltip_BIC_BENGAL = {}
+			}
+		}
+		widget = {
+			position = { 10 0 }
+			parentanchor = vcenter
+			size = { 57 38 }
+			alwaystransparent = yes
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/dw_flags/BIC_BENGAL.dds"
+				using = flag_overlay
+				alwaystransparent = yes
+			}
+			button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 74 55 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+		}
+		textbox = {
+			position = { 80 6 }
+			size = { 360 24 }
+			align = nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			text = "dw_pn_BIC_BENGAL"
+		}
+		textbox = {
+			position = { 80 29 }
+			size = { 360 20 }
+			align = nobaseline
+			elide = right
+			default_format = "#weak"
+			alwaystransparent = yes
+			text = "dw_pn_BIC_BENGAL_sub"
+		}
+		textbox = {
+			position = { -12 6 }
+			parentanchor = right
+			size = { 80 24 }
+			align = right|nobaseline
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			raw_text = "5"
+			tooltip = "DW_STATES_TT"
+		}
+		widget = {
+			position = { -12 29 }
+			parentanchor = right
+			size = { 80 20 }
+			visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+			alwaystransparent = yes
+			textbox = {
+				size = { 100% 100% }
+				align = right|nobaseline
+				alwaystransparent = yes
+				visible = "[Not(GetScriptedGui('dw_spawn_BIC_BENGAL').IsShown( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End ))]"
+				text = "DW_STATUS_ON_MAP"
+			}
+		}
+	}
+
+	type dw_tooltip_BIC_BENGAL = FancyTooltipWidgetType {
+		blockoverride "name" {
+			text = "dw_pn_BIC_BENGAL"
+		}
+		blockoverride "type" {
+			text = "dw_pn_BIC_BENGAL_tag"
+		}
+		blockoverride "color" {
+			color = { 0.737 0.443 0.239 1 }
+		}
+		blockoverride "icon_background_texture" {}
+		blockoverride "icon_frame" {}
+		blockoverride "tooltip_icon_position" {
+			position = { 11 3 }
+		}
+		blockoverride "header_text_margin_left" {
+			margin_left = 72
+		}
+		blockoverride "replace_icon" {
+			icon = {
+				size = { 48 32 }
+				parentanchor = center
+				texture = "gfx/interface/dw_flags/BIC_BENGAL.dds"
+				using = flag_overlay
+				button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 62 46 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+			}
+		}
+		blockoverride "tooltip_content_before" {}
+		blockoverride "text" {
+			text = "dw_pn_BIC_BENGAL_tt"
+		}
+		blockoverride "tooltip_content_after" {
+			tooltip_divider = {}
+			textbox = {
+				autoresize = yes
+				align = left|nobaseline
+				using = fontsize_large
+				default_format = "#bold"
+				text = "dw_pn_BIC_BENGAL_sub"
+			}
+			textbox = {
+				autoresize = yes
+				multiline = yes
+				maximumsize = { 400 -1 }
+				margin_top = 4
+				align = left|nobaseline
+				text = "dw_pn_BIC_BENGAL_desc"
+			}
+		}
+	}
+
+	type dw_row_BNT_VOIVODESHIP = widget {
+		size = { 530 56 }
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[Not(GetMetaPlayer.IsObserver)]"
+			enabled = "[GetScriptedGui('dw_spawn_BNT_VOIVODESHIP').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[GetScriptedGui('dw_spawn_BNT_VOIVODESHIP').Execute( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			tooltipwidget = {
+				dw_tooltip_BNT_VOIVODESHIP = {}
+			}
+		}
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
+			enabled = "[GetScriptedGui('dw_spawn_BNT_VOIVODESHIP').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.12 DS01;event dw_panel.12 DS02;event dw_panel.12 DS03;event dw_panel.12 DS04;event dw_panel.12 DS05')]"
+			tooltipwidget = {
+				dw_tooltip_BNT_VOIVODESHIP = {}
+			}
+		}
+		widget = {
+			position = { 10 0 }
+			parentanchor = vcenter
+			size = { 57 38 }
+			alwaystransparent = yes
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/dw_flags/BNT_VOIVODESHIP.dds"
+				using = flag_overlay
+				alwaystransparent = yes
+			}
+			button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 74 55 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+		}
+		textbox = {
+			position = { 80 6 }
+			size = { 360 24 }
+			align = nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			text = "dw_pn_BNT_VOIVODESHIP"
+		}
+		textbox = {
+			position = { 80 29 }
+			size = { 360 20 }
+			align = nobaseline
+			elide = right
+			default_format = "#weak"
+			alwaystransparent = yes
+			text = "dw_pn_BNT_VOIVODESHIP_sub"
+		}
+		textbox = {
+			position = { -12 6 }
+			parentanchor = right
+			size = { 80 24 }
+			align = right|nobaseline
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			raw_text = "3"
+			tooltip = "DW_STATES_TT"
+		}
+		widget = {
+			position = { -12 29 }
+			parentanchor = right
+			size = { 80 20 }
+			visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+			alwaystransparent = yes
+			textbox = {
+				size = { 100% 100% }
+				align = right|nobaseline
+				alwaystransparent = yes
+				visible = "[Not(GetScriptedGui('dw_spawn_BNT_VOIVODESHIP').IsShown( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End ))]"
+				text = "DW_STATUS_ON_MAP"
+			}
+		}
+	}
+
+	type dw_tooltip_BNT_VOIVODESHIP = FancyTooltipWidgetType {
+		blockoverride "name" {
+			text = "dw_pn_BNT_VOIVODESHIP"
+		}
+		blockoverride "type" {
+			text = "dw_pn_BNT_VOIVODESHIP_tag"
+		}
+		blockoverride "color" {
+			color = { 0.231 0.408 0.369 1 }
+		}
+		blockoverride "icon_background_texture" {}
+		blockoverride "icon_frame" {}
+		blockoverride "tooltip_icon_position" {
+			position = { 11 3 }
+		}
+		blockoverride "header_text_margin_left" {
+			margin_left = 72
+		}
+		blockoverride "replace_icon" {
+			icon = {
+				size = { 48 32 }
+				parentanchor = center
+				texture = "gfx/interface/dw_flags/BNT_VOIVODESHIP.dds"
+				using = flag_overlay
+				button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 62 46 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+			}
+		}
+		blockoverride "tooltip_content_before" {}
+		blockoverride "text" {
+			text = "dw_pn_BNT_VOIVODESHIP_tt"
+		}
+		blockoverride "tooltip_content_after" {
+			tooltip_divider = {}
+			textbox = {
+				autoresize = yes
+				align = left|nobaseline
+				using = fontsize_large
+				default_format = "#bold"
+				text = "dw_pn_BNT_VOIVODESHIP_sub"
+			}
+			textbox = {
+				autoresize = yes
+				multiline = yes
+				maximumsize = { 400 -1 }
+				margin_top = 4
+				align = left|nobaseline
+				text = "dw_pn_BNT_VOIVODESHIP_desc"
+			}
+		}
+	}
+
+	type dw_row_CAM_KHMER = widget {
+		size = { 530 56 }
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[Not(GetMetaPlayer.IsObserver)]"
+			enabled = "[GetScriptedGui('dw_spawn_CAM_KHMER').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[GetScriptedGui('dw_spawn_CAM_KHMER').Execute( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			tooltipwidget = {
+				dw_tooltip_CAM_KHMER = {}
+			}
+		}
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
+			enabled = "[GetScriptedGui('dw_spawn_CAM_KHMER').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.13 DS01;event dw_panel.13 DS02;event dw_panel.13 DS03;event dw_panel.13 DS04;event dw_panel.13 DS05')]"
+			tooltipwidget = {
+				dw_tooltip_CAM_KHMER = {}
+			}
+		}
+		widget = {
+			position = { 10 0 }
+			parentanchor = vcenter
+			size = { 57 38 }
+			alwaystransparent = yes
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/dw_flags/CAM_KHMER.dds"
+				using = flag_overlay
+				alwaystransparent = yes
+			}
+			button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 74 55 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+		}
+		textbox = {
+			position = { 80 6 }
+			size = { 360 24 }
+			align = nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			text = "dw_pn_CAM_KHMER"
+		}
+		textbox = {
+			position = { 80 29 }
+			size = { 360 20 }
+			align = nobaseline
+			elide = right
+			default_format = "#weak"
+			alwaystransparent = yes
+			text = "dw_pn_CAM_KHMER_sub"
+		}
+		textbox = {
+			position = { -12 6 }
+			parentanchor = right
+			size = { 80 24 }
+			align = right|nobaseline
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			raw_text = "5"
+			tooltip = "DW_STATES_TT"
+		}
+		widget = {
+			position = { -12 29 }
+			parentanchor = right
+			size = { 80 20 }
+			visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+			alwaystransparent = yes
+			textbox = {
+				size = { 100% 100% }
+				align = right|nobaseline
+				alwaystransparent = yes
+				visible = "[Not(GetScriptedGui('dw_spawn_CAM_KHMER').IsShown( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End ))]"
+				text = "DW_STATUS_ON_MAP"
+			}
+		}
+	}
+
+	type dw_tooltip_CAM_KHMER = FancyTooltipWidgetType {
+		blockoverride "name" {
+			text = "dw_pn_CAM_KHMER"
+		}
+		blockoverride "type" {
+			text = "dw_pn_CAM_KHMER_tag"
+		}
+		blockoverride "color" {
+			color = { 0.498 0.706 0.235 1 }
+		}
+		blockoverride "icon_background_texture" {}
+		blockoverride "icon_frame" {}
+		blockoverride "tooltip_icon_position" {
+			position = { 11 3 }
+		}
+		blockoverride "header_text_margin_left" {
+			margin_left = 72
+		}
+		blockoverride "replace_icon" {
+			icon = {
+				size = { 48 32 }
+				parentanchor = center
+				texture = "gfx/interface/dw_flags/CAM_KHMER.dds"
+				using = flag_overlay
+				button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 62 46 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+			}
+		}
+		blockoverride "tooltip_content_before" {}
+		blockoverride "text" {
+			text = "dw_pn_CAM_KHMER_tt"
+		}
+		blockoverride "tooltip_content_after" {
+			tooltip_divider = {}
+			textbox = {
+				autoresize = yes
+				align = left|nobaseline
+				using = fontsize_large
+				default_format = "#bold"
+				text = "dw_pn_CAM_KHMER_sub"
+			}
+			textbox = {
+				autoresize = yes
+				multiline = yes
+				maximumsize = { 400 -1 }
+				margin_top = 4
+				align = left|nobaseline
+				text = "dw_pn_CAM_KHMER_desc"
+			}
+		}
+	}
+
+	type dw_row_SIC_REPUBLIC = widget {
+		size = { 530 56 }
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[Not(GetMetaPlayer.IsObserver)]"
+			enabled = "[GetScriptedGui('dw_spawn_SIC_REPUBLIC').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[GetScriptedGui('dw_spawn_SIC_REPUBLIC').Execute( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			tooltipwidget = {
+				dw_tooltip_SIC_REPUBLIC = {}
+			}
+		}
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
+			enabled = "[GetScriptedGui('dw_spawn_SIC_REPUBLIC').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.14 DS01;event dw_panel.14 DS02;event dw_panel.14 DS03;event dw_panel.14 DS04;event dw_panel.14 DS05')]"
+			tooltipwidget = {
+				dw_tooltip_SIC_REPUBLIC = {}
+			}
+		}
+		widget = {
+			position = { 10 0 }
+			parentanchor = vcenter
+			size = { 57 38 }
+			alwaystransparent = yes
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/dw_flags/SIC_REPUBLIC.dds"
+				using = flag_overlay
+				alwaystransparent = yes
+			}
+			button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 74 55 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+		}
+		textbox = {
+			position = { 80 6 }
+			size = { 360 24 }
+			align = nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			text = "dw_pn_SIC_REPUBLIC"
+		}
+		textbox = {
+			position = { 80 29 }
+			size = { 360 20 }
+			align = nobaseline
+			elide = right
+			default_format = "#weak"
+			alwaystransparent = yes
+			text = "dw_pn_SIC_REPUBLIC_sub"
+		}
+		textbox = {
+			position = { -12 6 }
+			parentanchor = right
+			size = { 80 24 }
+			align = right|nobaseline
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			raw_text = "1"
+			tooltip = "DW_STATES_TT"
+		}
+		widget = {
+			position = { -12 29 }
+			parentanchor = right
+			size = { 80 20 }
+			visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+			alwaystransparent = yes
+			textbox = {
+				size = { 100% 100% }
+				align = right|nobaseline
+				alwaystransparent = yes
+				visible = "[Not(GetScriptedGui('dw_spawn_SIC_REPUBLIC').IsShown( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End ))]"
+				text = "DW_STATUS_ON_MAP"
+			}
+		}
+	}
+
+	type dw_tooltip_SIC_REPUBLIC = FancyTooltipWidgetType {
+		blockoverride "name" {
+			text = "dw_pn_SIC_REPUBLIC"
+		}
+		blockoverride "type" {
+			text = "dw_pn_SIC_REPUBLIC_tag"
+		}
+		blockoverride "color" {
+			color = { 0.286 0.596 0.298 1 }
+		}
+		blockoverride "icon_background_texture" {}
+		blockoverride "icon_frame" {}
+		blockoverride "tooltip_icon_position" {
+			position = { 11 3 }
+		}
+		blockoverride "header_text_margin_left" {
+			margin_left = 72
+		}
+		blockoverride "replace_icon" {
+			icon = {
+				size = { 48 32 }
+				parentanchor = center
+				texture = "gfx/interface/dw_flags/SIC_REPUBLIC.dds"
+				using = flag_overlay
+				button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 62 46 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+			}
+		}
+		blockoverride "tooltip_content_before" {}
+		blockoverride "text" {
+			text = "dw_pn_SIC_REPUBLIC_tt"
+		}
+		blockoverride "tooltip_content_after" {
+			tooltip_divider = {}
+			textbox = {
+				autoresize = yes
+				align = left|nobaseline
+				using = fontsize_large
+				default_format = "#bold"
+				text = "dw_pn_SIC_REPUBLIC_sub"
+			}
+			textbox = {
+				autoresize = yes
+				multiline = yes
+				maximumsize = { 400 -1 }
+				margin_top = 4
+				align = left|nobaseline
+				text = "dw_pn_SIC_REPUBLIC_desc"
+			}
+		}
+	}
+
+	type dw_row_SIC_TWO_SICILIES = widget {
+		size = { 530 56 }
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[Not(GetMetaPlayer.IsObserver)]"
+			enabled = "[GetScriptedGui('dw_spawn_SIC_TWO_SICILIES').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[GetScriptedGui('dw_spawn_SIC_TWO_SICILIES').Execute( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			tooltipwidget = {
+				dw_tooltip_SIC_TWO_SICILIES = {}
+			}
+		}
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
+			enabled = "[GetScriptedGui('dw_spawn_SIC_TWO_SICILIES').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.15 DS01;event dw_panel.15 DS02;event dw_panel.15 DS03;event dw_panel.15 DS04;event dw_panel.15 DS05')]"
+			tooltipwidget = {
+				dw_tooltip_SIC_TWO_SICILIES = {}
+			}
+		}
+		widget = {
+			position = { 10 0 }
+			parentanchor = vcenter
+			size = { 57 38 }
+			alwaystransparent = yes
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/dw_flags/SIC_TWO_SICILIES.dds"
+				using = flag_overlay
+				alwaystransparent = yes
+			}
+			button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 74 55 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+		}
+		textbox = {
+			position = { 80 6 }
+			size = { 360 24 }
+			align = nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			text = "dw_pn_SIC_TWO_SICILIES"
+		}
+		textbox = {
+			position = { 80 29 }
+			size = { 360 20 }
+			align = nobaseline
+			elide = right
+			default_format = "#weak"
+			alwaystransparent = yes
+			text = "dw_pn_SIC_TWO_SICILIES_sub"
+		}
+		textbox = {
+			position = { -12 6 }
+			parentanchor = right
+			size = { 80 24 }
+			align = right|nobaseline
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			raw_text = "5"
+			tooltip = "DW_STATES_TT"
+		}
+		widget = {
+			position = { -12 29 }
+			parentanchor = right
+			size = { 80 20 }
+			visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+			alwaystransparent = yes
+			textbox = {
+				size = { 100% 100% }
+				align = right|nobaseline
+				alwaystransparent = yes
+				visible = "[Not(GetScriptedGui('dw_spawn_SIC_TWO_SICILIES').IsShown( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End ))]"
+				text = "DW_STATUS_ON_MAP"
+			}
+		}
+	}
+
+	type dw_tooltip_SIC_TWO_SICILIES = FancyTooltipWidgetType {
+		blockoverride "name" {
+			text = "dw_pn_SIC_TWO_SICILIES"
+		}
+		blockoverride "type" {
+			text = "dw_pn_SIC_TWO_SICILIES_tag"
+		}
+		blockoverride "color" {
+			color = { 0.286 0.596 0.298 1 }
+		}
+		blockoverride "icon_background_texture" {}
+		blockoverride "icon_frame" {}
+		blockoverride "tooltip_icon_position" {
+			position = { 11 3 }
+		}
+		blockoverride "header_text_margin_left" {
+			margin_left = 72
+		}
+		blockoverride "replace_icon" {
+			icon = {
+				size = { 48 32 }
+				parentanchor = center
+				texture = "gfx/interface/dw_flags/SIC_TWO_SICILIES.dds"
+				using = flag_overlay
+				button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 62 46 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+			}
+		}
+		blockoverride "tooltip_content_before" {}
+		blockoverride "text" {
+			text = "dw_pn_SIC_TWO_SICILIES_tt"
+		}
+		blockoverride "tooltip_content_after" {
+			tooltip_divider = {}
+			textbox = {
+				autoresize = yes
+				align = left|nobaseline
+				using = fontsize_large
+				default_format = "#bold"
+				text = "dw_pn_SIC_TWO_SICILIES_sub"
+			}
+			textbox = {
+				autoresize = yes
+				multiline = yes
+				maximumsize = { 400 -1 }
+				margin_top = 4
+				align = left|nobaseline
+				text = "dw_pn_SIC_TWO_SICILIES_desc"
+			}
+		}
+	}
+
+	type dw_row_VEN_REPUBLIC = widget {
+		size = { 530 56 }
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[Not(GetMetaPlayer.IsObserver)]"
+			enabled = "[GetScriptedGui('dw_spawn_VEN_REPUBLIC').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[GetScriptedGui('dw_spawn_VEN_REPUBLIC').Execute( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			tooltipwidget = {
+				dw_tooltip_VEN_REPUBLIC = {}
+			}
+		}
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
+			enabled = "[GetScriptedGui('dw_spawn_VEN_REPUBLIC').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.16 DS01;event dw_panel.16 DS02;event dw_panel.16 DS03;event dw_panel.16 DS04;event dw_panel.16 DS05')]"
+			tooltipwidget = {
+				dw_tooltip_VEN_REPUBLIC = {}
+			}
+		}
+		widget = {
+			position = { 10 0 }
+			parentanchor = vcenter
+			size = { 57 38 }
+			alwaystransparent = yes
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/dw_flags/VEN_REPUBLIC.dds"
+				using = flag_overlay
+				alwaystransparent = yes
+			}
+			button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 74 55 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+		}
+		textbox = {
+			position = { 80 6 }
+			size = { 360 24 }
+			align = nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			text = "dw_pn_VEN_REPUBLIC"
+		}
+		textbox = {
+			position = { 80 29 }
+			size = { 360 20 }
+			align = nobaseline
+			elide = right
+			default_format = "#weak"
+			alwaystransparent = yes
+			text = "dw_pn_VEN_REPUBLIC_sub"
+		}
+		textbox = {
+			position = { -12 6 }
+			parentanchor = right
+			size = { 80 24 }
+			align = right|nobaseline
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			raw_text = "7"
+			tooltip = "DW_STATES_TT"
+		}
+		widget = {
+			position = { -12 29 }
+			parentanchor = right
+			size = { 80 20 }
+			visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+			alwaystransparent = yes
+			textbox = {
+				size = { 100% 100% }
+				align = right|nobaseline
+				alwaystransparent = yes
+				visible = "[Not(GetScriptedGui('dw_spawn_VEN_REPUBLIC').IsShown( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End ))]"
+				text = "DW_STATUS_ON_MAP"
+			}
+		}
+	}
+
+	type dw_tooltip_VEN_REPUBLIC = FancyTooltipWidgetType {
+		blockoverride "name" {
+			text = "dw_pn_VEN_REPUBLIC"
+		}
+		blockoverride "type" {
+			text = "dw_pn_VEN_REPUBLIC_tag"
+		}
+		blockoverride "color" {
+			color = { 0.706 0.047 0.004 1 }
+		}
+		blockoverride "icon_background_texture" {}
+		blockoverride "icon_frame" {}
+		blockoverride "tooltip_icon_position" {
+			position = { 11 3 }
+		}
+		blockoverride "header_text_margin_left" {
+			margin_left = 72
+		}
+		blockoverride "replace_icon" {
+			icon = {
+				size = { 48 32 }
+				parentanchor = center
+				texture = "gfx/interface/dw_flags/VEN_REPUBLIC.dds"
+				using = flag_overlay
+				button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 62 46 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+			}
+		}
+		blockoverride "tooltip_content_before" {}
+		blockoverride "text" {
+			text = "dw_pn_VEN_REPUBLIC_tt"
+		}
+		blockoverride "tooltip_content_after" {
+			tooltip_divider = {}
+			textbox = {
+				autoresize = yes
+				align = left|nobaseline
+				using = fontsize_large
+				default_format = "#bold"
+				text = "dw_pn_VEN_REPUBLIC_sub"
+			}
+			textbox = {
+				autoresize = yes
+				multiline = yes
+				maximumsize = { 400 -1 }
+				margin_top = 4
+				align = left|nobaseline
+				text = "dw_pn_VEN_REPUBLIC_desc"
+			}
+		}
+	}
+
+	type dw_row_HBC_COMPANY = widget {
+		size = { 530 56 }
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[Not(GetMetaPlayer.IsObserver)]"
+			enabled = "[GetScriptedGui('dw_spawn_HBC_COMPANY').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[GetScriptedGui('dw_spawn_HBC_COMPANY').Execute( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			tooltipwidget = {
+				dw_tooltip_HBC_COMPANY = {}
+			}
+		}
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
+			enabled = "[GetScriptedGui('dw_spawn_HBC_COMPANY').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.17 DS01;event dw_panel.17 DS02;event dw_panel.17 DS03;event dw_panel.17 DS04;event dw_panel.17 DS05')]"
+			tooltipwidget = {
+				dw_tooltip_HBC_COMPANY = {}
+			}
+		}
+		widget = {
+			position = { 10 0 }
+			parentanchor = vcenter
+			size = { 57 38 }
+			alwaystransparent = yes
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/dw_flags/HBC_COMPANY.dds"
+				using = flag_overlay
+				alwaystransparent = yes
+			}
+			button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 74 55 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+		}
+		textbox = {
+			position = { 80 6 }
+			size = { 360 24 }
+			align = nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			text = "dw_pn_HBC_COMPANY"
+		}
+		textbox = {
+			position = { 80 29 }
+			size = { 360 20 }
+			align = nobaseline
+			elide = right
+			default_format = "#weak"
+			alwaystransparent = yes
+			text = "dw_pn_HBC_COMPANY_sub"
+		}
+		textbox = {
+			position = { -12 6 }
+			parentanchor = right
+			size = { 80 24 }
+			align = right|nobaseline
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			raw_text = "12"
+			tooltip = "DW_STATES_TT"
+		}
+		widget = {
+			position = { -12 29 }
+			parentanchor = right
+			size = { 80 20 }
+			visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+			alwaystransparent = yes
+			textbox = {
+				size = { 100% 100% }
+				align = right|nobaseline
+				alwaystransparent = yes
+				visible = "[Not(GetScriptedGui('dw_spawn_HBC_COMPANY').IsShown( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End ))]"
+				text = "DW_STATUS_ON_MAP"
+			}
+		}
+	}
+
+	type dw_tooltip_HBC_COMPANY = FancyTooltipWidgetType {
+		blockoverride "name" {
+			text = "dw_pn_HBC_COMPANY"
+		}
+		blockoverride "type" {
+			text = "dw_pn_HBC_COMPANY_tag"
+		}
+		blockoverride "color" {
+			color = { 0.388 0.357 0.271 1 }
+		}
+		blockoverride "icon_background_texture" {}
+		blockoverride "icon_frame" {}
+		blockoverride "tooltip_icon_position" {
+			position = { 11 3 }
+		}
+		blockoverride "header_text_margin_left" {
+			margin_left = 72
+		}
+		blockoverride "replace_icon" {
+			icon = {
+				size = { 48 32 }
+				parentanchor = center
+				texture = "gfx/interface/dw_flags/HBC_COMPANY.dds"
+				using = flag_overlay
+				button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 62 46 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+			}
+		}
+		blockoverride "tooltip_content_before" {}
+		blockoverride "text" {
+			text = "dw_pn_HBC_COMPANY_tt"
+		}
+		blockoverride "tooltip_content_after" {
+			tooltip_divider = {}
+			textbox = {
+				autoresize = yes
+				align = left|nobaseline
+				using = fontsize_large
+				default_format = "#bold"
+				text = "dw_pn_HBC_COMPANY_sub"
+			}
+			textbox = {
+				autoresize = yes
+				multiline = yes
+				maximumsize = { 400 -1 }
+				margin_top = 4
+				align = left|nobaseline
+				text = "dw_pn_HBC_COMPANY_desc"
+			}
+		}
+	}
+
 	type dw_row_AZB_SHIRVAN = widget {
 		size = { 530 56 }
 		button = {
@@ -748,7 +2500,7 @@ types dw_spawn_panel_types {
 			size = { 100% 100% }
 			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 			enabled = "[GetScriptedGui('dw_spawn_AZB_SHIRVAN').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
-			onclick = "[ExecuteConsoleCommands('event dw_panel.6 DS01;event dw_panel.6 DS02;event dw_panel.6 DS03;event dw_panel.6 DS04;event dw_panel.6 DS05')]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.18 DS01;event dw_panel.18 DS02;event dw_panel.18 DS03;event dw_panel.18 DS04;event dw_panel.18 DS05')]"
 			tooltipwidget = {
 				dw_tooltip_AZB_SHIRVAN = {}
 			}
@@ -894,7 +2646,7 @@ types dw_spawn_panel_types {
 			size = { 100% 100% }
 			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 			enabled = "[GetScriptedGui('dw_spawn_MSH_ROZVI').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
-			onclick = "[ExecuteConsoleCommands('event dw_panel.7 DS01;event dw_panel.7 DS02;event dw_panel.7 DS03;event dw_panel.7 DS04;event dw_panel.7 DS05')]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.19 DS01;event dw_panel.19 DS02;event dw_panel.19 DS03;event dw_panel.19 DS04;event dw_panel.19 DS05')]"
 			tooltipwidget = {
 				dw_tooltip_MSH_ROZVI = {}
 			}
@@ -1040,7 +2792,7 @@ types dw_spawn_panel_types {
 			size = { 100% 100% }
 			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 			enabled = "[GetScriptedGui('dw_spawn_MSH_1836').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
-			onclick = "[ExecuteConsoleCommands('event dw_panel.8 DS01;event dw_panel.8 DS02;event dw_panel.8 DS03;event dw_panel.8 DS04;event dw_panel.8 DS05')]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.20 DS01;event dw_panel.20 DS02;event dw_panel.20 DS03;event dw_panel.20 DS04;event dw_panel.20 DS05')]"
 			tooltipwidget = {
 				dw_tooltip_MSH_1836 = {}
 			}
@@ -1169,6 +2921,444 @@ types dw_spawn_panel_types {
 		}
 	}
 
+	type dw_row_TPG_1853 = widget {
+		size = { 530 56 }
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[Not(GetMetaPlayer.IsObserver)]"
+			enabled = "[GetScriptedGui('dw_spawn_TPG_1853').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[GetScriptedGui('dw_spawn_TPG_1853').Execute( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			tooltipwidget = {
+				dw_tooltip_TPG_1853 = {}
+			}
+		}
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
+			enabled = "[GetScriptedGui('dw_spawn_TPG_1853').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.21 DS01;event dw_panel.21 DS02;event dw_panel.21 DS03;event dw_panel.21 DS04;event dw_panel.21 DS05')]"
+			tooltipwidget = {
+				dw_tooltip_TPG_1853 = {}
+			}
+		}
+		widget = {
+			position = { 10 0 }
+			parentanchor = vcenter
+			size = { 57 38 }
+			alwaystransparent = yes
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/dw_flags/TPG_1853.dds"
+				using = flag_overlay
+				alwaystransparent = yes
+			}
+			button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 74 55 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+		}
+		textbox = {
+			position = { 80 6 }
+			size = { 360 24 }
+			align = nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			text = "dw_pn_TPG_1853"
+		}
+		textbox = {
+			position = { 80 29 }
+			size = { 360 20 }
+			align = nobaseline
+			elide = right
+			default_format = "#weak"
+			alwaystransparent = yes
+			text = "dw_pn_TPG_1853_sub"
+		}
+		textbox = {
+			position = { -12 6 }
+			parentanchor = right
+			size = { 80 24 }
+			align = right|nobaseline
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			raw_text = "5"
+			tooltip = "DW_STATES_TT"
+		}
+		widget = {
+			position = { -12 29 }
+			parentanchor = right
+			size = { 80 20 }
+			visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+			alwaystransparent = yes
+			textbox = {
+				size = { 100% 100% }
+				align = right|nobaseline
+				alwaystransparent = yes
+				visible = "[Not(GetScriptedGui('dw_spawn_TPG_1853').IsShown( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End ))]"
+				text = "DW_STATUS_ON_MAP"
+			}
+		}
+	}
+
+	type dw_tooltip_TPG_1853 = FancyTooltipWidgetType {
+		blockoverride "name" {
+			text = "dw_pn_TPG_1853"
+		}
+		blockoverride "type" {
+			text = "dw_pn_TPG_1853_tag"
+		}
+		blockoverride "color" {
+			color = { 0.392 0.588 0.078 1 }
+		}
+		blockoverride "icon_background_texture" {}
+		blockoverride "icon_frame" {}
+		blockoverride "tooltip_icon_position" {
+			position = { 11 3 }
+		}
+		blockoverride "header_text_margin_left" {
+			margin_left = 72
+		}
+		blockoverride "replace_icon" {
+			icon = {
+				size = { 48 32 }
+				parentanchor = center
+				texture = "gfx/interface/dw_flags/TPG_1853.dds"
+				using = flag_overlay
+				button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 62 46 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+			}
+		}
+		blockoverride "tooltip_content_before" {}
+		blockoverride "text" {
+			text = "dw_pn_TPG_1853_tt"
+		}
+		blockoverride "tooltip_content_after" {
+			tooltip_divider = {}
+			textbox = {
+				autoresize = yes
+				align = left|nobaseline
+				using = fontsize_large
+				default_format = "#bold"
+				text = "dw_pn_TPG_1853_sub"
+			}
+			textbox = {
+				autoresize = yes
+				multiline = yes
+				maximumsize = { 400 -1 }
+				margin_top = 4
+				align = left|nobaseline
+				text = "dw_pn_TPG_1853_desc"
+			}
+		}
+	}
+
+	type dw_row_SAK_SUMATRA = widget {
+		size = { 530 56 }
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[Not(GetMetaPlayer.IsObserver)]"
+			enabled = "[GetScriptedGui('dw_spawn_SAK_SUMATRA').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[GetScriptedGui('dw_spawn_SAK_SUMATRA').Execute( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			tooltipwidget = {
+				dw_tooltip_SAK_SUMATRA = {}
+			}
+		}
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
+			enabled = "[GetScriptedGui('dw_spawn_SAK_SUMATRA').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.22 DS01;event dw_panel.22 DS02;event dw_panel.22 DS03;event dw_panel.22 DS04;event dw_panel.22 DS05')]"
+			tooltipwidget = {
+				dw_tooltip_SAK_SUMATRA = {}
+			}
+		}
+		widget = {
+			position = { 10 0 }
+			parentanchor = vcenter
+			size = { 57 38 }
+			alwaystransparent = yes
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/dw_flags/SAK_SUMATRA.dds"
+				using = flag_overlay
+				alwaystransparent = yes
+			}
+			button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 74 55 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+		}
+		textbox = {
+			position = { 80 6 }
+			size = { 360 24 }
+			align = nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			text = "dw_pn_SAK_SUMATRA"
+		}
+		textbox = {
+			position = { 80 29 }
+			size = { 360 20 }
+			align = nobaseline
+			elide = right
+			default_format = "#weak"
+			alwaystransparent = yes
+			text = "dw_pn_SAK_SUMATRA_sub"
+		}
+		textbox = {
+			position = { -12 6 }
+			parentanchor = right
+			size = { 80 24 }
+			align = right|nobaseline
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			raw_text = "3"
+			tooltip = "DW_STATES_TT"
+		}
+		widget = {
+			position = { -12 29 }
+			parentanchor = right
+			size = { 80 20 }
+			visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+			alwaystransparent = yes
+			textbox = {
+				size = { 100% 100% }
+				align = right|nobaseline
+				alwaystransparent = yes
+				visible = "[Not(GetScriptedGui('dw_spawn_SAK_SUMATRA').IsShown( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End ))]"
+				text = "DW_STATUS_ON_MAP"
+			}
+		}
+	}
+
+	type dw_tooltip_SAK_SUMATRA = FancyTooltipWidgetType {
+		blockoverride "name" {
+			text = "dw_pn_SAK_SUMATRA"
+		}
+		blockoverride "type" {
+			text = "dw_pn_SAK_SUMATRA_tag"
+		}
+		blockoverride "color" {
+			color = { 0.082 0.769 0.267 1 }
+		}
+		blockoverride "icon_background_texture" {}
+		blockoverride "icon_frame" {}
+		blockoverride "tooltip_icon_position" {
+			position = { 11 3 }
+		}
+		blockoverride "header_text_margin_left" {
+			margin_left = 72
+		}
+		blockoverride "replace_icon" {
+			icon = {
+				size = { 48 32 }
+				parentanchor = center
+				texture = "gfx/interface/dw_flags/SAK_SUMATRA.dds"
+				using = flag_overlay
+				button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 62 46 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+			}
+		}
+		blockoverride "tooltip_content_before" {}
+		blockoverride "text" {
+			text = "dw_pn_SAK_SUMATRA_tt"
+		}
+		blockoverride "tooltip_content_after" {
+			tooltip_divider = {}
+			textbox = {
+				autoresize = yes
+				align = left|nobaseline
+				using = fontsize_large
+				default_format = "#bold"
+				text = "dw_pn_SAK_SUMATRA_sub"
+			}
+			textbox = {
+				autoresize = yes
+				multiline = yes
+				maximumsize = { 400 -1 }
+				margin_top = 4
+				align = left|nobaseline
+				text = "dw_pn_SAK_SUMATRA_desc"
+			}
+		}
+	}
+
+	type dw_row_KLT_KALIMANTAN = widget {
+		size = { 530 56 }
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[Not(GetMetaPlayer.IsObserver)]"
+			enabled = "[GetScriptedGui('dw_spawn_KLT_KALIMANTAN').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[GetScriptedGui('dw_spawn_KLT_KALIMANTAN').Execute( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			tooltipwidget = {
+				dw_tooltip_KLT_KALIMANTAN = {}
+			}
+		}
+		button = {
+			using = clean_button
+			size = { 100% 100% }
+			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
+			enabled = "[GetScriptedGui('dw_spawn_KLT_KALIMANTAN').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.23 DS01;event dw_panel.23 DS02;event dw_panel.23 DS03;event dw_panel.23 DS04;event dw_panel.23 DS05')]"
+			tooltipwidget = {
+				dw_tooltip_KLT_KALIMANTAN = {}
+			}
+		}
+		widget = {
+			position = { 10 0 }
+			parentanchor = vcenter
+			size = { 57 38 }
+			alwaystransparent = yes
+			icon = {
+				size = { 100% 100% }
+				texture = "gfx/interface/dw_flags/KLT_KALIMANTAN.dds"
+				using = flag_overlay
+				alwaystransparent = yes
+			}
+			button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 74 55 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+		}
+		textbox = {
+			position = { 80 6 }
+			size = { 360 24 }
+			align = nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			text = "dw_pn_KLT_KALIMANTAN"
+		}
+		textbox = {
+			position = { 80 29 }
+			size = { 360 20 }
+			align = nobaseline
+			elide = right
+			default_format = "#weak"
+			alwaystransparent = yes
+			text = "dw_pn_KLT_KALIMANTAN_sub"
+		}
+		textbox = {
+			position = { -12 6 }
+			parentanchor = right
+			size = { 80 24 }
+			align = right|nobaseline
+			using = fontsize_large
+			default_format = "#bold"
+			alwaystransparent = yes
+			raw_text = "3"
+			tooltip = "DW_STATES_TT"
+		}
+		widget = {
+			position = { -12 29 }
+			parentanchor = right
+			size = { 80 20 }
+			visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+			alwaystransparent = yes
+			textbox = {
+				size = { 100% 100% }
+				align = right|nobaseline
+				alwaystransparent = yes
+				visible = "[Not(GetScriptedGui('dw_spawn_KLT_KALIMANTAN').IsShown( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End ))]"
+				text = "DW_STATUS_ON_MAP"
+			}
+		}
+	}
+
+	type dw_tooltip_KLT_KALIMANTAN = FancyTooltipWidgetType {
+		blockoverride "name" {
+			text = "dw_pn_KLT_KALIMANTAN"
+		}
+		blockoverride "type" {
+			text = "dw_pn_KLT_KALIMANTAN_tag"
+		}
+		blockoverride "color" {
+			color = { 0.757 0.643 0.557 1 }
+		}
+		blockoverride "icon_background_texture" {}
+		blockoverride "icon_frame" {}
+		blockoverride "tooltip_icon_position" {
+			position = { 11 3 }
+		}
+		blockoverride "header_text_margin_left" {
+			margin_left = 72
+		}
+		blockoverride "replace_icon" {
+			icon = {
+				size = { 48 32 }
+				parentanchor = center
+				texture = "gfx/interface/dw_flags/KLT_KALIMANTAN.dds"
+				using = flag_overlay
+				button = {
+					texture = "gfx/interface/flag/flag_power_small.dds"
+					size = { 62 46 }
+					framesize = { 124 92 }
+					frame = 0
+					parentanchor = center
+					alwaystransparent = yes
+				}
+			}
+		}
+		blockoverride "tooltip_content_before" {}
+		blockoverride "text" {
+			text = "dw_pn_KLT_KALIMANTAN_tt"
+		}
+		blockoverride "tooltip_content_after" {
+			tooltip_divider = {}
+			textbox = {
+				autoresize = yes
+				align = left|nobaseline
+				using = fontsize_large
+				default_format = "#bold"
+				text = "dw_pn_KLT_KALIMANTAN_sub"
+			}
+			textbox = {
+				autoresize = yes
+				multiline = yes
+				maximumsize = { 400 -1 }
+				margin_top = 4
+				align = left|nobaseline
+				text = "dw_pn_KLT_KALIMANTAN_desc"
+			}
+		}
+	}
+
 	type dw_row_GBR_single = widget {
 		size = { 530 56 }
 		button = {
@@ -1186,7 +3376,7 @@ types dw_spawn_panel_types {
 			size = { 100% 100% }
 			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 			enabled = "[GetScriptedGui('dw_spawn_GBR_single').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
-			onclick = "[ExecuteConsoleCommands('event dw_panel.9 DS01;event dw_panel.9 DS02;event dw_panel.9 DS03;event dw_panel.9 DS04;event dw_panel.9 DS05')]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.24 DS01;event dw_panel.24 DS02;event dw_panel.24 DS03;event dw_panel.24 DS04;event dw_panel.24 DS05')]"
 			tooltipwidget = {
 				dw_tooltip_GBR_single = {}
 			}
@@ -1315,7 +3505,7 @@ types dw_spawn_panel_types {
 			size = { 100% 100% }
 			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 			enabled = "[GetScriptedGui('dw_spawn_USA_single').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
-			onclick = "[ExecuteConsoleCommands('event dw_panel.10 DS01;event dw_panel.10 DS02;event dw_panel.10 DS03;event dw_panel.10 DS04;event dw_panel.10 DS05')]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.25 DS01;event dw_panel.25 DS02;event dw_panel.25 DS03;event dw_panel.25 DS04;event dw_panel.25 DS05')]"
 			tooltipwidget = {
 				dw_tooltip_USA_single = {}
 			}
@@ -1444,7 +3634,7 @@ types dw_spawn_panel_types {
 			size = { 100% 100% }
 			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 			enabled = "[GetScriptedGui('dw_spawn_NET_single').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
-			onclick = "[ExecuteConsoleCommands('event dw_panel.11 DS01;event dw_panel.11 DS02;event dw_panel.11 DS03;event dw_panel.11 DS04;event dw_panel.11 DS05')]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.26 DS01;event dw_panel.26 DS02;event dw_panel.26 DS03;event dw_panel.26 DS04;event dw_panel.26 DS05')]"
 			tooltipwidget = {
 				dw_tooltip_NET_single = {}
 			}
@@ -1573,7 +3763,7 @@ types dw_spawn_panel_types {
 			size = { 100% 100% }
 			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 			enabled = "[GetScriptedGui('dw_spawn_FRA_single').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
-			onclick = "[ExecuteConsoleCommands('event dw_panel.12 DS01;event dw_panel.12 DS02;event dw_panel.12 DS03;event dw_panel.12 DS04;event dw_panel.12 DS05')]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.27 DS01;event dw_panel.27 DS02;event dw_panel.27 DS03;event dw_panel.27 DS04;event dw_panel.27 DS05')]"
 			tooltipwidget = {
 				dw_tooltip_FRA_single = {}
 			}
@@ -1702,7 +3892,7 @@ types dw_spawn_panel_types {
 			size = { 100% 100% }
 			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 			enabled = "[GetScriptedGui('dw_spawn_RUS_single').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
-			onclick = "[ExecuteConsoleCommands('event dw_panel.13 DS01;event dw_panel.13 DS02;event dw_panel.13 DS03;event dw_panel.13 DS04;event dw_panel.13 DS05')]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.28 DS01;event dw_panel.28 DS02;event dw_panel.28 DS03;event dw_panel.28 DS04;event dw_panel.28 DS05')]"
 			tooltipwidget = {
 				dw_tooltip_RUS_single = {}
 			}
@@ -1831,7 +4021,7 @@ types dw_spawn_panel_types {
 			size = { 100% 100% }
 			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 			enabled = "[GetScriptedGui('dw_spawn_UKR_single').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
-			onclick = "[ExecuteConsoleCommands('event dw_panel.14 DS01;event dw_panel.14 DS02;event dw_panel.14 DS03;event dw_panel.14 DS04;event dw_panel.14 DS05')]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.29 DS01;event dw_panel.29 DS02;event dw_panel.29 DS03;event dw_panel.29 DS04;event dw_panel.29 DS05')]"
 			tooltipwidget = {
 				dw_tooltip_UKR_single = {}
 			}
@@ -1960,7 +4150,7 @@ types dw_spawn_panel_types {
 			size = { 100% 100% }
 			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 			enabled = "[GetScriptedGui('dw_spawn_CHI_single').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
-			onclick = "[ExecuteConsoleCommands('event dw_panel.15 DS01;event dw_panel.15 DS02;event dw_panel.15 DS03;event dw_panel.15 DS04;event dw_panel.15 DS05')]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.30 DS01;event dw_panel.30 DS02;event dw_panel.30 DS03;event dw_panel.30 DS04;event dw_panel.30 DS05')]"
 			tooltipwidget = {
 				dw_tooltip_CHI_single = {}
 			}
@@ -2089,7 +4279,7 @@ types dw_spawn_panel_types {
 			size = { 100% 100% }
 			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 			enabled = "[GetScriptedGui('dw_spawn_PER_single').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
-			onclick = "[ExecuteConsoleCommands('event dw_panel.16 DS01;event dw_panel.16 DS02;event dw_panel.16 DS03;event dw_panel.16 DS04;event dw_panel.16 DS05')]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.31 DS01;event dw_panel.31 DS02;event dw_panel.31 DS03;event dw_panel.31 DS04;event dw_panel.31 DS05')]"
 			tooltipwidget = {
 				dw_tooltip_PER_single = {}
 			}
@@ -2218,7 +4408,7 @@ types dw_spawn_panel_types {
 			size = { 100% 100% }
 			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 			enabled = "[GetScriptedGui('dw_spawn_MUG_single').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
-			onclick = "[ExecuteConsoleCommands('event dw_panel.17 DS01;event dw_panel.17 DS02;event dw_panel.17 DS03;event dw_panel.17 DS04;event dw_panel.17 DS05')]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.32 DS01;event dw_panel.32 DS02;event dw_panel.32 DS03;event dw_panel.32 DS04;event dw_panel.32 DS05')]"
 			tooltipwidget = {
 				dw_tooltip_MUG_single = {}
 			}
@@ -2347,7 +4537,7 @@ types dw_spawn_panel_types {
 			size = { 100% 100% }
 			visible = "[And(GetMetaPlayer.IsObserver, GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 			enabled = "[GetScriptedGui('dw_spawn_SIA_single').IsValid( GuiScope.SetRoot( GetMetaPlayer.GetPlayedOrObservedCountry.MakeScope ).End )]"
-			onclick = "[ExecuteConsoleCommands('event dw_panel.18 DS01;event dw_panel.18 DS02;event dw_panel.18 DS03;event dw_panel.18 DS04;event dw_panel.18 DS05')]"
+			onclick = "[ExecuteConsoleCommands('event dw_panel.33 DS01;event dw_panel.33 DS02;event dw_panel.33 DS03;event dw_panel.33 DS04;event dw_panel.33 DS05')]"
 			tooltipwidget = {
 				dw_tooltip_SIA_single = {}
 			}
@@ -2857,72 +5047,168 @@ types dw_spawn_panel_types {
 						spacing = 2
 						dw_row_AZB_ADR = {}
 						dw_row_AZB_COMMUNE = {}
+						dw_row_BIC_BENGAL = {}
+						dw_row_BIC_RAJ = {}
 						dw_row_AZB_CENTROCASPIAN = {}
+						dw_row_RHN_1806 = {}
+						dw_row_AFS_CONGO = {}
+						dw_row_BIC_EIC = {}
 						dw_row_GER_RELEASE = {}
+						dw_row_HBC_COMPANY = {}
+						dw_row_CAM_KHMER = {}
+						dw_row_VEN_REPUBLIC = {}
+						dw_row_BNT_VOIVODESHIP = {}
+						dw_row_SIC_REPUBLIC = {}
+						dw_row_CAU_1918 = {}
+						dw_row_SIC_TWO_SICILIES = {}
 						dw_row_WAL_1859 = {}
 					}
 					vbox = {
 						visible = "[GetVariableSystem.HasValue('dw_rec_sort', 'name_desc')]"
 						spacing = 2
 						dw_row_WAL_1859 = {}
+						dw_row_SIC_TWO_SICILIES = {}
+						dw_row_CAU_1918 = {}
+						dw_row_SIC_REPUBLIC = {}
+						dw_row_BNT_VOIVODESHIP = {}
+						dw_row_VEN_REPUBLIC = {}
+						dw_row_CAM_KHMER = {}
+						dw_row_HBC_COMPANY = {}
 						dw_row_GER_RELEASE = {}
+						dw_row_BIC_EIC = {}
+						dw_row_AFS_CONGO = {}
+						dw_row_RHN_1806 = {}
 						dw_row_AZB_CENTROCASPIAN = {}
+						dw_row_BIC_RAJ = {}
+						dw_row_BIC_BENGAL = {}
 						dw_row_AZB_COMMUNE = {}
 						dw_row_AZB_ADR = {}
 					}
 					vbox = {
 						visible = "[GetVariableSystem.HasValue('dw_rec_sort', 'tag_asc')]"
 						spacing = 2
+						dw_row_AFS_CONGO = {}
 						dw_row_AZB_ADR = {}
 						dw_row_AZB_COMMUNE = {}
 						dw_row_AZB_CENTROCASPIAN = {}
+						dw_row_BIC_BENGAL = {}
+						dw_row_BIC_RAJ = {}
+						dw_row_BIC_EIC = {}
+						dw_row_BNT_VOIVODESHIP = {}
+						dw_row_CAM_KHMER = {}
+						dw_row_CAU_1918 = {}
 						dw_row_GER_RELEASE = {}
+						dw_row_HBC_COMPANY = {}
+						dw_row_RHN_1806 = {}
+						dw_row_SIC_REPUBLIC = {}
+						dw_row_SIC_TWO_SICILIES = {}
+						dw_row_VEN_REPUBLIC = {}
 						dw_row_WAL_1859 = {}
 					}
 					vbox = {
 						visible = "[GetVariableSystem.HasValue('dw_rec_sort', 'tag_desc')]"
 						spacing = 2
 						dw_row_WAL_1859 = {}
+						dw_row_VEN_REPUBLIC = {}
+						dw_row_SIC_REPUBLIC = {}
+						dw_row_SIC_TWO_SICILIES = {}
+						dw_row_RHN_1806 = {}
+						dw_row_HBC_COMPANY = {}
 						dw_row_GER_RELEASE = {}
+						dw_row_CAU_1918 = {}
+						dw_row_CAM_KHMER = {}
+						dw_row_BNT_VOIVODESHIP = {}
+						dw_row_BIC_BENGAL = {}
+						dw_row_BIC_RAJ = {}
+						dw_row_BIC_EIC = {}
 						dw_row_AZB_ADR = {}
 						dw_row_AZB_COMMUNE = {}
 						dw_row_AZB_CENTROCASPIAN = {}
+						dw_row_AFS_CONGO = {}
 					}
 					vbox = {
 						visible = "[GetVariableSystem.HasValue('dw_rec_sort', 'culture_asc')]"
 						spacing = 2
+						dw_row_HBC_COMPANY = {}
 						dw_row_AZB_ADR = {}
 						dw_row_AZB_COMMUNE = {}
 						dw_row_AZB_CENTROCASPIAN = {}
+						dw_row_CAU_1918 = {}
+						dw_row_AFS_CONGO = {}
+						dw_row_BIC_BENGAL = {}
+						dw_row_BIC_RAJ = {}
+						dw_row_BIC_EIC = {}
+						dw_row_CAM_KHMER = {}
+						dw_row_RHN_1806 = {}
 						dw_row_GER_RELEASE = {}
+						dw_row_VEN_REPUBLIC = {}
 						dw_row_WAL_1859 = {}
+						dw_row_BNT_VOIVODESHIP = {}
+						dw_row_SIC_REPUBLIC = {}
+						dw_row_SIC_TWO_SICILIES = {}
 					}
 					vbox = {
 						visible = "[GetVariableSystem.HasValue('dw_rec_sort', 'culture_desc')]"
 						spacing = 2
+						dw_row_SIC_REPUBLIC = {}
+						dw_row_SIC_TWO_SICILIES = {}
+						dw_row_BNT_VOIVODESHIP = {}
 						dw_row_WAL_1859 = {}
+						dw_row_VEN_REPUBLIC = {}
+						dw_row_RHN_1806 = {}
 						dw_row_GER_RELEASE = {}
+						dw_row_CAM_KHMER = {}
+						dw_row_BIC_BENGAL = {}
+						dw_row_BIC_RAJ = {}
+						dw_row_BIC_EIC = {}
+						dw_row_AFS_CONGO = {}
+						dw_row_CAU_1918 = {}
 						dw_row_AZB_ADR = {}
 						dw_row_AZB_COMMUNE = {}
 						dw_row_AZB_CENTROCASPIAN = {}
+						dw_row_HBC_COMPANY = {}
 					}
 					vbox = {
 						visible = "[GetVariableSystem.HasValue('dw_rec_sort', 'religion_asc')]"
 						spacing = 2
+						dw_row_AFS_CONGO = {}
+						dw_row_VEN_REPUBLIC = {}
+						dw_row_BNT_VOIVODESHIP = {}
+						dw_row_SIC_REPUBLIC = {}
+						dw_row_SIC_TWO_SICILIES = {}
 						dw_row_WAL_1859 = {}
+						dw_row_BIC_BENGAL = {}
+						dw_row_BIC_RAJ = {}
+						dw_row_RHN_1806 = {}
+						dw_row_BIC_EIC = {}
 						dw_row_GER_RELEASE = {}
+						dw_row_HBC_COMPANY = {}
 						dw_row_AZB_ADR = {}
 						dw_row_AZB_COMMUNE = {}
 						dw_row_AZB_CENTROCASPIAN = {}
+						dw_row_CAU_1918 = {}
+						dw_row_CAM_KHMER = {}
 					}
 					vbox = {
 						visible = "[GetVariableSystem.HasValue('dw_rec_sort', 'religion_desc')]"
 						spacing = 2
+						dw_row_CAM_KHMER = {}
 						dw_row_AZB_ADR = {}
 						dw_row_AZB_COMMUNE = {}
 						dw_row_AZB_CENTROCASPIAN = {}
+						dw_row_CAU_1918 = {}
+						dw_row_BIC_BENGAL = {}
+						dw_row_BIC_RAJ = {}
+						dw_row_RHN_1806 = {}
+						dw_row_BIC_EIC = {}
 						dw_row_GER_RELEASE = {}
+						dw_row_HBC_COMPANY = {}
 						dw_row_WAL_1859 = {}
+						dw_row_VEN_REPUBLIC = {}
+						dw_row_BNT_VOIVODESHIP = {}
+						dw_row_SIC_REPUBLIC = {}
+						dw_row_SIC_TWO_SICILIES = {}
+						dw_row_AFS_CONGO = {}
 					}
 				}
 				vbox = {
@@ -2931,43 +5217,61 @@ types dw_spawn_panel_types {
 					vbox = {
 						visible = "[Or(GetVariableSystem.HasValue('dw_unrec_sort', 'name_asc'), Not(GetVariableSystem.Exists('dw_unrec_sort')))]"
 						spacing = 2
+						dw_row_TPG_1853 = {}
+						dw_row_KLT_KALIMANTAN = {}
 						dw_row_MSH_1836 = {}
 						dw_row_MSH_ROZVI = {}
 						dw_row_AZB_SHIRVAN = {}
+						dw_row_SAK_SUMATRA = {}
 					}
 					vbox = {
 						visible = "[GetVariableSystem.HasValue('dw_unrec_sort', 'name_desc')]"
 						spacing = 2
+						dw_row_SAK_SUMATRA = {}
 						dw_row_AZB_SHIRVAN = {}
 						dw_row_MSH_ROZVI = {}
 						dw_row_MSH_1836 = {}
+						dw_row_KLT_KALIMANTAN = {}
+						dw_row_TPG_1853 = {}
 					}
 					vbox = {
 						visible = "[GetVariableSystem.HasValue('dw_unrec_sort', 'tag_asc')]"
 						spacing = 2
 						dw_row_AZB_SHIRVAN = {}
+						dw_row_KLT_KALIMANTAN = {}
 						dw_row_MSH_1836 = {}
 						dw_row_MSH_ROZVI = {}
+						dw_row_SAK_SUMATRA = {}
+						dw_row_TPG_1853 = {}
 					}
 					vbox = {
 						visible = "[GetVariableSystem.HasValue('dw_unrec_sort', 'tag_desc')]"
 						spacing = 2
+						dw_row_TPG_1853 = {}
+						dw_row_SAK_SUMATRA = {}
 						dw_row_MSH_1836 = {}
 						dw_row_MSH_ROZVI = {}
+						dw_row_KLT_KALIMANTAN = {}
 						dw_row_AZB_SHIRVAN = {}
 					}
 					vbox = {
 						visible = "[GetVariableSystem.HasValue('dw_unrec_sort', 'culture_asc')]"
 						spacing = 2
 						dw_row_AZB_SHIRVAN = {}
+						dw_row_KLT_KALIMANTAN = {}
+						dw_row_TPG_1853 = {}
 						dw_row_MSH_1836 = {}
 						dw_row_MSH_ROZVI = {}
+						dw_row_SAK_SUMATRA = {}
 					}
 					vbox = {
 						visible = "[GetVariableSystem.HasValue('dw_unrec_sort', 'culture_desc')]"
 						spacing = 2
+						dw_row_SAK_SUMATRA = {}
 						dw_row_MSH_1836 = {}
 						dw_row_MSH_ROZVI = {}
+						dw_row_TPG_1853 = {}
+						dw_row_KLT_KALIMANTAN = {}
 						dw_row_AZB_SHIRVAN = {}
 					}
 					vbox = {
@@ -2975,12 +5279,18 @@ types dw_spawn_panel_types {
 						spacing = 2
 						dw_row_MSH_1836 = {}
 						dw_row_MSH_ROZVI = {}
+						dw_row_TPG_1853 = {}
 						dw_row_AZB_SHIRVAN = {}
+						dw_row_KLT_KALIMANTAN = {}
+						dw_row_SAK_SUMATRA = {}
 					}
 					vbox = {
 						visible = "[GetVariableSystem.HasValue('dw_unrec_sort', 'religion_desc')]"
 						spacing = 2
+						dw_row_KLT_KALIMANTAN = {}
+						dw_row_SAK_SUMATRA = {}
 						dw_row_AZB_SHIRVAN = {}
+						dw_row_TPG_1853 = {}
 						dw_row_MSH_1836 = {}
 						dw_row_MSH_ROZVI = {}
 					}
