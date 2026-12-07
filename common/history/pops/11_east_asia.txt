@@ -573,6 +573,21 @@
 		}
 	}
 	s:STATE_QINGHAI = {
+		region_state:DS179 = {
+			create_pop = {
+				culture = mongol
+				size = 264000
+			}
+			create_pop = {
+				culture = mongol
+				religion = animist
+				size = 100000
+			}
+			create_pop = {
+				culture = mongol
+				size = 56000
+			}
+		}
 		region_state:DS157 = {
 			create_pop = {
 				culture = tibetan
@@ -581,19 +596,6 @@
 			create_pop = {
 				culture = manchu
 				size = 596
-			}
-			create_pop = {
-				culture = mongol
-				size = 264000
-			}
-			create_pop = {
-				culture = kazak
-				religion = animist
-				size = 100000
-			}
-			create_pop = {
-				culture = kazak
-				size = 56000
 			}
 			create_pop = {
 				culture = han

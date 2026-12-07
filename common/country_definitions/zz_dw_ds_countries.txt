@@ -2229,3 +2229,19 @@ DS281 = {
 	cultures = { sara }
 	capital = STATE_WADDAI
 }
+
+DS282 = {
+	color = { 74 200 214 }
+	country_type = decentralized
+	tier = principality
+	cultures = { naga }
+	capital = STATE_EASTERN_HIMALAYAS
+}
+
+DS283 = {
+	color = { 100 224 156 }
+	country_type = decentralized
+	tier = principality
+	cultures = { kachin }
+	capital = STATE_EASTERN_HIMALAYAS
+}

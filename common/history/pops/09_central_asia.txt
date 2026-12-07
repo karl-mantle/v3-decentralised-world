@@ -1485,9 +1485,14 @@
 				size = 1720000
 			}
 			create_pop = {
+				culture = tibetan
+				religion = animist
+				size = 90000
+			}
+			create_pop = {
 				culture = han
 				religion = animist
-				size = 100000
+				size = 10000
 			}
 		}
 	}
@@ -1498,66 +1503,102 @@
 				size = 824000
 			}
 			create_pop = {
-				culture = han
+				culture = tibetan
 				religion = animist
 				size = 42000
 			}
 			create_pop = {
-				culture = kachin
+				culture = tibetan
 				size = 24000
 			}
 		}
 	}
 	s:STATE_HIMALAYAS = {
+		region_state:DS159 = {
+			create_pop = {
+				culture = bihari
+				religion = animist
+				size = 688000
+			}
+		}
+		region_state:DS157 = {
+			create_pop = {
+				culture = tibetan
+				size = 230402
+			}
+		}
 		region_state:DS158 = {
 			create_pop = {
 				culture = nepali
 				size = 2786418
 			}
 			create_pop = {
-				culture = bihari
-				religion = animist
-				size = 688000
-			}
-			create_pop = {
 				culture = tibetan
-				size = 768008
+				size = 537606
 			}
 		}
 	}
 	s:STATE_EASTERN_HIMALAYAS = {
 		region_state:DS157 = {
 			create_pop = {
-				culture = naga
-				size = 20102
+				culture = tibetan
+				size = 85688
 			}
+			create_pop = {
+				culture = tibetan
+				size = 50653
+			}
+			create_pop = {
+				culture = tibetan
+				size = 24091
+			}
+			create_pop = {
+				culture = tibetan
+				size = 117933
+			}
+			create_pop = {
+				culture = tibetan
+				size = 16004
+			}
+		}
+		region_state:DS283 = {
 			create_pop = {
 				culture = kachin
 				size = 21022
+			}
+			create_pop = {
+				culture = kachin
+				size = 4080
+			}
+			create_pop = {
+				culture = kachin
+				size = 2412
+			}
+			create_pop = {
+				culture = kachin
+				size = 5616
+			}
+		}
+		region_state:DS282 = {
+			create_pop = {
+				culture = naga
+				size = 20102
 			}
 			create_pop = {
 				culture = assamese
 				size = 7012
 			}
 			create_pop = {
-				culture = tibetan
-				size = 102010
+				culture = naga
+				size = 12241
 			}
 			create_pop = {
-				culture = tibetan
-				size = 60301
+				culture = naga
+				size = 7236
 			}
 			create_pop = {
-				culture = nepali
-				size = 24091
-			}
-			create_pop = {
-				culture = tibetan
-				size = 140396
-			}
-			create_pop = {
-				culture = nepali
-				size = 16004
+				culture = naga
+				size = 16848
 			}
 		}
 	}

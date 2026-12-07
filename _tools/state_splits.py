@@ -32,7 +32,7 @@ SPLIT_CULTURE_ORDER = [
     "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro", "sorb", "mari", "udmurt", "mordvin", "bashkir", "ossetian", "ainu", "abkhazian", "kho", "nuer", "luo",
     "swahili", "yao", "nyamwezi", "sukuma", "maasai", "rundi", "chewa", "sena", "nguni", "kikuyu", "afar", "sidama", "boer", "griqua", "kavango_bantu",
     "bassa", "senufo", "dyula", "ewe", "tiv", "ibibio",
-    "luba", "fang", "baguirmi", "sara",
+    "luba", "fang", "baguirmi", "sara", "naga", "kachin",
 ]
 
 # Class 3 capitals: by default the state with most of the culture's pops. Pin one here when that state
@@ -2696,6 +2696,51 @@ STATE_SPLITS = {
             "equatorial_bantu": {"owners": ["DLA", "SIL", "POR"], "anchors": [(4418, 2038), (4405, 2010), (4300, 2030)]},  # Duala, Bioko, the Maka and Gbaya east
             "fang": [(4349, 2024), (4351, 2051), (4375, 2050), (4330, 2060)],          # Beti and Bulu: Yaounde, Ebolowa
         },
+    },
+
+    # Himalayas region, reviewed against 1836: Nepal's Terai Bihari and its high valleys Tibetan; Ladakh
+    # and Baltistan Tibetan, the Gilgit and Yasin valleys (vanilla's Chitral land) Kho; the Arunachal hill
+    # peoples, who answered to neither Tibet nor Assam; Qinghai's Mongol banners
+    "STATE_HIMALAYAS": {
+        "sections": {
+            "bihari": {"provinces": ["xA228F8", "xC6D4A8", "xA5D1EB", "xCE4DAE", "xC1DA32", "x213060"]},  # the eastern and central Terai: Maithili, Bhojpuri
+            "tibetan": {"provinces": ["x73C2C6", "x920B51", "x23C36A", "x11C815", "xE51929", "x218FFE"]},  # Humla, Dolpo, Mustang, Manang; Solukhumbu, Walung
+            "nepali": [(6000, 1440)],
+        },
+        # vanilla's Tibetans here stand for the Tamang, Gurung, Magar, Rai and Limbu of the middle hills
+        "pops": {"tibetan": {"tibetan": 0.3, "nepali": 0.7}},
+    },
+    "STATE_LHASA": {
+        "sections": {"tibetan": [(6200, 1400)]},
+        "convert": {"han": {"tibetan": 0.9}},      # the Qing garrison and traders were a few thousand
+    },
+    "STATE_NGARI": {
+        "sections": {"tibetan": [(6000, 1350)]},
+        "convert": {"han": "tibetan", "kachin": "tibetan"},   # no Han or Kachin lived in western Tibet
+    },
+    "STATE_KASHMIR": {
+        "sections": {
+            "kashmiri": {"owners": ["KAS"]},                                            # the Vale of Kashmir
+            "tibetan": {"owners": ["LAD"]},                                             # Ladakh, Zanskar, Baltistan
+            "kho": {"owners": ["CHT"]},                                                 # Gilgit, Hunza, Yasin
+        },
+        "pops": {"pashtun": ["kho"]},
+    },
+    "STATE_QINGHAI": {
+        "sections": {
+            "mongol": [(6190, 1215), (6250, 1235), (6320, 1210), (6365, 1205)],         # the Khoshut banners of Tsaidam and Koko Nor
+            "tibetan": [(6395, 1262), (6330, 1300), (6250, 1310), (6180, 1300), (6400, 1320)],  # Amdo, Golog, Yushu
+        },
+        "convert": {"kazak": "mongol"},           # Kazakhs reached Qinghai only in the 1930s
+    },
+    "STATE_EASTERN_HIMALAYAS": {
+        "sections": {
+            "tibetan": {"owners": ["BHU", "SIK"], "provinces": ["xADDE52", "x83DFE3", "xA5D54A", "x373402", "x8FE067"]},  # Bhutan, Sikkim, Tawang, Pemako
+            "kachin": {"provinces": ["x186F38", "xA1341A", "x525CC9"]},                 # Mishmi, Singpho and Khamti of the Lohit
+            "naga": [(6225, 1460), (6250, 1450)],                                       # vanilla's Naga here: Nyishi, Apatani, Adi
+        },
+        "convert": {"nepali": "tibetan", "tibetan": {"naga": 0.12, "kachin": 0.04}},  # Nepali settlers came from the 1860s
+        "pops": {"assamese": ["naga"]},
     },
 
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies

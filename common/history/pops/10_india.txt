@@ -779,43 +779,22 @@
 				size = 37727
 			}
 			create_pop = {
-				culture = tibetan
-				size = 10201
-			}
-			create_pop = {
 				culture = kashmiri
 				religion = hindu
 				size = 249384
-			}
-			create_pop = {
-				culture = pashtun
-				size = 37727
 			}
 			create_pop = {
 				culture = pahari
 				size = 7810
 			}
 			create_pop = {
-				culture = kho
-				size = 30210
-			}
-			create_pop = {
 				culture = kashmiri
 				size = 10111
-			}
-			create_pop = {
-				culture = tibetan
-				religion = mahayana
-				size = 6369
 			}
 			create_pop = {
 				culture = panjabi
 				religion = sunni
 				size = 3127
-			}
-			create_pop = {
-				culture = tibetan
-				size = 345369
 			}
 			create_pop = {
 				culture = kashmiri
@@ -824,6 +803,31 @@
 			create_pop = {
 				culture = pahari
 				size = 6010
+			}
+		}
+		region_state:DS157 = {
+			create_pop = {
+				culture = tibetan
+				size = 10201
+			}
+			create_pop = {
+				culture = tibetan
+				religion = mahayana
+				size = 6369
+			}
+			create_pop = {
+				culture = tibetan
+				size = 345369
+			}
+		}
+		region_state:DS254 = {
+			create_pop = {
+				culture = pashtun
+				size = 37727
+			}
+			create_pop = {
+				culture = kho
+				size = 30210
 			}
 		}
 	}
