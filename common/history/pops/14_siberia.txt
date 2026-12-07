@@ -131,18 +131,30 @@
 		}
 	}
 	s:STATE_TOBOLSK = {
-		region_state:DS39 = {
+		region_state:DS206 = {
 			create_pop = {
-				culture = russian
-				size = 386252
+				culture = ugrian
+				size = 1257
+			}
+			create_pop = {
+				culture = ugrian
+				size = 4000
+			}
+		}
+		region_state:DS149 = {
+			create_pop = {
+				culture = tatar
+				size = 11588
 			}
 			create_pop = {
 				culture = tatar
 				size = 17424
 			}
+		}
+		region_state:DS39 = {
 			create_pop = {
-				culture = ugrian
-				size = 1257
+				culture = russian
+				size = 374664
 			}
 			create_pop = {
 				culture = ukrainian

@@ -1742,10 +1742,21 @@ STATE_SPLITS = {
             "russian": [(5490, 704), (5441, 706), (5434, 828), (5480, 740)],          # Chelyabinsk, Zlatoust, the Orenburg line
         },
     },
+    "STATE_TOBOLSK": {
+        "sections": {
+            "ugrian": [(5620, 570), (5700, 570), (5780, 570), (5650, 590)],          # the Konda and Tavda taiga: Mansi and Khanty
+            # the Siberian Tatar villages of the Irtysh: Tobolsk and Tara
+            "tatar": {"pocket": [(5668, 675, 4), (5740, 665, 3)], "anchors": [(5800, 675), (5835, 685)]},   # Tara to Baraba
+            "russian": [(5756, 690), (5774, 708), (5583, 690), (5700, 720), (5700, 640), (5810, 720)],
+        },
+        "add_pops": {"ugrian": 4000},
+        "convert": {"russian": {"tatar": 0.03}},     # vanilla undercounts the Siberian Tatars
+    },
     "STATE_TOMSK": {
         "sections": {
             "ugrian": [(5900, 560), (6000, 570), (6080, 580), (5850, 580)],           # Narym: the Selkups and Khanty
-            "tatar": {"pocket": [(6090, 765, 6)]},                                    # the Shors and Teleuts of the Kuznetsk Alatau
+            # the Baraba Tatars of the Baraba steppe, and the Shors and Teleuts of the Kuznetsk Alatau
+            "tatar": {"pocket": [(5900, 690, 6), (6090, 765, 6)], "anchors": [(5855, 672), (5845, 655)]},
             "kazak": {"pocket": [(5840, 812, 3)]},                                    # the Kulunda steppe
             "russian": [(5982, 703), (6004, 752), (6020, 658), (6085, 716), (5900, 700)],
         },
