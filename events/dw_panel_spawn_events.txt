@@ -121,6 +121,7 @@ dw_panel.1 = {
 					s:STATE_WESTPHALIA = { add_claim = scope:dw_spawned }
 					s:STATE_WEST_PRUSSIA = { add_claim = scope:dw_spawned }
 					s:STATE_WURTTEMBERG = { add_claim = scope:dw_spawned }
+					set_variable = dw_nation_ger_release
 					s:STATE_POMERANIA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0180A0 x19AE19 x3C26DD x3E3572 x567452 x6A53CF x8001A0 x86E6F2 x89A2A9 x8C6982 x8D1E12 xA04121 xA0C020 xA9BD82 xCDEAE4 xD4C37D xE1A03A xEF5730 } } }
 					s:STATE_ALSACE_LORRAINE = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x4899A2 x6E4891 xCC3250 xF0C0A0 } } }
 					s:STATE_ELBE = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x392FDA x418061 x587297 x68BE66 x7C8FD3 xA5E2E8 xC08061 xC080E0 xF54C13 } } }
@@ -258,6 +259,7 @@ dw_panel.2 = {
 					s:STATE_SOUTHERN_TRANSYLVANIA = { add_claim = scope:dw_spawned }
 					s:STATE_WALLACHIA = { add_claim = scope:dw_spawned }
 					set_variable = ROM_united_principality
+					set_variable = dw_nation_wal_1859
 					s:STATE_WALLACHIA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x016C07 x019D5F x020F11 x2164E0 x2613E8 x31E021 x51E021 x582A74 x690E91 x743F1C x81C7F3 x9E90C5 xAB774D xB0E020 xC6AC43 xD28965 xE02121 xE0A321 xECC1DC xEF53AF xF6E6E3 xF76B20 xF9AA0F } } }
 					s:STATE_MOLDAVIA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0983EE x0D8A56 x30E0A0 x35CE84 x3CE97E x556DE7 x56839F x734EFF x80D8F3 x946A66 xB0A0E0 xEF2060 xF40045 xFF2F40 } } }
 				}
@@ -377,6 +379,7 @@ dw_panel.3 = {
 					s:STATE_ELIZAVETPOL = { add_claim = scope:dw_spawned }
 					s:STATE_TABRIZ = { add_claim = scope:dw_spawned }
 					s:STATE_URMIA = { add_claim = scope:dw_spawned }
+					set_variable = dw_nation_azb_commune
 					s:STATE_AZERBAIJAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x007060 x008FBF x0467D5 x0B74ED x0E8C3E x493F0B x69FE0D xBFD159 xD77566 xE7B07C } } }
 				}
 			}
@@ -485,6 +488,7 @@ dw_panel.4 = {
 					s:STATE_ELIZAVETPOL = { add_claim = scope:dw_spawned }
 					s:STATE_TABRIZ = { add_claim = scope:dw_spawned }
 					s:STATE_URMIA = { add_claim = scope:dw_spawned }
+					set_variable = dw_nation_azb_centrocaspian
 					s:STATE_AZERBAIJAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0E8C3E } } }
 					c:GBR = { create_diplomatic_pact = { country = scope:dw_spawned type = protectorate } }
 				}
@@ -596,6 +600,7 @@ dw_panel.5 = {
 					s:STATE_ELIZAVETPOL = { add_claim = scope:dw_spawned }
 					s:STATE_TABRIZ = { add_claim = scope:dw_spawned }
 					s:STATE_URMIA = { add_claim = scope:dw_spawned }
+					set_variable = dw_nation_azb_adr
 					s:STATE_AZERBAIJAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x007060 x008FBF x0467D5 x0B74ED x0E8C3E x493F0B x69FE0D xBFD159 xD77566 xE7B07C } } }
 					s:STATE_ELIZAVETPOL = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0E70E4 x2F7A57 x404F5B x747318 x809040 x8090BF x80D041 x9195D4 xB7DDE5 xDFB2B0 xEE1A87 } } }
 					s:STATE_ARMENIA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x30DF60 x3161E0 } } }
@@ -671,6 +676,7 @@ dw_panel.6 = {
 					s:STATE_ELIZAVETPOL = { add_claim = scope:dw_spawned }
 					s:STATE_TABRIZ = { add_claim = scope:dw_spawned }
 					s:STATE_URMIA = { add_claim = scope:dw_spawned }
+					set_variable = dw_nation_azb_shirvan
 					s:STATE_AZERBAIJAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x007060 x008FBF x0467D5 x0B74ED x0E8C3E x493F0B x69FE0D xBFD159 xD77566 xE7B07C } } }
 				}
 			}
@@ -741,6 +747,7 @@ dw_panel.7 = {
 					s:STATE_LOURENCO_MARQUES = { add_claim = scope:dw_spawned }
 					s:STATE_ZAMBEZI = { add_claim = scope:dw_spawned }
 					s:STATE_ZAMBEZIA = { add_claim = scope:dw_spawned }
+					set_variable = dw_nation_msh_rozvi
 					s:STATE_ZAMBEZI = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0C1465 x115BA0 x13126A x13D2E6 x177BB7 x1C0736 x1DDFC8 x1E71AD x2121F7 x24BDE2 x261624 x26F723 x28169C x297680 x397111 x3AF96A x3B335C x3EC9D7 x3F5B96 x41B56A x42B2AD x4339A9 x4389FD x479CCF x4F5BA5 x503447 x540A1A x5DC4AA x687096 x692FBD x6BA7ED x6CCC83 x6CFDCA x6FD74E x717AEE x72538D x75DD71 x7C01BF x7E355F x7E3F56 x84FBAB x86AC48 x87A1D6 x8AEE59 x8BC875 x8C071E x8CFBA4 x8FA547 x902111 x90A011 x9389EA x9641D5 x9BC892 x9E48A3 x9E9DE0 x9EE89D xA265E8 xA55697 xA713CF xAE5737 xAF3E35 xB04FCB xC5026F xC5B524 xC7F1A1 xC8D3A2 xCA6529 xCC95E8 xCD5A23 xCFB732 xD09450 xE640D6 xEB2A0C xEEF770 xF75223 xFB6168 xFDD3A8 xFF008C xFFC747 } } }
 				}
 			}
@@ -811,6 +818,7 @@ dw_panel.8 = {
 					s:STATE_LOURENCO_MARQUES = { add_claim = scope:dw_spawned }
 					s:STATE_ZAMBEZI = { add_claim = scope:dw_spawned }
 					s:STATE_ZAMBEZIA = { add_claim = scope:dw_spawned }
+					set_variable = dw_nation_msh_1836
 					s:STATE_ZAMBEZI = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x86AC48 x717AEE xC5B524 xAF3E35 xA713CF x6BA7ED x297680 x3F5B96 x902111 x5DC4AA x540A1A x1C0736 x6CFDCA xFF008C x261624 xCC95E8 x3AF96A x75DD71 xC5026F x687096 x397111 x4389FD x692FBD xCFB732 x6FD74E x87A1D6 x9EE89D xC8D3A2 xA55697 x8BC875 x7E355F x503447 x115BA0 x9389EA xEEF770 x26F723 xFB6168 x8AEE59 x84FBAB xC7F1A1 xAE5737 xE640D6 x90A011 x28169C x2121F7 x6CCC83 x479CCF x7E3F56 x4339A9 x13126A x3B335C x0C1465 x3EC9D7 x177BB7 x9E48A3 xD09450 x9BC892 x4F5BA5 x41B56A } } }
 				}
 			}

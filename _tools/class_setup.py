@@ -233,7 +233,8 @@ KINDS = {
 # Recognised and Unrecognised (POTENTIAL_NATIONS, by kind) and Singles (SINGLES).
 # One entry per variant, so a tag can be listed more than once (1836 Russia and the USSR). A row is
 # greyed out while its tag exists.
-#   "id":        unique key (letters, digits and _)
+#   "id":        unique key (letters, digits and _). A placed potential nation gets the variable
+#                dw_nation_<id in lower case> (e.g. dw_nation_azb_commune), to tell entries apart
 #   "tag":       a vanilla tag
 #   "flag":      optional: the vanilla coat of arms drawn as its flag (common/coat_of_arms, e.g.
 #                "GER_monarchy"); by default the tag's untriggered flag_definitions entry. Flags are

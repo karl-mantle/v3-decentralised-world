@@ -1019,6 +1019,8 @@ for vid, e in panel_rows.items():
                   % GOV_ADMIN_LEVEL)
     on += ["s:%s = { add_claim = scope:dw_spawned }" % s for s in e["claims"]]
     on += ["set_variable = %s" % x for x in e["v"].get("variables", [])]   # e.g. for a dynamic name
+    if e["group"] == "potential":     # which entry placed it, e.g. dw_nation_azb_commune, for AI tuning
+        on.append("set_variable = dw_nation_%s" % vid.lower())
     for s, ps in e["by_state"].items():
         ps = [p for p in ps if p != e["cap_p"]]
         if ps:
