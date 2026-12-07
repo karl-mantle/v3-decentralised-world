@@ -30,6 +30,7 @@ SPLIT_CULTURE_ORDER = [
     "iroquoian", "algonquian", "pueblo", "apache", "comanche", "cajun", "muskogean", "zapotec", "miskito",
     "nordestino", "tupinamba", "amazonic", "sami", "karelian", "east_german", "ashkenazi", "szekely",
     "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro", "sorb", "mari", "udmurt", "mordvin", "bashkir", "ossetian", "ainu", "abkhazian", "kho", "nuer", "luo",
+    "swahili", "yao", "nyamwezi", "sukuma", "maasai", "rundi", "chewa", "sena", "nguni", "kikuyu", "afar", "sidama",
 ]
 
 # Class 3 capitals: by default the state with most of the culture's pops. Pin one here when that state
@@ -2175,6 +2176,139 @@ STATE_SPLITS = {
             "bedouin": [(5040, 1305), (5050, 1330), (5060, 1290), (5035, 1295)],     # the Shamiya and Anbar desert
             "mashriqi": [(5107, 1321), (5094, 1352), (5101, 1364), (5126, 1329), (5098, 1279)],
         },
+    },
+
+    # East Africa region, reviewed against 1836: vanilla's 1836 nations are the record
+    "STATE_ZANZIBAR": {
+        "sections": {
+            "swahili": {"hub_ring": True, "provinces": ["x414325"]},                 # Zanzibar, Pemba and the Mrima coast towns
+            "lacustrine_bantu": [(4960, 2210), (4965, 2300)],                         # the Zaramo, Zigua and Doe hinterland
+        },
+        "pops": {
+            "nyamwezi": ["lacustrine_bantu"], "sukuma": ["lacustrine_bantu"], "bedouin": ["swahili"], "gujarati": ["swahili"],
+        },
+    },
+    "STATE_LINDI": {
+        "sections": {
+            "yao": [(4970, 2350), (4985, 2340), (4950, 2360)],                        # the Yao of the Ruvuma
+            "lacustrine_bantu": [(4941, 2248), (4935, 2325), (4852, 2311), (4900, 2230)],   # Hehe, Gogo, Sangu
+        },
+        "pops": {
+            "makua": ["yao"], "chewa": ["yao"], "nyamwezi": ["lacustrine_bantu"],
+        },
+    },
+    "STATE_MOCAMBIQUE": {
+        "sections": {
+            "swahili": {"owners": ["AGC", "TGI"]},                                    # the Angoche and Tungi sultanates
+            "yao": [(4912, 2400), (4900, 2380), (4930, 2380)],                        # Niassa
+            "chewa": [(4886, 2420), (4888, 2440)],                                    # the Lake Malawi shore
+            "sena": [(4900, 2490), (4908, 2486)],                                     # the lower Zambezi
+            "makua": [(4960, 2420), (4980, 2440), (5015, 2458), (4950, 2460), (4930, 2470)],
+        },
+        "pops": {
+            "lomwe": ["makua"], "lacustrine_bantu": ["makua"], "portuguese": ["makua"],
+        },
+    },
+    "STATE_TANGANYIKA": {
+        "sections": {
+            # vanilla's three eastern NYM provinces are outposts among the Gogo and Zigua
+            "lacustrine_bantu": {"owners": ["KRG"], "provinces": ["xAEEF76", "xE5BCC5", "xF56448"]},   # Karagwe and the Haya
+            "nyamwezi": {"owners": ["NYM"]},
+            "maasai": {"owners": ["MSI"]},
+            "sukuma": {"owners": ["SKM"]},
+            "ruanda": {"owners": ["RWD"]},
+            "rundi": {"owners": ["BRD"]},
+        },
+        "pops": {
+            "luo": ["sukuma"],
+        },
+    },
+    "STATE_KENYA": {
+        "sections": {
+            "kikuyu": {"owners": ["KKY"]},
+            "swahili": {"owners": ["OMA", "MBS", "WTU"], "provinces": ["x5C1ADA"]},   # Mombasa, Malindi, Witu and the coast
+            "oromo": {"owners": ["ORM", "SKY"]},                                      # the Orma and Sakuye
+            "somali": {"owners": ["AJR", "AUL"]},                                     # the Ajuran and Aulihan
+            "lacustrine_bantu": {"owners": ["MJK"]},                                  # the Mijikenda
+        },
+        "pops": {
+            "maasai": ["kikuyu"], "bedouin": ["swahili"],
+        },
+    },
+    "STATE_RIFT_VALLEY": {
+        "sections": {
+            "maasai": {"owners": ["MSI"]},
+            "luo": {"owners": ["LUO"]},
+            "nilotic": {"owners": ["TRK"]},                                           # the Turkana
+        },
+        "pops": {
+            "kikuyu": ["maasai"],
+        },
+    },
+    "STATE_UGANDA": {
+        "sections": {
+            "baganda": {"owners": ["BUG"]},
+            "lacustrine_bantu": {"owners": ["BNY", "ANK"]},                           # Bunyoro and Ankole
+            "luo": {"owners": ["ACH"]},                                               # the Acholi
+        },
+    },
+    "STATE_KAZEMBE": {
+        "sections": {
+            "lunda": {"owners": ["KZM"]},                                             # Kazembe's Lunda kingdom
+            "chewa": {"owners": ["MRV"]},
+            "lacustrine_bantu": {"owners": ["BMB"]},                                  # the Bemba
+        },
+    },
+    "STATE_ZAMBEZIA": {
+        "sections": {
+            "sena": {"owners": ["POR"]},                                              # the prazos of Sena, Tete and Quelimane
+            "nguni": {"owners": ["MSK", "GZA"]},                                      # the Maseko Ngoni and Gaza
+            "shona": {"owners": ["MNC", "MTP"]},                                      # Manica and Mutapa
+        },
+        "pops": {
+            "swahili": ["sena"], "portuguese": ["sena"], "lacustrine_bantu": ["sena"],
+        },
+    },
+    "STATE_LOURENCO_MARQUES": {
+        "sections": {
+            "tonga": {"provinces": ["x31033A"], "anchors": [(4896, 2657), (4839, 2715), (4880, 2620)]},   # the Tsonga coast
+            "shona": {"pocket": [(4858, 2575, 8)]},                                   # the Ndau of the north
+            "nguni": [(4868, 2675), (4834, 2669)],                                    # the Gaza Nguni
+        },
+    },
+    "STATE_ERITREA": {
+        "sections": {
+            "afar": {"owners": ["AWS"]},                                              # Aussa
+            "tigray": [(4980, 1757), (5002, 1750), (4947, 1723)],
+        },
+        "pops": {
+            "somali": ["afar"], "bedouin": ["tigray"],
+        },
+    },
+    "STATE_GONDER": {
+        "sections": {
+            "tigray": {"owners": ["TGR"]},
+            "afar": {"owners": ["AWS"]},
+            "oromo": {"pocket": [(4980, 1860, 5)]},                                   # the Wollo Oromo
+            "amhara": [(4950, 1816), (4946, 1844), (4925, 1800), (4940, 1865)],       # Begemder, Gojjam, Qwara
+        },
+        "convert": {"kikuyu": "amhara"},          # vanilla's Gonder "Kikuyu" stand for the Agaw
+    },
+    "STATE_AMHARA": {
+        "sections": {
+            "oromo": {"owners": ["WLG", "BRN"]},                                      # Welega and the Borana
+            "sidama": {"owners": ["HDY", "KFA", "OMO", "SDM", "WLT"]},               # Hadiya, Kaffa, Omo, Sidamo, Wolaita
+            "luo": {"owners": ["ANU"]},                                               # the Anuak
+        },
+        "convert": {"kikuyu": "sidama"},
+    },
+    "STATE_OROMIA": {
+        "sections": {
+            "amhara": {"owners": ["SHW"]},                                            # Shewa
+            "oromo": {"owners": ["HAR", "ARS"]},                                      # Harar and Arsi
+            "somali": {"owners": ["OGD"]},                                            # the Ogaden
+        },
+        "convert": {"kikuyu": "oromo"},
     },
 
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies

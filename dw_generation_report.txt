@@ -2,7 +2,7 @@ Decentralised World - generation report
 
 Class 1 (recognised): ENG
 Class 2 (unrecognised): CHI
-Class 3 (decentralised, one per majority culture): 254 (DS01 .. DS256), covering 676 states
+Class 3 (decentralised, one per majority culture): 266 (DS01 .. DS268), covering 676 states
 
 Class 1/2 tags (tag, class, capital state, province, claims):
   ENG  class 1  STATE_HOME_COUNTIES          x7543C8  6 claims (defined formation states): EAST_ANGLIA HOME_COUNTIES LANCASHIRE MIDLANDS WEST_COUNTRY YORKSHIRE
@@ -62,7 +62,7 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS49  Slovaks                  slovak               102 131 165  STATE_SLOVAKIA  [SLOVAKIA]
   DS50  Misri                    misri                226 218 112  STATE_LOWER_EGYPT  [LOWER_EGYPT UPPER_EGYPT MIDDLE_EGYPT EGYPTIAN_DESERT MATRUH SINAI]
   DS51  Bedouins                 bedouin              154 164 89   STATE_TRIPOLI  [UPPER_EGYPT EGYPTIAN_DESERT MATRUH SINAI DONGOLA DARFUR BLUE_NILE SAHARA EAST_SAHARA CHAD WADDAI NORTH_CAMEROON NEJD OMAN ABU_DHABI YEMEN HEDJAZ HAIL TRANSJORDAN PALESTINE SYRIA BAGHDAD BASRA LARISTAN TRIPOLI LIBYA LIBYAN_DESERT]
-  DS52  Tigrayans                tigray               163 102 116  STATE_ERITREA  [ERITREA]
+  DS52  Tigrayans                tigray               163 102 116  STATE_GONDER  [ERITREA GONDER]
   DS53  Sudanese                 sudanese             162 77 104   STATE_BLUE_NILE  [DONGOLA KORDOFAN DARFUR BLUE_NILE]
   DS54  Fur                      fur                  75 88 140    STATE_DARFUR  [DARFUR EQUATORIA]
   DS55  Maghrebi                 maghrebi             124 156 211  STATE_TUNISIA  [MARRAKECH FEZ AL_RIF INNER_MOROCCO ALGIERS CONSTANTINE ORAN TUNISIA TRIPOLI LIBYA]
@@ -86,12 +86,12 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS73  Kanuri                   kanuri               140 47 64    STATE_BORNU  [BORNU]
   DS74  Mande                    mande                204 219 107  STATE_GUINEA  [INNER_MAURITANIA GUINEA]
   DS75  Fon                      fon                  140 214 139  STATE_DAHOMEY  [DAHOMEY]
-  DS76  Lacustrine Bantu         lacustrine_bantu     104 170 147  STATE_ZANZIBAR  [LINDI ZANZIBAR KENYA KAZEMBE ZAMBIA]
+  DS76  Lacustrine Bantu         lacustrine_bantu     104 170 147  STATE_ZANZIBAR  [LINDI ZANZIBAR TANGANYIKA KENYA KAZEMBE UGANDA ZAMBIA]
   DS77  Rwandans                 ruanda               168 112 216  STATE_TANGANYIKA  [TANGANYIKA]
   DS78  Nilotes                  nilotic              160 198 121  STATE_RIFT_VALLEY  [RIFT_VALLEY EQUATORIA]
-  DS79  Oromos                   oromo                56 153 122   STATE_AMHARA  [OROMIA AMHARA]
-  DS80  Amharas                  amhara               93 139 226   STATE_GONDER  [GONDER]
-  DS81  Somali                   somali               106 142 85   STATE_SOMALILAND  [SOMALILAND]
+  DS79  Oromos                   oromo                56 153 122   STATE_AMHARA  [KENYA OROMIA AMHARA GONDER]
+  DS80  Amharas                  amhara               93 139 226   STATE_GONDER  [OROMIA GONDER]
+  DS81  Somali                   somali               106 142 85   STATE_SOMALILAND  [KENYA OROMIA SOMALILAND]
   DS82  Malagasy                 malagasy             155 74 60    STATE_NORTH_MADAGASCAR  [SOUTH_MADAGASCAR NORTH_MADAGASCAR]
   DS83  Bagandas                 baganda              88 91 150    STATE_UGANDA  [UGANDA]
   DS84  Azande                   azande               108 85 142   STATE_EQUATORIA  [EQUATORIA]
@@ -100,8 +100,8 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS87  Fluvial Bantu            fluvian_bantu        160 117 96   STATE_KASAI  [CONGO_ORIENTALE KASAI]
   DS88  Mongo                    mongo                66 201 158   STATE_EQUATEUR  [EQUATEUR]
   DS89  Ovimbundu                ovimbundu            96 190 219   STATE_SOUTH_ANGOLA  [SOUTH_ANGOLA EAST_ANGOLA]
-  DS90  Lunda                    lunda                100 201 142  STATE_KATANGA  [KATANGA]
-  DS91  Shona                    shona                138 165 69   STATE_ZAMBEZIA  [ZAMBEZIA ZAMBEZI]
+  DS90  Lunda                    lunda                100 201 142  STATE_KATANGA  [KAZEMBE KATANGA]
+  DS91  Shona                    shona                138 165 69   STATE_ZAMBEZIA  [ZAMBEZIA ZAMBEZI LOURENCO_MARQUES]
   DS92  Khoisan                  khoisan              57 186 126   STATE_CAPE_COLONY  [NAMAQUALAND CAPE_COLONY]
   DS93  Herero                   herero               114 52 150   STATE_HEREROLAND  [HEREROLAND]
   DS94  Zulu                     zulu                 173 84 81    STATE_ZULULAND  [ZULULAND]
@@ -264,4 +264,16 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS253  Abkhazians               abkhazian            35 100 125   STATE_GREATER_CAUCASUS  [GREATER_CAUCASUS]
   DS254  Chitrali                 kho                  123 44 98    STATE_PASHTUNISTAN  [PASHTUNISTAN KABUL]
   DS255  Nuers                    nuer                 165 153 89   STATE_EQUATORIA  [EQUATORIA]
-  DS256  Luos                     luo                  155 142 55   STATE_EQUATORIA  [EQUATORIA]
+  DS256  Luos                     luo                  155 142 55   STATE_UGANDA  [RIFT_VALLEY AMHARA UGANDA EQUATORIA]
+  DS257  Swahili                  swahili              98 168 80    STATE_ZANZIBAR  [ZANZIBAR KENYA MOCAMBIQUE]
+  DS258  Yaos                     yao                  209 120 94   STATE_MOCAMBIQUE  [LINDI MOCAMBIQUE]
+  DS259  Nyamwezi                 nyamwezi             109 152 191  STATE_TANGANYIKA  [TANGANYIKA]
+  DS260  Sukumas                  sukuma               141 75 221   STATE_TANGANYIKA  [TANGANYIKA]
+  DS261  Maasai                   maasai               163 141 99   STATE_RIFT_VALLEY  [TANGANYIKA RIFT_VALLEY]
+  DS262  Rundi                    rundi                196 72 107   STATE_TANGANYIKA  [TANGANYIKA]
+  DS263  Chewas                   chewa                125 175 75   STATE_MOCAMBIQUE  [KAZEMBE MOCAMBIQUE]
+  DS264  Senas                    sena                 221 206 86   STATE_ZAMBEZIA  [MOCAMBIQUE ZAMBEZIA]
+  DS265  Nguni                    nguni                170 165 64   STATE_LOURENCO_MARQUES  [ZAMBEZIA LOURENCO_MARQUES]
+  DS266  Kikuyu                   kikuyu               133 211 139  STATE_KENYA  [KENYA]
+  DS267  Afars                    afar                 201 86 134   STATE_GONDER  [ERITREA GONDER]
+  DS268  Sidamas                  sidama               62 147 102   STATE_AMHARA  [AMHARA]

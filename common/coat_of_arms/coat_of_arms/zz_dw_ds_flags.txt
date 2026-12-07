@@ -1267,3 +1267,63 @@ DS256 = {
 	pattern = "pattern_solid.tga"
 	color1 = hsv360 { 52 65 61 }
 }
+
+DS257 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 108 52 66 }
+}
+
+DS258 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 14 55 82 }
+}
+
+DS259 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 209 43 75 }
+}
+
+DS260 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 267 66 87 }
+}
+
+DS261 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 39 39 64 }
+}
+
+DS262 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 343 63 77 }
+}
+
+DS263 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 90 57 69 }
+}
+
+DS264 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 53 61 87 }
+}
+
+DS265 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 57 62 67 }
+}
+
+DS266 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 125 37 83 }
+}
+
+DS267 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 335 57 79 }
+}
+
+DS268 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 148 58 58 }
+}

@@ -411,7 +411,7 @@ DS52 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { tigray }
-	capital = STATE_ERITREA
+	capital = STATE_GONDER
 }
 
 DS53 = {
@@ -2027,5 +2027,101 @@ DS256 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { luo }
-	capital = STATE_EQUATORIA
+	capital = STATE_UGANDA
+}
+
+DS257 = {
+	color = { 98 168 80 }
+	country_type = decentralized
+	tier = principality
+	cultures = { swahili }
+	capital = STATE_ZANZIBAR
+}
+
+DS258 = {
+	color = { 209 120 94 }
+	country_type = decentralized
+	tier = principality
+	cultures = { yao }
+	capital = STATE_MOCAMBIQUE
+}
+
+DS259 = {
+	color = { 109 152 191 }
+	country_type = decentralized
+	tier = principality
+	cultures = { nyamwezi }
+	capital = STATE_TANGANYIKA
+}
+
+DS260 = {
+	color = { 141 75 221 }
+	country_type = decentralized
+	tier = principality
+	cultures = { sukuma }
+	capital = STATE_TANGANYIKA
+}
+
+DS261 = {
+	color = { 163 141 99 }
+	country_type = decentralized
+	tier = principality
+	cultures = { maasai }
+	capital = STATE_RIFT_VALLEY
+}
+
+DS262 = {
+	color = { 196 72 107 }
+	country_type = decentralized
+	tier = principality
+	cultures = { rundi }
+	capital = STATE_TANGANYIKA
+}
+
+DS263 = {
+	color = { 125 175 75 }
+	country_type = decentralized
+	tier = principality
+	cultures = { chewa }
+	capital = STATE_MOCAMBIQUE
+}
+
+DS264 = {
+	color = { 221 206 86 }
+	country_type = decentralized
+	tier = principality
+	cultures = { sena }
+	capital = STATE_ZAMBEZIA
+}
+
+DS265 = {
+	color = { 170 165 64 }
+	country_type = decentralized
+	tier = principality
+	cultures = { nguni }
+	capital = STATE_LOURENCO_MARQUES
+}
+
+DS266 = {
+	color = { 133 211 139 }
+	country_type = decentralized
+	tier = principality
+	cultures = { kikuyu }
+	capital = STATE_KENYA
+}
+
+DS267 = {
+	color = { 201 86 134 }
+	country_type = decentralized
+	tier = principality
+	cultures = { afar }
+	capital = STATE_GONDER
+}
+
+DS268 = {
+	color = { 62 147 102 }
+	country_type = decentralized
+	tier = principality
+	cultures = { sidama }
+	capital = STATE_AMHARA
 }

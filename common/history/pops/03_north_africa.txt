@@ -221,6 +221,25 @@
 		}
 	}
 	s:STATE_ERITREA = {
+		region_state:DS267 = {
+			create_pop = {
+				culture = afar
+				size = 32000
+			}
+			create_pop = {
+				culture = afar
+				size = 8000
+			}
+			create_pop = {
+				culture = somali
+				size = 9000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = somali
+				size = 3000
+			}
+		}
 		region_state:DS52 = {
 			create_pop = {
 				culture = tigray
@@ -240,10 +259,6 @@
 				size = 15900
 			}
 			create_pop = {
-				culture = afar
-				size = 32000
-			}
-			create_pop = {
 				pop_type = slaves
 				culture = sudanese
 				size = 4200
@@ -252,19 +267,6 @@
 				culture = tigray
 				religion = sunni
 				size = 8000
-			}
-			create_pop = {
-				culture = afar
-				size = 8000
-			}
-			create_pop = {
-				culture = somali
-				size = 9000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = somali
-				size = 3000
 			}
 		}
 	}
