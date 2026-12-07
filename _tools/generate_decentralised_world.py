@@ -591,12 +591,32 @@ def color_for(tag):
     return "%d %d %d" % (r * 255, g * 255, b * 255)
 
 
+def parse_color(b):
+    """A Paradox colour (`hsv{ }` 0-1, `hsv360{ }`, `rgb{ }` or bare `{ }`, ints 0-255 or floats 0-1)
+    as an "r g b" string of 0-255 ints, or None."""
+    m = re.search(r"\bcolor\s*=\s*(hsv360|hsv|rgb)?\s*\{\s*([\d.]+)\s+([\d.]+)\s+([\d.]+)\s*\}", b)
+    if not m:
+        return None
+    kind, v = m.group(1), [float(x) for x in m.group(2, 3, 4)]
+    if kind == "hsv360":
+        rgb = colorsys.hsv_to_rgb(v[0] / 360.0, v[1] / 100.0, v[2] / 100.0)
+    elif kind == "hsv":
+        rgb = colorsys.hsv_to_rgb(*v)
+    elif all(x <= 1.0 for x in v) and any("." in x for x in m.group(2, 3, 4)):
+        rgb = v                                   # rgb as 0-1 floats
+    else:
+        rgb = [x / 255.0 for x in v]
+    return "%d %d %d" % tuple(round(min(max(x, 0.0), 1.0) * 255) for x in rgb)
+
+
 culture_rgb = {}
 for f in glob.glob(os.path.join(C, "cultures", "*.txt")):
     for k, b in blocks(strip_comments(read(f))):
-        m = re.search(r"color\s*=\s*rgb\s*\{\s*(\d+)\s+(\d+)\s+(\d+)\s*\}", b)
-        if m:
-            culture_rgb[k] = "%s %s %s" % m.groups()
+        c = parse_color(b)
+        if c:
+            culture_rgb[k] = c
+missing = sorted(set(e["culture"] for e in ds_info.values()) - set(culture_rgb))
+assert not missing, "no culture colour read for %s" % missing
 
 defs_out, coa_out = [], []
 for t in ds_tags:

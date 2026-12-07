@@ -1,5 +1,5 @@
 ﻿DS01 = {
-	color = { 132 158 224 }
+	color = { 68 82 158 }
 	country_type = decentralized
 	tier = principality
 	cultures = { swedish }
@@ -7,7 +7,7 @@
 }
 
 DS02 = {
-	color = { 106 82 142 }
+	color = { 219 107 107 }
 	country_type = decentralized
 	tier = principality
 	cultures = { danish }
@@ -23,7 +23,7 @@ DS03 = {
 }
 
 DS04 = {
-	color = { 110 173 122 }
+	color = { 110 80 148 }
 	country_type = decentralized
 	tier = principality
 	cultures = { icelandic }
@@ -31,7 +31,7 @@ DS04 = {
 }
 
 DS05 = {
-	color = { 140 43 49 }
+	color = { 245 252 252 }
 	country_type = decentralized
 	tier = principality
 	cultures = { inuit }
@@ -39,7 +39,7 @@ DS05 = {
 }
 
 DS06 = {
-	color = { 204 73 134 }
+	color = { 219 219 219 }
 	country_type = decentralized
 	tier = principality
 	cultures = { finnish }
@@ -63,7 +63,7 @@ DS08 = {
 }
 
 DS09 = {
-	color = { 155 93 133 }
+	color = { 72 79 127 }
 	country_type = decentralized
 	tier = principality
 	cultures = { scottish }
@@ -71,7 +71,7 @@ DS09 = {
 }
 
 DS10 = {
-	color = { 206 92 191 }
+	color = { 58 138 66 }
 	country_type = decentralized
 	tier = principality
 	cultures = { irish }
@@ -103,7 +103,7 @@ DS13 = {
 }
 
 DS14 = {
-	color = { 212 226 138 }
+	color = { 178 95 95 }
 	country_type = decentralized
 	tier = principality
 	cultures = { alemannic }
@@ -111,7 +111,7 @@ DS14 = {
 }
 
 DS15 = {
-	color = { 117 196 154 }
+	color = { 242 238 148 }
 	country_type = decentralized
 	tier = principality
 	cultures = { breton }
@@ -119,7 +119,7 @@ DS15 = {
 }
 
 DS16 = {
-	color = { 84 179 196 }
+	color = { 237 170 121 }
 	country_type = decentralized
 	tier = principality
 	cultures = { dutch }
@@ -127,7 +127,7 @@ DS16 = {
 }
 
 DS17 = {
-	color = { 204 118 154 }
+	color = { 126 77 189 }
 	country_type = decentralized
 	tier = principality
 	cultures = { wallonian }
@@ -143,7 +143,7 @@ DS18 = {
 }
 
 DS19 = {
-	color = { 127 183 97 }
+	color = { 65 115 115 }
 	country_type = decentralized
 	tier = principality
 	cultures = { south_german }
@@ -151,7 +151,7 @@ DS19 = {
 }
 
 DS20 = {
-	color = { 124 153 70 }
+	color = { 172 175 252 }
 	country_type = decentralized
 	tier = principality
 	cultures = { czech }
@@ -159,7 +159,7 @@ DS20 = {
 }
 
 DS21 = {
-	color = { 96 140 74 }
+	color = { 160 219 177 }
 	country_type = decentralized
 	tier = principality
 	cultures = { north_italian }
@@ -183,7 +183,7 @@ DS23 = {
 }
 
 DS24 = {
-	color = { 153 61 126 }
+	color = { 143 148 145 }
 	country_type = decentralized
 	tier = principality
 	cultures = { maltese }
@@ -191,7 +191,7 @@ DS24 = {
 }
 
 DS25 = {
-	color = { 123 206 121 }
+	color = { 105 214 208 }
 	country_type = decentralized
 	tier = principality
 	cultures = { corsican }
@@ -199,7 +199,7 @@ DS25 = {
 }
 
 DS26 = {
-	color = { 69 188 123 }
+	color = { 219 214 96 }
 	country_type = decentralized
 	tier = principality
 	cultures = { spanish }
@@ -207,7 +207,7 @@ DS26 = {
 }
 
 DS27 = {
-	color = { 94 163 98 }
+	color = { 94 180 191 }
 	country_type = decentralized
 	tier = principality
 	cultures = { galician }
@@ -215,7 +215,7 @@ DS27 = {
 }
 
 DS28 = {
-	color = { 209 75 157 }
+	color = { 219 185 96 }
 	country_type = decentralized
 	tier = principality
 	cultures = { basque }
@@ -223,7 +223,7 @@ DS28 = {
 }
 
 DS29 = {
-	color = { 121 168 80 }
+	color = { 219 148 96 }
 	country_type = decentralized
 	tier = principality
 	cultures = { catalan }
@@ -231,7 +231,7 @@ DS29 = {
 }
 
 DS30 = {
-	color = { 153 96 97 }
+	color = { 187 219 96 }
 	country_type = decentralized
 	tier = principality
 	cultures = { portuguese }
@@ -239,7 +239,7 @@ DS30 = {
 }
 
 DS31 = {
-	color = { 196 72 167 }
+	color = { 117 99 128 }
 	country_type = decentralized
 	tier = principality
 	cultures = { afro_brazilian }
@@ -247,7 +247,7 @@ DS31 = {
 }
 
 DS32 = {
-	color = { 181 61 59 }
+	color = { 204 106 112 }
 	country_type = decentralized
 	tier = principality
 	cultures = { turkish }
@@ -255,7 +255,7 @@ DS32 = {
 }
 
 DS33 = {
-	color = { 85 170 150 }
+	color = { 109 148 125 }
 	country_type = decentralized
 	tier = principality
 	cultures = { bulgarian }
@@ -263,7 +263,7 @@ DS33 = {
 }
 
 DS34 = {
-	color = { 118 102 209 }
+	color = { 112 85 45 }
 	country_type = decentralized
 	tier = principality
 	cultures = { albanian }
@@ -271,7 +271,7 @@ DS34 = {
 }
 
 DS35 = {
-	color = { 97 163 58 }
+	color = { 148 109 116 }
 	country_type = decentralized
 	tier = principality
 	cultures = { serb }
@@ -287,7 +287,7 @@ DS36 = {
 }
 
 DS37 = {
-	color = { 129 186 68 }
+	color = { 177 178 189 }
 	country_type = decentralized
 	tier = principality
 	cultures = { croat }
@@ -295,7 +295,7 @@ DS37 = {
 }
 
 DS38 = {
-	color = { 80 119 224 }
+	color = { 122 67 87 }
 	country_type = decentralized
 	tier = principality
 	cultures = { greek }
@@ -303,7 +303,7 @@ DS38 = {
 }
 
 DS39 = {
-	color = { 175 54 76 }
+	color = { 57 94 60 }
 	country_type = decentralized
 	tier = principality
 	cultures = { russian }
@@ -311,7 +311,7 @@ DS39 = {
 }
 
 DS40 = {
-	color = { 135 204 95 }
+	color = { 99 138 108 }
 	country_type = decentralized
 	tier = principality
 	cultures = { byelorussian }
@@ -319,7 +319,7 @@ DS40 = {
 }
 
 DS41 = {
-	color = { 201 158 84 }
+	color = { 158 156 108 }
 	country_type = decentralized
 	tier = principality
 	cultures = { ukrainian }
@@ -327,7 +327,7 @@ DS41 = {
 }
 
 DS42 = {
-	color = { 193 68 62 }
+	color = { 0 163 221 }
 	country_type = decentralized
 	tier = principality
 	cultures = { crimean_tatar }
@@ -335,7 +335,7 @@ DS42 = {
 }
 
 DS43 = {
-	color = { 97 173 130 }
+	color = { 59 54 71 }
 	country_type = decentralized
 	tier = principality
 	cultures = { estonian }
@@ -343,7 +343,7 @@ DS43 = {
 }
 
 DS44 = {
-	color = { 50 153 113 }
+	color = { 161 66 89 }
 	country_type = decentralized
 	tier = principality
 	cultures = { latvian }
@@ -351,7 +351,7 @@ DS44 = {
 }
 
 DS45 = {
-	color = { 71 170 216 }
+	color = { 110 212 163 }
 	country_type = decentralized
 	tier = principality
 	cultures = { lithuanian }
@@ -359,7 +359,7 @@ DS45 = {
 }
 
 DS46 = {
-	color = { 113 87 214 }
+	color = { 128 99 99 }
 	country_type = decentralized
 	tier = principality
 	cultures = { polish }
@@ -367,7 +367,7 @@ DS46 = {
 }
 
 DS47 = {
-	color = { 53 120 168 }
+	color = { 71 112 80 }
 	country_type = decentralized
 	tier = principality
 	cultures = { hungarian }
@@ -375,7 +375,7 @@ DS47 = {
 }
 
 DS48 = {
-	color = { 79 104 142 }
+	color = { 31 105 138 }
 	country_type = decentralized
 	tier = principality
 	cultures = { romanian }
@@ -383,7 +383,7 @@ DS48 = {
 }
 
 DS49 = {
-	color = { 102 131 165 }
+	color = { 137 201 201 }
 	country_type = decentralized
 	tier = principality
 	cultures = { slovak }
@@ -407,7 +407,7 @@ DS51 = {
 }
 
 DS52 = {
-	color = { 163 102 116 }
+	color = { 173 110 181 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tigray }
@@ -423,7 +423,7 @@ DS53 = {
 }
 
 DS54 = {
-	color = { 75 88 140 }
+	color = { 200 192 207 }
 	country_type = decentralized
 	tier = principality
 	cultures = { fur }
@@ -431,7 +431,7 @@ DS54 = {
 }
 
 DS55 = {
-	color = { 124 156 211 }
+	color = { 36 76 32 }
 	country_type = decentralized
 	tier = principality
 	cultures = { maghrebi }
@@ -439,7 +439,7 @@ DS55 = {
 }
 
 DS56 = {
-	color = { 136 161 216 }
+	color = { 102 115 52 }
 	country_type = decentralized
 	tier = principality
 	cultures = { berber }
@@ -447,7 +447,7 @@ DS56 = {
 }
 
 DS57 = {
-	color = { 70 67 150 }
+	color = { 81 135 214 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tuareg }
@@ -455,7 +455,7 @@ DS57 = {
 }
 
 DS58 = {
-	color = { 165 97 127 }
+	color = { 224 158 137 }
 	country_type = decentralized
 	tier = principality
 	cultures = { bidan }
@@ -471,7 +471,7 @@ DS59 = {
 }
 
 DS60 = {
-	color = { 207 209 123 }
+	color = { 65 118 135 }
 	country_type = decentralized
 	tier = principality
 	cultures = { fulbe }
@@ -479,7 +479,7 @@ DS60 = {
 }
 
 DS61 = {
-	color = { 170 204 130 }
+	color = { 140 70 95 }
 	country_type = decentralized
 	tier = principality
 	cultures = { songhai }
@@ -487,7 +487,7 @@ DS61 = {
 }
 
 DS62 = {
-	color = { 77 196 64 }
+	color = { 160 196 100 }
 	country_type = decentralized
 	tier = principality
 	cultures = { teda }
@@ -495,7 +495,7 @@ DS62 = {
 }
 
 DS63 = {
-	color = { 140 209 216 }
+	color = { 79 68 120 }
 	country_type = decentralized
 	tier = principality
 	cultures = { akan }
@@ -503,7 +503,7 @@ DS63 = {
 }
 
 DS64 = {
-	color = { 77 88 175 }
+	color = { 88 199 119 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kru }
@@ -511,7 +511,7 @@ DS64 = {
 }
 
 DS65 = {
-	color = { 141 165 102 }
+	color = { 83 95 102 }
 	country_type = decentralized
 	tier = principality
 	cultures = { wolof }
@@ -519,7 +519,7 @@ DS65 = {
 }
 
 DS66 = {
-	color = { 183 58 144 }
+	color = { 88 143 87 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kissi }
@@ -527,7 +527,7 @@ DS66 = {
 }
 
 DS67 = {
-	color = { 209 117 133 }
+	color = { 204 116 200 }
 	country_type = decentralized
 	tier = principality
 	cultures = { mossi }
@@ -535,7 +535,7 @@ DS67 = {
 }
 
 DS68 = {
-	color = { 65 138 142 }
+	color = { 126 76 128 }
 	country_type = decentralized
 	tier = principality
 	cultures = { hausa }
@@ -543,7 +543,7 @@ DS68 = {
 }
 
 DS69 = {
-	color = { 219 170 85 }
+	color = { 104 115 153 }
 	country_type = decentralized
 	tier = principality
 	cultures = { edo }
@@ -551,7 +551,7 @@ DS69 = {
 }
 
 DS70 = {
-	color = { 114 131 216 }
+	color = { 240 149 160 }
 	country_type = decentralized
 	tier = principality
 	cultures = { yoruba }
@@ -559,7 +559,7 @@ DS70 = {
 }
 
 DS71 = {
-	color = { 140 96 81 }
+	color = { 120 86 191 }
 	country_type = decentralized
 	tier = principality
 	cultures = { ibo }
@@ -575,7 +575,7 @@ DS72 = {
 }
 
 DS73 = {
-	color = { 140 47 64 }
+	color = { 189 181 187 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kanuri }
@@ -583,7 +583,7 @@ DS73 = {
 }
 
 DS74 = {
-	color = { 204 219 107 }
+	color = { 186 157 82 }
 	country_type = decentralized
 	tier = principality
 	cultures = { mande }
@@ -591,7 +591,7 @@ DS74 = {
 }
 
 DS75 = {
-	color = { 140 214 139 }
+	color = { 186 128 102 }
 	country_type = decentralized
 	tier = principality
 	cultures = { fon }
@@ -599,7 +599,7 @@ DS75 = {
 }
 
 DS76 = {
-	color = { 104 170 147 }
+	color = { 120 185 245 }
 	country_type = decentralized
 	tier = principality
 	cultures = { lacustrine_bantu }
@@ -607,7 +607,7 @@ DS76 = {
 }
 
 DS77 = {
-	color = { 168 112 216 }
+	color = { 184 77 96 }
 	country_type = decentralized
 	tier = principality
 	cultures = { ruanda }
@@ -615,7 +615,7 @@ DS77 = {
 }
 
 DS78 = {
-	color = { 160 198 121 }
+	color = { 163 106 147 }
 	country_type = decentralized
 	tier = principality
 	cultures = { nilotic }
@@ -631,7 +631,7 @@ DS79 = {
 }
 
 DS80 = {
-	color = { 93 139 226 }
+	color = { 110 140 80 }
 	country_type = decentralized
 	tier = principality
 	cultures = { amhara }
@@ -639,7 +639,7 @@ DS80 = {
 }
 
 DS81 = {
-	color = { 106 142 85 }
+	color = { 247 178 199 }
 	country_type = decentralized
 	tier = principality
 	cultures = { somali }
@@ -647,7 +647,7 @@ DS81 = {
 }
 
 DS82 = {
-	color = { 155 74 60 }
+	color = { 121 163 125 }
 	country_type = decentralized
 	tier = principality
 	cultures = { malagasy }
@@ -655,7 +655,7 @@ DS82 = {
 }
 
 DS83 = {
-	color = { 88 91 150 }
+	color = { 155 177 186 }
 	country_type = decentralized
 	tier = principality
 	cultures = { baganda }
@@ -663,7 +663,7 @@ DS83 = {
 }
 
 DS84 = {
-	color = { 108 85 142 }
+	color = { 75 113 148 }
 	country_type = decentralized
 	tier = principality
 	cultures = { azande }
@@ -671,7 +671,7 @@ DS84 = {
 }
 
 DS85 = {
-	color = { 138 219 166 }
+	color = { 90 105 87 }
 	country_type = decentralized
 	tier = principality
 	cultures = { makua }
@@ -679,7 +679,7 @@ DS85 = {
 }
 
 DS86 = {
-	color = { 216 80 141 }
+	color = { 123 153 109 }
 	country_type = decentralized
 	tier = principality
 	cultures = { bakongo }
@@ -687,7 +687,7 @@ DS86 = {
 }
 
 DS87 = {
-	color = { 160 117 96 }
+	color = { 76 54 61 }
 	country_type = decentralized
 	tier = principality
 	cultures = { fluvian_bantu }
@@ -695,7 +695,7 @@ DS87 = {
 }
 
 DS88 = {
-	color = { 66 201 158 }
+	color = { 255 255 255 }
 	country_type = decentralized
 	tier = principality
 	cultures = { mongo }
@@ -703,7 +703,7 @@ DS88 = {
 }
 
 DS89 = {
-	color = { 96 190 219 }
+	color = { 147 133 230 }
 	country_type = decentralized
 	tier = principality
 	cultures = { ovimbundu }
@@ -711,7 +711,7 @@ DS89 = {
 }
 
 DS90 = {
-	color = { 100 201 142 }
+	color = { 161 121 186 }
 	country_type = decentralized
 	tier = principality
 	cultures = { lunda }
@@ -719,7 +719,7 @@ DS90 = {
 }
 
 DS91 = {
-	color = { 138 165 69 }
+	color = { 78 92 40 }
 	country_type = decentralized
 	tier = principality
 	cultures = { shona }
@@ -727,7 +727,7 @@ DS91 = {
 }
 
 DS92 = {
-	color = { 57 186 126 }
+	color = { 214 211 135 }
 	country_type = decentralized
 	tier = principality
 	cultures = { khoisan }
@@ -735,7 +735,7 @@ DS92 = {
 }
 
 DS93 = {
-	color = { 114 52 150 }
+	color = { 128 178 96 }
 	country_type = decentralized
 	tier = principality
 	cultures = { herero }
@@ -743,7 +743,7 @@ DS93 = {
 }
 
 DS94 = {
-	color = { 173 84 81 }
+	color = { 114 92 161 }
 	country_type = decentralized
 	tier = principality
 	cultures = { zulu }
@@ -751,7 +751,7 @@ DS94 = {
 }
 
 DS95 = {
-	color = { 47 69 147 }
+	color = { 95 147 176 }
 	country_type = decentralized
 	tier = principality
 	cultures = { sotho }
@@ -759,7 +759,7 @@ DS95 = {
 }
 
 DS96 = {
-	color = { 211 105 91 }
+	color = { 81 100 130 }
 	country_type = decentralized
 	tier = principality
 	cultures = { xhosa }
@@ -775,7 +775,7 @@ DS97 = {
 }
 
 DS98 = {
-	color = { 91 191 101 }
+	color = { 134 186 93 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tonga }
@@ -791,7 +791,7 @@ DS99 = {
 }
 
 DS100 = {
-	color = { 85 178 93 }
+	color = { 61 59 55 }
 	country_type = decentralized
 	tier = principality
 	cultures = { afro_american }
@@ -815,7 +815,7 @@ DS102 = {
 }
 
 DS103 = {
-	color = { 168 100 118 }
+	color = { 178 127 98 }
 	country_type = decentralized
 	tier = principality
 	cultures = { nez_perce }
@@ -823,7 +823,7 @@ DS103 = {
 }
 
 DS104 = {
-	color = { 75 163 130 }
+	color = { 73 118 138 }
 	country_type = decentralized
 	tier = principality
 	cultures = { salish }
@@ -831,7 +831,7 @@ DS104 = {
 }
 
 DS105 = {
-	color = { 168 150 92 }
+	color = { 252 238 164 }
 	country_type = decentralized
 	tier = principality
 	cultures = { siouan }
@@ -839,7 +839,7 @@ DS105 = {
 }
 
 DS106 = {
-	color = { 68 52 163 }
+	color = { 93 102 133 }
 	country_type = decentralized
 	tier = principality
 	cultures = { dakota }
@@ -847,7 +847,7 @@ DS106 = {
 }
 
 DS107 = {
-	color = { 199 99 216 }
+	color = { 217 211 76 }
 	country_type = decentralized
 	tier = principality
 	cultures = { caddoan }
@@ -863,7 +863,7 @@ DS108 = {
 }
 
 DS109 = {
-	color = { 92 150 78 }
+	color = { 204 153 124 }
 	country_type = decentralized
 	tier = principality
 	cultures = { paiute }
@@ -871,7 +871,7 @@ DS109 = {
 }
 
 DS110 = {
-	color = { 94 118 165 }
+	color = { 124 153 113 }
 	country_type = decentralized
 	tier = principality
 	cultures = { hawaiian }
@@ -879,7 +879,7 @@ DS110 = {
 }
 
 DS111 = {
-	color = { 219 175 81 }
+	color = { 107 115 90 }
 	country_type = decentralized
 	tier = principality
 	cultures = { anglo_canadian }
@@ -895,7 +895,7 @@ DS112 = {
 }
 
 DS113 = {
-	color = { 61 170 123 }
+	color = { 167 242 148 }
 	country_type = decentralized
 	tier = principality
 	cultures = { cree }
@@ -903,7 +903,7 @@ DS113 = {
 }
 
 DS115 = {
-	color = { 198 95 98 }
+	color = { 140 153 189 }
 	country_type = decentralized
 	tier = principality
 	cultures = { navajo }
@@ -911,7 +911,7 @@ DS115 = {
 }
 
 DS116 = {
-	color = { 82 155 120 }
+	color = { 166 83 88 }
 	country_type = decentralized
 	tier = principality
 	cultures = { mexican }
@@ -919,7 +919,7 @@ DS116 = {
 }
 
 DS117 = {
-	color = { 142 105 82 }
+	color = { 222 162 184 }
 	country_type = decentralized
 	tier = principality
 	cultures = { hokan }
@@ -927,7 +927,7 @@ DS117 = {
 }
 
 DS118 = {
-	color = { 142 181 81 }
+	color = { 131 129 140 }
 	country_type = decentralized
 	tier = principality
 	cultures = { mayan }
@@ -935,7 +935,7 @@ DS118 = {
 }
 
 DS119 = {
-	color = { 201 117 68 }
+	color = { 69 97 92 }
 	country_type = decentralized
 	tier = principality
 	cultures = { nahua }
@@ -943,7 +943,7 @@ DS119 = {
 }
 
 DS120 = {
-	color = { 140 158 50 }
+	color = { 148 55 88 }
 	country_type = decentralized
 	tier = principality
 	cultures = { oodham }
@@ -951,7 +951,7 @@ DS120 = {
 }
 
 DS121 = {
-	color = { 193 188 91 }
+	color = { 135 169 171 }
 	country_type = decentralized
 	tier = principality
 	cultures = { central_american }
@@ -959,7 +959,7 @@ DS121 = {
 }
 
 DS122 = {
-	color = { 130 109 168 }
+	color = { 58 71 74 }
 	country_type = decentralized
 	tier = principality
 	cultures = { afro_antillean }
@@ -967,7 +967,7 @@ DS122 = {
 }
 
 DS123 = {
-	color = { 204 149 108 }
+	color = { 120 72 101 }
 	country_type = decentralized
 	tier = principality
 	cultures = { caribeno }
@@ -975,7 +975,7 @@ DS123 = {
 }
 
 DS124 = {
-	color = { 121 150 78 }
+	color = { 46 82 45 }
 	country_type = decentralized
 	tier = principality
 	cultures = { afro_caribeno }
@@ -983,7 +983,7 @@ DS124 = {
 }
 
 DS125 = {
-	color = { 94 84 140 }
+	color = { 61 82 60 }
 	country_type = decentralized
 	tier = principality
 	cultures = { afro_caribbean }
@@ -991,7 +991,7 @@ DS125 = {
 }
 
 DS126 = {
-	color = { 102 204 175 }
+	color = { 176 160 137 }
 	country_type = decentralized
 	tier = principality
 	cultures = { quechua }
@@ -999,7 +999,7 @@ DS126 = {
 }
 
 DS127 = {
-	color = { 161 117 183 }
+	color = { 97 105 68 }
 	country_type = decentralized
 	tier = principality
 	cultures = { north_andean }
@@ -1007,7 +1007,7 @@ DS127 = {
 }
 
 DS128 = {
-	color = { 168 118 53 }
+	color = { 63 150 88 }
 	country_type = decentralized
 	tier = principality
 	cultures = { amazonian }
@@ -1015,7 +1015,7 @@ DS128 = {
 }
 
 DS129 = {
-	color = { 173 93 145 }
+	color = { 189 94 81 }
 	country_type = decentralized
 	tier = principality
 	cultures = { aimara }
@@ -1023,7 +1023,7 @@ DS129 = {
 }
 
 DS130 = {
-	color = { 92 168 170 }
+	color = { 132 156 149 }
 	country_type = decentralized
 	tier = principality
 	cultures = { south_andean }
@@ -1047,7 +1047,7 @@ DS132 = {
 }
 
 DS133 = {
-	color = { 158 91 138 }
+	color = { 209 230 174 }
 	country_type = decentralized
 	tier = principality
 	cultures = { patagonian }
@@ -1055,7 +1055,7 @@ DS133 = {
 }
 
 DS134 = {
-	color = { 125 209 170 }
+	color = { 81 135 135 }
 	country_type = decentralized
 	tier = principality
 	cultures = { sulista }
@@ -1063,7 +1063,7 @@ DS134 = {
 }
 
 DS135 = {
-	color = { 179 216 114 }
+	color = { 69 72 153 }
 	country_type = decentralized
 	tier = principality
 	cultures = { paulista }
@@ -1071,7 +1071,7 @@ DS135 = {
 }
 
 DS136 = {
-	color = { 93 145 98 }
+	color = { 48 102 102 }
 	country_type = decentralized
 	tier = principality
 	cultures = { brazilian }
@@ -1079,7 +1079,7 @@ DS136 = {
 }
 
 DS137 = {
-	color = { 193 151 122 }
+	color = { 92 148 94 }
 	country_type = decentralized
 	tier = principality
 	cultures = { yemenite }
@@ -1087,7 +1087,7 @@ DS137 = {
 }
 
 DS138 = {
-	color = { 112 224 201 }
+	color = { 94 181 98 }
 	country_type = decentralized
 	tier = principality
 	cultures = { mashriqi }
@@ -1095,7 +1095,7 @@ DS138 = {
 }
 
 DS139 = {
-	color = { 87 186 131 }
+	color = { 99 146 201 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kurdish }
@@ -1103,7 +1103,7 @@ DS139 = {
 }
 
 DS140 = {
-	color = { 159 160 91 }
+	color = { 143 118 81 }
 	country_type = decentralized
 	tier = principality
 	cultures = { persian }
@@ -1111,7 +1111,7 @@ DS140 = {
 }
 
 DS141 = {
-	color = { 164 77 193 }
+	color = { 171 87 107 }
 	country_type = decentralized
 	tier = principality
 	cultures = { baluchi }
@@ -1127,7 +1127,7 @@ DS142 = {
 }
 
 DS143 = {
-	color = { 145 211 124 }
+	color = { 66 65 105 }
 	country_type = decentralized
 	tier = principality
 	cultures = { azerbaijani }
@@ -1159,7 +1159,7 @@ DS146 = {
 }
 
 DS147 = {
-	color = { 101 160 151 }
+	color = { 133 125 60 }
 	country_type = decentralized
 	tier = principality
 	cultures = { armenian }
@@ -1167,7 +1167,7 @@ DS147 = {
 }
 
 DS148 = {
-	color = { 99 152 206 }
+	color = { 82 110 81 }
 	country_type = decentralized
 	tier = principality
 	cultures = { georgian }
@@ -1175,7 +1175,7 @@ DS148 = {
 }
 
 DS149 = {
-	color = { 216 69 138 }
+	color = { 54 68 71 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tatar }
@@ -1183,7 +1183,7 @@ DS149 = {
 }
 
 DS150 = {
-	color = { 150 70 118 }
+	color = { 83 102 46 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kazak }
@@ -1191,7 +1191,7 @@ DS150 = {
 }
 
 DS151 = {
-	color = { 161 99 165 }
+	color = { 150 85 81 }
 	country_type = decentralized
 	tier = principality
 	cultures = { uzbek }
@@ -1199,7 +1199,7 @@ DS151 = {
 }
 
 DS152 = {
-	color = { 179 80 201 }
+	color = { 122 127 111 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tajik }
@@ -1207,7 +1207,7 @@ DS152 = {
 }
 
 DS153 = {
-	color = { 124 87 155 }
+	color = { 62 73 41 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kirgiz }
@@ -1215,7 +1215,7 @@ DS153 = {
 }
 
 DS154 = {
-	color = { 145 66 72 }
+	color = { 191 151 190 }
 	country_type = decentralized
 	tier = principality
 	cultures = { turkmen }
@@ -1223,7 +1223,7 @@ DS154 = {
 }
 
 DS155 = {
-	color = { 111 219 135 }
+	color = { 130 101 153 }
 	country_type = decentralized
 	tier = principality
 	cultures = { pashtun }
@@ -1231,7 +1231,7 @@ DS155 = {
 }
 
 DS156 = {
-	color = { 142 81 173 }
+	color = { 204 175 227 }
 	country_type = decentralized
 	tier = principality
 	cultures = { hazara }
@@ -1247,7 +1247,7 @@ DS157 = {
 }
 
 DS158 = {
-	color = { 89 140 107 }
+	color = { 176 142 189 }
 	country_type = decentralized
 	tier = principality
 	cultures = { nepali }
@@ -1255,7 +1255,7 @@ DS158 = {
 }
 
 DS159 = {
-	color = { 118 162 191 }
+	color = { 178 129 156 }
 	country_type = decentralized
 	tier = principality
 	cultures = { bihari }
@@ -1263,7 +1263,7 @@ DS159 = {
 }
 
 DS160 = {
-	color = { 95 84 173 }
+	color = { 83 58 92 }
 	country_type = decentralized
 	tier = principality
 	cultures = { bengali }
@@ -1271,7 +1271,7 @@ DS160 = {
 }
 
 DS161 = {
-	color = { 165 145 107 }
+	color = { 112 135 156 }
 	country_type = decentralized
 	tier = principality
 	cultures = { assamese }
@@ -1279,7 +1279,7 @@ DS161 = {
 }
 
 DS162 = {
-	color = { 193 66 60 }
+	color = { 123 123 233 }
 	country_type = decentralized
 	tier = principality
 	cultures = { hindustani }
@@ -1287,7 +1287,7 @@ DS162 = {
 }
 
 DS163 = {
-	color = { 91 204 104 }
+	color = { 89 74 50 }
 	country_type = decentralized
 	tier = principality
 	cultures = { avadhi }
@@ -1295,7 +1295,7 @@ DS163 = {
 }
 
 DS164 = {
-	color = { 117 60 196 }
+	color = { 89 64 87 }
 	country_type = decentralized
 	tier = principality
 	cultures = { gujarati }
@@ -1303,7 +1303,7 @@ DS164 = {
 }
 
 DS165 = {
-	color = { 196 102 62 }
+	color = { 213 230 193 }
 	country_type = decentralized
 	tier = principality
 	cultures = { rajput }
@@ -1311,7 +1311,7 @@ DS165 = {
 }
 
 DS166 = {
-	color = { 135 162 219 }
+	color = { 182 147 199 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kashmiri }
@@ -1319,7 +1319,7 @@ DS166 = {
 }
 
 DS167 = {
-	color = { 98 129 173 }
+	color = { 189 179 170 }
 	country_type = decentralized
 	tier = principality
 	cultures = { panjabi }
@@ -1327,7 +1327,7 @@ DS167 = {
 }
 
 DS168 = {
-	color = { 100 160 173 }
+	color = { 202 219 99 }
 	country_type = decentralized
 	tier = principality
 	cultures = { marathi }
@@ -1335,7 +1335,7 @@ DS168 = {
 }
 
 DS169 = {
-	color = { 139 145 90 }
+	color = { 178 106 212 }
 	country_type = decentralized
 	tier = principality
 	cultures = { sindi }
@@ -1343,7 +1343,7 @@ DS169 = {
 }
 
 DS170 = {
-	color = { 96 196 152 }
+	color = { 74 54 55 }
 	country_type = decentralized
 	tier = principality
 	cultures = { sinhala }
@@ -1351,7 +1351,7 @@ DS170 = {
 }
 
 DS171 = {
-	color = { 211 216 108 }
+	color = { 189 121 137 }
 	country_type = decentralized
 	tier = principality
 	cultures = { oriya }
@@ -1359,7 +1359,7 @@ DS171 = {
 }
 
 DS172 = {
-	color = { 108 68 181 }
+	color = { 68 111 150 }
 	country_type = decentralized
 	tier = principality
 	cultures = { telegu }
@@ -1367,7 +1367,7 @@ DS172 = {
 }
 
 DS173 = {
-	color = { 86 149 188 }
+	color = { 110 82 168 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kannada }
@@ -1375,7 +1375,7 @@ DS173 = {
 }
 
 DS174 = {
-	color = { 84 116 147 }
+	color = { 168 119 74 }
 	country_type = decentralized
 	tier = principality
 	cultures = { malayalam }
@@ -1383,7 +1383,7 @@ DS174 = {
 }
 
 DS175 = {
-	color = { 153 175 63 }
+	color = { 178 77 113 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tamil }
@@ -1407,7 +1407,7 @@ DS177 = {
 }
 
 DS178 = {
-	color = { 90 72 191 }
+	color = { 92 64 99 }
 	country_type = decentralized
 	tier = principality
 	cultures = { yue }
@@ -1423,7 +1423,7 @@ DS179 = {
 }
 
 DS180 = {
-	color = { 95 160 77 }
+	color = { 107 214 214 }
 	country_type = decentralized
 	tier = principality
 	cultures = { evenki }
@@ -1439,7 +1439,7 @@ DS181 = {
 }
 
 DS182 = {
-	color = { 76 184 196 }
+	color = { 119 91 199 }
 	country_type = decentralized
 	tier = principality
 	cultures = { min }
@@ -1447,7 +1447,7 @@ DS182 = {
 }
 
 DS183 = {
-	color = { 58 170 67 }
+	color = { 219 129 101 }
 	country_type = decentralized
 	tier = principality
 	cultures = { khmer }
@@ -1455,7 +1455,7 @@ DS183 = {
 }
 
 DS184 = {
-	color = { 79 188 221 }
+	color = { 105 120 148 }
 	country_type = decentralized
 	tier = principality
 	cultures = { thai }
@@ -1463,7 +1463,7 @@ DS184 = {
 }
 
 DS185 = {
-	color = { 183 75 154 }
+	color = { 83 122 77 }
 	country_type = decentralized
 	tier = principality
 	cultures = { vietnamese }
@@ -1471,7 +1471,7 @@ DS185 = {
 }
 
 DS186 = {
-	color = { 63 204 178 }
+	color = { 115 92 153 }
 	country_type = decentralized
 	tier = principality
 	cultures = { lao }
@@ -1479,7 +1479,7 @@ DS186 = {
 }
 
 DS187 = {
-	color = { 76 181 142 }
+	color = { 114 111 120 }
 	country_type = decentralized
 	tier = principality
 	cultures = { karen }
@@ -1487,7 +1487,7 @@ DS187 = {
 }
 
 DS188 = {
-	color = { 219 74 202 }
+	color = { 97 88 56 }
 	country_type = decentralized
 	tier = principality
 	cultures = { burmese }
@@ -1495,7 +1495,7 @@ DS188 = {
 }
 
 DS189 = {
-	color = { 135 197 219 }
+	color = { 88 94 91 }
 	country_type = decentralized
 	tier = principality
 	cultures = { shan }
@@ -1503,7 +1503,7 @@ DS189 = {
 }
 
 DS190 = {
-	color = { 123 160 80 }
+	color = { 255 255 255 }
 	country_type = decentralized
 	tier = principality
 	cultures = { japanese }
@@ -1511,7 +1511,7 @@ DS190 = {
 }
 
 DS191 = {
-	color = { 152 69 158 }
+	color = { 86 87 51 }
 	country_type = decentralized
 	tier = principality
 	cultures = { korean }
@@ -1519,7 +1519,7 @@ DS191 = {
 }
 
 DS192 = {
-	color = { 51 60 165 }
+	color = { 85 78 89 }
 	country_type = decentralized
 	tier = principality
 	cultures = { malay }
@@ -1527,7 +1527,7 @@ DS192 = {
 }
 
 DS193 = {
-	color = { 72 186 87 }
+	color = { 146 178 137 }
 	country_type = decentralized
 	tier = principality
 	cultures = { dayak }
@@ -1535,7 +1535,7 @@ DS193 = {
 }
 
 DS194 = {
-	color = { 183 108 99 }
+	color = { 224 224 224 }
 	country_type = decentralized
 	tier = principality
 	cultures = { bornean }
@@ -1543,7 +1543,7 @@ DS194 = {
 }
 
 DS195 = {
-	color = { 193 72 206 }
+	color = { 153 78 114 }
 	country_type = decentralized
 	tier = principality
 	cultures = { javan }
@@ -1551,7 +1551,7 @@ DS195 = {
 }
 
 DS196 = {
-	color = { 127 82 191 }
+	color = { 146 115 115 }
 	country_type = decentralized
 	tier = principality
 	cultures = { sumatran }
@@ -1559,7 +1559,7 @@ DS196 = {
 }
 
 DS197 = {
-	color = { 209 89 117 }
+	color = { 186 99 177 }
 	country_type = decentralized
 	tier = principality
 	cultures = { melanesian }
@@ -1567,7 +1567,7 @@ DS197 = {
 }
 
 DS198 = {
-	color = { 144 158 221 }
+	color = { 109 130 101 }
 	country_type = decentralized
 	tier = principality
 	cultures = { moluccan }
@@ -1575,7 +1575,7 @@ DS198 = {
 }
 
 DS199 = {
-	color = { 121 97 216 }
+	color = { 160 0 30 }
 	country_type = decentralized
 	tier = principality
 	cultures = { lumad }
@@ -1583,7 +1583,7 @@ DS199 = {
 }
 
 DS200 = {
-	color = { 163 156 65 }
+	color = { 195 39 43 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tagalog }
@@ -1591,7 +1591,7 @@ DS200 = {
 }
 
 DS201 = {
-	color = { 116 178 193 }
+	color = { 0 119 190 }
 	country_type = decentralized
 	tier = principality
 	cultures = { visayan }
@@ -1599,7 +1599,7 @@ DS201 = {
 }
 
 DS202 = {
-	color = { 178 98 80 }
+	color = { 131 212 139 }
 	country_type = decentralized
 	tier = principality
 	cultures = { micronesian }
@@ -1607,7 +1607,7 @@ DS202 = {
 }
 
 DS203 = {
-	color = { 130 104 186 }
+	color = { 115 85 166 }
 	country_type = decentralized
 	tier = principality
 	cultures = { polynesian }
@@ -1615,7 +1615,7 @@ DS203 = {
 }
 
 DS204 = {
-	color = { 178 71 121 }
+	color = { 156 133 112 }
 	country_type = decentralized
 	tier = principality
 	cultures = { aborigine }
@@ -1623,7 +1623,7 @@ DS204 = {
 }
 
 DS205 = {
-	color = { 84 173 79 }
+	color = { 132 109 161 }
 	country_type = decentralized
 	tier = principality
 	cultures = { maori }
@@ -1631,7 +1631,7 @@ DS205 = {
 }
 
 DS206 = {
-	color = { 100 91 147 }
+	color = { 108 158 158 }
 	country_type = decentralized
 	tier = principality
 	cultures = { ugrian }
@@ -1639,7 +1639,7 @@ DS206 = {
 }
 
 DS207 = {
-	color = { 72 142 126 }
+	color = { 106 165 184 }
 	country_type = decentralized
 	tier = principality
 	cultures = { chukchi }
@@ -1647,7 +1647,7 @@ DS207 = {
 }
 
 DS208 = {
-	color = { 118 193 187 }
+	color = { 100 128 65 }
 	country_type = decentralized
 	tier = principality
 	cultures = { yakut }
@@ -1663,7 +1663,7 @@ DS209 = {
 }
 
 DS210 = {
-	color = { 110 173 76 }
+	color = { 145 191 191 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tarascan }
@@ -1671,7 +1671,7 @@ DS210 = {
 }
 
 DS211 = {
-	color = { 186 137 117 }
+	color = { 159 161 98 }
 	country_type = decentralized
 	tier = principality
 	cultures = { asturleonese }
@@ -1711,7 +1711,7 @@ DS215 = {
 }
 
 DS216 = {
-	color = { 151 136 216 }
+	color = { 123 222 123 }
 	country_type = decentralized
 	tier = principality
 	cultures = { bundeli }
@@ -1719,7 +1719,7 @@ DS216 = {
 }
 
 DS217 = {
-	color = { 109 163 73 }
+	color = { 87 116 173 }
 	country_type = decentralized
 	tier = principality
 	cultures = { australian }
@@ -1727,7 +1727,7 @@ DS217 = {
 }
 
 DS218 = {
-	color = { 90 181 59 }
+	color = { 254 192 22 }
 	country_type = decentralized
 	tier = principality
 	cultures = { ryukyuan }
@@ -1743,7 +1743,7 @@ DS219 = {
 }
 
 DS220 = {
-	color = { 191 118 224 }
+	color = { 209 219 186 }
 	country_type = decentralized
 	tier = principality
 	cultures = { algonquian }
@@ -1751,7 +1751,7 @@ DS220 = {
 }
 
 DS221 = {
-	color = { 129 168 70 }
+	color = { 226 237 157 }
 	country_type = decentralized
 	tier = principality
 	cultures = { pueblo }
@@ -1759,7 +1759,7 @@ DS221 = {
 }
 
 DS222 = {
-	color = { 99 201 88 }
+	color = { 240 192 101 }
 	country_type = decentralized
 	tier = principality
 	cultures = { apache }
@@ -1767,7 +1767,7 @@ DS222 = {
 }
 
 DS223 = {
-	color = { 75 209 195 }
+	color = { 94 70 47 }
 	country_type = decentralized
 	tier = principality
 	cultures = { comanche }
@@ -1775,7 +1775,7 @@ DS223 = {
 }
 
 DS224 = {
-	color = { 211 122 161 }
+	color = { 84 112 184 }
 	country_type = decentralized
 	tier = principality
 	cultures = { cajun }
@@ -1783,7 +1783,7 @@ DS224 = {
 }
 
 DS225 = {
-	color = { 101 113 191 }
+	color = { 150 171 137 }
 	country_type = decentralized
 	tier = principality
 	cultures = { muskogean }
@@ -1791,7 +1791,7 @@ DS225 = {
 }
 
 DS226 = {
-	color = { 198 164 85 }
+	color = { 146 199 141 }
 	country_type = decentralized
 	tier = principality
 	cultures = { zapotec }
@@ -1799,7 +1799,7 @@ DS226 = {
 }
 
 DS227 = {
-	color = { 120 107 206 }
+	color = { 240 240 100 }
 	country_type = decentralized
 	tier = principality
 	cultures = { miskito }
@@ -1807,7 +1807,7 @@ DS227 = {
 }
 
 DS228 = {
-	color = { 142 201 96 }
+	color = { 70 140 111 }
 	country_type = decentralized
 	tier = principality
 	cultures = { nordestino }
@@ -1815,7 +1815,7 @@ DS228 = {
 }
 
 DS229 = {
-	color = { 155 52 128 }
+	color = { 138 181 165 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tupinamba }
@@ -1823,7 +1823,7 @@ DS229 = {
 }
 
 DS230 = {
-	color = { 211 211 105 }
+	color = { 70 140 111 }
 	country_type = decentralized
 	tier = principality
 	cultures = { amazonic }
@@ -1831,7 +1831,7 @@ DS230 = {
 }
 
 DS231 = {
-	color = { 108 198 216 }
+	color = { 114 178 140 }
 	country_type = decentralized
 	tier = principality
 	cultures = { sami }
@@ -1847,7 +1847,7 @@ DS232 = {
 }
 
 DS233 = {
-	color = { 107 188 171 }
+	color = { 0 0 80 }
 	country_type = decentralized
 	tier = principality
 	cultures = { east_german }
@@ -1855,7 +1855,7 @@ DS233 = {
 }
 
 DS235 = {
-	color = { 118 216 88 }
+	color = { 90 160 255 }
 	country_type = decentralized
 	tier = principality
 	cultures = { szekely }
@@ -1863,7 +1863,7 @@ DS235 = {
 }
 
 DS236 = {
-	color = { 81 153 135 }
+	color = { 67 148 148 }
 	country_type = decentralized
 	tier = principality
 	cultures = { bosniak }
@@ -1871,7 +1871,7 @@ DS236 = {
 }
 
 DS237 = {
-	color = { 86 133 183 }
+	color = { 215 115 38 }
 	country_type = decentralized
 	tier = principality
 	cultures = { aragonese }
@@ -1879,7 +1879,7 @@ DS237 = {
 }
 
 DS238 = {
-	color = { 142 137 92 }
+	color = { 230 225 115 }
 	country_type = decentralized
 	tier = principality
 	cultures = { beja }
@@ -1887,7 +1887,7 @@ DS238 = {
 }
 
 DS239 = {
-	color = { 133 80 160 }
+	color = { 112 134 212 }
 	country_type = decentralized
 	tier = principality
 	cultures = { nuba }
@@ -1895,7 +1895,7 @@ DS239 = {
 }
 
 DS240 = {
-	color = { 87 133 142 }
+	color = { 132 157 245 }
 	country_type = decentralized
 	tier = principality
 	cultures = { dinka }
@@ -1903,7 +1903,7 @@ DS240 = {
 }
 
 DS241 = {
-	color = { 115 209 191 }
+	color = { 255 156 156 }
 	country_type = decentralized
 	tier = principality
 	cultures = { assyrian }
@@ -1911,7 +1911,7 @@ DS241 = {
 }
 
 DS242 = {
-	color = { 186 135 59 }
+	color = { 110 144 189 }
 	country_type = decentralized
 	tier = principality
 	cultures = { scottish_gaelic }
@@ -1919,7 +1919,7 @@ DS242 = {
 }
 
 DS243 = {
-	color = { 103 219 136 }
+	color = { 199 121 145 }
 	country_type = decentralized
 	tier = principality
 	cultures = { haratin }
@@ -1927,7 +1927,7 @@ DS243 = {
 }
 
 DS244 = {
-	color = { 115 196 131 }
+	color = { 150 80 70 }
 	country_type = decentralized
 	tier = principality
 	cultures = { mixtec }
@@ -1935,7 +1935,7 @@ DS244 = {
 }
 
 DS245 = {
-	color = { 153 104 97 }
+	color = { 221 248 75 }
 	country_type = decentralized
 	tier = principality
 	cultures = { guajiro }
@@ -1943,7 +1943,7 @@ DS245 = {
 }
 
 DS246 = {
-	color = { 147 47 112 }
+	color = { 106 111 128 }
 	country_type = decentralized
 	tier = principality
 	cultures = { sorb }
@@ -1983,7 +1983,7 @@ DS250 = {
 }
 
 DS251 = {
-	color = { 226 178 74 }
+	color = { 251 252 187 }
 	country_type = decentralized
 	tier = principality
 	cultures = { ossetian }
@@ -1991,7 +1991,7 @@ DS251 = {
 }
 
 DS252 = {
-	color = { 153 62 178 }
+	color = { 128 128 128 }
 	country_type = decentralized
 	tier = principality
 	cultures = { ainu }
@@ -2015,7 +2015,7 @@ DS254 = {
 }
 
 DS255 = {
-	color = { 165 153 89 }
+	color = { 131 204 204 }
 	country_type = decentralized
 	tier = principality
 	cultures = { nuer }
@@ -2023,7 +2023,7 @@ DS255 = {
 }
 
 DS256 = {
-	color = { 155 142 55 }
+	color = { 156 155 137 }
 	country_type = decentralized
 	tier = principality
 	cultures = { luo }
@@ -2031,7 +2031,7 @@ DS256 = {
 }
 
 DS257 = {
-	color = { 98 168 80 }
+	color = { 147 153 204 }
 	country_type = decentralized
 	tier = principality
 	cultures = { swahili }
@@ -2039,7 +2039,7 @@ DS257 = {
 }
 
 DS258 = {
-	color = { 209 120 94 }
+	color = { 163 67 78 }
 	country_type = decentralized
 	tier = principality
 	cultures = { yao }
@@ -2047,7 +2047,7 @@ DS258 = {
 }
 
 DS259 = {
-	color = { 109 152 191 }
+	color = { 128 139 140 }
 	country_type = decentralized
 	tier = principality
 	cultures = { nyamwezi }
@@ -2055,7 +2055,7 @@ DS259 = {
 }
 
 DS260 = {
-	color = { 141 75 221 }
+	color = { 104 166 140 }
 	country_type = decentralized
 	tier = principality
 	cultures = { sukuma }
@@ -2063,7 +2063,7 @@ DS260 = {
 }
 
 DS261 = {
-	color = { 163 141 99 }
+	color = { 133 84 92 }
 	country_type = decentralized
 	tier = principality
 	cultures = { maasai }
@@ -2071,7 +2071,7 @@ DS261 = {
 }
 
 DS262 = {
-	color = { 196 72 107 }
+	color = { 108 186 106 }
 	country_type = decentralized
 	tier = principality
 	cultures = { rundi }
@@ -2079,7 +2079,7 @@ DS262 = {
 }
 
 DS263 = {
-	color = { 125 175 75 }
+	color = { 35 87 71 }
 	country_type = decentralized
 	tier = principality
 	cultures = { chewa }
@@ -2095,7 +2095,7 @@ DS264 = {
 }
 
 DS265 = {
-	color = { 170 165 64 }
+	color = { 163 78 67 }
 	country_type = decentralized
 	tier = principality
 	cultures = { nguni }
@@ -2103,7 +2103,7 @@ DS265 = {
 }
 
 DS266 = {
-	color = { 133 211 139 }
+	color = { 73 87 66 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kikuyu }
@@ -2111,7 +2111,7 @@ DS266 = {
 }
 
 DS267 = {
-	color = { 201 86 134 }
+	color = { 196 106 139 }
 	country_type = decentralized
 	tier = principality
 	cultures = { afar }
@@ -2119,7 +2119,7 @@ DS267 = {
 }
 
 DS268 = {
-	color = { 62 147 102 }
+	color = { 91 97 68 }
 	country_type = decentralized
 	tier = principality
 	cultures = { sidama }
@@ -2127,7 +2127,7 @@ DS268 = {
 }
 
 DS269 = {
-	color = { 139 74 158 }
+	color = { 219 149 44 }
 	country_type = decentralized
 	tier = principality
 	cultures = { boer }
@@ -2143,7 +2143,7 @@ DS270 = {
 }
 
 DS271 = {
-	color = { 115 163 101 }
+	color = { 153 135 109 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kavango_bantu }
@@ -2151,7 +2151,7 @@ DS271 = {
 }
 
 DS272 = {
-	color = { 160 81 143 }
+	color = { 123 101 186 }
 	country_type = decentralized
 	tier = principality
 	cultures = { bassa }
@@ -2159,7 +2159,7 @@ DS272 = {
 }
 
 DS273 = {
-	color = { 165 124 91 }
+	color = { 63 87 55 }
 	country_type = decentralized
 	tier = principality
 	cultures = { senufo }
@@ -2167,7 +2167,7 @@ DS273 = {
 }
 
 DS274 = {
-	color = { 140 226 155 }
+	color = { 114 125 178 }
 	country_type = decentralized
 	tier = principality
 	cultures = { dyula }
@@ -2175,7 +2175,7 @@ DS274 = {
 }
 
 DS275 = {
-	color = { 163 135 83 }
+	color = { 90 124 156 }
 	country_type = decentralized
 	tier = principality
 	cultures = { ewe }
@@ -2183,7 +2183,7 @@ DS275 = {
 }
 
 DS276 = {
-	color = { 216 104 216 }
+	color = { 252 252 212 }
 	country_type = decentralized
 	tier = principality
 	cultures = { tiv }
@@ -2191,7 +2191,7 @@ DS276 = {
 }
 
 DS277 = {
-	color = { 107 173 165 }
+	color = { 130 156 115 }
 	country_type = decentralized
 	tier = principality
 	cultures = { ibibio }
@@ -2199,7 +2199,7 @@ DS277 = {
 }
 
 DS278 = {
-	color = { 170 112 97 }
+	color = { 138 113 128 }
 	country_type = decentralized
 	tier = principality
 	cultures = { luba }
@@ -2207,7 +2207,7 @@ DS278 = {
 }
 
 DS279 = {
-	color = { 174 196 66 }
+	color = { 169 107 178 }
 	country_type = decentralized
 	tier = principality
 	cultures = { fang }
@@ -2215,7 +2215,7 @@ DS279 = {
 }
 
 DS280 = {
-	color = { 67 138 188 }
+	color = { 105 191 119 }
 	country_type = decentralized
 	tier = principality
 	cultures = { baguirmi }
@@ -2223,7 +2223,7 @@ DS280 = {
 }
 
 DS281 = {
-	color = { 72 219 175 }
+	color = { 143 107 135 }
 	country_type = decentralized
 	tier = principality
 	cultures = { sara }
@@ -2231,7 +2231,7 @@ DS281 = {
 }
 
 DS282 = {
-	color = { 74 200 214 }
+	color = { 127 201 170 }
 	country_type = decentralized
 	tier = principality
 	cultures = { naga }
@@ -2239,7 +2239,7 @@ DS282 = {
 }
 
 DS283 = {
-	color = { 100 224 156 }
+	color = { 232 252 151 }
 	country_type = decentralized
 	tier = principality
 	cultures = { kachin }
@@ -2247,7 +2247,7 @@ DS283 = {
 }
 
 DS284 = {
-	color = { 61 150 57 }
+	color = { 87 72 49 }
 	country_type = decentralized
 	tier = principality
 	cultures = { hakka }
@@ -2255,7 +2255,7 @@ DS284 = {
 }
 
 DS285 = {
-	color = { 102 147 57 }
+	color = { 170 189 170 }
 	country_type = decentralized
 	tier = principality
 	cultures = { batak }
@@ -2263,7 +2263,7 @@ DS285 = {
 }
 
 DS286 = {
-	color = { 221 73 107 }
+	color = { 255 178 102 }
 	country_type = decentralized
 	tier = principality
 	cultures = { balinese }
@@ -2271,7 +2271,7 @@ DS286 = {
 }
 
 DS287 = {
-	color = { 175 156 79 }
+	color = { 31 153 87 }
 	country_type = decentralized
 	tier = principality
 	cultures = { moro }
@@ -2279,7 +2279,7 @@ DS287 = {
 }
 
 DS288 = {
-	color = { 122 193 180 }
+	color = { 31 61 115 }
 	country_type = decentralized
 	tier = principality
 	cultures = { ilocano }
@@ -2287,7 +2287,7 @@ DS288 = {
 }
 
 DS289 = {
-	color = { 117 219 74 }
+	color = { 12 123 123 }
 	country_type = decentralized
 	tier = principality
 	cultures = { lushai }
@@ -2295,7 +2295,7 @@ DS289 = {
 }
 
 DS290 = {
-	color = { 97 104 226 }
+	color = { 161 209 174 }
 	country_type = decentralized
 	tier = principality
 	cultures = { mon }
@@ -2303,7 +2303,7 @@ DS290 = {
 }
 
 DS291 = {
-	color = { 193 155 112 }
+	color = { 224 153 187 }
 	country_type = decentralized
 	tier = principality
 	cultures = { zhuang }
@@ -2311,7 +2311,7 @@ DS291 = {
 }
 
 DS292 = {
-	color = { 119 97 155 }
+	color = { 219 252 3 }
 	country_type = decentralized
 	tier = principality
 	cultures = { champa }
@@ -2319,7 +2319,7 @@ DS292 = {
 }
 
 DS293 = {
-	color = { 186 181 94 }
+	color = { 69 85 128 }
 	country_type = decentralized
 	tier = principality
 	cultures = { miao }
@@ -2327,7 +2327,7 @@ DS293 = {
 }
 
 DS294 = {
-	color = { 173 104 145 }
+	color = { 133 65 101 }
 	country_type = decentralized
 	tier = principality
 	cultures = { yi }
@@ -2335,7 +2335,7 @@ DS294 = {
 }
 
 DS295 = {
-	color = { 113 196 152 }
+	color = { 72 138 34 }
 	country_type = decentralized
 	tier = principality
 	cultures = { yuanzhumin }
@@ -2343,7 +2343,7 @@ DS295 = {
 }
 
 DS296 = {
-	color = { 70 204 219 }
+	color = { 123 123 123 }
 	country_type = decentralized
 	tier = principality
 	cultures = { gondi }
@@ -2351,7 +2351,7 @@ DS296 = {
 }
 
 DS297 = {
-	color = { 91 145 129 }
+	color = { 122 22 232 }
 	country_type = decentralized
 	tier = principality
 	cultures = { chhattisgarhi }
@@ -2359,7 +2359,7 @@ DS297 = {
 }
 
 DS298 = {
-	color = { 135 99 163 }
+	color = { 123 123 123 }
 	country_type = decentralized
 	tier = principality
 	cultures = { bageli }
@@ -2367,7 +2367,7 @@ DS298 = {
 }
 
 DS299 = {
-	color = { 68 97 142 }
+	color = { 255 182 193 }
 	country_type = decentralized
 	tier = principality
 	cultures = { pahari }
@@ -2375,7 +2375,7 @@ DS299 = {
 }
 
 DS300 = {
-	color = { 108 160 59 }
+	color = { 203 175 240 }
 	country_type = decentralized
 	tier = principality
 	cultures = { manipuri }
@@ -2383,7 +2383,7 @@ DS300 = {
 }
 
 DS301 = {
-	color = { 98 188 196 }
+	color = { 233 222 129 }
 	country_type = decentralized
 	tier = principality
 	cultures = { deccani }

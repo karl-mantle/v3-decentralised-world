@@ -1,11 +1,11 @@
 ﻿DS01 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 223 41 88 }
+	color1 = hsv360 { 231 57 62 }
 }
 
 DS02 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 264 42 56 }
+	color1 = hsv360 { 0 51 86 }
 }
 
 DS03 = {
@@ -15,17 +15,17 @@ DS03 = {
 
 DS04 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 131 36 68 }
+	color1 = hsv360 { 266 46 58 }
 }
 
 DS05 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 356 69 55 }
+	color1 = hsv360 { 180 3 99 }
 }
 
 DS06 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 332 64 80 }
+	color1 = hsv360 { 0 0 86 }
 }
 
 DS07 = {
@@ -40,12 +40,12 @@ DS08 = {
 
 DS09 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 321 40 61 }
+	color1 = hsv360 { 232 43 50 }
 }
 
 DS10 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 308 55 81 }
+	color1 = hsv360 { 126 58 54 }
 }
 
 DS11 = {
@@ -65,22 +65,22 @@ DS13 = {
 
 DS14 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 70 39 89 }
+	color1 = hsv360 { 0 47 70 }
 }
 
 DS15 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 148 40 77 }
+	color1 = hsv360 { 57 39 95 }
 }
 
 DS16 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 189 57 77 }
+	color1 = hsv360 { 25 49 93 }
 }
 
 DS17 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 335 42 80 }
+	color1 = hsv360 { 266 59 74 }
 }
 
 DS18 = {
@@ -90,17 +90,17 @@ DS18 = {
 
 DS19 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 99 47 72 }
+	color1 = hsv360 { 180 43 45 }
 }
 
 DS20 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 81 54 60 }
+	color1 = hsv360 { 238 32 99 }
 }
 
 DS21 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 100 47 55 }
+	color1 = hsv360 { 137 27 86 }
 }
 
 DS22 = {
@@ -115,62 +115,62 @@ DS23 = {
 
 DS24 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 318 60 60 }
+	color1 = hsv360 { 144 3 58 }
 }
 
 DS25 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 119 41 81 }
+	color1 = hsv360 { 177 51 84 }
 }
 
 DS26 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 147 63 74 }
+	color1 = hsv360 { 58 56 86 }
 }
 
 DS27 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 123 42 64 }
+	color1 = hsv360 { 187 51 75 }
 }
 
 DS28 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 323 64 82 }
+	color1 = hsv360 { 43 56 86 }
 }
 
 DS29 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 92 52 66 }
+	color1 = hsv360 { 25 56 86 }
 }
 
 DS30 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 359 37 60 }
+	color1 = hsv360 { 76 56 86 }
 }
 
 DS31 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 314 63 77 }
+	color1 = hsv360 { 277 23 50 }
 }
 
 DS32 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 1 67 71 }
+	color1 = hsv360 { 356 48 80 }
 }
 
 DS33 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 166 50 67 }
+	color1 = hsv360 { 145 26 58 }
 }
 
 DS34 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 249 51 82 }
+	color1 = hsv360 { 36 60 44 }
 }
 
 DS35 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 98 64 64 }
+	color1 = hsv360 { 349 26 58 }
 }
 
 DS36 = {
@@ -180,67 +180,67 @@ DS36 = {
 
 DS37 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 89 63 73 }
+	color1 = hsv360 { 235 6 74 }
 }
 
 DS38 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 224 64 88 }
+	color1 = hsv360 { 338 45 48 }
 }
 
 DS39 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 349 69 69 }
+	color1 = hsv360 { 125 39 37 }
 }
 
 DS40 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 98 53 80 }
+	color1 = hsv360 { 134 28 54 }
 }
 
 DS41 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 38 58 79 }
+	color1 = hsv360 { 58 32 62 }
 }
 
 DS42 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 3 68 76 }
+	color1 = hsv360 { 196 100 87 }
 }
 
 DS43 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 146 44 68 }
+	color1 = hsv360 { 258 24 28 }
 }
 
 DS44 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 157 67 60 }
+	color1 = hsv360 { 345 59 63 }
 }
 
 DS45 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 199 67 85 }
+	color1 = hsv360 { 151 48 83 }
 }
 
 DS46 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 252 59 84 }
+	color1 = hsv360 { 0 23 50 }
 }
 
 DS47 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 205 68 66 }
+	color1 = hsv360 { 133 37 44 }
 }
 
 DS48 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 216 44 56 }
+	color1 = hsv360 { 199 78 54 }
 }
 
 DS49 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 212 38 65 }
+	color1 = hsv360 { 180 32 79 }
 }
 
 DS50 = {
@@ -255,7 +255,7 @@ DS51 = {
 
 DS52 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 346 37 64 }
+	color1 = hsv360 { 293 39 71 }
 }
 
 DS53 = {
@@ -265,27 +265,27 @@ DS53 = {
 
 DS54 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 228 46 55 }
+	color1 = hsv360 { 272 7 81 }
 }
 
 DS55 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 218 41 83 }
+	color1 = hsv360 { 115 58 30 }
 }
 
 DS56 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 221 37 85 }
+	color1 = hsv360 { 72 55 45 }
 }
 
 DS57 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 242 55 59 }
+	color1 = hsv360 { 216 62 84 }
 }
 
 DS58 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 334 41 65 }
+	color1 = hsv360 { 14 39 88 }
 }
 
 DS59 = {
@@ -295,62 +295,62 @@ DS59 = {
 
 DS60 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 61 41 82 }
+	color1 = hsv360 { 195 52 53 }
 }
 
 DS61 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 88 36 80 }
+	color1 = hsv360 { 339 50 55 }
 }
 
 DS62 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 114 67 77 }
+	color1 = hsv360 { 82 49 77 }
 }
 
 DS63 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 186 35 85 }
+	color1 = hsv360 { 253 43 47 }
 }
 
 DS64 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 233 56 69 }
+	color1 = hsv360 { 137 56 78 }
 }
 
 DS65 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 83 38 65 }
+	color1 = hsv360 { 202 19 40 }
 }
 
 DS66 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 319 68 72 }
+	color1 = hsv360 { 119 39 56 }
 }
 
 DS67 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 350 44 82 }
+	color1 = hsv360 { 303 43 80 }
 }
 
 DS68 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 183 54 56 }
+	color1 = hsv360 { 298 41 50 }
 }
 
 DS69 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 38 61 86 }
+	color1 = hsv360 { 227 32 60 }
 }
 
 DS70 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 230 47 85 }
+	color1 = hsv360 { 353 38 94 }
 }
 
 DS71 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 15 42 55 }
+	color1 = hsv360 { 259 55 75 }
 }
 
 DS72 = {
@@ -360,32 +360,32 @@ DS72 = {
 
 DS73 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 349 66 55 }
+	color1 = hsv360 { 315 4 74 }
 }
 
 DS74 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 68 51 86 }
+	color1 = hsv360 { 43 56 73 }
 }
 
 DS75 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 119 35 84 }
+	color1 = hsv360 { 19 45 73 }
 }
 
 DS76 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 159 39 67 }
+	color1 = hsv360 { 209 51 96 }
 }
 
 DS77 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 272 48 85 }
+	color1 = hsv360 { 349 58 72 }
 }
 
 DS78 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 90 39 78 }
+	color1 = hsv360 { 317 35 64 }
 }
 
 DS79 = {
@@ -395,87 +395,87 @@ DS79 = {
 
 DS80 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 219 59 89 }
+	color1 = hsv360 { 90 43 55 }
 }
 
 DS81 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 98 40 56 }
+	color1 = hsv360 { 342 28 97 }
 }
 
 DS82 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 9 61 61 }
+	color1 = hsv360 { 126 26 64 }
 }
 
 DS83 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 237 41 59 }
+	color1 = hsv360 { 197 17 73 }
 }
 
 DS84 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 264 40 56 }
+	color1 = hsv360 { 209 49 58 }
 }
 
 DS85 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 141 37 86 }
+	color1 = hsv360 { 110 17 41 }
 }
 
 DS86 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 333 63 85 }
+	color1 = hsv360 { 101 29 60 }
 }
 
 DS87 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 20 40 63 }
+	color1 = hsv360 { 341 29 30 }
 }
 
 DS88 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 161 67 79 }
+	color1 = hsv360 { 0 0 100 }
 }
 
 DS89 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 194 56 86 }
+	color1 = hsv360 { 249 42 90 }
 }
 
 DS90 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 145 50 79 }
+	color1 = hsv360 { 277 35 73 }
 }
 
 DS91 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 77 58 65 }
+	color1 = hsv360 { 76 57 36 }
 }
 
 DS92 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 152 69 73 }
+	color1 = hsv360 { 58 37 84 }
 }
 
 DS93 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 278 65 59 }
+	color1 = hsv360 { 97 46 70 }
 }
 
 DS94 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 2 53 68 }
+	color1 = hsv360 { 259 43 63 }
 }
 
 DS95 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 227 68 58 }
+	color1 = hsv360 { 201 46 69 }
 }
 
 DS96 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 7 57 83 }
+	color1 = hsv360 { 217 38 51 }
 }
 
 DS97 = {
@@ -485,7 +485,7 @@ DS97 = {
 
 DS98 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 126 52 75 }
+	color1 = hsv360 { 94 50 73 }
 }
 
 DS99 = {
@@ -495,7 +495,7 @@ DS99 = {
 
 DS100 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 125 52 70 }
+	color1 = hsv360 { 40 10 24 }
 }
 
 DS101 = {
@@ -510,27 +510,27 @@ DS102 = {
 
 DS103 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 344 40 66 }
+	color1 = hsv360 { 22 45 70 }
 }
 
 DS104 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 158 54 64 }
+	color1 = hsv360 { 198 47 54 }
 }
 
 DS105 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 46 45 66 }
+	color1 = hsv360 { 50 35 99 }
 }
 
 DS106 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 249 68 64 }
+	color1 = hsv360 { 226 30 52 }
 }
 
 DS107 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 291 54 85 }
+	color1 = hsv360 { 57 65 85 }
 }
 
 DS108 = {
@@ -540,17 +540,17 @@ DS108 = {
 
 DS109 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 108 48 59 }
+	color1 = hsv360 { 22 39 80 }
 }
 
 DS110 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 220 43 65 }
+	color1 = hsv360 { 103 26 60 }
 }
 
 DS111 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 41 63 86 }
+	color1 = hsv360 { 79 22 45 }
 }
 
 DS112 = {
@@ -560,87 +560,87 @@ DS112 = {
 
 DS113 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 154 64 67 }
+	color1 = hsv360 { 108 39 95 }
 }
 
 DS115 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 358 52 78 }
+	color1 = hsv360 { 224 26 74 }
 }
 
 DS116 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 151 47 61 }
+	color1 = hsv360 { 356 50 65 }
 }
 
 DS117 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 23 42 56 }
+	color1 = hsv360 { 338 27 87 }
 }
 
 DS118 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 83 55 71 }
+	color1 = hsv360 { 251 8 55 }
 }
 
 DS119 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 22 66 79 }
+	color1 = hsv360 { 169 29 38 }
 }
 
 DS120 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 70 68 62 }
+	color1 = hsv360 { 339 63 58 }
 }
 
 DS121 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 57 53 76 }
+	color1 = hsv360 { 183 21 67 }
 }
 
 DS122 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 261 35 66 }
+	color1 = hsv360 { 191 22 29 }
 }
 
 DS123 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 26 47 80 }
+	color1 = hsv360 { 324 40 47 }
 }
 
 DS124 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 84 48 59 }
+	color1 = hsv360 { 118 45 32 }
 }
 
 DS125 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 251 40 55 }
+	color1 = hsv360 { 117 27 32 }
 }
 
 DS126 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 163 50 80 }
+	color1 = hsv360 { 35 22 69 }
 }
 
 DS127 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 280 36 72 }
+	color1 = hsv360 { 73 35 41 }
 }
 
 DS128 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 34 68 66 }
+	color1 = hsv360 { 137 58 59 }
 }
 
 DS129 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 321 46 68 }
+	color1 = hsv360 { 7 57 74 }
 }
 
 DS130 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 182 46 67 }
+	color1 = hsv360 { 162 15 61 }
 }
 
 DS131 = {
@@ -655,47 +655,47 @@ DS132 = {
 
 DS133 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 318 42 62 }
+	color1 = hsv360 { 82 24 90 }
 }
 
 DS134 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 152 40 82 }
+	color1 = hsv360 { 180 40 53 }
 }
 
 DS135 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 82 47 85 }
+	color1 = hsv360 { 238 55 60 }
 }
 
 DS136 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 126 36 57 }
+	color1 = hsv360 { 180 53 40 }
 }
 
 DS137 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 25 37 76 }
+	color1 = hsv360 { 122 38 58 }
 }
 
 DS138 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 168 50 88 }
+	color1 = hsv360 { 123 48 71 }
 }
 
 DS139 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 147 53 73 }
+	color1 = hsv360 { 212 51 79 }
 }
 
 DS140 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 61 43 63 }
+	color1 = hsv360 { 36 43 56 }
 }
 
 DS141 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 285 60 76 }
+	color1 = hsv360 { 346 49 67 }
 }
 
 DS142 = {
@@ -705,7 +705,7 @@ DS142 = {
 
 DS143 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 106 41 83 }
+	color1 = hsv360 { 242 38 41 }
 }
 
 DS144 = {
@@ -725,52 +725,52 @@ DS146 = {
 
 DS147 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 171 37 63 }
+	color1 = hsv360 { 53 55 52 }
 }
 
 DS148 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 210 52 81 }
+	color1 = hsv360 { 118 26 43 }
 }
 
 DS149 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 332 68 85 }
+	color1 = hsv360 { 191 24 28 }
 }
 
 DS150 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 324 53 59 }
+	color1 = hsv360 { 80 55 40 }
 }
 
 DS151 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 296 40 65 }
+	color1 = hsv360 { 3 46 59 }
 }
 
 DS152 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 289 60 79 }
+	color1 = hsv360 { 79 13 50 }
 }
 
 DS153 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 273 44 61 }
+	color1 = hsv360 { 81 44 29 }
 }
 
 DS154 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 355 54 57 }
+	color1 = hsv360 { 302 21 75 }
 }
 
 DS155 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 133 49 86 }
+	color1 = hsv360 { 273 34 60 }
 }
 
 DS156 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 280 53 68 }
+	color1 = hsv360 { 273 23 89 }
 }
 
 DS157 = {
@@ -780,92 +780,92 @@ DS157 = {
 
 DS158 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 141 36 55 }
+	color1 = hsv360 { 283 25 74 }
 }
 
 DS159 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 204 38 75 }
+	color1 = hsv360 { 327 28 70 }
 }
 
 DS160 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 247 51 68 }
+	color1 = hsv360 { 284 37 36 }
 }
 
 DS161 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 39 35 65 }
+	color1 = hsv360 { 209 28 61 }
 }
 
 DS162 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 3 69 76 }
+	color1 = hsv360 { 240 47 91 }
 }
 
 DS163 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 127 55 80 }
+	color1 = hsv360 { 37 44 35 }
 }
 
 DS164 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 265 69 77 }
+	color1 = hsv360 { 305 28 35 }
 }
 
 DS165 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 18 68 77 }
+	color1 = hsv360 { 88 16 90 }
 }
 
 DS166 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 221 38 86 }
+	color1 = hsv360 { 280 26 78 }
 }
 
 DS167 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 215 43 68 }
+	color1 = hsv360 { 28 10 74 }
 }
 
 DS168 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 191 42 68 }
+	color1 = hsv360 { 68 55 86 }
 }
 
 DS169 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 67 38 57 }
+	color1 = hsv360 { 281 50 83 }
 }
 
 DS170 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 154 51 77 }
+	color1 = hsv360 { 357 27 29 }
 }
 
 DS171 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 63 50 85 }
+	color1 = hsv360 { 346 36 74 }
 }
 
 DS172 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 261 62 71 }
+	color1 = hsv360 { 209 55 59 }
 }
 
 DS173 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 203 54 74 }
+	color1 = hsv360 { 260 51 66 }
 }
 
 DS174 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 210 43 58 }
+	color1 = hsv360 { 29 56 66 }
 }
 
 DS175 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 72 64 69 }
+	color1 = hsv360 { 339 57 70 }
 }
 
 DS176 = {
@@ -880,7 +880,7 @@ DS177 = {
 
 DS178 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 249 62 75 }
+	color1 = hsv360 { 288 35 39 }
 }
 
 DS179 = {
@@ -890,7 +890,7 @@ DS179 = {
 
 DS180 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 107 52 63 }
+	color1 = hsv360 { 180 50 84 }
 }
 
 DS181 = {
@@ -900,137 +900,137 @@ DS181 = {
 
 DS182 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 186 61 77 }
+	color1 = hsv360 { 256 54 78 }
 }
 
 DS183 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 125 66 67 }
+	color1 = hsv360 { 14 54 86 }
 }
 
 DS184 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 194 64 87 }
+	color1 = hsv360 { 219 29 58 }
 }
 
 DS185 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 316 59 72 }
+	color1 = hsv360 { 112 37 48 }
 }
 
 DS186 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 169 69 80 }
+	color1 = hsv360 { 263 40 60 }
 }
 
 DS187 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 158 58 71 }
+	color1 = hsv360 { 260 7 47 }
 }
 
 DS188 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 307 66 86 }
+	color1 = hsv360 { 47 42 38 }
 }
 
 DS189 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 196 38 86 }
+	color1 = hsv360 { 150 6 37 }
 }
 
 DS190 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 88 50 63 }
+	color1 = hsv360 { 0 0 100 }
 }
 
 DS191 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 296 56 62 }
+	color1 = hsv360 { 62 41 34 }
 }
 
 DS192 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 235 69 65 }
+	color1 = hsv360 { 278 12 35 }
 }
 
 DS193 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 128 61 73 }
+	color1 = hsv360 { 107 23 70 }
 }
 
 DS194 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 6 46 72 }
+	color1 = hsv360 { 0 0 88 }
 }
 
 DS195 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 294 65 81 }
+	color1 = hsv360 { 331 49 60 }
 }
 
 DS196 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 265 57 75 }
+	color1 = hsv360 { 0 21 57 }
 }
 
 DS197 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 346 57 82 }
+	color1 = hsv360 { 306 47 73 }
 }
 
 DS198 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 229 35 87 }
+	color1 = hsv360 { 103 22 51 }
 }
 
 DS199 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 252 55 85 }
+	color1 = hsv360 { 349 100 63 }
 }
 
 DS200 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 56 60 64 }
+	color1 = hsv360 { 358 80 76 }
 }
 
 DS201 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 192 40 76 }
+	color1 = hsv360 { 202 100 75 }
 }
 
 DS202 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 11 55 70 }
+	color1 = hsv360 { 126 38 83 }
 }
 
 DS203 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 259 44 73 }
+	color1 = hsv360 { 262 49 65 }
 }
 
 DS204 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 332 60 70 }
+	color1 = hsv360 { 29 28 61 }
 }
 
 DS205 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 117 54 68 }
+	color1 = hsv360 { 267 32 63 }
 }
 
 DS206 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 250 38 58 }
+	color1 = hsv360 { 180 32 62 }
 }
 
 DS207 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 166 49 56 }
+	color1 = hsv360 { 195 42 72 }
 }
 
 DS208 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 175 39 76 }
+	color1 = hsv360 { 87 49 50 }
 }
 
 DS209 = {
@@ -1040,12 +1040,12 @@ DS209 = {
 
 DS210 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 99 56 68 }
+	color1 = hsv360 { 180 24 75 }
 }
 
 DS211 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 17 37 73 }
+	color1 = hsv360 { 62 39 63 }
 }
 
 DS212 = {
@@ -1070,17 +1070,17 @@ DS215 = {
 
 DS216 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 251 37 85 }
+	color1 = hsv360 { 120 45 87 }
 }
 
 DS217 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 96 55 64 }
+	color1 = hsv360 { 220 50 68 }
 }
 
 DS218 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 105 67 71 }
+	color1 = hsv360 { 44 91 100 }
 }
 
 DS219 = {
@@ -1090,62 +1090,62 @@ DS219 = {
 
 DS220 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 281 47 88 }
+	color1 = hsv360 { 78 15 86 }
 }
 
 DS221 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 84 58 66 }
+	color1 = hsv360 { 68 34 93 }
 }
 
 DS222 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 114 56 79 }
+	color1 = hsv360 { 39 58 94 }
 }
 
 DS223 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 174 64 82 }
+	color1 = hsv360 { 29 50 37 }
 }
 
 DS224 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 334 42 83 }
+	color1 = hsv360 { 223 54 72 }
 }
 
 DS225 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 232 47 75 }
+	color1 = hsv360 { 97 20 67 }
 }
 
 DS226 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 42 57 78 }
+	color1 = hsv360 { 115 29 78 }
 }
 
 DS227 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 248 48 81 }
+	color1 = hsv360 { 60 58 94 }
 }
 
 DS228 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 94 52 79 }
+	color1 = hsv360 { 155 50 55 }
 }
 
 DS229 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 316 66 61 }
+	color1 = hsv360 { 158 24 71 }
 }
 
 DS230 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 60 50 83 }
+	color1 = hsv360 { 155 50 55 }
 }
 
 DS231 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 190 50 85 }
+	color1 = hsv360 { 144 36 70 }
 }
 
 DS232 = {
@@ -1155,67 +1155,67 @@ DS232 = {
 
 DS233 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 167 43 74 }
+	color1 = hsv360 { 240 100 31 }
 }
 
 DS235 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 106 59 85 }
+	color1 = hsv360 { 215 65 100 }
 }
 
 DS236 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 165 47 60 }
+	color1 = hsv360 { 180 55 58 }
 }
 
 DS237 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 211 53 72 }
+	color1 = hsv360 { 26 82 84 }
 }
 
 DS238 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 54 35 56 }
+	color1 = hsv360 { 57 50 90 }
 }
 
 DS239 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 280 50 63 }
+	color1 = hsv360 { 227 47 83 }
 }
 
 DS240 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 190 39 56 }
+	color1 = hsv360 { 227 46 96 }
 }
 
 DS241 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 169 45 82 }
+	color1 = hsv360 { 0 39 100 }
 }
 
 DS242 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 36 68 73 }
+	color1 = hsv360 { 214 42 74 }
 }
 
 DS243 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 137 53 86 }
+	color1 = hsv360 { 342 39 78 }
 }
 
 DS244 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 132 41 77 }
+	color1 = hsv360 { 7 53 59 }
 }
 
 DS245 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 8 37 60 }
+	color1 = hsv360 { 69 70 97 }
 }
 
 DS246 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 321 68 58 }
+	color1 = hsv360 { 226 17 50 }
 }
 
 DS247 = {
@@ -1240,12 +1240,12 @@ DS250 = {
 
 DS251 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 41 67 89 }
+	color1 = hsv360 { 61 26 99 }
 }
 
 DS252 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 287 65 70 }
+	color1 = hsv360 { 0 0 50 }
 }
 
 DS253 = {
@@ -1260,47 +1260,47 @@ DS254 = {
 
 DS255 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 51 46 65 }
+	color1 = hsv360 { 180 36 80 }
 }
 
 DS256 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 52 65 61 }
+	color1 = hsv360 { 57 12 61 }
 }
 
 DS257 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 108 52 66 }
+	color1 = hsv360 { 234 28 80 }
 }
 
 DS258 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 14 55 82 }
+	color1 = hsv360 { 353 59 64 }
 }
 
 DS259 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 209 43 75 }
+	color1 = hsv360 { 185 9 55 }
 }
 
 DS260 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 267 66 87 }
+	color1 = hsv360 { 155 37 65 }
 }
 
 DS261 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 39 39 64 }
+	color1 = hsv360 { 350 37 52 }
 }
 
 DS262 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 343 63 77 }
+	color1 = hsv360 { 118 43 73 }
 }
 
 DS263 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 90 57 69 }
+	color1 = hsv360 { 162 60 34 }
 }
 
 DS264 = {
@@ -1310,27 +1310,27 @@ DS264 = {
 
 DS265 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 57 62 67 }
+	color1 = hsv360 { 7 59 64 }
 }
 
 DS266 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 125 37 83 }
+	color1 = hsv360 { 100 24 34 }
 }
 
 DS267 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 335 57 79 }
+	color1 = hsv360 { 338 46 77 }
 }
 
 DS268 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 148 58 58 }
+	color1 = hsv360 { 72 30 38 }
 }
 
 DS269 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 286 53 62 }
+	color1 = hsv360 { 36 80 86 }
 }
 
 DS270 = {
@@ -1340,155 +1340,155 @@ DS270 = {
 
 DS271 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 106 38 64 }
+	color1 = hsv360 { 35 29 60 }
 }
 
 DS272 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 313 49 63 }
+	color1 = hsv360 { 256 46 73 }
 }
 
 DS273 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 27 45 65 }
+	color1 = hsv360 { 105 37 34 }
 }
 
 DS274 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 130 38 89 }
+	color1 = hsv360 { 230 36 70 }
 }
 
 DS275 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 39 49 64 }
+	color1 = hsv360 { 209 42 61 }
 }
 
 DS276 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 300 52 85 }
+	color1 = hsv360 { 60 16 99 }
 }
 
 DS277 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 173 38 68 }
+	color1 = hsv360 { 98 26 61 }
 }
 
 DS278 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 12 43 67 }
+	color1 = hsv360 { 324 18 54 }
 }
 
 DS279 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 70 66 77 }
+	color1 = hsv360 { 292 40 70 }
 }
 
 DS280 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 205 64 74 }
+	color1 = hsv360 { 130 45 75 }
 }
 
 DS281 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 162 67 86 }
+	color1 = hsv360 { 313 25 56 }
 }
 
 DS282 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 186 65 84 }
+	color1 = hsv360 { 155 37 79 }
 }
 
 DS283 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 147 55 88 }
+	color1 = hsv360 { 72 40 99 }
 }
 
 DS284 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 117 62 59 }
+	color1 = hsv360 { 36 44 34 }
 }
 
 DS285 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 90 61 58 }
+	color1 = hsv360 { 120 10 74 }
 }
 
 DS286 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 346 67 87 }
+	color1 = hsv360 { 30 60 100 }
 }
 
 DS287 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 48 55 69 }
+	color1 = hsv360 { 148 80 60 }
 }
 
 DS288 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 169 37 76 }
+	color1 = hsv360 { 219 73 45 }
 }
 
 DS289 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 102 66 86 }
+	color1 = hsv360 { 180 90 48 }
 }
 
 DS290 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 237 57 89 }
+	color1 = hsv360 { 136 23 82 }
 }
 
 DS291 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 32 42 76 }
+	color1 = hsv360 { 331 32 88 }
 }
 
 DS292 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 263 37 61 }
+	color1 = hsv360 { 68 99 99 }
 }
 
 DS293 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 57 49 73 }
+	color1 = hsv360 { 224 46 50 }
 }
 
 DS294 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 324 40 68 }
+	color1 = hsv360 { 328 51 52 }
 }
 
 DS295 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 148 42 77 }
+	color1 = hsv360 { 98 75 54 }
 }
 
 DS296 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 186 68 86 }
+	color1 = hsv360 { 0 0 48 }
 }
 
 DS297 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 162 37 57 }
+	color1 = hsv360 { 269 91 91 }
 }
 
 DS298 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 274 39 64 }
+	color1 = hsv360 { 0 0 48 }
 }
 
 DS299 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 216 52 56 }
+	color1 = hsv360 { 351 29 100 }
 }
 
 DS300 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 91 63 63 }
+	color1 = hsv360 { 266 27 94 }
 }
 
 DS301 = {
 	pattern = "pattern_solid.tga"
-	color1 = hsv360 { 185 50 77 }
+	color1 = hsv360 { 54 45 91 }
 }
