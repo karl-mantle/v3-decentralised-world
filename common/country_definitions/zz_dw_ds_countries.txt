@@ -2389,3 +2389,11 @@ DS301 = {
 	cultures = { deccani }
 	capital = STATE_HYDERABAD
 }
+
+JMY = {
+	color = { 200 215 230 }
+	country_type = recognized
+	tier = principality
+	cultures = { norwegian }
+	capital = STATE_NORTHERN_NORWAY
+}

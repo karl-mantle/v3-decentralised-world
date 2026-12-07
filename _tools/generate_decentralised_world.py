@@ -8,11 +8,13 @@ Usage:
     python3 generate_decentralised_world.py <path to Victoria 3/game> <path to mod folder>
 
 Countries come in three classes (starting tech and laws for each are in class_setup.py):
-  * Class 1 - recognised centralised states (CLASS_1_TAGS, e.g. England).
-  * Class 2 - unrecognised centralised states (CLASS_2_TAGS, e.g. Great Qing).
-    Class 1 and 2 countries hold ONE province in their capital state (city hub preferred),
-    keep CLASS_POP_SHARE of their own vanilla pops there, start with Frontier Colonisation
-    and the colonisation bonuses, and claim their homeland (see claims below).
+  * The start nation (START_NATION, Jan Mayen): the only centralised country at game start, on
+    one province with a few pops. Its two decisions (player only) open events that spawn the
+    Class 1 and 2 nations.
+  * Class 1 - recognised centralised states, and Class 2 - unrecognised ones (NATIONS, e.g. England,
+    Great Qing). Each spawns on ONE province of its capital state (city hub preferred), keeping the
+    pops already there, with its class's tech, its own laws, Frontier Colonisation and the
+    colonisation bonuses, and claims on its homeland (see claims below).
   * Class 3 - decentralised, culture-based states, one per culture (DS01, DS02, ...).
     All other land in the world goes to the Class 3 tag of each state's majority culture.
     No other vanilla country is on the map.
@@ -22,7 +24,7 @@ and the 1836 historical situation (starting journals, events, radicals, debts...
 import os, re, sys, glob, colorsys, hashlib, collections, shutil, heapq, math
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from class_setup import CLASSES, CLASS_1_TAGS, CLASS_2_TAGS   # noqa: E402
+from class_setup import CLASSES, NATIONS, START_NATION   # noqa: E402
 from state_splits import STATE_SPLITS, SPLIT_CULTURE_ORDER, SPLIT_CAPITALS   # noqa: E402
 
 # ----------------------------------------------------------------- settings
@@ -44,9 +46,6 @@ DS_NAME_OVERRIDES = {
     "xhosa": "Xhosa", "wolof": "Wolof", "azande": "Azande", "navajo": "Navajo", "tuareg": "Tuareg",
     "siouan": "Sioux", "dakota": "Dakota",
 }
-CLASS_POP_SHARE = 0.20            # share of a Class 1/2 tag's own capital-state pops it keeps
-CLASS_NEW_POP_SHARE = 0.20        # a Class 1/2 tag absent in 1836 takes this share of its cultures' pops there
-CLASS_NEW_FALLBACK_POP_SHARE = 0.05   # ... or this share of everyone if none of its cultures live there
 COLONY_CREATION_FACTOR = 0.2      # flat bonus (state_colony_growth_creation_factor)
 COLONY_SPEED_MULT = 1.0           # +100% colony growth speed
 # Define overrides (NPops). Vanilla slows a colony by 1/(1 + 0.25 per 100k people in the
@@ -86,12 +85,12 @@ GAME, MOD = sys.argv[1], sys.argv[2]
 C = os.path.join(GAME, "common")
 H = os.path.join(C, "history")
 BOM = "﻿"
-CLASS_OF = {t: 1 for t in CLASS_1_TAGS}
-CLASS_OF.update({t: 2 for t in CLASS_2_TAGS})
-CENTRAL = list(CLASS_OF)          # Class 1 and 2 tags
+CLASS_OF = {t: v["class"] for t, v in NATIONS.items()}
+CENTRAL = list(NATIONS)           # Class 1 and 2 tags: spawned by the start nation, not on the map at start
+START = START_NATION["tag"]
 
-# common/ and localization/ are fully generated: clear them so removed outputs don't linger
-for _d in ("common", "localization"):
+# common/, events/ and localization/ are fully generated: clear them so removed outputs don't linger
+for _d in ("common", "events", "localization"):
     shutil.rmtree(os.path.join(MOD, _d), ignore_errors=True)
 
 TAG_RE = re.compile(r"\b(c:|region_state:)(%s)\b" % "|".join(TAG_REPLACEMENTS)) if TAG_REPLACEMENTS else None
@@ -183,6 +182,7 @@ for f in sorted(glob.glob(os.path.join(C, "country_definitions", "*.txt"))):
                        cultures=cu.group(1).split() if cu else [])
 for t in CENTRAL:
     assert t in defs and defs[t]["capital"], "Class 1/2 tag %s has no vanilla definition with a capital" % t
+assert START not in defs, "start nation tag %s is a vanilla tag" % START
 
 regions = {}
 for f in glob.glob(os.path.join(GAME, "map_data", "state_regions", "*.txt")):
@@ -239,26 +239,31 @@ for f in glob.glob(os.path.join(H, "pops", "*.txt")):
                 if pk == "create_pop" and cu and sz:
                     state_culture_pops[k.replace("s:", "")][cu.group(1)] += int(sz.group(1))
 
-# ---------------------------------------------------------------- Class 1/2: one province each
-# Capital province: the tag's own vanilla province in its capital state (city hub first); a tag
-# absent in 1836 takes the first free hub/province of its capital state.
-cap_state, cap_prov, taken = {}, {}, set()
+# ---------------------------------------------------------------- the start nation and Class 1/2
+# The start nation holds its one province at game start.
+start_prov = norm(START_NATION["province"])
+start_state = next(s for s, r in regions.items() if start_prov in r["provinces"])
+assert any(start_prov in o["provs"] for o in states[start_state]["owners"]), "start province is unowned in 1836"
+taken = {start_prov}
+# A Class 1/2 nation spawns on its own vanilla province in its capital state (city hub first); a tag
+# absent in 1836 takes the first hub/province of its capital state. Nothing is reserved at start.
+cap_state, cap_prov, picked = {}, {}, set(taken)
 for t in CENTRAL:
-    s = defs[t]["capital"]
+    s = NATIONS[t].get("capital_state") or defs[t]["capital"]
+    assert s in regions, "%s: capital state %s does not exist" % (t, s)
     mine = owned[t].get(s, [])
     cands = list(dict.fromkeys(regions[s]["hubs"] + regions[s]["provinces"]))
-    pick = next((p for p in cands if p in mine and p not in taken), None) or \
-        next((p for p in cands if p not in taken), None)
+    pick = next((p for p in cands if p in mine and p not in picked), None) or \
+        next((p for p in cands if p not in picked), None)
     cap_state[t], cap_prov[t] = s, pick
-    taken.add(pick)
+    picked.add(pick)
 
 # every other province goes to "@DS", the state's Class 3 tag (resolved below)
 new_owners = {}      # state -> OrderedDict(tag -> [provs])
 for s, v in states.items():
     no = collections.OrderedDict()
-    for t in CENTRAL:
-        if cap_state[t] == s:
-            no[t] = [cap_prov[t]]
+    if s == start_state:
+        no[START] = [start_prov]
     rest = list(dict.fromkeys(p for o in v["owners"] for p in o["provs"] if p not in taken))
     if rest:
         no["@DS"] = rest
@@ -436,7 +441,7 @@ def ds_targets(s, culture):
     n = sum(len(sec[c]) for c in to)
     return [(ds_of_culture[c], len(sec[c]) / n) for c in to]
 
-# ---------------------------------------------------------------- claims (Class 1/2)
+# ---------------------------------------------------------------- claims (Class 1/2, added on spawn)
 # Capital state, plus:
 #  - culture-state releasables (no defined state list) and unions (major formables): every
 #    homeland state of every primary culture;
@@ -464,7 +469,6 @@ for s, v in states.items():
                    % (t, " ".join(provs)))
     out.append("")
     out.extend(v["extra"])
-    out.extend("\t\tadd_claim = c:%s" % t for t in sorted(claims.get(s, ())))
     out.append("\t}")
 out.append("}")
 write("common/history/states/00_states.txt", "\n".join(out) + "\n")
@@ -509,35 +513,16 @@ for f in sorted(glob.glob(os.path.join(H, "pops", "*.txt"))):
         for rk, rb in blocks(b):
             t = rk.replace("region_state:", "")
             for pb in (pb for pk, pb in blocks(rb) if pk == "create_pop"):
-                if t in CLASS_OF and cap_state[t] == s:      # Class 1/2 keeps a share of its own pops
-                    part = scale_pop(pb, CLASS_POP_SHARE)
-                    if part:
-                        bucket[t].append(part)
-                    if has_ds:
-                        to_ds(pb, 1 - CLASS_POP_SHARE)
-                elif has_ds:
+                if has_ds:
                     to_ds(pb)
                 else:
                     bucket[next(iter(bucket))].append(pb)
         if has_ds:      # state_splits.py `add_pops`: peoples vanilla leaves out entirely
             for cu, n in STATE_SPLITS.get(s, {}).get("add_pops", {}).items():
                 to_ds("\n\t\t\t\tculture = %s\n\t\t\t\tsize = %d\n\t\t\t" % (cu, n))
-        # a Class 1/2 tag with no vanilla pops here takes a share of its cultures' pops
-        for t in CENTRAL:
-            if cap_state[t] != s or bucket[t] or not has_ds:
-                continue
-            cults = set(defs[t]["cultures"])
-            dss = [d for d in bucket if d in ds_set]
-            idx = [(d, i) for d in dss for i, pb in enumerate(bucket[d])
-                   if re.search(r"culture\s*=\s*(\w+)", pb).group(1) in cults]
-            share = CLASS_NEW_POP_SHARE if idx else CLASS_NEW_FALLBACK_POP_SHARE
-            for d, i in idx or [(d, i) for d in dss for i in range(len(bucket[d]))]:
-                give, keep = scale_pop(bucket[d][i], share), scale_pop(bucket[d][i], 1 - share)
-                if give:
-                    bucket[t].append(give)
-                    bucket[d][i] = keep
-            for d in dss:
-                bucket[d] = [pb for pb in bucket[d] if pb]
+        if s == start_state:        # the start nation: just enough pops to function
+            bucket[START].append("\n\t\t\t\tculture = %s\n\t\t\t\tsize = %d\n\t\t\t"
+                                 % (START_NATION["culture"], START_NATION["pops"]))
         out.append("\ts:%s = {" % s)
         for t, pops in bucket.items():
             if pops:
@@ -553,36 +538,10 @@ for f in sorted(glob.glob(os.path.join(H, "pops", "*.txt"))):
 write("common/history/pops/100_pops_example.txt", "POPS = {\n}\n")
 
 # ---------------------------------------------------------------- buildings
-# All vanilla starting buildings are wiped. Class 1/2 get an admin building (if their class has
-# Bureaucracy) and a port (if they had one in their capital state in vanilla).
-had_port = set()
+# All vanilla starting buildings are wiped. Class 1/2 nations get an admin building when they
+# spawn (if their class has Bureaucracy).
 for f in sorted(glob.glob(os.path.join(H, "buildings", "*.txt"))):
-    top = blocks(strip_comments(read(f)))
-    for k, b in blocks(top[0][1]) if top else []:
-        for rk, rb in blocks(b):
-            t = rk.replace("region_state:", "")
-            if t in CLASS_OF and cap_state[t] == k.replace("s:", "") and \
-                    re.search(r'building\s*=\s*"?building_port"?', rb):
-                had_port.add(t)
     write("common/history/buildings/" + os.path.basename(f), "BUILDINGS = {\n}\n")
-
-out = ["BUILDINGS = {"]
-for t in CENTRAL:
-    has_admin = "tech_bureaucracy" in CLASSES[CLASS_OF[t]]["technologies"]
-    if not has_admin and t not in had_port:
-        continue
-    out.append("\ts:%s = {\n\t\tregion_state:%s = {" % (cap_state[t], t))
-    if has_admin:
-        out.append('\t\t\tcreate_building = {\n\t\t\t\tbuilding = "building_government_administration"\n'
-                   '\t\t\t\tadd_ownership = { country = { country = "c:%s" levels = %d } }\n'
-                   '\t\t\t\treserves = 1\n\t\t\t}' % (t, GOV_ADMIN_LEVEL))
-    if t in had_port:
-        out.append('\t\t\tcreate_building = {\n\t\t\t\tbuilding = "building_port"\n'
-                   '\t\t\t\tadd_ownership = { country = { country = "c:%s" levels = 1 } }\n'
-                   '\t\t\t\treserves = 1\n\t\t\t\tactivate_production_methods = { "pm_anchorage" }\n\t\t\t}' % t)
-    out.append("\t\t}\n\t}")
-out.append("}")
-write("common/history/buildings/zz_dw_class_buildings.txt", "\n".join(out) + "\n")
 
 # ---------------------------------------------------------------- Class 3 definitions and flags
 def color_for(tag):
@@ -627,6 +586,11 @@ for t in ds_tags:
     h, sat, val = colorsys.rgb_to_hsv(*(int(x) / 255.0 for x in e["rgb"].split()))   # flags use hsv360
     coa_out.append('%s = {\n\tpattern = "pattern_solid.tga"\n\tcolor1 = hsv360 { %d %d %d }\n}\n'
                    % (t, round(h * 360) % 360, round(sat * 100), round(val * 100)))
+defs_out.append("%s = {\n\tcolor = { %s }\n\tcountry_type = recognized\n\ttier = principality\n\tcultures = { %s }\n\tcapital = %s\n}\n"
+                % (START, START_NATION["color"], START_NATION["culture"], start_state))
+h, sat, val = colorsys.rgb_to_hsv(*(int(x) / 255.0 for x in START_NATION["color"].split()))
+coa_out.append('%s = {\n\tpattern = "pattern_solid.tga"\n\tcolor1 = hsv360 { %d %d %d }\n}\n'
+               % (START, round(h * 360) % 360, round(sat * 100), round(val * 100)))
 write("common/country_definitions/zz_dw_ds_countries.txt", "\n".join(defs_out))
 write("common/coat_of_arms/coat_of_arms/zz_dw_ds_flags.txt", "\n".join(coa_out))
 
@@ -637,9 +601,11 @@ for f in glob.glob(os.path.join(H, "countries", "*.txt")):
     write("common/history/countries/" + os.path.basename(f), "COUNTRIES = {\n}\n")
 
 
-def class_block(t, cls):
+def class_lines(t, cls):
+    """Effect lines giving tag t its class's technology, its laws, effects and tax level."""
     c = CLASSES[cls]
-    techs, laws = list(c["technologies"]), list(c["laws"])
+    techs = list(c["technologies"])
+    laws = list(NATIONS[t]["laws"] if cls in (1, 2) else c["laws"])
     lines = ["add_technology_researched = %s" % x for x in techs]
     if cls in (1, 2):
         if "colonization" not in techs:
@@ -650,16 +616,21 @@ def class_block(t, cls):
             laws.append("law_frontier_colonization")
     lines += ["activate_law = law_type:%s" % l for l in laws]
     lines += ["%s = yes" % e for e in c["effects"]]
-    if c.get("tax_level"):
-        lines.append("set_tax_level = %s" % c["tax_level"])
+    tax = NATIONS[t].get("tax_level", c.get("tax_level")) if cls in (1, 2) else c.get("tax_level")
+    if tax:
+        lines.append("set_tax_level = %s" % tax)
     if cls in (1, 2):
         lines.append("add_modifier = { name = dw_frontier_charter }")
         lines.append("set_variable = dw_centralised")   # unlocks the dw decisions; passed on to released countries
-    return "\tc:%s ?= {\n%s\n\t}" % (t, "\n".join("\t\t" + l for l in lines))
+    return lines
+
+
+def class_block(t, cls):
+    return "\tc:%s ?= {\n%s\n\t}" % (t, "\n".join("\t\t" + l for l in class_lines(t, cls)))
 
 
 out = ["COUNTRIES = {"]
-out += [class_block(t, CLASS_OF[t]) for t in CENTRAL]
+out.append("\tc:%s ?= {\n\t\tset_variable = dw_start_nation\n\t}" % START)   # unlocks the spawn decisions
 out += [class_block(t, 3) for t in ds_tags]
 out.append("}")
 write("common/history/countries/zz_dw_setup.txt", "\n".join(out) + "\n")
@@ -784,6 +755,62 @@ dw_on_country_released = {
 
 """ + "\n".join(step) + "\n")
 
+# ---------------------------------------------------------------- spawning Class 1/2 nations
+# The start nation's two decisions (player only) open an event per class; each option spawns one
+# nation that doesn't exist yet on its capital province, with its class setup, an admin building
+# (if its class has Bureaucracy) and its claims.
+def spawn_option(t):
+    on = ["save_scope_as = dw_spawned"] + class_lines(t, CLASS_OF[t])
+    if "tech_bureaucracy" in CLASSES[CLASS_OF[t]]["technologies"]:
+        on.append("capital = { create_building = { building = building_government_administration level = %d } }"
+                  % GOV_ADMIN_LEVEL)
+    on += ["s:%s = { add_claim = scope:dw_spawned }" % s for s in sorted(s for s, ts in claims.items() if t in ts)]
+    return ("\toption = {\n\t\tname = dw_spawn.option.%s\n\t\ttrigger = { NOT = { exists = c:%s } }\n"
+            "\t\tcreate_country = {\n\t\t\ttag = %s\n\t\t\tprovince = p:%s\n\t\t\ton_created = {\n%s\n\t\t\t}\n\t\t}\n\t}"
+            % (t, t, t, cap_prov[t], "\n".join("\t\t\t\t" + l for l in on)))
+
+
+ev = ["namespace = dw_spawn", ""]
+dec = []
+for cls in (1, 2):
+    tags = [t for t in CENTRAL if CLASS_OF[t] == cls]
+    ev.append("""dw_spawn.%d = {
+	type = country_event
+	title = dw_spawn.%d.t
+	desc = dw_spawn.%d.d
+	flavor = dw_spawn.%d.f
+	event_image = {
+		video = "votp_monarch_holding_court"
+	}
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+	icon = "gfx/interface/icons/event_icons/event_map.dds"
+	duration = 3
+%s
+	option = {
+		name = dw_spawn.option.none
+		default_option = yes
+	}
+}
+""" % (cls, cls, cls, cls, "\n".join(spawn_option(t) for t in tags)))
+    dec.append("""dw_add_class_%d_nations_decision = {
+	is_shown = {
+		has_variable = dw_start_nation
+		is_ai = no
+	}
+	possible = {
+		OR = {
+%s
+		}
+	}
+	when_taken = {
+		trigger_event = { id = dw_spawn.%d popup = yes }
+	}
+	ai_chance = { value = 0 }
+}
+""" % (cls, "\n".join("\t\t\tNOT = { exists = c:%s }" % t for t in tags), cls))
+write("events/dw_spawn_events.txt", "\n".join(ev))
+write("common/decisions/zz_dw_spawn_decisions.txt", "\n".join(dec))
+
 # ---------------------------------------------------------------- wipes
 WIPES = {
     "diplomacy": "DIPLOMACY", "military_formations": "MILITARY_FORMATIONS",
@@ -859,6 +886,18 @@ loc += [
     ' dw_homeland_claims_decision_desc: "Declare that every homeland of our people belongs within our borders. This can only be done once."',
     ' dw_homeland_claims_decision_tooltip: "We gain a claim on every state that is a homeland of our primary cultures."',
 ]
+loc += [' %s: "%s"' % (START, START_NATION["name"]), ' %s_ADJ: "%s"' % (START, START_NATION["name"])]
+for cls, kind in ((1, "recognised"), (2, "unrecognised")):
+    loc += [
+        ' dw_add_class_%d_nations_decision: "Add Class %d Nations"' % (cls, cls),
+        ' dw_add_class_%d_nations_decision_desc: "Choose a %s centralised nation to place on the map, on one province of its capital state."' % (cls, kind),
+        ' dw_add_class_%d_nations_decision_tooltip: "Opens a choice of Class %d nations that are not yet on the map."' % (cls, cls),
+        ' dw_spawn.%d.t: "Add a Class %d Nation"' % (cls, cls),
+        ' dw_spawn.%d.d: "Which %s nation shall rise from its capital?"' % (cls, kind),
+        ' dw_spawn.%d.f: "It begins with a single province and Frontier Colonisation."' % cls,
+    ]
+loc += [' dw_spawn.option.%s: "%s"' % (t, NATIONS[t].get("label") or vanilla_loc.get(t, t)) for t in CENTRAL]
+loc += [' dw_spawn.option.none: "None for now"']
 loc += [' dw_prosperity_%d: "Prosperity (Year %d)"' % (n, n) for n in range(1, PROSPERITY_YEARS + 1)]
 loc += [' dw_prosperity_%d_desc: "A boom of settlement and wealth, fading with each passing year."' % n for n in range(1, PROSPERITY_YEARS + 1)]
 write("localization/english/dw_l_english.yml", "\n".join(loc) + "\n")
@@ -878,7 +917,7 @@ write(".metadata/metadata.json", """{
   "id": "",
   "version": "1.0.0",
   "supported_game_version": "%s",
-  "short_description": "The whole world is decentralised: a few centralised states start as a single province with Frontier Colonisation, surrounded by culture-based decentralised peoples.",
+  "short_description": "The whole world is decentralised: from Jan Mayen, spawn centralised states on a single province with Frontier Colonisation, among culture-based decentralised peoples.",
   "tags": [],
   "relationships": [],
   "game_custom_data": {
@@ -889,12 +928,13 @@ write(".metadata/metadata.json", """{
 
 # ---------------------------------------------------------------- report
 rep = ["Decentralised World - generation report", ""]
-rep.append("Class 1 (recognised): %s" % ", ".join(CLASS_1_TAGS))
-rep.append("Class 2 (unrecognised): %s" % ", ".join(CLASS_2_TAGS))
+rep.append("Start nation: %s (%s) on %s in %s" % (START, START_NATION["name"], start_prov, start_state))
+rep.append("Class 1 (recognised, spawnable): %s" % ", ".join(t for t in CENTRAL if CLASS_OF[t] == 1))
+rep.append("Class 2 (unrecognised, spawnable): %s" % ", ".join(t for t in CENTRAL if CLASS_OF[t] == 2))
 rep.append("Class 3 (decentralised, one per majority culture): %d (%s .. %s), covering %d states"
            % (len(ds_tags), ds_tags[0], ds_tags[-1], len(ds_states)))
 rep.append("")
-rep.append("Class 1/2 tags (tag, class, capital state, province, claims):")
+rep.append("Class 1/2 nations, spawned from the start nation (tag, class, capital state, province, claims):")
 for t in CENTRAL:
     cl = sorted(s for s, ts in claims.items() if t in ts)
     rep.append("  %s  class %d  %-28s %s  %d claims (%s): %s" % (

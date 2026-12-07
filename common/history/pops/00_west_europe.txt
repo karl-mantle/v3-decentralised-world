@@ -110,6 +110,12 @@
 		}
 	}
 	s:STATE_NORTHERN_NORWAY = {
+		region_state:JMY = {
+			create_pop = {
+				culture = norwegian
+				size = 5000
+			}
+		}
 		region_state:DS231 = {
 			create_pop = {
 				culture = sami
@@ -172,44 +178,24 @@
 		}
 	}
 	s:STATE_HOME_COUNTIES = {
-		region_state:ENG = {
-			create_pop = {
-				culture = british
-				size = 531519
-			}
-			create_pop = {
-				culture = british
-				religion = jewish
-				size = 4000
-			}
-			create_pop = {
-				culture = british
-				religion = catholic
-				size = 20000
-			}
-			create_pop = {
-				culture = irish
-				size = 5680
-			}
-		}
 		region_state:DS07 = {
 			create_pop = {
 				culture = british
-				size = 2126077
+				size = 2657596
 			}
 			create_pop = {
 				culture = british
 				religion = jewish
-				size = 16000
+				size = 20000
 			}
 			create_pop = {
 				culture = british
 				religion = catholic
-				size = 80000
+				size = 100000
 			}
 			create_pop = {
 				culture = irish
-				size = 22720
+				size = 28400
 			}
 		}
 	}

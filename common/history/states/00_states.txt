@@ -58,16 +58,11 @@
 	}
 	s:STATE_HOME_COUNTIES = {
 		create_state = {
-			country = c:ENG
-			owned_provinces = { x7543C8 }
-		}
-		create_state = {
 			country = c:DS07
-			owned_provinces = { xE0E0C0 x60E0C0 x58D3AE x625993 x39F45B x19CECD x800020 xE060C0 }
+			owned_provinces = { xE0E0C0 x7543C8 x60E0C0 x58D3AE x625993 x39F45B x19CECD x800020 xE060C0 }
 		}
 
 		add_homeland = cu:british
-		add_claim = c:ENG
 	}
 	s:STATE_LANCASHIRE = {
 		create_state = {
@@ -76,7 +71,6 @@
 		}
 
 		add_homeland = cu:british
-		add_claim = c:ENG
 	}
 	s:STATE_PROVENCE = {
 		create_state = {
@@ -197,7 +191,6 @@
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_SUZHOU = {
 		create_state = {
@@ -206,7 +199,6 @@
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_ROSTOV = {
 		create_state = {
@@ -3259,7 +3251,6 @@
 		}
 
 		add_homeland = cu:british
-		add_claim = c:ENG
 	}
 	s:STATE_HIGHLANDS = {
 		create_state = {
@@ -3281,7 +3272,6 @@
 		}
 
 		add_homeland = cu:british
-		add_claim = c:ENG
 	}
 	s:STATE_EAST_ANGLIA = {
 		create_state = {
@@ -3290,7 +3280,6 @@
 		}
 
 		add_homeland = cu:british
-		add_claim = c:ENG
 	}
 	s:STATE_WEST_COUNTRY = {
 		create_state = {
@@ -3299,7 +3288,6 @@
 		}
 
 		add_homeland = cu:british
-		add_claim = c:ENG
 	}
 	s:STATE_LOWLANDS = {
 		create_state = {
@@ -3723,12 +3711,16 @@
 	}
 	s:STATE_NORTHERN_NORWAY = {
 		create_state = {
+			country = c:JMY
+			owned_provinces = { x31968A }
+		}
+		create_state = {
 			country = c:DS231
 			owned_provinces = { x3A4A5B x74BF34 xCAC65D xE6030F xB5F85B x9BB6A2 x207DC7 xF90CF0 xB50EB0 x14814F x9BF025 x6F0070 x3C706D xC82160 x46033F x019127 xDAD4E4 x4FB481 xA49115 x1D6E8B x23D076 x4A17E4 x614319 x09C02E x618080 x1E1123 xAFCD48 x70DE38 x80A2FD xFAFC5B x81E110 xFEA2FF x420A56 xC1B67D x3A108F xBEEB35 x09E374 x1F2ABE x6480A4 xD27CE2 x6278B4 x46AD99 x4E2F0A x5AE106 x47561E x6D989B x1D68E4 xF2B264 x2495FE xD1393B xE1F410 xEFBAB6 x3411CB x25FF71 xFEC50D x830022 xE22563 xC9D240 x592B51 x33E4D8 xBDE8E5 xEB97D0 x7F2EF1 x4A4712 xD2422B x7005BB xECB406 x86F266 x45E6AA x8B1F54 xACD6A1 x5BE09E x61E786 x041759 }
 		}
 		create_state = {
 			country = c:DS03
-			owned_provinces = { xCD2ECC x4EA73C x72E8FA x4040C0 xC6AC2B x1694B1 x4121CE x042C26 xCB1829 xCEC4EF x0DAA5F x882403 xC040C0 x34DA8D x485E7C xBEE0E7 x38427D x54FB07 x1AF7FA xC4495B x86E184 x474F84 xE1D87A x37729A x9CCA2C xE4D32D xD09F0A x98003F xD31959 x89ED8E x0DE95F xA0F892 xC3E351 x4899E9 xE5B868 x73F0BB xC456A3 xC0C0C0 x9648D4 xB1B071 x2714DA xA7D897 x3D2F34 x3B2323 xFAC5E3 xC30E30 x5F553A x2A5968 x0A9659 x7AE985 xEE26D3 xC86A6C x6EEF13 xB359B3 xF317ED xD7313C xD642D6 x4FB8C3 x31968A }
+			owned_provinces = { xCD2ECC x4EA73C x72E8FA x4040C0 xC6AC2B x1694B1 x4121CE x042C26 xCB1829 xCEC4EF x0DAA5F x882403 xC040C0 x34DA8D x485E7C xBEE0E7 x38427D x54FB07 x1AF7FA xC4495B x86E184 x474F84 xE1D87A x37729A x9CCA2C xE4D32D xD09F0A x98003F xD31959 x89ED8E x0DE95F xA0F892 xC3E351 x4899E9 xE5B868 x73F0BB xC456A3 xC0C0C0 x9648D4 xB1B071 x2714DA xA7D897 x3D2F34 x3B2323 xFAC5E3 xC30E30 x5F553A x2A5968 x0A9659 x7AE985 xEE26D3 xC86A6C x6EEF13 xB359B3 xF317ED xD7313C xD642D6 x4FB8C3 }
 		}
 
 		add_homeland = cu:norwegian
@@ -6335,7 +6327,6 @@
 		add_homeland = cu:han
 		add_homeland = cu:tibetan
 		add_homeland = cu:yi
-		add_claim = c:CHI
 	}
 	s:STATE_YUNNAN = {
 		create_state = {
@@ -6358,7 +6349,6 @@
 		add_homeland = cu:han
 		add_homeland = cu:yi
 		add_homeland = cu:zhuang
-		add_claim = c:CHI
 	}
 	s:STATE_GUIZHOU = {
 		create_state = {
@@ -6377,7 +6367,6 @@
 		add_homeland = cu:han
 		add_homeland = cu:yi
 		add_homeland = cu:zhuang
-		add_claim = c:CHI
 	}
 	s:STATE_SHAOZHOU = {
 		create_state = {
@@ -6396,7 +6385,6 @@
 		add_homeland = cu:yue
 		add_homeland = cu:han
 		add_homeland = cu:hakka
-		add_claim = c:CHI
 	}
 	s:STATE_ALXA = {
 		create_state = {
@@ -6435,20 +6423,14 @@
 		add_homeland = cu:yue
 		add_homeland = cu:han
 		add_homeland = cu:zhuang
-		add_claim = c:CHI
 	}
 	s:STATE_BEIJING = {
 		create_state = {
-			country = c:CHI
-			owned_provinces = { x9BB46B }
-		}
-		create_state = {
 			country = c:DS176
-			owned_provinces = { x038690 x0DC804 x0E8D56 x0F5604 x0F88C8 x132B15 x15C9C0 x166F01 x1DE6DF x1E1B11 x20642C x2167D8 x231686 x248784 x2AD313 x2BA1CE x2C0AC4 x2F7E73 x3A340B x3C6EFC x3CFF20 x3E9C33 x3F46FB x49C04A x4BECCA x4ED08B x58AFAC x5D4C2D x5F795B x61E0DD x6376AC x6583A6 x6A5736 x6AB0FB x74A475 x74DF28 x762B45 x777A4F x84B446 x88FF71 x89DBF2 x8D47D0 xA0662C xA8C9D2 xAA031A xAF5387 xB00D9D xB17E6B xB6039C xB9FF8C xBCF72D xBDC299 xC7BB4D xC905ED xCC917E xCDCDEE xD13996 xD1BFAF xD4E0E8 xE60560 xED840A xF151F1 xF1EF03 xF4B72A xFBDEDF }
+			owned_provinces = { x038690 x0DC804 x0E8D56 x0F5604 x0F88C8 x132B15 x15C9C0 x166F01 x1DE6DF x1E1B11 x20642C x2167D8 x231686 x248784 x2AD313 x2BA1CE x2C0AC4 x2F7E73 x3A340B x3C6EFC x3CFF20 x3E9C33 x3F46FB x49C04A x4BECCA x4ED08B x58AFAC x5D4C2D x5F795B x61E0DD x6376AC x6583A6 x6A5736 x6AB0FB x74A475 x74DF28 x762B45 x777A4F x84B446 x88FF71 x89DBF2 x8D47D0 x9BB46B xA0662C xA8C9D2 xAA031A xAF5387 xB00D9D xB17E6B xB6039C xB9FF8C xBCF72D xBDC299 xC7BB4D xC905ED xCC917E xCDCDEE xD13996 xD1BFAF xD4E0E8 xE60560 xED840A xF151F1 xF1EF03 xF4B72A xFBDEDF }
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_SHENGJING = {
 		create_state = {
@@ -6462,7 +6444,6 @@
 
 		add_homeland = cu:han
 		add_homeland = cu:manchu
-		add_claim = c:CHI
 	}
 	s:STATE_OUTER_MANCHURIA = {
 		create_state = {
@@ -6472,7 +6453,6 @@
 
 		add_homeland = cu:manchu
 		add_homeland = cu:evenki
-		add_claim = c:CHI
 	}
 	s:STATE_SOUTHERN_MANCHURIA = {
 		create_state = {
@@ -6489,7 +6469,6 @@
 		}
 
 		add_homeland = cu:manchu
-		add_claim = c:CHI
 	}
 	s:STATE_NORTHERN_MANCHURIA = {
 		create_state = {
@@ -6506,7 +6485,6 @@
 		}
 
 		add_homeland = cu:manchu
-		add_claim = c:CHI
 	}
 	s:STATE_SHANXI = {
 		create_state = {
@@ -6515,7 +6493,6 @@
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_NINGXIA = {
 		create_state = {
@@ -6528,7 +6505,6 @@
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_GANSU = {
 		create_state = {
@@ -6542,7 +6518,6 @@
 
 		add_homeland = cu:han
 		add_homeland = cu:mongol
-		add_claim = c:CHI
 	}
 	s:STATE_XIAN = {
 		create_state = {
@@ -6556,7 +6531,6 @@
 
 		add_homeland = cu:han
 		add_homeland = cu:mongol
-		add_claim = c:CHI
 	}
 	s:STATE_QINGHAI = {
 		create_state = {
@@ -6578,7 +6552,6 @@
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_GUANGDONG = {
 		create_state = {
@@ -6598,7 +6571,6 @@
 		add_homeland = cu:min
 		add_homeland = cu:han
 		add_homeland = cu:miao
-		add_claim = c:CHI
 	}
 	s:STATE_FUJIAN = {
 		create_state = {
@@ -6613,7 +6585,6 @@
 		add_homeland = cu:han
 		add_homeland = cu:min
 		add_homeland = cu:hakka
-		add_claim = c:CHI
 	}
 	s:STATE_ZHEJIANG = {
 		create_state = {
@@ -6622,7 +6593,6 @@
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_NANJING = {
 		create_state = {
@@ -6631,7 +6601,6 @@
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_JIANGSU = {
 		create_state = {
@@ -6640,7 +6609,6 @@
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_HENAN = {
 		create_state = {
@@ -6649,7 +6617,6 @@
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_ZHILI = {
 		create_state = {
@@ -6658,7 +6625,6 @@
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_JIANGXI = {
 		create_state = {
@@ -6672,7 +6638,6 @@
 
 		add_homeland = cu:han
 		add_homeland = cu:hakka
-		add_claim = c:CHI
 	}
 	s:STATE_SOUTHERN_ANHUI = {
 		create_state = {
@@ -6681,7 +6646,6 @@
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_NORTHERN_ANHUI = {
 		create_state = {
@@ -6690,7 +6654,6 @@
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_WESTERN_HUBEI = {
 		create_state = {
@@ -6699,7 +6662,6 @@
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_EASTERN_HUBEI = {
 		create_state = {
@@ -6708,7 +6670,6 @@
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_HUNAN = {
 		create_state = {
@@ -6721,7 +6682,6 @@
 		}
 
 		add_homeland = cu:han
-		add_claim = c:CHI
 	}
 	s:STATE_FORMOSA = {
 		create_state = {
@@ -6736,7 +6696,6 @@
 		add_homeland = cu:han
 		add_homeland = cu:min
 		add_homeland = cu:yuanzhumin
-		add_claim = c:CHI
 	}
 	s:STATE_UUSIMAA = {
 		create_state = {

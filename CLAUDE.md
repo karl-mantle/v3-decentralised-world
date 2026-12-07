@@ -7,8 +7,8 @@
 - Target game version: 1.15.* (game auto-updates; after a patch, regenerate and check the diff for vanilla changes)
 
 ## Source of truth
-`_tools/generate_decentralised_world.py` generates everything under `common/` and `localization/`, plus `dw_generation_report.txt`.
-`_tools/class_setup.py` holds each class's starting technologies, laws, effects and tax level, and the lists of Class 1 and Class 2 tags. It is hand-edited data: change those lists there.
+`_tools/generate_decentralised_world.py` generates everything under `common/`, `events/` and `localization/`, plus `dw_generation_report.txt`.
+`_tools/class_setup.py` holds the start nation (`START_NATION`), the spawnable Class 1 and 2 nations with their laws (`NATIONS`), and each class's technologies, effects and tax level. It is hand-edited data: change those lists there.
 **Never hand-edit generated files.** Change the script (settings are at the top) or `class_setup.py`, then regenerate:
 
 ```
@@ -22,18 +22,19 @@ The generator needs only the standard library. The map tools (`province_centroid
 After regenerating, check the diff of the output and the report.
 
 ## Country classes (the only terms used from now on)
-- **Class 1**: recognised centralised states. Currently only **England** (`CLASS_1_TAGS`). Tech and laws are based on vanilla Great Britain.
-- **Class 2**: unrecognised centralised states. Currently only **Great Qing (CHI)** (`CLASS_2_TAGS`). Tech and laws are based on vanilla Great Qing.
+- **Start nation**: **Jan Mayen** (`JMY`, `START_NATION`), the only centralised country at game start, on province x31968A of Northern Norway with 5,000 Norwegian pops and default laws. It exists to spawn the Class 1 and 2 nations; the user then assigns states with debug mode (this is v1 of that process).
+- **Class 1**: recognised centralised states: England, France, Netherlands, Russia, Austria (`NATIONS`). Tech is based on vanilla Great Britain; laws are per nation.
+- **Class 2**: unrecognised centralised states: Great Qing, the Ottoman Empire, Persia, Nejd, Kongo, Siam (`NATIONS`). Tech is based on vanilla Great Qing; laws are per nation.
 - **Class 3**: the decentralised, culture-based tags made by the generator (DS01, DS02, ...). Tech and laws are based on vanilla decentralised African nations: no technology (vanilla tier 7, the majority), traditional decentralised laws, debt slavery and native conscription 3.
 - Exception: states listed in `_tools/state_splits.py` are divided between several Class 3 tags (see Split states).
-- No other country is on the map at start. Don't use the old d-tag / c-tag terms.
+- No other country is on the map at start: Class 1 and 2 nations only appear when spawned. Don't use the old d-tag / c-tag terms.
 
 ## Design rules (chosen deliberately; don't change without asking)
-- **Class 1 and 2** each hold **one province** in their vanilla capital state (city hub preferred; a tag absent in 1836 takes the first free hub there). They keep **20%** (`CLASS_POP_SHARE`) of their own vanilla pops in that state; a tag absent in 1836 takes 20% of its cultures' pops there (5% of everyone if none live there).
-- All Class 1 and 2 tags get the Colonization tech, **Frontier Colonisation**, the `dw_frontier_charter` modifier and an admin building if their class has Bureaucracy. The generator enforces the colonisation part even if `class_setup.py` omits it.
-- **Class 1/2 claims**: their capital state, plus all homeland states of every primary culture when the tag is (1) releasable by culture states (not a defined state list) or (2) a union / major formable (e.g. GER would claim all North and South German homelands). Formables with a defined state list (England) claim those states instead; this last case was not specified by the user and is a reasonable default to revisit. All vanilla claims are dropped.
-- **England replaces Great Britain** (`TAG_REPLACEMENTS = {"GBR": "ENG"}`): every `c:GBR` / `region_state:GBR` in vanilla history is read as ENG, so England gets Britain's capital province, pops, characters, population, government and AI setup. Its tech and laws come from `class_setup.py`.
-- **Class 3**: every province not held by Class 1/2 goes to the Class 3 tag of its state's majority culture (largest culture among all the state's vanilla pops), **one tag per culture worldwide**. The tag's primary culture is that culture, its capital is its state with the most of that culture's pops, its map colour is the culture's colour, its **flag is a solid field of that same colour**, and its name is the culture name in the plural ("Norwegians"; odd plurals go in `DS_NAME_OVERRIDES`). Far-flung same-culture land (Bedouin in Tripoli and Nejd, English in Bermuda) is one country for now; edge cases get handled later.
+- **Spawning**: Jan Mayen has two decisions, "Add Class 1 Nations" and "Add Class 2 Nations" (shown only to a human player; the AI never takes them, so an observer run has only Jan Mayen and Class 3). Each opens an event (`events/dw_spawn_events.txt`) with one option per nation not yet on the map. The option runs `create_country` on **one province** of the nation's capital state: its own 1836 province there, city hub first (`capital_state` in `NATIONS` overrides the vanilla capital: Russia spawns in Moscow). The nation keeps only the pops already in that province.
+- On spawn every Class 1 and 2 nation gets its class's tech, its laws, the Colonization tech, **Frontier Colonisation**, the `dw_frontier_charter` modifier, the `dw_centralised` variable (the dw decisions) and an admin building if its class has Bureaucracy. The generator enforces the colonisation part even if `class_setup.py` omits it.
+- **Class 1/2 claims** (added on spawn): their capital state, plus all homeland states of every primary culture when the tag is (1) releasable by culture states (not a defined state list) or (2) a union / major formable (e.g. GER would claim all North and South German homelands). Formables with a defined state list (England) claim those states instead; this last case was not specified by the user and is a reasonable default to revisit. All vanilla claims are dropped.
+- **England replaces Great Britain** (`TAG_REPLACEMENTS = {"GBR": "ENG"}`): every `c:GBR` / `region_state:GBR` in vanilla history is read as ENG, so Britain's land and pops count as England's. Its tech and laws come from `class_setup.py`.
+- **Class 3**: every province except Jan Mayen's goes to the Class 3 tag of its state's majority culture (largest culture among all the state's vanilla pops), **one tag per culture worldwide**. The tag's primary culture is that culture, its capital is its state with the most of that culture's pops, its map colour is the culture's colour, its **flag is a solid field of that same colour**, and its name is the culture name in the plural ("Norwegians"; odd plurals go in `DS_NAME_OVERRIDES`). Far-flung same-culture land (Bedouin in Tripoli and Nejd, English in Bermuda) is one country for now; edge cases get handled later.
 - All vanilla country history is wiped; every country's tech, laws, effects and tax come from `class_setup.py`. All vanilla starting buildings are wiped.
 - Starting diplomacy, treaties, power blocs, armies, lobbies and historical trade are wiped.
 - **No 1836 historical situation**: global-history journals, events, radicals, debts, modifiers, truces and involvement are stripped (`HISTORY_GLOBAL_DROP`). Generic auto-activating JEs (urbanisation, prestige goods, ideologies) and later tag-specific JEs are left alone.

@@ -372,44 +372,24 @@
 		}
 	}
 	s:STATE_BEIJING = {
-		region_state:CHI = {
-			create_pop = {
-				culture = han
-				size = 2319520
-			}
-			create_pop = {
-				culture = han
-				size = 600204
-				religion = mahayana
-			}
-			create_pop = {
-				culture = han
-				religion = sunni
-				size = 69680
-			}
-			create_pop = {
-				culture = manchu
-				size = 16399
-			}
-		}
 		region_state:DS176 = {
 			create_pop = {
 				culture = han
-				size = 9278080
+				size = 11597600
 			}
 			create_pop = {
 				culture = han
-				size = 2400817
+				size = 3001021
 				religion = mahayana
 			}
 			create_pop = {
 				culture = han
 				religion = sunni
-				size = 278720
+				size = 348400
 			}
 			create_pop = {
 				culture = manchu
-				size = 65595
+				size = 81994
 			}
 		}
 	}

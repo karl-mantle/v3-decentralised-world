@@ -1492,3 +1492,8 @@ DS301 = {
 	pattern = "pattern_solid.tga"
 	color1 = hsv360 { 54 45 91 }
 }
+
+JMY = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 210 13 90 }
+}
