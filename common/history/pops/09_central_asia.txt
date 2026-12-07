@@ -90,15 +90,7 @@
 		}
 	}
 	s:STATE_ARMENIA = {
-		region_state:DS147 = {
-			create_pop = {
-				culture = armenian
-				size = 135345
-			}
-			create_pop = {
-				culture = russian
-				size = 4888
-			}
+		region_state:DS143 = {
 			create_pop = {
 				culture = azerbaijani
 				religion = sunni
@@ -107,6 +99,16 @@
 			create_pop = {
 				culture = azerbaijani
 				size = 21000
+			}
+		}
+		region_state:DS147 = {
+			create_pop = {
+				culture = armenian
+				size = 135345
+			}
+			create_pop = {
+				culture = russian
+				size = 4888
 			}
 			create_pop = {
 				culture = kurdish
@@ -127,6 +129,18 @@
 		}
 	}
 	s:STATE_AZERBAIJAN = {
+		region_state:DS145 = {
+			create_pop = {
+				culture = dagestani
+				size = 21014
+			}
+		}
+		region_state:DS140 = {
+			create_pop = {
+				culture = persian
+				size = 44865
+			}
+		}
 		region_state:DS143 = {
 			create_pop = {
 				culture = azerbaijani
@@ -146,10 +160,6 @@
 				size = 18294
 			}
 			create_pop = {
-				culture = dagestani
-				size = 21014
-			}
-			create_pop = {
 				culture = east_german
 				size = 1187
 			}
@@ -157,13 +167,43 @@
 				culture = russian
 				size = 27208
 			}
-			create_pop = {
-				culture = persian
-				size = 44865
-			}
 		}
 	}
 	s:STATE_GREATER_CAUCASUS = {
+		region_state:DS253 = {
+			create_pop = {
+				culture = abkhazian
+				religion = orthodox
+				size = 42000
+			}
+			create_pop = {
+				culture = abkhazian
+				size = 24000
+			}
+		}
+		region_state:DS251 = {
+			create_pop = {
+				culture = ossetian
+				size = 70000
+			}
+		}
+		region_state:DS147 = {
+			create_pop = {
+				culture = armenian
+				size = 261189
+			}
+		}
+		region_state:DS143 = {
+			create_pop = {
+				culture = azerbaijani
+				religion = sunni
+				size = 30000
+			}
+			create_pop = {
+				culture = azerbaijani
+				size = 59335
+			}
+		}
 		region_state:DS148 = {
 			create_pop = {
 				culture = georgian
@@ -178,25 +218,8 @@
 				size = 6306
 			}
 			create_pop = {
-				culture = ossetian
-				size = 70000
-			}
-			create_pop = {
-				culture = armenian
-				size = 261189
-			}
-			create_pop = {
 				culture = dagestani
 				size = 5996
-			}
-			create_pop = {
-				culture = azerbaijani
-				religion = sunni
-				size = 30000
-			}
-			create_pop = {
-				culture = azerbaijani
-				size = 59335
 			}
 			create_pop = {
 				culture = russian
@@ -209,15 +232,6 @@
 			create_pop = {
 				culture = turkish
 				size = 19534
-			}
-			create_pop = {
-				culture = abkhazian
-				religion = orthodox
-				size = 42000
-			}
-			create_pop = {
-				culture = abkhazian
-				size = 24000
 			}
 			create_pop = {
 				culture = georgian
@@ -890,15 +904,25 @@
 		}
 	}
 	s:STATE_PASHTUNISTAN = {
-		region_state:DS155 = {
+		region_state:DS254 = {
 			create_pop = {
-				culture = pashtun
-				size = 100040
+				culture = kho
+				religion = sunni
+				size = 55102
 			}
 			create_pop = {
-				culture = pashtun
-				size = 32185
+				culture = kho
+				religion = animist
+				size = 7501
 			}
+			create_pop = {
+				culture = kho
+				religion = animist
+				pop_type = slaves
+				size = 2501
+			}
+		}
+		region_state:DS167 = {
 			create_pop = {
 				culture = panjabi
 				religion = sunni
@@ -916,10 +940,6 @@
 				size = 21002
 			}
 			create_pop = {
-				culture = pashtun
-				size = 555572
-			}
-			create_pop = {
 				culture = panjabi
 				religion = sunni
 				size = 362076
@@ -933,14 +953,6 @@
 				culture = panjabi
 				size = 7630
 				religion = sikh
-			}
-			create_pop = {
-				culture = pashtun
-				size = 20005
-			}
-			create_pop = {
-				culture = pashtun
-				size = 369023
 			}
 			create_pop = {
 				culture = panjabi
@@ -963,10 +975,6 @@
 				size = 10003
 			}
 			create_pop = {
-				culture = pashtun
-				size = 137028
-			}
-			create_pop = {
 				culture = panjabi
 				religion = sunni
 				size = 5128
@@ -975,10 +983,6 @@
 				culture = panjabi
 				religion = hindu
 				size = 15228
-			}
-			create_pop = {
-				culture = pashtun
-				size = 111779
 			}
 			create_pop = {
 				culture = panjabi
@@ -991,38 +995,68 @@
 				size = 10008
 			}
 			create_pop = {
-				culture = pashtun
-				size = 140232
-			}
-			create_pop = {
 				culture = panjabi
 				religion = sunni
 				size = 20001
 			}
+		}
+		region_state:DS155 = {
 			create_pop = {
-				culture = kho
-				religion = sunni
-				size = 55102
+				culture = pashtun
+				size = 100040
 			}
 			create_pop = {
-				culture = kho
-				religion = animist
-				size = 7501
+				culture = pashtun
+				size = 32185
+			}
+			create_pop = {
+				culture = pashtun
+				size = 555572
+			}
+			create_pop = {
+				culture = pashtun
+				size = 20005
+			}
+			create_pop = {
+				culture = pashtun
+				size = 369023
+			}
+			create_pop = {
+				culture = pashtun
+				size = 137028
+			}
+			create_pop = {
+				culture = pashtun
+				size = 111779
+			}
+			create_pop = {
+				culture = pashtun
+				size = 140232
 			}
 			create_pop = {
 				culture = pashtun
 				pop_type = slaves
 				size = 10000
 			}
-			create_pop = {
-				culture = kho
-				religion = animist
-				pop_type = slaves
-				size = 2501
-			}
 		}
 	}
 	s:STATE_KANDAHAR = {
+		region_state:DS156 = {
+			create_pop = {
+				culture = hazara
+				religion = sunni
+				size = 12400
+			}
+			create_pop = {
+				culture = hazara
+				size = 15004
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = hazara
+				size = 15000
+			}
+		}
 		region_state:DS155 = {
 			create_pop = {
 				culture = tajik
@@ -1037,22 +1071,8 @@
 				size = 5123
 			}
 			create_pop = {
-				culture = hazara
-				religion = sunni
-				size = 12400
-			}
-			create_pop = {
 				culture = pashtun
 				size = 714404
-			}
-			create_pop = {
-				culture = hazara
-				size = 15004
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = hazara
-				size = 15000
 			}
 			create_pop = {
 				pop_type = slaves
@@ -1062,19 +1082,26 @@
 		}
 	}
 	s:STATE_KABUL = {
-		region_state:DS155 = {
+		region_state:DS254 = {
 			create_pop = {
-				culture = pashtun
-				size = 631236
+				culture = kho
+				religion = hindu
+				size = 20344
 			}
 			create_pop = {
-				culture = uzbek
-				size = 18600
+				culture = kho
+				religion = hindu
+				pop_type = slaves
+				size = 2000
 			}
+		}
+		region_state:DS152 = {
 			create_pop = {
 				culture = tajik
 				size = 304400
 			}
+		}
+		region_state:DS156 = {
 			create_pop = {
 				culture = hazara
 				size = 40996
@@ -1083,6 +1110,16 @@
 				pop_type = slaves
 				culture = hazara
 				size = 20000
+			}
+		}
+		region_state:DS155 = {
+			create_pop = {
+				culture = pashtun
+				size = 631236
+			}
+			create_pop = {
+				culture = uzbek
+				size = 18600
 			}
 			create_pop = {
 				pop_type = slaves
@@ -1096,23 +1133,23 @@
 				size = 5000
 			}
 			create_pop = {
-				culture = kho
-				religion = hindu
-				size = 20344
-			}
-			create_pop = {
-				culture = kho
-				religion = hindu
-				pop_type = slaves
-				size = 2000
-			}
-			create_pop = {
 				culture = pashtun
 				size = 4404
 			}
 		}
 	}
 	s:STATE_HERAT = {
+		region_state:DS155 = {
+			create_pop = {
+				culture = pashtun
+				pop_type = slaves
+				size = 20025
+			}
+			create_pop = {
+				culture = pashtun
+				size = 182012
+			}
+		}
 		region_state:DS140 = {
 			create_pop = {
 				culture = persian
@@ -1122,15 +1159,6 @@
 				culture = persian
 				pop_type = slaves
 				size = 20005
-			}
-			create_pop = {
-				culture = pashtun
-				pop_type = slaves
-				size = 20025
-			}
-			create_pop = {
-				culture = pashtun
-				size = 182012
 			}
 			create_pop = {
 				culture = hazara
@@ -1172,22 +1200,42 @@
 		}
 	}
 	s:STATE_BALKH = {
+		region_state:DS154 = {
+			create_pop = {
+				culture = turkmen
+				size = 10002
+			}
+			create_pop = {
+				culture = turkmen
+				size = 4012
+			}
+			create_pop = {
+				culture = turkmen
+				size = 15021
+			}
+		}
+		region_state:DS151 = {
+			create_pop = {
+				culture = uzbek
+				size = 25102
+			}
+			create_pop = {
+				culture = uzbek
+				size = 9022
+			}
+			create_pop = {
+				culture = uzbek
+				size = 31022
+			}
+		}
 		region_state:DS152 = {
 			create_pop = {
 				culture = tajik
 				size = 82021
 			}
 			create_pop = {
-				culture = uzbek
-				size = 25102
-			}
-			create_pop = {
 				culture = pashtun
 				size = 12042
-			}
-			create_pop = {
-				culture = turkmen
-				size = 10002
 			}
 			create_pop = {
 				culture = bedouin
@@ -1240,22 +1288,6 @@
 			create_pop = {
 				culture = bedouin
 				size = 3012
-			}
-			create_pop = {
-				culture = turkmen
-				size = 4012
-			}
-			create_pop = {
-				culture = uzbek
-				size = 9022
-			}
-			create_pop = {
-				culture = uzbek
-				size = 31022
-			}
-			create_pop = {
-				culture = turkmen
-				size = 15021
 			}
 			create_pop = {
 				culture = pashtun

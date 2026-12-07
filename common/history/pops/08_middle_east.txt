@@ -796,6 +796,12 @@
 		}
 	}
 	s:STATE_FARS = {
+		region_state:DS144 = {
+			create_pop = {
+				culture = luri
+				size = 51246
+			}
+		}
 		region_state:DS140 = {
 			create_pop = {
 				culture = persian
@@ -805,10 +811,6 @@
 				culture = turkmen
 				religion = shiite
 				size = 66400
-			}
-			create_pop = {
-				culture = luri
-				size = 51246
 			}
 			create_pop = {
 				culture = sephardic
@@ -827,7 +829,7 @@
 		}
 	}
 	s:STATE_LARISTAN = {
-		region_state:DS140 = {
+		region_state:DS51 = {
 			create_pop = {
 				culture = bedouin
 				size = 10270
@@ -837,6 +839,22 @@
 				religion = sunni
 				size = 6001
 			}
+			create_pop = {
+				culture = bedouin
+				religion = ibadi
+				size = 8012
+			}
+			create_pop = {
+				culture = bedouin
+				religion = sunni
+				size = 2006
+			}
+			create_pop = {
+				culture = bedouin
+				size = 5002
+			}
+		}
+		region_state:DS140 = {
 			create_pop = {
 				culture = persian
 				size = 20050
@@ -851,18 +869,8 @@
 				size = 40100
 			}
 			create_pop = {
-				culture = bedouin
-				religion = ibadi
-				size = 8012
-			}
-			create_pop = {
 				culture = baluchi
 				size = 5002
-			}
-			create_pop = {
-				culture = bedouin
-				religion = sunni
-				size = 2006
 			}
 			create_pop = {
 				culture = sephardic
@@ -872,10 +880,6 @@
 				pop_type = slaves
 				culture = lacustrine_bantu
 				size = 8200
-			}
-			create_pop = {
-				culture = bedouin
-				size = 5002
 			}
 			create_pop = {
 				culture = persian
@@ -889,14 +893,25 @@
 		}
 	}
 	s:STATE_SISTAN = {
+		region_state:DS140 = {
+			create_pop = {
+				culture = persian
+				size = 8005
+			}
+			create_pop = {
+				culture = persian
+				size = 9800
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = persian
+				size = 500
+			}
+		}
 		region_state:DS141 = {
 			create_pop = {
 				culture = baluchi
 				size = 101002
-			}
-			create_pop = {
-				culture = persian
-				size = 8005
 			}
 			create_pop = {
 				culture = kurdish
@@ -932,10 +947,6 @@
 				size = 213
 			}
 			create_pop = {
-				culture = persian
-				size = 9800
-			}
-			create_pop = {
 				culture = baluchi
 				size = 5007
 			}
@@ -945,25 +956,22 @@
 			}
 			create_pop = {
 				pop_type = slaves
-				culture = persian
-				size = 500
-			}
-			create_pop = {
-				pop_type = slaves
 				culture = baluchi
 				size = 300
 			}
 		}
 	}
 	s:STATE_KHORASAN = {
+		region_state:DS139 = {
+			create_pop = {
+				culture = kurdish
+				size = 72012
+			}
+		}
 		region_state:DS140 = {
 			create_pop = {
 				culture = persian
 				size = 610733
-			}
-			create_pop = {
-				culture = kurdish
-				size = 72012
 			}
 			create_pop = {
 				culture = baluchi
@@ -1032,6 +1040,12 @@
 		}
 	}
 	s:STATE_ISFAHAN = {
+		region_state:DS144 = {
+			create_pop = {
+				culture = luri
+				size = 29130
+			}
+		}
 		region_state:DS140 = {
 			create_pop = {
 				culture = persian
@@ -1040,10 +1054,6 @@
 			create_pop = {
 				culture = sephardic
 				size = 12313
-			}
-			create_pop = {
-				culture = luri
-				size = 29130
 			}
 			create_pop = {
 				culture = armenian
@@ -1077,14 +1087,16 @@
 		}
 	}
 	s:STATE_MAZANDARAN = {
+		region_state:DS154 = {
+			create_pop = {
+				culture = turkmen
+				size = 59201
+			}
+		}
 		region_state:DS142 = {
 			create_pop = {
 				culture = mazanderani
 				size = 873264
-			}
-			create_pop = {
-				culture = turkmen
-				size = 59201
 			}
 			create_pop = {
 				culture = kurdish
@@ -1115,14 +1127,16 @@
 		}
 	}
 	s:STATE_IRAKAJEMI = {
+		region_state:DS143 = {
+			create_pop = {
+				culture = azerbaijani
+				size = 80012
+			}
+		}
 		region_state:DS140 = {
 			create_pop = {
 				culture = persian
 				size = 1405000
-			}
-			create_pop = {
-				culture = azerbaijani
-				size = 80012
 			}
 			create_pop = {
 				culture = sephardic
@@ -1209,6 +1223,17 @@
 		}
 	}
 	s:STATE_KERMAN = {
+		region_state:DS141 = {
+			create_pop = {
+				culture = baluchi
+				size = 10030
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = baluchi
+				size = 6200
+			}
+		}
 		region_state:DS140 = {
 			create_pop = {
 				culture = persian
@@ -1219,30 +1244,34 @@
 				size = 2920
 			}
 			create_pop = {
-				culture = baluchi
-				size = 10030
-			}
-			create_pop = {
 				pop_type = slaves
 				culture = lacustrine_bantu
 				size = 4200
 			}
-			create_pop = {
-				pop_type = slaves
-				culture = baluchi
-				size = 6200
-			}
 		}
 	}
 	s:STATE_URMIA = {
+		region_state:DS241 = {
+			create_pop = {
+				culture = assyrian
+				size = 46040
+			}
+			create_pop = {
+				culture = assyrian
+				religion = catholic
+				size = 1840
+			}
+		}
+		region_state:DS143 = {
+			create_pop = {
+				culture = azerbaijani
+				size = 120100
+			}
+		}
 		region_state:DS139 = {
 			create_pop = {
 				culture = kurdish
 				size = 155047
-			}
-			create_pop = {
-				culture = azerbaijani
-				size = 120100
 			}
 			create_pop = {
 				culture = sephardic
@@ -1255,15 +1284,6 @@
 			create_pop = {
 				culture = persian
 				size = 20102
-			}
-			create_pop = {
-				culture = assyrian
-				size = 46040
-			}
-			create_pop = {
-				culture = assyrian
-				religion = catholic
-				size = 1840
 			}
 			create_pop = {
 				pop_type = slaves

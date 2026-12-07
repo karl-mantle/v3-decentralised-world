@@ -29,13 +29,15 @@ To check a split, regenerate and then render it (writes _previews/<STATE>.png):
 SPLIT_CULTURE_ORDER = [
     "iroquoian", "algonquian", "pueblo", "apache", "comanche", "cajun", "muskogean", "zapotec", "miskito",
     "nordestino", "tupinamba", "amazonic", "sami", "karelian", "east_german", "ashkenazi", "szekely",
-    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro", "sorb", "mari", "udmurt", "mordvin", "bashkir", "ossetian", "ainu",
+    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro", "sorb", "mari", "udmurt", "mordvin", "bashkir", "ossetian", "ainu", "abkhazian", "kho",
 ]
 
 # Class 3 capitals: by default the state with most of the culture's pops. Pin one here when that state
 # is only an outlying pocket (the Tver Karelians outnumber East Karelia's).
 SPLIT_CAPITALS = {
     "karelian": "STATE_EAST_KARELIA",
+    "armenian": "STATE_ERZURUM",          # as before the Tiflis and Javakheti pockets were added
+    "ossetian": "STATE_NORTH_CAUCASUS",   # not South Ossetia
 }
 
 STATE_SPLITS = {
@@ -1996,6 +1998,125 @@ STATE_SPLITS = {
         "sections": {
             "kirgiz": [(5826, 1050), (5900, 1050), (5860, 1055)],                    # the Tian Shan
             "kazak": [(5830, 900), (5917, 931), (5850, 980), (6000, 900)],           # the Senior Juz
+        },
+    },
+
+    # Greater Persia region, reviewed against 1836 (vanilla's 1836 khanates and chiefdoms are the record)
+    "STATE_GREATER_CAUCASUS": {
+        "sections": {
+            "abkhazian": {"owners": ["ABK"]},                                         # the Abkhaz principality
+            "ossetian": {"pocket": [(5090, 1072, 2)]},                                # South Ossetia
+            "armenian": {"pocket": [(5112, 1097, 1), (5080, 1104, 1)]},              # Tiflis, and Javakheti (settled 1829-30)
+            "azerbaijani": {"pocket": [(5140, 1095, 2)], "provinces": ["x9BC69B"]},   # Borchali
+            "georgian": [(5060, 1086), (5097, 1097), (5125, 1079), (5070, 1070)],
+        },
+    },
+    "STATE_ARMENIA": {
+        "sections": {
+            "azerbaijani": {"pocket": [(5131, 1159, 2)]},                             # Nakhchivan and Sharur
+            "armenian": [(5124, 1138), (5095, 1120)],
+        },
+    },
+    "STATE_AZERBAIJAN": {
+        "sections": {
+            "dagestani": {"pocket": [(5202, 1098, 2)]},                               # the Lezgins of Quba
+            "persian": {"pocket": [(5235, 1129, 1)]},                                 # the Tats of Apsheron
+            "azerbaijani": [(5199, 1129), (5221, 1127), (5210, 1160)],
+        },
+    },
+    "STATE_ELIZAVETPOL": {
+        "sections": {
+            "armenian": {"pocket": [(5151, 1140, 4)]},                                # Mountainous Karabakh
+            "azerbaijani": [(5158, 1122), (5167, 1110), (5134, 1110)],
+        },
+    },
+    "STATE_URMIA": {
+        "sections": {
+            "assyrian": {"pocket": [(5120, 1204, 2)]},                                # the Urmia plain
+            "azerbaijani": [(5122, 1169), (5108, 1168), (5113, 1185)],                # Khoy, Maku, Salmas
+            "kurdish": [(5115, 1225), (5120, 1238)],                                  # the Mukri country south of the lake
+        },
+    },
+    "STATE_IRAKAJEMI": {
+        "sections": {
+            "azerbaijani": {"pocket": [(5205, 1245, 2)], "provinces": ["x68FFB7"]},   # Khamseh, Zanjan
+            "persian": [(5273, 1262), (5252, 1288), (5190, 1276)],
+        },
+    },
+    "STATE_ISFAHAN": {
+        "sections": {
+            "luri": {"pocket": [(5250, 1335, 3)]},                                    # the Bakhtiari of Chaharmahal
+            "persian": [(5278, 1335), (5331, 1351), (5310, 1337)],
+        },
+    },
+    "STATE_FARS": {
+        "sections": {
+            "luri": {"pocket": [(5240, 1375, 2)]},                                    # the Mamasani and Kohgiluyeh Lurs
+            "persian": [(5280, 1398), (5255, 1422), (5309, 1425)],
+        },
+    },
+    "STATE_LARISTAN": {
+        "sections": {
+            "bedouin": {"owners": ["OMA", "BHN"]},                                    # the Arab coast, Oman's Bandar Abbas lease
+            "persian": [(5364, 1429), (5300, 1440)],
+        },
+    },
+    "STATE_KERMAN": {
+        "sections": {
+            "baluchi": {"pocket": [(5450, 1420, 2)]},                                 # Narmashir and the east
+            "persian": [(5431, 1397), (5380, 1380)],
+        },
+    },
+    "STATE_SISTAN": {
+        "sections": {
+            "persian": {"owners": ["KAN"]},                                           # the Sistan oasis, Persian-speaking
+            "baluchi": [(5482, 1470), (5481, 1410), (5479, 1502)],
+        },
+    },
+    "STATE_KHORASAN": {
+        "sections": {
+            "kurdish": {"pocket": [(5415, 1205, 4)]},                                 # the Kurds of Quchan and Bojnurd
+            "persian": [(5460, 1245), (5415, 1244), (5436, 1290)],
+        },
+    },
+    "STATE_MAZANDARAN": {
+        "sections": {
+            "turkmen": {"pocket": [(5355, 1200, 3)]},                                 # the Yomut of the Gorgan steppe
+            "mazanderani": [(5301, 1232), (5309, 1243), (5216, 1211)],
+        },
+    },
+    "STATE_HERAT": {
+        "sections": {
+            "pashtun": {"pocket": [(5510, 1352, 4)]},                                 # Farah and Sabzawar
+            "persian": [(5497, 1318), (5490, 1280)],
+        },
+    },
+    "STATE_BALKH": {
+        "sections": {
+            "turkmen": {"pocket": [(5560, 1225, 2)]},                                 # Andkhoy
+            "uzbek": {"owners": ["MAI", "BUK"], "anchors": [(5650, 1230), (5680, 1222)]},   # Maimana, Balkh, Kunduz (Qataghan)
+            "tajik": [(5740, 1220), (5780, 1230), (5760, 1200)],                      # Badakhshan
+        },
+    },
+    "STATE_KABUL": {
+        "sections": {
+            "kho": {"owners": ["KAF"]},                                               # Kafiristan, independent until 1896
+            "tajik": {"pocket": [(5675, 1260, 4)], "provinces": ["xA54030"]},         # Kohistan, the Shomali and Panjshir
+            "hazara": {"pocket": [(5642, 1300, 3)]},                                  # Behsud
+            "pashtun": [(5675, 1286), (5652, 1335), (5691, 1288)],
+        },
+    },
+    "STATE_PASHTUNISTAN": {
+        "sections": {
+            "kho": {"owners": ["CHT"]},                                               # Chitral
+            "panjabi": [(5760, 1300), (5770, 1330), (5750, 1345)],                    # Hindko Hazara and the Derajat
+            "pashtun": [(5720, 1290), (5714, 1299), (5694, 1320), (5744, 1275)],
+        },
+    },
+    "STATE_KANDAHAR": {
+        "sections": {
+            "hazara": {"pocket": [(5620, 1330, 2)]},                                  # Uruzgan
+            "pashtun": [(5596, 1369), (5579, 1334), (5552, 1362)],
         },
     },
 

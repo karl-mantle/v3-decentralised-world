@@ -1997,3 +1997,19 @@ DS252 = {
 	cultures = { ainu }
 	capital = STATE_HOKKAIDO
 }
+
+DS253 = {
+	color = { 35 100 125 }
+	country_type = decentralized
+	tier = principality
+	cultures = { abkhazian }
+	capital = STATE_GREATER_CAUCASUS
+}
+
+DS254 = {
+	color = { 123 44 98 }
+	country_type = decentralized
+	tier = principality
+	cultures = { kho }
+	capital = STATE_PASHTUNISTAN
+}
