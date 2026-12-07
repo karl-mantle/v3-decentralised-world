@@ -90,37 +90,6 @@ dw_panel.1 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ALSACE_LORRAINE = { add_claim = scope:dw_spawned }
-					s:STATE_ANHALT = { add_claim = scope:dw_spawned }
-					s:STATE_AUSTRIA = { add_claim = scope:dw_spawned }
-					s:STATE_BADEN = { add_claim = scope:dw_spawned }
-					s:STATE_BAVARIA = { add_claim = scope:dw_spawned }
-					s:STATE_BOHEMIA = { add_claim = scope:dw_spawned }
-					s:STATE_BRANDENBURG = { add_claim = scope:dw_spawned }
-					s:STATE_BRUNSWICK = { add_claim = scope:dw_spawned }
-					s:STATE_EAST_PRUSSIA = { add_claim = scope:dw_spawned }
-					s:STATE_ELBE = { add_claim = scope:dw_spawned }
-					s:STATE_FRANCONIA = { add_claim = scope:dw_spawned }
-					s:STATE_HANNOVER = { add_claim = scope:dw_spawned }
-					s:STATE_HESSE = { add_claim = scope:dw_spawned }
-					s:STATE_LOWER_SILESIA = { add_claim = scope:dw_spawned }
-					s:STATE_MECKLENBURG = { add_claim = scope:dw_spawned }
-					s:STATE_MORAVIA = { add_claim = scope:dw_spawned }
-					s:STATE_NORTH_RHINE = { add_claim = scope:dw_spawned }
-					s:STATE_POMERANIA = { add_claim = scope:dw_spawned }
-					s:STATE_POSEN = { add_claim = scope:dw_spawned }
-					s:STATE_RHINELAND = { add_claim = scope:dw_spawned }
-					s:STATE_RUHR = { add_claim = scope:dw_spawned }
-					s:STATE_SAXONY = { add_claim = scope:dw_spawned }
-					s:STATE_SCHLESWIG_HOLSTEIN = { add_claim = scope:dw_spawned }
-					s:STATE_SLOVENIA = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTH_TYROL = { add_claim = scope:dw_spawned }
-					s:STATE_STYRIA = { add_claim = scope:dw_spawned }
-					s:STATE_TYROL = { add_claim = scope:dw_spawned }
-					s:STATE_UPPER_SILESIA = { add_claim = scope:dw_spawned }
-					s:STATE_WESTPHALIA = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_PRUSSIA = { add_claim = scope:dw_spawned }
-					s:STATE_WURTTEMBERG = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_ger_release
 					s:STATE_POMERANIA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0180A0 x19AE19 x3C26DD x3E3572 x567452 x6A53CF x8001A0 x86E6F2 x89A2A9 x8C6982 x8D1E12 xA04121 xA0C020 xA9BD82 xCDEAE4 xD4C37D xE1A03A xEF5730 } } }
 					s:STATE_ALSACE_LORRAINE = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x4899A2 x6E4891 xCC3250 xF0C0A0 } } }
@@ -249,15 +218,6 @@ dw_panel.2 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_BANAT = { add_claim = scope:dw_spawned }
-					s:STATE_BEKES = { add_claim = scope:dw_spawned }
-					s:STATE_BESSARABIA = { add_claim = scope:dw_spawned }
-					s:STATE_BUKOVINA = { add_claim = scope:dw_spawned }
-					s:STATE_DOBRUDJA = { add_claim = scope:dw_spawned }
-					s:STATE_MOLDAVIA = { add_claim = scope:dw_spawned }
-					s:STATE_NORTHERN_TRANSYLVANIA = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTHERN_TRANSYLVANIA = { add_claim = scope:dw_spawned }
-					s:STATE_WALLACHIA = { add_claim = scope:dw_spawned }
 					set_variable = ROM_united_principality
 					set_variable = dw_nation_wal_1859
 					s:STATE_WALLACHIA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x016C07 x019D5F x020F11 x2164E0 x2613E8 x31E021 x51E021 x582A74 x690E91 x743F1C x81C7F3 x9E90C5 xAB774D xB0E020 xC6AC43 xD28965 xE02121 xE0A321 xECC1DC xEF53AF xF6E6E3 xF76B20 xF9AA0F } } }
@@ -374,11 +334,6 @@ dw_panel.3 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ARMENIA = { add_claim = scope:dw_spawned }
-					s:STATE_AZERBAIJAN = { add_claim = scope:dw_spawned }
-					s:STATE_ELIZAVETPOL = { add_claim = scope:dw_spawned }
-					s:STATE_TABRIZ = { add_claim = scope:dw_spawned }
-					s:STATE_URMIA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_azb_commune
 					s:STATE_AZERBAIJAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x007060 x008FBF x0467D5 x0B74ED x0E8C3E x493F0B x69FE0D xBFD159 xD77566 xE7B07C } } }
 				}
@@ -483,11 +438,6 @@ dw_panel.4 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ARMENIA = { add_claim = scope:dw_spawned }
-					s:STATE_AZERBAIJAN = { add_claim = scope:dw_spawned }
-					s:STATE_ELIZAVETPOL = { add_claim = scope:dw_spawned }
-					s:STATE_TABRIZ = { add_claim = scope:dw_spawned }
-					s:STATE_URMIA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_azb_centrocaspian
 					s:STATE_AZERBAIJAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0E8C3E } } }
 					c:GBR = { create_diplomatic_pact = { country = scope:dw_spawned type = protectorate } }
@@ -595,11 +545,6 @@ dw_panel.5 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ARMENIA = { add_claim = scope:dw_spawned }
-					s:STATE_AZERBAIJAN = { add_claim = scope:dw_spawned }
-					s:STATE_ELIZAVETPOL = { add_claim = scope:dw_spawned }
-					s:STATE_TABRIZ = { add_claim = scope:dw_spawned }
-					s:STATE_URMIA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_azb_adr
 					s:STATE_AZERBAIJAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x007060 x008FBF x0467D5 x0B74ED x0E8C3E x493F0B x69FE0D xBFD159 xD77566 xE7B07C } } }
 					s:STATE_ELIZAVETPOL = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0E70E4 x2F7A57 x404F5B x747318 x809040 x8090BF x80D041 x9195D4 xB7DDE5 xDFB2B0 xEE1A87 } } }
@@ -703,20 +648,6 @@ dw_panel.6 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ANHALT = { add_claim = scope:dw_spawned }
-					s:STATE_BADEN = { add_claim = scope:dw_spawned }
-					s:STATE_BAVARIA = { add_claim = scope:dw_spawned }
-					s:STATE_BRUNSWICK = { add_claim = scope:dw_spawned }
-					s:STATE_ELBE = { add_claim = scope:dw_spawned }
-					s:STATE_FRANCONIA = { add_claim = scope:dw_spawned }
-					s:STATE_HANNOVER = { add_claim = scope:dw_spawned }
-					s:STATE_HESSE = { add_claim = scope:dw_spawned }
-					s:STATE_MECKLENBURG = { add_claim = scope:dw_spawned }
-					s:STATE_RUHR = { add_claim = scope:dw_spawned }
-					s:STATE_SAXONY = { add_claim = scope:dw_spawned }
-					s:STATE_SCHLESWIG_HOLSTEIN = { add_claim = scope:dw_spawned }
-					s:STATE_WESTPHALIA = { add_claim = scope:dw_spawned }
-					s:STATE_WURTTEMBERG = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_rhn_1806
 					s:STATE_HESSE = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x1141A0 x1357DB x2248E2 x3E794B x8B7C67 x90C020 x90C0A0 xC08020 xD04121 xFF1DBB } } }
 					s:STATE_SAXONY = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x169073 x31E0C0 x43CE26 x5141A0 x51C021 x66FE0A x795368 x917939 xAFDFBF xC00A37 xD0C021 } } }
@@ -837,11 +768,6 @@ dw_panel.7 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ARMENIA = { add_claim = scope:dw_spawned }
-					s:STATE_AZERBAIJAN = { add_claim = scope:dw_spawned }
-					s:STATE_ELIZAVETPOL = { add_claim = scope:dw_spawned }
-					s:STATE_GREATER_CAUCASUS = { add_claim = scope:dw_spawned }
-					s:STATE_KARS = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_cau_1918
 					s:STATE_GREATER_CAUCASUS = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x011141 x40D001 x4A4DF9 x73A639 x74A861 x801000 x85DCE4 x9BC69B xC0CF80 xC27075 xC9B445 xD15CBD xD1A8AF xD62036 xD65AC8 xF0E0DF xFB38B0 xFB53B8 } } }
 					s:STATE_ARMENIA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x005000 x16A02D x30DF60 x3161E0 x805000 xAB3AF1 xDC0812 } } }
@@ -952,10 +878,6 @@ dw_panel.8 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_BAS_CONGO = { add_claim = scope:dw_spawned }
-					s:STATE_CONGO = { add_claim = scope:dw_spawned }
-					s:STATE_GABON = { add_claim = scope:dw_spawned }
-					s:STATE_NORTH_ANGOLA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_afs_congo
 					s:STATE_BAS_CONGO = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x08302D x0CD600 x0E91BE x0F73A9 x11911A x13596E x24A658 x2B6E1D x30731F x35C8F2 x42B7B8 x45360F x464D82 x4901C3 x5FBF03 x649428 x65FACF x68D265 x70E55C x71AE65 x7F1954 x811426 x852DC3 x928FE6 x92BFB2 x95DB92 x961734 x9A6D48 x9B40FC xA13978 xA2D384 xA98DF0 xADA9E9 xB0403C xB477E9 xB593B6 xB5970C xB8838B xBC72E9 xC6CC3A xD0721B xDD3D05 xE20520 xF0276A xF15FC0 xF29F28 xFA0904 xFAB5FE xFDCF01 } } }
 					s:STATE_KASAI = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x00AB77 x037D93 x085580 x0A1B1F x0B0B5B x0C478F x107E49 x12AF57 x13B9F7 x1E2B55 x23FD54 x2DE815 x30F98F x310F8A x354D3E x3F2E16 x41E0F0 x446615 x461B6A x4E12AF x53CF10 x57AD06 x59223C x59B6C0 x5B0E0F x5F6A22 x60613A x662D79 x6871A4 x689CB8 x70CEB9 x71D2EF x781636 x84E64E x887EAD x8C93B2 x908070 x9BCF5F xA10D56 xA2F76E xAA289E xAC6C45 xAD1FDB xB1488F xB28685 xB5899D xB5E777 xBB349F xBB6F40 xC0DC10 xC97739 xCB4BCF xD1DE64 xDFF631 xE05B64 xE27079 xE278B7 xE27B61 xE392E2 xEA13E1 xEDA145 xEFFCF7 xF15770 xF49831 xFB5473 xFE4BF0 xFF070B } } }
@@ -1059,16 +981,6 @@ dw_panel.9 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_EAST_ANGLIA = { add_claim = scope:dw_spawned }
-					s:STATE_HOME_COUNTIES = { add_claim = scope:dw_spawned }
-					s:STATE_LANCASHIRE = { add_claim = scope:dw_spawned }
-					s:STATE_MIDLANDS = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTH_ATLANTIC_ISLANDS = { add_claim = scope:dw_spawned }
-					s:STATE_ULSTER = { add_claim = scope:dw_spawned }
-					s:STATE_WALES = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_BENGAL = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_COUNTRY = { add_claim = scope:dw_spawned }
-					s:STATE_YORKSHIRE = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_bic_raj
 					s:STATE_GUJARAT = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x03C674 x075A8E x0A4C7A x0C6CB1 x128888 x164DBB x30D060 x30E365 x3151E0 x31D0E0 x3FFA53 x4133D4 x49DDB8 x4EB354 x5B6745 x697511 x73656F x7E0401 x8F568D x90052D x90B589 x9C8D06 xADD2A3 xB05060 xB0D060 xB11F7B xB3D1CD xB89EF0 xB9D851 xBBB2BD xC0310F xC7C3FD xCC1D23 xD31590 xD77765 xD8CEF7 xEB1229 xEB6009 xECB4F5 xF01160 xF64FA2 xF87E91 xFC0FC1 } } }
 					s:STATE_SINDH = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x02BBA0 x105356 x11152D x1507B8 x16F3F6 x1A04E6 x23DFA9 x268E58 x315160 x3FFB31 x56F6E9 x59EE31 x5AF594 x60B021 x6E9D54 x705060 x73A9E3 x808515 x882A58 x8C4F5A x8FC69D xAE1ED1 xB2850D xC7D26A xCC14D7 xD7517F xDB079F xDD447A xE4B4A2 xF5592F xF90BDE xFBDCF5 } } }
@@ -1200,16 +1112,6 @@ dw_panel.10 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_EAST_ANGLIA = { add_claim = scope:dw_spawned }
-					s:STATE_HOME_COUNTIES = { add_claim = scope:dw_spawned }
-					s:STATE_LANCASHIRE = { add_claim = scope:dw_spawned }
-					s:STATE_MIDLANDS = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTH_ATLANTIC_ISLANDS = { add_claim = scope:dw_spawned }
-					s:STATE_ULSTER = { add_claim = scope:dw_spawned }
-					s:STATE_WALES = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_BENGAL = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_COUNTRY = { add_claim = scope:dw_spawned }
-					s:STATE_YORKSHIRE = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_bic_eic
 					s:STATE_GUJARAT = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x03C674 x075A8E x0A4C7A x0C6CB1 x128888 x164DBB x30D060 x30E365 x3151E0 x31D0E0 x3FFA53 x4133D4 x49DDB8 x4EB354 x5B6745 x697511 x73656F x7E0401 x8F568D x90052D x90B589 x9C8D06 xADD2A3 xB05060 xB0D060 xB11F7B xB3D1CD xB89EF0 xB9D851 xBBB2BD xC0310F xC7C3FD xCC1D23 xD31590 xD77765 xD8CEF7 xEB1229 xEB6009 xECB4F5 xF01160 xF64FA2 xF87E91 xFC0FC1 } } }
 					s:STATE_SINDH = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x02BBA0 x105356 x11152D x1507B8 x16F3F6 x1A04E6 x23DFA9 x268E58 x315160 x3FFB31 x56F6E9 x59EE31 x5AF594 x60B021 x6E9D54 x705060 x73A9E3 x808515 x882A58 x8C4F5A x8FC69D xAE1ED1 xB2850D xC7D26A xCC14D7 xD7517F xDB079F xDD447A xE4B4A2 xF5592F xF90BDE xFBDCF5 } } }
@@ -1335,16 +1237,6 @@ dw_panel.11 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_EAST_ANGLIA = { add_claim = scope:dw_spawned }
-					s:STATE_HOME_COUNTIES = { add_claim = scope:dw_spawned }
-					s:STATE_LANCASHIRE = { add_claim = scope:dw_spawned }
-					s:STATE_MIDLANDS = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTH_ATLANTIC_ISLANDS = { add_claim = scope:dw_spawned }
-					s:STATE_ULSTER = { add_claim = scope:dw_spawned }
-					s:STATE_WALES = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_BENGAL = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_COUNTRY = { add_claim = scope:dw_spawned }
-					s:STATE_YORKSHIRE = { add_claim = scope:dw_spawned }
 					set_variable = bengal_free_state
 					set_variable = dw_nation_bic_bengal
 					s:STATE_WEST_BENGAL = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0A2277 x13A493 x1DBB94 x272AEE x2FF791 x397092 x802A5E x82150A x844FCF x89D769 x8F846C xBF385A xD0B0DF xD2FEA1 xE2E92B xEF5060 } } }
@@ -1448,28 +1340,6 @@ dw_panel.12 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ALSACE_LORRAINE = { add_claim = scope:dw_spawned }
-					s:STATE_AUSTRIA = { add_claim = scope:dw_spawned }
-					s:STATE_BADEN = { add_claim = scope:dw_spawned }
-					s:STATE_BANAT = { add_claim = scope:dw_spawned }
-					s:STATE_BAVARIA = { add_claim = scope:dw_spawned }
-					s:STATE_BOHEMIA = { add_claim = scope:dw_spawned }
-					s:STATE_BOSNIA = { add_claim = scope:dw_spawned }
-					s:STATE_CROATIA = { add_claim = scope:dw_spawned }
-					s:STATE_DALMATIA = { add_claim = scope:dw_spawned }
-					s:STATE_DELVIDEK = { add_claim = scope:dw_spawned }
-					s:STATE_EASTERN_SERBIA = { add_claim = scope:dw_spawned }
-					s:STATE_FRANCONIA = { add_claim = scope:dw_spawned }
-					s:STATE_KOSOVO = { add_claim = scope:dw_spawned }
-					s:STATE_MONTENEGRO = { add_claim = scope:dw_spawned }
-					s:STATE_MORAVIA = { add_claim = scope:dw_spawned }
-					s:STATE_SLAVONIA = { add_claim = scope:dw_spawned }
-					s:STATE_SLOVENIA = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTH_TYROL = { add_claim = scope:dw_spawned }
-					s:STATE_STYRIA = { add_claim = scope:dw_spawned }
-					s:STATE_TYROL = { add_claim = scope:dw_spawned }
-					s:STATE_WESTERN_SERBIA = { add_claim = scope:dw_spawned }
-					s:STATE_WURTTEMBERG = { add_claim = scope:dw_spawned }
 					set_variable = serbian_voivoideship_var
 					set_variable = dw_nation_bnt_voivodeship
 					s:STATE_BANAT = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x078D13 x1161A0 x15C7D1 x2C0A00 x4D9139 xC381B6 xD1FEBD xF56517 } } }
@@ -1572,8 +1442,6 @@ dw_panel.13 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_CAMBODIA = { add_claim = scope:dw_spawned }
-					s:STATE_MEKONG = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_cam_khmer
 					s:STATE_CAMBODIA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x1A549C x20D113 x2E84A3 x319927 x36D7BA x4BA220 x529791 x5BA8A8 x65369D x7070A0 x70F021 x712EFF x73E2F0 x7691D4 x76C9B7 x7A5B5E x810F9E x81EF79 x989BA9 x9EEF57 x9F8A85 xA0B065 xA3B8D9 xA9542D xB5755C xC2C8CF xD125AB xDF21D5 xE2C782 xEFEF20 xF0FC47 xFA2C44 xFB565E } } }
 					s:STATE_MEKONG = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x00C0B0 x0C662E x1C5BE6 x1D9718 x217F68 x223DD3 x246E58 x248BCA x3C8C22 x4080B0 x474B0B x47ADCE x4923A3 x58B174 x5E16EB x5F0DAB x70B060 x72E436 x7D46C6 x841E31 xA4DBB7 xB366DB xC080B0 xD8BFF1 xDF070D xE5A4DA xFD66E6 } } }
@@ -1675,14 +1543,6 @@ dw_panel.14 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ABRUZZO = { add_claim = scope:dw_spawned }
-					s:STATE_APULIA = { add_claim = scope:dw_spawned }
-					s:STATE_CALABRIA = { add_claim = scope:dw_spawned }
-					s:STATE_CAMPANIA = { add_claim = scope:dw_spawned }
-					s:STATE_LAZIO = { add_claim = scope:dw_spawned }
-					s:STATE_SARDINIA = { add_claim = scope:dw_spawned }
-					s:STATE_SICILY = { add_claim = scope:dw_spawned }
-					s:STATE_UMBRIA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_sic_republic
 					s:STATE_SICILY = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x00D020 x702CA8 x805120 x8A0548 xB7B8F1 xC090A0 } } }
 				}
@@ -1779,14 +1639,6 @@ dw_panel.15 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ABRUZZO = { add_claim = scope:dw_spawned }
-					s:STATE_APULIA = { add_claim = scope:dw_spawned }
-					s:STATE_CALABRIA = { add_claim = scope:dw_spawned }
-					s:STATE_CAMPANIA = { add_claim = scope:dw_spawned }
-					s:STATE_LAZIO = { add_claim = scope:dw_spawned }
-					s:STATE_SARDINIA = { add_claim = scope:dw_spawned }
-					s:STATE_SICILY = { add_claim = scope:dw_spawned }
-					s:STATE_UMBRIA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_sic_two_sicilies
 					s:STATE_SICILY = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x00D020 x702CA8 x805120 x8A0548 xB7B8F1 xC090A0 xF0AF66 } } }
 					s:STATE_CAMPANIA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0E8BCC x4090A0 x73CE17 x890469 xDF1CE3 } } }
@@ -1889,15 +1741,6 @@ dw_panel.16 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_EMILIA = { add_claim = scope:dw_spawned }
-					s:STATE_ISTRIA = { add_claim = scope:dw_spawned }
-					s:STATE_LOMBARDY = { add_claim = scope:dw_spawned }
-					s:STATE_PIEDMONT = { add_claim = scope:dw_spawned }
-					s:STATE_ROMAGNA = { add_claim = scope:dw_spawned }
-					s:STATE_SAVOY = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTH_TYROL = { add_claim = scope:dw_spawned }
-					s:STATE_TUSCANY = { add_claim = scope:dw_spawned }
-					s:STATE_VENETIA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_ven_republic
 					s:STATE_VENETIA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x3080A0 x3083C8 x5141E0 x554866 x605424 x6984B4 x8EEB7A xB080A0 xC02A3F } } }
 					s:STATE_DALMATIA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x11A0E0 xEFA0C0 xF9421B } } }
@@ -2002,16 +1845,6 @@ dw_panel.17 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ALBERTA = { add_claim = scope:dw_spawned }
-					s:STATE_BRITISH_COLUMBIA = { add_claim = scope:dw_spawned }
-					s:STATE_MANITOBA = { add_claim = scope:dw_spawned }
-					s:STATE_NEWFOUNDLAND = { add_claim = scope:dw_spawned }
-					s:STATE_NEW_BRUNSWICK = { add_claim = scope:dw_spawned }
-					s:STATE_NORTHWEST_TERRITORIES = { add_claim = scope:dw_spawned }
-					s:STATE_NUNAVUT = { add_claim = scope:dw_spawned }
-					s:STATE_ONTARIO = { add_claim = scope:dw_spawned }
-					s:STATE_SASKATCHEWAN = { add_claim = scope:dw_spawned }
-					s:STATE_YUKON_TERRITORY = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_hbc_company
 					s:STATE_YUKON_TERRITORY = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x7290A1 xFBEEDF x57A279 x911E83 x69BF88 xD3D91D x3AC631 xF965BE xD363AD x1C7F21 x08DA68 x4209BE xAD0039 x2C2868 xAF1060 x3E2CBF xBF1B61 x2D2B9A xC83863 xC666BD x793A86 x2FB1A9 x8D0001 x65CD76 x27D464 xEE94F4 xADA6D6 x69005D x504A1A x0DADEF xA1EEF9 xF3CDF6 xC3EC0A x0CDB57 x58E3CC x1CAFEA x8216B9 x7EC254 x539071 xF62875 x48EFD3 x272F40 xD57951 xF94B3B xF07F7B x53FD19 xB65BA2 x6BCDD9 xD9502D x944ED5 x8D5662 x4E367B x4F2C11 x2E8F6D x863E68 xD24E46 x2C889F xC85043 x7E6D65 xA13B9D xA00925 xE39786 x002CA6 x0AE4D2 xB9FEC1 x902933 x0EFEB5 x4DE6D8 xBFEC14 xF73CFD xCA438C x26A0BA xF2BAB1 } } }
 					s:STATE_NORTHWEST_TERRITORIES = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x1EA7D1 x510116 x63DE7D x9E7F16 x825D0C x02E6CB x235E14 x90E36C xF5DCDF x4372FB x9AD5E7 xB12C35 x425A04 x2421BA xB385F0 x76D135 xD98990 xA302C2 xDFE8E9 xC923DE x5D2C75 x1DCAEE xF8A3CD x594725 x49C347 xA43184 x0E7DAD x374B03 xA4BEEB xEB4FCC xA06B72 x3DEF01 xE2F068 x0CE1F2 x9C9A5D x0778B2 xA7D068 xE8585C x6A28AF x1C5610 x232E7E xAAA617 xA25C71 x05AA6F x6379DE x6D0AE9 x8A2418 xD4DCFC x44E031 x2A151B x36EA2F xDCCD87 x0E2429 x4F7471 x5B081A x7B181D x610031 xBDE9AC x62B093 x1EB7EE xFD5F4E x219565 xABF0CE x84D7DF xFDB015 xDB4FE7 x8233DB x436C62 x834E92 x64EE03 xD067D6 x0E93DD x2CDE25 x4ED783 x9CD32D x70A7FF x788EC2 xEEFECF xA2BD8B x8ABF58 xF5F0C8 x94280F x9A24BB xBD7571 xFE8024 x86B2E1 xFBBC8F xD5495F x78A1D2 x4A8909 xED4681 xE9EF51 xEFF801 xB96123 x3B4B71 x408080 x3F9742 x1008DE x322DCD x931981 x901CEE x573633 xCC6417 x2E476A x41835B x3FD30A x3948DF x7BD932 xABCC23 x495E68 x7D04C6 x9915BD xF3170E x014AED x03ECD8 x3B7B84 x8A5FBA x9567D6 x073E62 xD7FB82 x768B2E x7693FD xF328B4 xE51BA2 x7B5BB2 xB8CF8D xB39E38 x0055C8 xC54CD1 x89B421 x1F18DF x5D602D xC5B395 xCE825B xD1C7B5 xB9232D xEBE1FE x41917B x27A629 x8DEF85 xE17BE0 xE9C10C x300508 x407D24 x558F00 x94B00D x578AC2 x3EAC51 xBB13C7 x23EE96 xCB2140 x7F37CF x5D56D4 x5FA439 xA4DF89 x0CB3E1 xCB93D4 xED8ED2 x860FED x37C680 x728576 x242A0C x738112 x6E9F87 x5AA64D x208B8B x0D8449 xAF7CB2 xBBAC52 x1D0697 xCFE898 x3D4D8C xAF3111 x554954 x9D5806 x51425F x07B539 x3D7276 xCCC13D xAB74B6 xDDBF87 x51D035 x86F626 xFEE697 x47FDCD xB39CB0 x7DDB19 xF10F92 xD12A5F x3D3129 x046404 xFCBAB7 x256215 x358288 x53AAC9 x2B0624 xBB9E3E x78E933 x9551A7 xA6AC1C xC89CAB xFEA4FB x2079AC x79E321 xBF0816 x4C6008 x535C58 xA03F62 x00E694 xA63D9C x83FDA7 x2D686D x136789 xC76EF8 xB77EFD x29876F x39AC3D xC32DDA x026545 xC6CC13 x090661 x4C018D x3E1814 x2846AA x97A77C x3E750B x9E0D5A xBCC9CD x893884 xCC84AB x14AFD3 x56B8DB x831E58 xA91E39 x6A2BD7 x94B15E x66275B x65B0F8 x43B451 x12E5F5 x4D2709 x7CE85C x03E19A x6A8973 xAB4D46 x30F15A x009230 xC80FDB x19041A x4A2034 xF37F3B x7DC316 x10E7AA xCD0B91 xE2534C x8CBE46 x65FDD3 x26BAAE xEB64F7 xEFC0F2 xA68B7D xFD0127 xD974F7 x1009F9 x58C57B xFE2AB9 x976DE3 x029C82 x4E674C xA4CD12 x61214D xA94B66 xF91DC6 x2AB55B xF4585F xFDEB78 xA4A344 xEAE7A4 xCB1904 x8D1DC4 x6BFED5 x6A2085 xD32034 x71B746 x240E9A x5398DF x2E0BBD xB5CCF6 x9FB76B x522438 x472D89 x9AC39D x6B9FDB x346F8B x2D573B x8F525C xE12B59 x70A72B xFA14A4 x6016CF xBF6BE6 xB78583 xE60A3B x393D35 x690EB9 x26EED7 xAC3896 x79C9DB x49B9FB xDE0673 x5E8D29 xD6FC5B x520C14 x3016D1 x9413E5 xC8DC81 x9594B3 xF92016 x6F0E90 x7F3430 x8F12E1 x926422 x0ABE32 xE9656F x77A0DD x2F666A x3A8170 x1AE8B6 x1D225E xA06D66 x227F30 x5CD1D2 xA11994 xEB8F89 x22435F x0905C3 x59C70D xDD9819 xEC506D x4CC20D x0816E5 x64E297 x3AFBC9 xACD40B xB61161 x226691 x5D2A9C xAABE23 xC98C65 xE2AF92 xA4452D x92ACA6 x608B0E x4E9439 xCECD5D xE0AF0C x9B110F xBAA129 xC5E66D xA02DD0 xE01600 x8D225E x5CE095 x3CE2F9 xC116CE xEB9059 xFBF624 x3F6227 x00B5FE x12FA15 x7F93CF x38F16B x21A1C0 x4AC4D4 x34CB16 x13D13C xC4234B x736489 x93B3D3 x299979 x91B0CD x84BCB9 x5624C9 x1BE2B8 xB48CBD xBD4F2E xF8A520 x848203 x15C30C x0F6242 x4BCA69 xF05721 xBDF0C2 xB3F302 x54BEDF xC74F2C x4861C4 xDD7CB9 x8D7EF5 x06A0A6 xD8002F x737047 xEB96BA xFD6002 xED5157 x3350A1 x3291B1 x51B3CA x855C8E x3282B9 x271A71 x906EDB x588224 x717A3D xE9E2AC x82DF03 xC45462 x9934DD xDB208A x5C32CD x8C4FC7 x25A8B2 xD7E2C6 xF1F237 x5F3000 x983660 x9E35AF x59AD8D x4691BA xE22F1A xD39342 x057155 xB1309D x8EDE5D x1B3F48 x0E9E82 xC71031 x917226 x9B0B2C xB697D5 x19CD4D xC709A4 x3FD2A8 xBAA2A6 x32B82A x56AF7D x587EFC x3AE864 x2C767A x56C9A4 xABEC49 x5819EC x4D9A80 xE295EA x618906 x0D3C66 x810660 x76B3D9 x3E8295 xE5E38C x6355F5 xB1834F xD61479 x0D5469 x6F33D6 x3B939C xE81E5D xFE293E x2DBBA0 x3D4F28 x523ED6 x77D24A x804080 xBBE264 xC5E87B x078E35 x8791C7 xEBB528 x3F9FBE xC70CB2 x79D30F x113AC0 x558232 xCF83A1 x852347 x0F07F4 x40B59D x01AA98 x2A0360 xEE5E04 xF58686 x6B5D56 x7D35AE xDA9366 x1914E1 x239F5A x162CAF xEDE570 x82A80D x11452B xFC5474 xB05DCB x7780C7 x08C9B4 x5E6636 x32DB3C xDE1C89 xF016BD x6E6199 x9205E3 xBC3539 x4EAFC7 x585B4B x2BAB71 xAF1953 xE4C132 x223A83 xEE42D9 x40BA77 x4DDA3D x909A53 x9ED164 x0E182E x4D95F9 x0DD95A xDD4D52 x366D53 xA72AE8 xA5D85B xAF1645 x90BF01 xB028D0 x3501E6 x82A6CB x7AF89E x005214 x470705 xA81DE0 xABFDB2 x8C4775 xBB1ECB xF8F9BC x784F69 xD8A6B7 xC80FB5 xB85EE6 xB37131 x2C78E8 x5713DD x1BBF8F xAAE708 x05CB4A x1B4506 x24067F xD00492 xC9E20D x96343E x10EFBB x20B837 xD1D6C4 xD65862 x37D4B1 x798105 x7FD24C x0DF945 x8095C2 xCBFEE7 xD4118F x02B200 xEC21B8 x722C25 xDD6AE1 xB132EB xD272AB xE8268A xF7B0B5 x9E11F4 x52016B xC9D432 x585139 x03FCE7 x4817B1 xB69A28 x50F35C x603F20 xAF96DE x3F4B00 x6CB0B1 xB8D93D x7C2149 x71436A x8A412A x027B82 x778D38 xF6DD0A xBB9BAB x5659F6 x972E4F x3CB201 x72B9B8 x035885 x5B2F34 xDE0FBF xB6E6C8 xFC0EF0 x505BB6 x52BDC0 xCEC0B5 x8B7F1C xEEB402 xB256A8 x4D1EAF xBB8667 xA59B1E xAB238B x185E5E x647831 x01AF19 xDD5B40 x226605 xC3E035 x437735 x1685DE x333AC9 x5E859F xBAAC99 xF6E8CA x1BC4C7 x2D1043 x688D88 x4633F8 x00CB4F xD19813 xD1EA3A x7C74C8 x0B8E3C x494EC3 x36ECA4 x618FF6 x2644D7 x93576A x9C8F61 xF834FC x3551DB x4E2F01 x284FA4 x37B84A x7EC635 xCC6858 x889501 x6C152E xB65AAD xCE6B45 x751C31 xF29876 x22D799 xA75795 x5EE193 x0637FB xD5F340 xAE42BF x8E1E7D x488964 xF0D465 x96BB46 x30D503 xE43828 x87B394 xF3AC9A xE217FD x1056D8 xC56CA8 x53F0AF xC62BFF xE38D6E x484616 xA433B7 xE9E81E x796BFA x1FFA80 xF4A871 x34FF74 x204AC6 xAE7346 xD3A143 x11738E x540E5F xCC25A7 x858E73 xFA1F26 x254F41 x577F99 x63683A x383F3B xC7BF91 x3DF9E0 x8C9C17 x206974 xAB4717 xACBDDD x97D23C xF35CB4 xF8F212 x17EC12 x4F7983 xA416F8 xBE0153 x5F648B x37BECF x4A8634 x36BD4A x081A13 x48767D x04DFA3 x7C25B3 xE0EB27 x258AAB x1C53E5 xCD0400 x9F0DA7 xECF410 x1F7088 xC3CB29 x21CA39 xD622EF xC0304F x00CA87 xE00214 xA29F4B x7F5EF4 xEF9A47 x9FEE00 x37C3EE x4AA84D x9C3390 x058CF1 xA315AF x35C7D1 x4AB54D xB2FA61 xD532DC xE0EDAA x3E7612 x19ACB1 xAF2AAB xA0EA84 x2BFECC x9E966C x892CCB x7D138A xDBF36A xD59699 xAA74F7 x0DF3D0 xCF8F95 x528B4E xE032FA xEA004F xAC5697 xB3BB9D x8B70E6 x93C603 x24112B xEB513F xCCC35F x9AD3AF x8A784C xD5C5A4 xC3063A x7CC710 xE7DC8B xE4791D xE96C69 x60F1AD x6922AC x75BDA6 x8972F0 x32E75D x2582E0 x1D8885 xBACD75 x8624F3 xCC545C x7D1B5D xFF626A xAF3468 xAA5132 x468DAD xE03267 x2D9047 xA37393 x4EAE5B x445F70 x7696D2 x7B3152 xB72721 xBF2BC1 xC4F5FA x50C673 x81785E x14F63B x6D9B56 x777BA1 x7499B4 x62D961 x7B1623 xF3EDBB xF89214 x12689B x50762C x5E1286 x54B285 xBA833F xCC60F8 x6D3984 x23B825 xD98027 x410163 x1A8A26 x5EC098 x68FDA2 x3C8E27 xF413EE x45BAB8 x6C8F89 xB2115C x7C565A x254836 xEC3D8A x86549B x7521AE xD41A86 xD4E2FE xD67E77 x940123 x345296 xEF21E0 x3AF891 xF50615 xDA30A7 x95A7EB x5CC98C xD5E6FC x6B5E59 xBD440E x5557EC xDF74B7 x95D84B x82434C x9A4949 x00CFFC x780B83 xBDFD1C x1A2A12 xC6496C x2138CB x7BB962 x79C8AB xFD72C9 x55ADAA x9B4BFA x2D79EA x79E840 x56966E x011D8E xD0E463 x3201D8 x961200 x724F01 xF3BFFA x58F59B x60E2B4 x07715D x8B391B x98DBC4 x3D5D3B xD2B881 x633FA1 xE28092 x95D73D x4E78A3 x876F44 xD60C75 xCAF98A x450FF6 x9CE8E1 x851E9E x5C5892 xB7779C xB7D482 x477E47 xAA2BAF x854E98 xE782F2 x4ACDED xC2A5FC x667DF1 x0A0C7F xD49585 x12E8FE x874218 x71F55A xFA33DC xB3FB40 x6531C4 x416D9A x29DDB4 xCF8207 x259979 x46EB7A xF25CBF x93322F x3E6AA0 x01A277 x6DE206 x0E6170 xBE6D06 xA5324C xB639A1 x0B52CC xB94393 xF62BD3 x6C4D59 } } }
@@ -2122,16 +1955,6 @@ dw_panel.18 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_CAPE_COLONY = { add_claim = scope:dw_spawned }
-					s:STATE_EAST_ANGLIA = { add_claim = scope:dw_spawned }
-					s:STATE_HOME_COUNTIES = { add_claim = scope:dw_spawned }
-					s:STATE_LANCASHIRE = { add_claim = scope:dw_spawned }
-					s:STATE_MIDLANDS = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTH_ATLANTIC_ISLANDS = { add_claim = scope:dw_spawned }
-					s:STATE_ULSTER = { add_claim = scope:dw_spawned }
-					s:STATE_WALES = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_COUNTRY = { add_claim = scope:dw_spawned }
-					s:STATE_YORKSHIRE = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_saf_cape
 					s:STATE_CAPE_COLONY = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x026A9C x0C9F79 x0D23B6 x0EEAD6 x10CCF3 x1F8B77 x2392F9 x306050 x31E050 x3560D3 x39A19A x3D70BA x407453 x43FDEA x4E1F70 x55A52C x59D2D7 x5B12AF x60F62D x6ABC89 x6C917D x7543E0 x86C29A x8A5F5F x8C303E x964401 x97EAD8 xA18690 xA4187E xA6837D xA885D9 xAF5637 xB06050 xC400D3 xC95189 xC9BCA7 xCA52E6 xD13AD2 xD497D5 xE156BB xEF2B27 xEF4150 } } }
 					s:STATE_EASTERN_CAPE = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x1A6FE4 x1CB5AB x2282A0 x23F468 x2A2EAD x3073EF x30E0CF x3160D0 x37E0C8 x3DB9B6 x527410 x641309 x678D6E x6E36BF x706050 x708ADB x7524D4 x7CEA40 x7F00DE x8B9EB1 x910230 x91C345 x9DBF3E xA25B89 xA3B602 xA66043 xAEA56B xB060CF xB0DFD0 xC57FEF xC84364 xCA8474 xCE073B xD8C05A xE60DC5 xFBBD05 xFC7DA6 xFEA452 } } }
@@ -2232,10 +2055,6 @@ dw_panel.19 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_CAPE_COLONY = { add_claim = scope:dw_spawned }
-					s:STATE_NORTHERN_CAPE = { add_claim = scope:dw_spawned }
-					s:STATE_TRANSVAAL = { add_claim = scope:dw_spawned }
-					s:STATE_VRYSTAAT = { add_claim = scope:dw_spawned }
 					set_variable = highest_on_highveld
 					set_variable = dw_nation_trn_suid_afrika
 					s:STATE_TRANSVAAL = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0591EA x1EFDDB x24A528 x25A652 x2917E2 x336285 x3A4578 x3B06D4 x3D3057 x3DA2B5 x3E338E x452304 x4760DD x5078AD x50A011 x5C4C78 x6C1786 x6E419C x73CDE8 x7470A2 x775CAE x7E986B x7F6508 x884936 x8B4610 x8BDC4D x8CD439 x8DF37C x902190 x9037B0 x90A090 x91CA59 x927F5A x972FB2 x9A137B x9EC141 xA22DC2 xA30505 xA8089A xA84679 xAFDF6D xB19AFE xB98B42 xBD0AEB xBE553D xC74943 xC9D165 xCAEAEB xCBC63D xCF2BAB xD02011 xD02190 xD022FF xD0A010 xD34CB1 xD72273 xD9521C xDABE56 xDB7D32 xDC7726 xDF169D xF14024 xF52530 xF7F196 xFF01F0 xFF97A1 } } }
@@ -2340,10 +2159,6 @@ dw_panel.20 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_CAPE_COLONY = { add_claim = scope:dw_spawned }
-					s:STATE_NORTHERN_CAPE = { add_claim = scope:dw_spawned }
-					s:STATE_TRANSVAAL = { add_claim = scope:dw_spawned }
-					s:STATE_VRYSTAAT = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_ora_sovereignty
 					s:STATE_VRYSTAAT = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0A09B9 x0DFB0C x19AE59 x1B784D x373E53 x424E43 x46FA9A x4F31B5 x52B31E x5365DF x56929D x589888 x6253E3 x739206 x75FA4B x7BA736 x83E266 x8EF6E1 x9D6A16 xAAC657 xB59D45 xC5B1AF xCCC4D7 xCEE3D2 xED7851 xF075D7 xF17D3D xFA9C37 xFEA822 } } }
 					c:GBR = { create_diplomatic_pact = { country = scope:dw_spawned type = colony } }
@@ -2443,40 +2258,6 @@ dw_panel.21 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ALBERTA = { add_claim = scope:dw_spawned }
-					s:STATE_BRITISH_COLUMBIA = { add_claim = scope:dw_spawned }
-					s:STATE_CONNECTICUT = { add_claim = scope:dw_spawned }
-					s:STATE_DELAWARE = { add_claim = scope:dw_spawned }
-					s:STATE_DISTRICT_OF_COLUMBIA = { add_claim = scope:dw_spawned }
-					s:STATE_ILLINOIS = { add_claim = scope:dw_spawned }
-					s:STATE_INDIANA = { add_claim = scope:dw_spawned }
-					s:STATE_IOWA = { add_claim = scope:dw_spawned }
-					s:STATE_KENTUCKY = { add_claim = scope:dw_spawned }
-					s:STATE_MAINE = { add_claim = scope:dw_spawned }
-					s:STATE_MANITOBA = { add_claim = scope:dw_spawned }
-					s:STATE_MARYLAND = { add_claim = scope:dw_spawned }
-					s:STATE_MASSACHUSETTS = { add_claim = scope:dw_spawned }
-					s:STATE_MICHIGAN = { add_claim = scope:dw_spawned }
-					s:STATE_MINNESOTA = { add_claim = scope:dw_spawned }
-					s:STATE_MISSOURI = { add_claim = scope:dw_spawned }
-					s:STATE_NEWFOUNDLAND = { add_claim = scope:dw_spawned }
-					s:STATE_NEW_BRUNSWICK = { add_claim = scope:dw_spawned }
-					s:STATE_NEW_HAMPSHIRE = { add_claim = scope:dw_spawned }
-					s:STATE_NEW_JERSEY = { add_claim = scope:dw_spawned }
-					s:STATE_NEW_YORK = { add_claim = scope:dw_spawned }
-					s:STATE_NORTHWEST_TERRITORIES = { add_claim = scope:dw_spawned }
-					s:STATE_NUNAVUT = { add_claim = scope:dw_spawned }
-					s:STATE_OHIO = { add_claim = scope:dw_spawned }
-					s:STATE_ONTARIO = { add_claim = scope:dw_spawned }
-					s:STATE_OREGON = { add_claim = scope:dw_spawned }
-					s:STATE_PENNSYLVANIA = { add_claim = scope:dw_spawned }
-					s:STATE_RHODE_ISLAND = { add_claim = scope:dw_spawned }
-					s:STATE_SASKATCHEWAN = { add_claim = scope:dw_spawned }
-					s:STATE_TENNESSEE = { add_claim = scope:dw_spawned }
-					s:STATE_VERMONT = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_VIRGINIA = { add_claim = scope:dw_spawned }
-					s:STATE_WISCONSIN = { add_claim = scope:dw_spawned }
-					s:STATE_YUKON_TERRITORY = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_org_columbia
 					s:STATE_WASHINGTON = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x052300 xAC33A4 xFC0388 xD31024 x7147A2 x3E4D28 xCF4646 x3A17A7 x639A2C x2FEE4D x8CF087 x896ABB x085961 x4F0C2D xD61B40 xC0F8C2 xC8CBF4 x9E03D5 x0187D7 x00A000 xA4DD56 x551707 x872665 x2CE4D9 xCD3BA9 x0A48BB xD96A8E xDAC21E xF4C54B x3F0EE7 x20C0C0 x74558E x940588 x266DDD x036981 xC77F08 xB4D972 x5637A4 x3575A8 x30DED0 x64DA01 x6845FD x6AA85B xA040C0 x3CB52E x553AEE x2BF430 x496526 x9AA5A8 x5DFA9B xDCF81F xA92FD8 x38322E xB5A331 x68129D xFFBEF7 xBBBE62 x227733 x004935 x0D9D1A } } }
 					s:STATE_OREGON = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { xBB67BF xECB422 x516EE9 x9A8FE0 x7F6C55 xB44E52 x6C865B x9D6DC4 x45A1A9 xD83E52 xCBB471 x293CFE x39BBAC xAA3291 x2743B8 xF62E1E x06ADC6 xA0E237 xA9C13D xD87AC6 x4A00D8 x637BED xD618E3 xF35EB7 xC1118F xF22299 x25F09F x80A000 x111E67 xEE8DD8 x4960BF x37E740 xEEE2DF xEB2D7C x0CE459 x9B28DC x0F1D3D xA22631 xBDE344 xFB0F43 xCD9293 xA87938 xA0C0C0 xC8AC77 x75F5D2 x25B61A x0419A4 x4E26DC xC305C5 x7A125A x70746B xBC98A3 x1F5423 xE1EAB1 x508345 xFE0977 x9057FD xF5AD68 x2F14A9 x6976E3 xF72662 x5E6688 x404E40 xD8F5D7 xDEC345 x103F17 x500A3C xD4E859 x399A20 xA0ECEC xA30109 x3A1A26 x42EA1A xE0E0E0 x7E3484 x17732C xFAEFD3 } } }
@@ -2579,20 +2360,6 @@ dw_panel.22 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ACEH = { add_claim = scope:dw_spawned }
-					s:STATE_CELEBES = { add_claim = scope:dw_spawned }
-					s:STATE_CENTRAL_JAVA = { add_claim = scope:dw_spawned }
-					s:STATE_EAST_BORNEO = { add_claim = scope:dw_spawned }
-					s:STATE_EAST_JAVA = { add_claim = scope:dw_spawned }
-					s:STATE_MALAYA = { add_claim = scope:dw_spawned }
-					s:STATE_MOLUCCAS = { add_claim = scope:dw_spawned }
-					s:STATE_NORTH_BORNEO = { add_claim = scope:dw_spawned }
-					s:STATE_NORTH_SUMATRA = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTH_SUMATRA = { add_claim = scope:dw_spawned }
-					s:STATE_SUNDA_ISLANDS = { add_claim = scope:dw_spawned }
-					s:STATE_WESTERN_NEW_GUINEA = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_BORNEO = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_JAVA = { add_claim = scope:dw_spawned }
 					create_character = { ruler = yes culture = cu:javan }
 					set_variable = dw_nation_idn_majapahit
 					s:STATE_EAST_JAVA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x2060EF x5C2239 x5C2250 xA0E070 xA8B603 xAD1F3C xC226AF xD91A27 xEF70EC } } }
@@ -2696,20 +2463,6 @@ dw_panel.23 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ACEH = { add_claim = scope:dw_spawned }
-					s:STATE_CELEBES = { add_claim = scope:dw_spawned }
-					s:STATE_CENTRAL_JAVA = { add_claim = scope:dw_spawned }
-					s:STATE_EAST_BORNEO = { add_claim = scope:dw_spawned }
-					s:STATE_EAST_JAVA = { add_claim = scope:dw_spawned }
-					s:STATE_MALAYA = { add_claim = scope:dw_spawned }
-					s:STATE_MOLUCCAS = { add_claim = scope:dw_spawned }
-					s:STATE_NORTH_BORNEO = { add_claim = scope:dw_spawned }
-					s:STATE_NORTH_SUMATRA = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTH_SUMATRA = { add_claim = scope:dw_spawned }
-					s:STATE_SUNDA_ISLANDS = { add_claim = scope:dw_spawned }
-					s:STATE_WESTERN_NEW_GUINEA = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_BORNEO = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_JAVA = { add_claim = scope:dw_spawned }
 					create_character = { ruler = yes culture = cu:malay }
 					set_variable = dw_nation_idn_srivijaya
 					s:STATE_SOUTH_SUMATRA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x00F15A x03CEC7 x067967 x0D0BEB x0F65F5 x174432 x27FD1C x31E5B1 x3441E9 x42D05B x4CF770 x74812B x7945C0 x7A4DC8 x7D6D54 x7FFD6B x847F76 x8527A9 x8FBCF4 xA97585 xB0F538 xCC1A24 xD10CCE xD2193E xDBE794 xE226FB xE49A2F xE962F4 xFB099E } } }
@@ -2814,8 +2567,6 @@ dw_panel.24 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_COURLAND = { add_claim = scope:dw_spawned }
-					s:STATE_RIGA = { add_claim = scope:dw_spawned }
 					add_primary_culture = cu:east_german
 					set_variable = dw_nation_lat_courland
 					s:STATE_COURLAND = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x01E021 x4A8E5D x4D08D8 x74042F x806121 x898083 x8D4F76 xABA718 xF8BBB0 xFA8436 xFCC2E1 xFD1424 } } }
@@ -2922,26 +2673,6 @@ dw_panel.25 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ABU_DHABI = { add_claim = scope:dw_spawned }
-					s:STATE_BAGHDAD = { add_claim = scope:dw_spawned }
-					s:STATE_BASRA = { add_claim = scope:dw_spawned }
-					s:STATE_BLUE_NILE = { add_claim = scope:dw_spawned }
-					s:STATE_CHAD = { add_claim = scope:dw_spawned }
-					s:STATE_DONGOLA = { add_claim = scope:dw_spawned }
-					s:STATE_EGYPTIAN_DESERT = { add_claim = scope:dw_spawned }
-					s:STATE_HAIL = { add_claim = scope:dw_spawned }
-					s:STATE_HEDJAZ = { add_claim = scope:dw_spawned }
-					s:STATE_KORDOFAN = { add_claim = scope:dw_spawned }
-					s:STATE_LARISTAN = { add_claim = scope:dw_spawned }
-					s:STATE_LIBYA = { add_claim = scope:dw_spawned }
-					s:STATE_LIBYAN_DESERT = { add_claim = scope:dw_spawned }
-					s:STATE_MATRUH = { add_claim = scope:dw_spawned }
-					s:STATE_NEJD = { add_claim = scope:dw_spawned }
-					s:STATE_OMAN = { add_claim = scope:dw_spawned }
-					s:STATE_TRANSJORDAN = { add_claim = scope:dw_spawned }
-					s:STATE_TRIPOLI = { add_claim = scope:dw_spawned }
-					s:STATE_UPPER_EGYPT = { add_claim = scope:dw_spawned }
-					s:STATE_YEMEN = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_nej_saudi
 					s:STATE_NEJD = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x001A99 x0065FA x014B90 x0276AD x030A29 x03AD52 x03B8A4 x04600E x04756B x063D99 x0835E8 x08A8B0 x08E6CF x090696 x0A1C72 x0ACC6B x0EE414 x0F7462 x130065 x13E2EE x1411DE x142509 x18536F x1E06DA x1FA718 x2255C1 x2387F9 x2483AB x250B0E x28AB45 x2B1EB3 x2DA603 x30E29D x317BEE x3445FA x3554CB x371FC4 x382FAD x3B0975 x3BB2E2 x3EF543 x3F4AE7 x416A9E x422C6A x4321AD x43837A x43DB23 x443432 x445868 x468626 x48F325 x4ADF4E x4B6758 x4DE08D x4FD8C9 x5023B3 x50903A x52847C x536B7A x5461E0 x54F127 x586525 x5C2C37 x5D87C7 x5F7B8A x5FA64F x60AB0A x669166 x6946FC x6A104D x6BC246 x6C493A x6CDC54 x6EA51D x6F3B7D x701160 x70AFC0 x712029 x717C19 x71E27F x72129E x72CB0D x736469 x736EC1 x74B16E x753E9E x7555A8 x765651 x767161 x78581D x7866FA x788181 x7A9AF7 x7AA367 x7AAB57 x7FEB87 x816D47 x81AD79 x821346 x8263B3 x82AF5D x82D00F x85C635 x87117C x8ACAD4 x8CCFC9 x8D6BC4 x90AE99 x91E56C x922E92 x92BE4B x93D43A x94933E x96A809 x9AC0EF x9C0490 xA001BF xA3248D xA442E6 xA52567 xA96ED6 xAB3869 xABB380 xAC17D9 xAEAA42 xB01160 xB0D0A0 xB3966A xB3E853 xBA5612 xBA637E xBFB998 xC49ED2 xC5E0C7 xC62CC1 xC88610 xC98450 xCA21E2 xCC7D14 xCEC01C xD150BE xD2725A xD41D69 xD54924 xD5868B xD5DCA6 xD74E77 xD8F2D3 xDC89F7 xDCC93F xDD2A56 xDFF432 xE03651 xE2051D xE533FB xE5E695 xE834B6 xE83C08 xE8809E xE8DCBA xE92E2D xEA412C xEA70D2 xEB098E xEBCF1F xECABD7 xECF47B xEDF7AC xF26B5E xF6BC1D xF77056 xF7CA2B xFA46C5 xFB02EE xFB9491 xFE9B94 xFEDA9C } } }
 					s:STATE_HAIL = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0030A0 x00B021 x011A2F x01E950 x059E9F x081DD4 x0972E0 x0E3333 x0E606A x11A9A4 x130CEC x1332B9 x16AA3B x1AFF99 x1BC279 x1C3F80 x1CF62E x1D96F8 x1FF559 x203F3E x2164B9 x217576 x27DDAC x28C1E8 x28DBAD x2937E4 x2BAA0A x2BC2EE x2BCAA5 x2EA1C0 x2F8925 x3068DF x307F57 x30EBD1 x30EFBE x328E22 x332989 x336DA5 x3698B6 x388A84 x389704 x3B179D x3E4014 x3F8A4B x3FEADD x401521 x405F10 x42D850 x44074C x458484 x460D09 x461557 x46784B x46E03C x488838 x48DC3C x48E404 x4B8848 x4C5D5F x4CF20D x50A5AD x531544 x53215C x54B461 x570586 x57E5FC x5A6200 x5A986D x5AAB63 x5ABE79 x5BA9F3 x5CB1D1 x5CC6DD x5F4303 x5FBEAB x6090E0 x609720 x68A578 x68BA3E x6910E2 x69D7E7 x6C593D x6C8E49 x705120 x71291D x7163A1 x73246F x733357 x738496 x754541 x760116 x76F2F5 x77A913 x7B6B4D x7DA074 x803121 x8229D9 x8241B7 x8256C9 x82B24D x83A8BC x84592D x8582F8 x87F943 x881873 x8D66EA x90776F x908AEA x90E0EA x91BB79 x920B4A x92CA55 x93179D x946FD4 x949F2A x94ADBF x9BD6E3 x9CED6B x9F049F x9FE32C xA0251B xA04148 xA0D060 xA18F1A xA1AD00 xA2B74B xA37483 xA4E920 xA5E10E xA60DFE xA7B102 xA81C4A xA9C5FE xAAC851 xAC7DDC xACDA6F xB011A0 xB3B3AE xB3FC59 xB46AF9 xB4CC55 xB5E66A xB66B21 xB77CA8 xB78BC7 xB9C9EB xBA976C xC1AFC6 xCA15F6 xCB2408 xCB37B1 xCC9EF0 xCCA55B xD088C8 xD0C6ED xD9A997 xDA2107 xDCA1DD xDD224F xDD5764 xDF5AD9 xDF5AFC xE0D0E0 xE15684 xE2AE6A xE341F7 xE65A5E xE8DCB1 xE92697 xE9E209 xEBBF58 xEF6A66 xEF8A47 xEFB342 xF14451 xF163D2 xF6C5D3 xF85497 xF8FF73 xF94BA1 } } }
@@ -3042,11 +2773,6 @@ dw_panel.26 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_FLANDERS = { add_claim = scope:dw_spawned }
-					s:STATE_FRIESLAND = { add_claim = scope:dw_spawned }
-					s:STATE_GELRE = { add_claim = scope:dw_spawned }
-					s:STATE_HOLLAND = { add_claim = scope:dw_spawned }
-					s:STATE_WALLONIA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_unl_1815
 					s:STATE_HOLLAND = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x01C0A0 x80C0A0 xC04021 } } }
 					s:STATE_FRIESLAND = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x4141A0 x41C021 x5A48A2 xC041A0 xC0C021 } } }
@@ -3149,23 +2875,6 @@ dw_panel.27 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ABRUZZO = { add_claim = scope:dw_spawned }
-					s:STATE_APULIA = { add_claim = scope:dw_spawned }
-					s:STATE_CALABRIA = { add_claim = scope:dw_spawned }
-					s:STATE_CAMPANIA = { add_claim = scope:dw_spawned }
-					s:STATE_EMILIA = { add_claim = scope:dw_spawned }
-					s:STATE_ISTRIA = { add_claim = scope:dw_spawned }
-					s:STATE_LAZIO = { add_claim = scope:dw_spawned }
-					s:STATE_LOMBARDY = { add_claim = scope:dw_spawned }
-					s:STATE_PIEDMONT = { add_claim = scope:dw_spawned }
-					s:STATE_ROMAGNA = { add_claim = scope:dw_spawned }
-					s:STATE_SARDINIA = { add_claim = scope:dw_spawned }
-					s:STATE_SAVOY = { add_claim = scope:dw_spawned }
-					s:STATE_SICILY = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTH_TYROL = { add_claim = scope:dw_spawned }
-					s:STATE_TUSCANY = { add_claim = scope:dw_spawned }
-					s:STATE_UMBRIA = { add_claim = scope:dw_spawned }
-					s:STATE_VENETIA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_pap_roman_republic
 					s:STATE_ROMAGNA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x7000A0 x708020 xF000A0 xFE3729 } } }
 					s:STATE_LAZIO = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { xB0C0A0 xB040A0 x3040A0 } } }
@@ -3265,27 +2974,6 @@ dw_panel.28 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ANHALT = { add_claim = scope:dw_spawned }
-					s:STATE_BRANDENBURG = { add_claim = scope:dw_spawned }
-					s:STATE_BRUNSWICK = { add_claim = scope:dw_spawned }
-					s:STATE_EAST_PRUSSIA = { add_claim = scope:dw_spawned }
-					s:STATE_ELBE = { add_claim = scope:dw_spawned }
-					s:STATE_HANNOVER = { add_claim = scope:dw_spawned }
-					s:STATE_HESSE = { add_claim = scope:dw_spawned }
-					s:STATE_JUTLAND = { add_claim = scope:dw_spawned }
-					s:STATE_LOWER_SILESIA = { add_claim = scope:dw_spawned }
-					s:STATE_MECKLENBURG = { add_claim = scope:dw_spawned }
-					s:STATE_NORTH_RHINE = { add_claim = scope:dw_spawned }
-					s:STATE_POMERANIA = { add_claim = scope:dw_spawned }
-					s:STATE_POSEN = { add_claim = scope:dw_spawned }
-					s:STATE_RHINELAND = { add_claim = scope:dw_spawned }
-					s:STATE_RUHR = { add_claim = scope:dw_spawned }
-					s:STATE_SAXONY = { add_claim = scope:dw_spawned }
-					s:STATE_SCHLESWIG_HOLSTEIN = { add_claim = scope:dw_spawned }
-					s:STATE_UPPER_SILESIA = { add_claim = scope:dw_spawned }
-					s:STATE_WESTPHALIA = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_PRUSSIA = { add_claim = scope:dw_spawned }
-					s:STATE_ZEALAND = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_sch_1848
 					s:STATE_SCHLESWIG_HOLSTEIN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x00C060 x60809F x78B203 x804160 xBFCC21 xE000A0 xE3C876 } } }
 				}
@@ -3384,16 +3072,6 @@ dw_panel.29 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_CAPE_COLONY = { add_claim = scope:dw_spawned }
-					s:STATE_EAST_ANGLIA = { add_claim = scope:dw_spawned }
-					s:STATE_HOME_COUNTIES = { add_claim = scope:dw_spawned }
-					s:STATE_LANCASHIRE = { add_claim = scope:dw_spawned }
-					s:STATE_MIDLANDS = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTH_ATLANTIC_ISLANDS = { add_claim = scope:dw_spawned }
-					s:STATE_ULSTER = { add_claim = scope:dw_spawned }
-					s:STATE_WALES = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_COUNTRY = { add_claim = scope:dw_spawned }
-					s:STATE_YORKSHIRE = { add_claim = scope:dw_spawned }
 					set_variable = highest_on_highveld
 					set_variable = dw_nation_saf_union
 					s:STATE_CAPE_COLONY = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x026A9C x0C9F79 x0D23B6 x0EEAD6 x10CCF3 x1F8B77 x2392F9 x306050 x31E050 x3560D3 x39A19A x3D70BA x407453 x43FDEA x4E1F70 x55A52C x59D2D7 x5B12AF x60F62D x6ABC89 x6C917D x7543E0 x86C29A x8A5F5F x8C303E x964401 x97EAD8 xA18690 xA4187E xA6837D xA885D9 xAF5637 xB06050 xC400D3 xC95189 xC9BCA7 xCA52E6 xD13AD2 xD497D5 xE156BB xEF2B27 xEF4150 } } }
@@ -3501,10 +3179,6 @@ dw_panel.30 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_CAPE_COLONY = { add_claim = scope:dw_spawned }
-					s:STATE_NORTHERN_CAPE = { add_claim = scope:dw_spawned }
-					s:STATE_TRANSVAAL = { add_claim = scope:dw_spawned }
-					s:STATE_VRYSTAAT = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_trn_colony
 					s:STATE_TRANSVAAL = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0591EA x1EFDDB x24A528 x25A652 x2917E2 x336285 x3A4578 x3B06D4 x3D3057 x3DA2B5 x3E338E x452304 x4760DD x5078AD x50A011 x5C4C78 x6C1786 x6E419C x73CDE8 x7470A2 x775CAE x7E986B x7F6508 x884936 x8B4610 x8BDC4D x8CD439 x8DF37C x902190 x9037B0 x90A090 x91CA59 x927F5A x972FB2 x9A137B x9EC141 xA22DC2 xA30505 xA8089A xA84679 xAFDF6D xB19AFE xB98B42 xBD0AEB xBE553D xC74943 xC9D165 xCAEAEB xCBC63D xCF2BAB xD02011 xD02190 xD022FF xD0A010 xD34CB1 xD72273 xD9521C xDABE56 xDB7D32 xDC7726 xDF169D xF14024 xF52530 xF7F196 xFF01F0 xFF97A1 } } }
 					c:GBR = { create_diplomatic_pact = { country = scope:dw_spawned type = colony } }
@@ -3604,15 +3278,6 @@ dw_panel.31 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_NEW_SOUTH_WALES = { add_claim = scope:dw_spawned }
-					s:STATE_NORTHERN_TERRITORY = { add_claim = scope:dw_spawned }
-					s:STATE_NORTH_ISLAND = { add_claim = scope:dw_spawned }
-					s:STATE_QUEENSLAND = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTH_AUSTRALIA = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTH_ISLAND = { add_claim = scope:dw_spawned }
-					s:STATE_TASMANIA = { add_claim = scope:dw_spawned }
-					s:STATE_VICTORIA = { add_claim = scope:dw_spawned }
-					s:STATE_WESTERN_AUSTRALIA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_tas_vdl
 					s:STATE_TASMANIA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x05B74C x0E4E0B x111FE6 x114030 x21D238 x22A709 x3BE014 x48D6CE x536123 x5B6491 x63CEB5 x9088C7 x97975E x9AD48A xABB52D xBA7909 xBB312B xCC29B4 xEBABAC xEC439A } } }
 					c:GBR = { create_diplomatic_pact = { country = scope:dw_spawned type = colony } }
@@ -3712,15 +3377,6 @@ dw_panel.32 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_EMILIA = { add_claim = scope:dw_spawned }
-					s:STATE_ISTRIA = { add_claim = scope:dw_spawned }
-					s:STATE_LOMBARDY = { add_claim = scope:dw_spawned }
-					s:STATE_PIEDMONT = { add_claim = scope:dw_spawned }
-					s:STATE_ROMAGNA = { add_claim = scope:dw_spawned }
-					s:STATE_SAVOY = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTH_TYROL = { add_claim = scope:dw_spawned }
-					s:STATE_TUSCANY = { add_claim = scope:dw_spawned }
-					s:STATE_VENETIA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_tus_etruria
 					s:STATE_TUSCANY = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x32BA1A x6A7662 x7080A0 xB04020 xF12431 } } }
 					c:FRA = { create_diplomatic_pact = { country = scope:dw_spawned type = puppet } }
@@ -3824,19 +3480,6 @@ dw_panel.33 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_BESSARABIA = { add_claim = scope:dw_spawned }
-					s:STATE_BUKOVINA = { add_claim = scope:dw_spawned }
-					s:STATE_CHERNIHIV = { add_claim = scope:dw_spawned }
-					s:STATE_CHERSON = { add_claim = scope:dw_spawned }
-					s:STATE_CRIMEA = { add_claim = scope:dw_spawned }
-					s:STATE_EAST_GALICIA = { add_claim = scope:dw_spawned }
-					s:STATE_KHARKOV = { add_claim = scope:dw_spawned }
-					s:STATE_KIEV = { add_claim = scope:dw_spawned }
-					s:STATE_KURSK = { add_claim = scope:dw_spawned }
-					s:STATE_ROSTOV = { add_claim = scope:dw_spawned }
-					s:STATE_RUTHENIA = { add_claim = scope:dw_spawned }
-					s:STATE_TAURIDA = { add_claim = scope:dw_spawned }
-					s:STATE_VOLHYNIA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_ukr_free_territory
 					s:STATE_TAURIDA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x000AE0 x055C67 x0EBC1D x135B1E x19213B x35FCF1 x4202ED x580D2A x58331B x5AB195 x637D8D x7020DF x7141E0 x71E0E0 x76E2A3 x87109C x8A09FD xA1BAF7 xAD4F1C xB06935 xB69E4B xC262E0 xE6C06A xF06161 xF0E061 } } }
 					s:STATE_CHERSON = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0E1864 x13997A x29EE58 x305004 x3DA304 x3E5AF0 x421B54 x4ABD60 x5BE6ED x652CE8 x71E021 x71E061 x726291 x73216A x7FC1CF x924D7E x925815 x9E24DE xA669E7 xB285AE xB5123B xCC0D93 xD7E3C1 xDCE378 xE315A3 xE4AA78 xF0E0A0 xF60A93 xFD6659 xFDD2CF } } }
@@ -3853,12 +3496,14 @@ dw_panel.34 = {
 		if = {
 			limit = {
 				NOT = { exists = c:SCA }
+				NOT = { exists = c:DEN }
 			}
 			create_country = {
-				tag = SCA
+				tag = DEN
 				province = p:x7F0BF0
 				on_created = {
 					save_scope_as = dw_spawned
+					change_tag = SCA
 					set_country_type = recognized
 					add_technology_researched = academia
 					add_technology_researched = admiralty
@@ -3936,22 +3581,9 @@ dw_panel.34 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ALAND = { add_claim = scope:dw_spawned }
-					s:STATE_EASTERN_NORWAY = { add_claim = scope:dw_spawned }
-					s:STATE_GOTALAND = { add_claim = scope:dw_spawned }
-					s:STATE_GOTLAND = { add_claim = scope:dw_spawned }
-					s:STATE_ICELAND = { add_claim = scope:dw_spawned }
-					s:STATE_JUTLAND = { add_claim = scope:dw_spawned }
-					s:STATE_NORRLAND = { add_claim = scope:dw_spawned }
-					s:STATE_NORTHERN_NORWAY = { add_claim = scope:dw_spawned }
-					s:STATE_OSTROBOTHNIA = { add_claim = scope:dw_spawned }
-					s:STATE_OULU = { add_claim = scope:dw_spawned }
-					s:STATE_SCANIA = { add_claim = scope:dw_spawned }
-					s:STATE_SCHLESWIG_HOLSTEIN = { add_claim = scope:dw_spawned }
-					s:STATE_SVEALAND = { add_claim = scope:dw_spawned }
-					s:STATE_UUSIMAA = { add_claim = scope:dw_spawned }
-					s:STATE_WESTERN_NORWAY = { add_claim = scope:dw_spawned }
-					s:STATE_ZEALAND = { add_claim = scope:dw_spawned }
+					add_primary_culture = cu:swedish
+					add_primary_culture = cu:norwegian
+					add_primary_culture = cu:icelandic
 					set_variable = dw_nation_sca_kalmar
 					s:STATE_ZEALAND = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0CAEA7 x9000E0 xC16C09 xED2792 } } }
 					s:STATE_JUTLAND = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0040DF x00BFDF x1F29B8 x2D2259 x770871 x8041E0 x83E6B1 x94468F x951AF2 xB0B469 xBA6413 xEBF079 } } }
@@ -4067,9 +3699,6 @@ dw_panel.35 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_RHONE = { add_claim = scope:dw_spawned }
-					s:STATE_SAVOY = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_SWITZERLAND = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_sav_lyon
 					s:STATE_SAVOY = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x56B04B x6B4BA4 xD000E0 xDDDD3B } } }
 					s:STATE_RHONE = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x1B4B66 x30C060 x3369C6 x71A804 x7516B6 x8E88DA xEF4060 } } }
@@ -4171,9 +3800,6 @@ dw_panel.36 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_RHONE = { add_claim = scope:dw_spawned }
-					s:STATE_SAVOY = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_SWITZERLAND = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_sav_romandy
 					s:STATE_WEST_SWITZERLAND = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { xA042B5 x117FE0 } } }
 				}
@@ -4271,10 +3897,6 @@ dw_panel.37 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_CORRIENTES = { add_claim = scope:dw_spawned }
-					s:STATE_PARANA = { add_claim = scope:dw_spawned }
-					s:STATE_RIO_GRANDE_DO_SUL = { add_claim = scope:dw_spawned }
-					s:STATE_SANTA_CATARINA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_pni_riograndense
 					s:STATE_RIO_GRANDE_DO_SUL = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x00E2C3 x036508 x0445FE x067BE3 x118F07 x161E6F x16C462 x1956D3 x19E79D x22956B x26F3A4 x38328C x38A72A x45B9DF x48F668 x4BBCCC x4EF206 x529B8E x52B247 x583BA0 x5F39AB x5F9728 x628161 x633FB2 x6E0564 x7600E6 x7678F5 x782568 x783434 x7DEC91 x7F701B x8953B5 x8A15FA x8E3579 x8F1635 x9A598B x9BDDA2 x9D8150 x9FE393 xA41E15 xA787A2 xA950E8 xB88B11 xBEAF68 xCC2135 xCD5D1E xCD9ECD xD3A197 xD8696A xD9D235 xE17D15 xE5C3BD xE69F64 xE761EB xE933B3 xED55D2 xF0F96F xF1B2D9 xFF2920 } } }
 				}
@@ -4372,10 +3994,6 @@ dw_panel.38 = {
 					add_modifier = { name = dw_frontier_charter }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_CORRIENTES = { add_claim = scope:dw_spawned }
-					s:STATE_PARANA = { add_claim = scope:dw_spawned }
-					s:STATE_RIO_GRANDE_DO_SUL = { add_claim = scope:dw_spawned }
-					s:STATE_SANTA_CATARINA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_ctr_juliana
 					s:STATE_SANTA_CATARINA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { xC550DC x8D6AA3 xDF5E13 x09803F x9937ED x9DE26B x3066EF x02483B x06999F x2DA91C xC7B370 x600573 xEDCD15 xA57238 } } }
 				}
@@ -4385,6 +4003,1114 @@ dw_panel.38 = {
 }
 
 dw_panel.39 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:ARG }
+				exists = c:GBR
+			}
+			create_country = {
+				tag = ARG
+				province = p:x365A5B
+				on_created = {
+					save_scope_as = dw_spawned
+					set_country_type = recognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = army_reserves
+					add_technology_researched = artillery
+					add_technology_researched = banking
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = cotton_gin
+					add_technology_researched = currency_standards
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = empiricism
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = lathe
+					add_technology_researched = law_enforcement
+					add_technology_researched = line_infantry
+					add_technology_researched = mandatory_service
+					add_technology_researched = manufacturies
+					add_technology_researched = mass_communication
+					add_technology_researched = medical_degrees
+					add_technology_researched = military_drill
+					add_technology_researched = napoleonic_warfare
+					add_technology_researched = navigation
+					add_technology_researched = paddle_steamer
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = romanticism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = stock_exchange
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					add_technology_researched = atmospheric_engine
+					add_technology_researched = central_archives
+					add_technology_researched = central_banking
+					add_technology_researched = corporate_charters
+					add_technology_researched = dialectics
+					add_technology_researched = egalitarianism
+					add_technology_researched = general_staff
+					add_technology_researched = intensive_agriculture
+					add_technology_researched = joint_stock_companies
+					add_technology_researched = labor_movement
+					add_technology_researched = mechanical_tools
+					add_technology_researched = percussion_cap
+					add_technology_researched = power_of_the_purse
+					add_technology_researched = railways
+					add_technology_researched = screw_frigate
+					activate_law = law_type:law_professional_army
+					activate_law = law_type:law_appointed_bureaucrats
+					activate_law = law_type:law_freedom_of_conscience
+					activate_law = law_type:law_cultural_exclusion
+					activate_law = law_type:law_autocracy
+					activate_law = law_type:law_laissez_faire
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_censorship
+					activate_law = law_type:law_colonial_administration
+					activate_law = law_type:law_national_guard
+					activate_law = law_type:law_tenant_farmers
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_dedicated_police
+					activate_law = law_type:law_slavery_banned
+					activate_law = law_type:law_land_based_taxation
+					activate_law = law_type:law_free_trade
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = medium
+					add_modifier = { name = dw_frontier_charter }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					set_variable = dw_nation_arg_river_plate
+					s:STATE_BUENOS_AIRES = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { xB42CFD xB0C090 xBE8BB1 x522FE7 x257F09 x9FC353 xD4A781 xD60BE9 x9BF036 x8D241F x273D46 x1BC602 x3724A0 x264684 xB04190 x693145 x672B93 xD51453 xD36F75 x76B3DE xAF5FC7 x43859F xDF0343 xCA746C } } }
+					s:STATE_URUGUAY = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x302DDA x490187 x4934E2 xA46ED2 xE69F06 x46C43D x4E1442 x65E74D xE25670 x104529 x3D3A57 xEE9484 x7764E0 x466506 x3F05CB xA7EB2E xCB8D8C x449F06 x754BF8 x3588C8 x139DC8 xD8A185 xD5325F x49D0F9 xFEBAD0 xD45E0C xD8A44F x3EA75C } } }
+					c:GBR = { create_diplomatic_pact = { country = scope:dw_spawned type = colony } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.40 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:ECU }
+				exists = c:SPA
+			}
+			create_country = {
+				tag = ECU
+				province = p:x92111D
+				on_created = {
+					save_scope_as = dw_spawned
+					set_country_type = recognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = army_reserves
+					add_technology_researched = artillery
+					add_technology_researched = banking
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = cotton_gin
+					add_technology_researched = currency_standards
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = empiricism
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = lathe
+					add_technology_researched = law_enforcement
+					add_technology_researched = line_infantry
+					add_technology_researched = mandatory_service
+					add_technology_researched = manufacturies
+					add_technology_researched = mass_communication
+					add_technology_researched = medical_degrees
+					add_technology_researched = military_drill
+					add_technology_researched = napoleonic_warfare
+					add_technology_researched = navigation
+					add_technology_researched = paddle_steamer
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = romanticism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = stock_exchange
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					add_technology_researched = atmospheric_engine
+					add_technology_researched = central_archives
+					add_technology_researched = central_banking
+					add_technology_researched = corporate_charters
+					add_technology_researched = dialectics
+					add_technology_researched = egalitarianism
+					add_technology_researched = general_staff
+					add_technology_researched = intensive_agriculture
+					add_technology_researched = joint_stock_companies
+					add_technology_researched = labor_movement
+					add_technology_researched = mechanical_tools
+					add_technology_researched = percussion_cap
+					add_technology_researched = power_of_the_purse
+					add_technology_researched = railways
+					add_technology_researched = screw_frigate
+					activate_law = law_type:law_peasant_levies
+					activate_law = law_type:law_appointed_bureaucrats
+					activate_law = law_type:law_state_religion
+					activate_law = law_type:law_racial_segregation
+					activate_law = law_type:law_autocracy
+					activate_law = law_type:law_agrarianism
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_censorship
+					activate_law = law_type:law_colonial_administration
+					activate_law = law_type:law_no_home_affairs
+					activate_law = law_type:law_serfdom
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_local_police
+					activate_law = law_type:law_legacy_slavery
+					activate_law = law_type:law_per_capita_based_taxation
+					activate_law = law_type:law_mercantilism
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = medium
+					add_modifier = { name = dw_frontier_charter }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					set_variable = dw_nation_ecu_quito
+					s:STATE_ECUADOR = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0582C9 x071415 x08149E x10BCFE x15959C x1A243F x1B533D x248C22 x29EE91 x2F44A7 x3C5C5E x4000D0 x459CD5 x464276 x55DF94 x5A704F x60C210 x697D35 x6D9C0C x6ECA62 x71A577 x755FE4 x7DCF6B x7EC991 x8D6B95 x98A7D9 x9C2C85 xAAA314 xB37B33 xB8908A xBC2EA9 xBCA8C3 xC00050 xC08050 xC48C3C xC734B8 xC8F0FB xC962DE xCC826C xDAEE9F xE3A387 xE873F1 xE9C0F3 xEB4AA0 xF36B5E xF5B8CC xFD39FD xFF2114 } } }
+					s:STATE_PASTAZA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0080D0 x01CA2C x096D46 x0EA863 x248E5D x2521E8 x272E8C x27EF71 x299588 x3799DE x38C3BD x3C0D20 x3DBF3C x3E32E2 x411597 x439628 x4F0E85 x51F069 x598DEB x60DC96 x63ED6E x6675F2 x667AE7 x6B096B x6B0A5B x6D7047 x6DCE38 x737C7E x7AC512 x7E3539 x7FE0D2 x804050 x8080D0 x877BF7 x8A1A0D x8C41E2 x8CD643 x8FE675 x9110AC x917883 x97F39F x9B0B43 x9EAA88 x9FEB80 xA28606 xA29A00 xA54AD4 xA5ACFD xB16F01 xB47529 xB7C18D xC5B9B8 xC778AE xCF5C7B xD0BAEC xD0D212 xD18F33 xD21383 xD37CBF xD61646 xDCA8CF xDF9283 xE043D2 xE05359 xE85DC6 xEB5ADD xF2735E xF479D2 xF73F96 xF86ADF xFB499C xFD054C xFD33D9 } } }
+					s:STATE_CAUCA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0000D0 x008050 x04F7D1 x488A71 x53873F x5437B1 x5575E4 x69559D x6E5F7F x70B453 x8000D0 x808050 x824FE7 xA03713 xB81135 xB98FDD xCCF8B8 xDFB23F xF294CC } } }
+					c:SPA = { create_diplomatic_pact = { country = scope:dw_spawned type = colony } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.41 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:URU }
+				exists = c:BRZ
+			}
+			create_country = {
+				tag = URU
+				province = p:x302DDA
+				on_created = {
+					save_scope_as = dw_spawned
+					set_country_type = recognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = army_reserves
+					add_technology_researched = artillery
+					add_technology_researched = banking
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = cotton_gin
+					add_technology_researched = currency_standards
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = empiricism
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = lathe
+					add_technology_researched = law_enforcement
+					add_technology_researched = line_infantry
+					add_technology_researched = mandatory_service
+					add_technology_researched = manufacturies
+					add_technology_researched = mass_communication
+					add_technology_researched = medical_degrees
+					add_technology_researched = military_drill
+					add_technology_researched = napoleonic_warfare
+					add_technology_researched = navigation
+					add_technology_researched = paddle_steamer
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = romanticism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = stock_exchange
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					add_technology_researched = atmospheric_engine
+					add_technology_researched = central_archives
+					add_technology_researched = central_banking
+					add_technology_researched = corporate_charters
+					add_technology_researched = dialectics
+					add_technology_researched = egalitarianism
+					add_technology_researched = general_staff
+					add_technology_researched = intensive_agriculture
+					add_technology_researched = joint_stock_companies
+					add_technology_researched = labor_movement
+					add_technology_researched = mechanical_tools
+					add_technology_researched = percussion_cap
+					add_technology_researched = power_of_the_purse
+					add_technology_researched = railways
+					add_technology_researched = screw_frigate
+					activate_law = law_type:law_peasant_levies
+					activate_law = law_type:law_appointed_bureaucrats
+					activate_law = law_type:law_state_religion
+					activate_law = law_type:law_racial_segregation
+					activate_law = law_type:law_autocracy
+					activate_law = law_type:law_agrarianism
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_censorship
+					activate_law = law_type:law_monarchy
+					activate_law = law_type:law_no_home_affairs
+					activate_law = law_type:law_serfdom
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_local_police
+					activate_law = law_type:law_legacy_slavery
+					activate_law = law_type:law_per_capita_based_taxation
+					activate_law = law_type:law_mercantilism
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = medium
+					add_modifier = { name = dw_frontier_charter }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					set_variable = dw_nation_uru_cisplatina
+					s:STATE_URUGUAY = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x02C6DE x061EE6 x08CCA6 x104529 x139DC8 x3588C8 x3AF263 x3D3A57 x3EA75C x3F05CB x449F06 x44A7CD x466506 x46C43D x490187 x4934E2 x49D0F9 x4E1442 x65E74D x754BF8 x7764E0 x7AADBF x8136C4 x9C6453 xA282BC xA46ED2 xA7EB2E xABC305 xC2A28B xC53004 xC707C7 xCB8D8C xD45E0C xD5325F xD8A185 xD8A44F xDD1206 xE25670 xE2BE85 xE2D434 xE69F06 xEE9484 xFEBAD0 } } }
+					c:BRZ = { create_diplomatic_pact = { country = scope:dw_spawned type = puppet } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.42 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:URU }
+				exists = c:SPA
+			}
+			create_country = {
+				tag = URU
+				province = p:x302DDA
+				on_created = {
+					save_scope_as = dw_spawned
+					set_country_type = recognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = army_reserves
+					add_technology_researched = artillery
+					add_technology_researched = banking
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = cotton_gin
+					add_technology_researched = currency_standards
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = empiricism
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = lathe
+					add_technology_researched = law_enforcement
+					add_technology_researched = line_infantry
+					add_technology_researched = mandatory_service
+					add_technology_researched = manufacturies
+					add_technology_researched = mass_communication
+					add_technology_researched = medical_degrees
+					add_technology_researched = military_drill
+					add_technology_researched = napoleonic_warfare
+					add_technology_researched = navigation
+					add_technology_researched = paddle_steamer
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = romanticism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = stock_exchange
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					add_technology_researched = atmospheric_engine
+					add_technology_researched = central_archives
+					add_technology_researched = central_banking
+					add_technology_researched = corporate_charters
+					add_technology_researched = dialectics
+					add_technology_researched = egalitarianism
+					add_technology_researched = general_staff
+					add_technology_researched = intensive_agriculture
+					add_technology_researched = joint_stock_companies
+					add_technology_researched = labor_movement
+					add_technology_researched = mechanical_tools
+					add_technology_researched = percussion_cap
+					add_technology_researched = power_of_the_purse
+					add_technology_researched = railways
+					add_technology_researched = screw_frigate
+					activate_law = law_type:law_peasant_levies
+					activate_law = law_type:law_appointed_bureaucrats
+					activate_law = law_type:law_state_religion
+					activate_law = law_type:law_racial_segregation
+					activate_law = law_type:law_autocracy
+					activate_law = law_type:law_agrarianism
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_censorship
+					activate_law = law_type:law_colonial_administration
+					activate_law = law_type:law_no_home_affairs
+					activate_law = law_type:law_serfdom
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_local_police
+					activate_law = law_type:law_legacy_slavery
+					activate_law = law_type:law_per_capita_based_taxation
+					activate_law = law_type:law_mercantilism
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = medium
+					add_modifier = { name = dw_frontier_charter }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					set_variable = dw_nation_uru_banda_oriental
+					s:STATE_URUGUAY = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x02C6DE x061EE6 x08CCA6 x104529 x139DC8 x3588C8 x3AF263 x3D3A57 x3EA75C x3F05CB x449F06 x44A7CD x466506 x46C43D x490187 x4934E2 x49D0F9 x4E1442 x65E74D x754BF8 x7764E0 x7AADBF x8136C4 x9C6453 xA282BC xA46ED2 xA7EB2E xABC305 xC2A28B xC53004 xC707C7 xCB8D8C xD45E0C xD5325F xD8A185 xD8A44F xDD1206 xE25670 xE2BE85 xE2D434 xE69F06 xEE9484 xFEBAD0 } } }
+					s:STATE_RIO_GRANDE_DO_SUL = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x38A72A x7678F5 x5F39AB x161E6F x16C462 x782568 x7F701B } } }
+					c:SPA = { create_diplomatic_pact = { country = scope:dw_spawned type = colony } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.43 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:BOL }
+				exists = c:SPA
+			}
+			create_country = {
+				tag = BOL
+				province = p:xDE2B7D
+				on_created = {
+					save_scope_as = dw_spawned
+					set_country_type = recognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = army_reserves
+					add_technology_researched = artillery
+					add_technology_researched = banking
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = cotton_gin
+					add_technology_researched = currency_standards
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = empiricism
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = lathe
+					add_technology_researched = law_enforcement
+					add_technology_researched = line_infantry
+					add_technology_researched = mandatory_service
+					add_technology_researched = manufacturies
+					add_technology_researched = mass_communication
+					add_technology_researched = medical_degrees
+					add_technology_researched = military_drill
+					add_technology_researched = napoleonic_warfare
+					add_technology_researched = navigation
+					add_technology_researched = paddle_steamer
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = romanticism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = stock_exchange
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					add_technology_researched = atmospheric_engine
+					add_technology_researched = central_archives
+					add_technology_researched = central_banking
+					add_technology_researched = corporate_charters
+					add_technology_researched = dialectics
+					add_technology_researched = egalitarianism
+					add_technology_researched = general_staff
+					add_technology_researched = intensive_agriculture
+					add_technology_researched = joint_stock_companies
+					add_technology_researched = labor_movement
+					add_technology_researched = mechanical_tools
+					add_technology_researched = percussion_cap
+					add_technology_researched = power_of_the_purse
+					add_technology_researched = railways
+					add_technology_researched = screw_frigate
+					activate_law = law_type:law_peasant_levies
+					activate_law = law_type:law_appointed_bureaucrats
+					activate_law = law_type:law_state_religion
+					activate_law = law_type:law_racial_segregation
+					activate_law = law_type:law_autocracy
+					activate_law = law_type:law_agrarianism
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_censorship
+					activate_law = law_type:law_colonial_administration
+					activate_law = law_type:law_no_home_affairs
+					activate_law = law_type:law_serfdom
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_local_police
+					activate_law = law_type:law_legacy_slavery
+					activate_law = law_type:law_per_capita_based_taxation
+					activate_law = law_type:law_mercantilism
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = medium
+					add_modifier = { name = dw_frontier_charter }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					set_variable = dw_nation_bol_charcas
+					s:STATE_AMAZONAS = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x14EE0B x2A5962 x2B8C6E x2F15DF x2F69F7 x36E83E x3FA0FB x40C090 x4315D5 x47D820 x5C39FF x645927 x6A1760 x6C2ED1 x817AFB x8BD00A xABA7B1 xC886E3 xE2B0B7 xE5EF82 xE8D3C3 xF3946E xF47364 xF7FD32 xF97E89 xFC29D0 xFCD456 x2404C7 x2AF127 x4751E8 x4C2A62 x6809E1 x7CD52C x83B1BA x8A5A62 x8F231D x9AE5DE xA88EBF xB29291 xB43B72 xBC7468 xCF9E9F xE8E12A xEC140B xF192D6 xFC221C } } }
+					s:STATE_ACRE = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x06E343 x0BEC9D x20BB6B x449875 x5434FE x562DA4 x7949EB x897E6F xA296AF xB7152C xC4B4CD xD45C4D xDDB34E xF77646 xFD1ADF xFF2E3D x174A88 x2C1E28 x41C0D0 x46F090 x5720BB x5C413B x93D464 x9A5667 xAB73D1 xF23C51 xF605CB xFA73DA xFDB1E8 } } }
+					s:STATE_MATO_GROSSO = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { xB78A12 x68945C xA6F2B7 x3DE3B3 x3B9107 } } }
+					s:STATE_JUJUY = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x02AD51 x0643B5 x0D83A7 x15263F x155297 x2040F0 x239211 x245987 x2D4E45 x2F5C46 x35DA48 x369CE3 x3DEF82 x402B62 x40F4EB x45BE94 x463063 x4C03D0 x829F7D x8D1ED0 x90F196 x98DD14 xA94375 xAB88AD xB01D65 xC3F7F6 xC9249D xCA4A31 xD2B642 xDF0030 xDF80F0 xE6ADAE x204070 x2080F0 x256EF2 x5CCB77 x5F3E39 x702282 x8C37BE x92E924 xA3EF4A xAB66CC xC0183E xC11533 xE6D25C xEAB107 } } }
+					s:STATE_SANTA_CRUZ = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0661EB x09E90D x109FC9 x1193B7 x15042F x16B43C x250074 x2B9564 x2BBF68 x2D510D x2DAAD1 x2F94D3 x3773C8 x3778CC x39CC32 x3F6940 x3FE30B x415E16 x416E95 x432105 x496AE7 x4A7B7B x4C2019 x4D08EA x5356CA x54427F x55B384 x58FBC7 x5A913F x5B0D34 x5E03A7 x5FF188 x6000F0 x6080F0 x624F3D x64A540 x68E287 x691486 x6A5C0E x6CF6C6 x6E0801 x6E61DE x6FC251 x7015DC x714C4D x76E7BA x7CB313 x7FD195 x81F86A x844B67 x84B7A4 x85CF67 x89686F x8E3218 x965499 x98DAA7 x9FEE87 xA04706 xA71790 xA801A4 xA8591E xA85D14 xAD23DA xAF5843 xAFDC1F xB5A755 xB6774C xBD5D04 xC2D2CF xC82DAF xC855AA xC8F896 xC96050 xCDAB17 xDF8070 xDF80B0 xE1E5C8 xE52AD9 xE56E10 xE715DC xEAC53B xEC9913 xEE8908 xF0ACDA xF7F93C xFD351A xDF00F0 x3B871C x15D9B2 x1FD39C x9319AA x28C317 xD60DF3 xF32BA0 xAB85CC xD719A6 } } }
+					s:STATE_LA_PAZ = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x045D66 x07D111 x0AAAAC x0CD27A x0D584B x11DE6C x12108F x131739 x1F3664 x22BE37 x23D4CF x253E79 x2815D0 x2CBF49 x4040D0 x42895F x451DFA x46BCB9 x4721A4 x4758AE x49B3A4 x4B6AB8 x4F58C9 x4F8420 x542F50 x57125B x59B309 x627358 x677249 x678125 x6B8F1E x725B6B x72B0FA x735E45 x7B95EA x84F56A x88E8DC x8FE404 x9084FB x913574 x931FDA x959B26 x95A83A x969B22 x9E207E xA00788 xA04030 xA0C0F0 xA2A5FA xB127BC xB19B32 xB4F357 xB94EE4 xBF0E01 xC0524B xC29D17 xC4AA63 xC8FBC2 xCECD40 xCF0442 xD08CB2 xD6FCA4 xDBFFFF xDEA235 xDEDC30 xDFF14D xE00010 xE1BCCE xE26287 xE527E3 xE74282 xEB3580 xED0E96 xF1BD3D xF3EEF0 xF4D455 xF940B8 xFBAC56 x0A51AC x1A8BA1 x20F378 x2410B7 x32FA5C x49B0BF x4C4D63 x7B4D37 xB5966F xF79A14 } } }
+					s:STATE_POTOSI = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x540F3D x82F7D6 xCEB68F x47733E x0AD269 xF2F873 x5AD6BE x77DD69 x32B79C x0D59CE x9AB55F xA08070 xA78878 x50379F x6955EB x270774 xEF3699 xF0A4ED xF6C024 xA040B0 x42886B x41FA9C x7E2F00 x0900B4 x0B0C75 x7D78F0 x4E93E5 x48CD30 xEE24B4 x97595D x7084E0 } } }
+					s:STATE_ANTOFAGASTA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x291C71 xEE0067 x7984DF x8BA717 xF5E20E x20E574 x40D35C x2000F0 xCC472E x8F918A xF39FDA x8238EF x82A274 xCAECEF x3FDC05 x1B2EC2 x6B33D0 x208070 x2DF128 xE96CF4 x4DCF72 xDE43F7 xCE7F3B x71C02C x694D06 } } }
+					s:STATE_TUCUMAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x040A5A x09084A x0DE4E6 x1000D0 x10EE5A x11B8D6 x140D33 x146973 x198016 x19EBD4 x1C5911 x1DAB0D x21CD86 x23D433 x273A8F x274804 x2D3184 x308010 x31DC15 x33099A x34BCCC x3FE375 x41A9D6 x4281BB x471BB2 x4EF694 x513BBF x59952D x5EE1DE x69CE0A x6AF7F3 x7011E9 x751CEB x75F2DC x7D1FA4 x832F57 x8654E1 x88069E x8B1824 x940333 x96A5C9 x97CC8F x9C6E7D xA056EB xA6E3FF xA9393F xAABE4B xAC403E xAF104E xB00010 xB08010 xC00241 xCCD312 xCD1304 xCD566B xD0C050 xD0C0D0 xD176EE xDE7D37 xE44569 xE6D8DB xED426E xEE928C xEFB9CB xF6FCCF xF72706 xF9A9CB xFC58D2 xFEE485 } } }
+					c:SPA = { create_diplomatic_pact = { country = scope:dw_spawned type = colony } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.44 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:BOL }
+				exists = c:PEU
+			}
+			create_country = {
+				tag = BOL
+				province = p:xDE2B7D
+				on_created = {
+					save_scope_as = dw_spawned
+					set_country_type = recognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = army_reserves
+					add_technology_researched = artillery
+					add_technology_researched = banking
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = cotton_gin
+					add_technology_researched = currency_standards
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = empiricism
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = lathe
+					add_technology_researched = law_enforcement
+					add_technology_researched = line_infantry
+					add_technology_researched = mandatory_service
+					add_technology_researched = manufacturies
+					add_technology_researched = mass_communication
+					add_technology_researched = medical_degrees
+					add_technology_researched = military_drill
+					add_technology_researched = napoleonic_warfare
+					add_technology_researched = navigation
+					add_technology_researched = paddle_steamer
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = romanticism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = stock_exchange
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					add_technology_researched = atmospheric_engine
+					add_technology_researched = central_archives
+					add_technology_researched = central_banking
+					add_technology_researched = corporate_charters
+					add_technology_researched = dialectics
+					add_technology_researched = egalitarianism
+					add_technology_researched = general_staff
+					add_technology_researched = intensive_agriculture
+					add_technology_researched = joint_stock_companies
+					add_technology_researched = labor_movement
+					add_technology_researched = mechanical_tools
+					add_technology_researched = percussion_cap
+					add_technology_researched = power_of_the_purse
+					add_technology_researched = railways
+					add_technology_researched = screw_frigate
+					activate_law = law_type:law_peasant_levies
+					activate_law = law_type:law_appointed_bureaucrats
+					activate_law = law_type:law_state_religion
+					activate_law = law_type:law_racial_segregation
+					activate_law = law_type:law_autocracy
+					activate_law = law_type:law_agrarianism
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_censorship
+					activate_law = law_type:law_colonial_administration
+					activate_law = law_type:law_no_home_affairs
+					activate_law = law_type:law_serfdom
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_local_police
+					activate_law = law_type:law_legacy_slavery
+					activate_law = law_type:law_per_capita_based_taxation
+					activate_law = law_type:law_mercantilism
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = medium
+					add_modifier = { name = dw_frontier_charter }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					set_variable = dw_nation_bol_upper_peru
+					s:STATE_AMAZONAS = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x14EE0B x2A5962 x2B8C6E x2F15DF x2F69F7 x36E83E x3FA0FB x40C090 x4315D5 x47D820 x5C39FF x645927 x6A1760 x6C2ED1 x817AFB x8BD00A xABA7B1 xC886E3 xE2B0B7 xE5EF82 xE8D3C3 xF3946E xF47364 xF7FD32 xF97E89 xFC29D0 xFCD456 x2404C7 x2AF127 x4751E8 x4C2A62 x6809E1 x7CD52C x83B1BA x8A5A62 x8F231D x9AE5DE xA88EBF xB29291 xB43B72 xBC7468 xCF9E9F xE8E12A xEC140B xF192D6 xFC221C } } }
+					s:STATE_ACRE = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x06E343 x0BEC9D x20BB6B x449875 x5434FE x562DA4 x7949EB x897E6F xA296AF xB7152C xC4B4CD xD45C4D xDDB34E xF77646 xFD1ADF xFF2E3D x174A88 x2C1E28 x41C0D0 x46F090 x5720BB x5C413B x93D464 x9A5667 xAB73D1 xF23C51 xF605CB xFA73DA xFDB1E8 } } }
+					s:STATE_MATO_GROSSO = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { xB78A12 x68945C xA6F2B7 x3DE3B3 x3B9107 } } }
+					s:STATE_JUJUY = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x02AD51 x0643B5 x0D83A7 x15263F x155297 x2040F0 x239211 x245987 x2D4E45 x2F5C46 x35DA48 x369CE3 x3DEF82 x402B62 x40F4EB x45BE94 x463063 x4C03D0 x829F7D x8D1ED0 x90F196 x98DD14 xA94375 xAB88AD xB01D65 xC3F7F6 xC9249D xCA4A31 xD2B642 xDF0030 xDF80F0 xE6ADAE } } }
+					s:STATE_SANTA_CRUZ = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0661EB x09E90D x109FC9 x1193B7 x15042F x16B43C x250074 x2B9564 x2BBF68 x2D510D x2DAAD1 x2F94D3 x3773C8 x3778CC x39CC32 x3F6940 x3FE30B x415E16 x416E95 x432105 x496AE7 x4A7B7B x4C2019 x4D08EA x5356CA x54427F x55B384 x58FBC7 x5A913F x5B0D34 x5E03A7 x5FF188 x6000F0 x6080F0 x624F3D x64A540 x68E287 x691486 x6A5C0E x6CF6C6 x6E0801 x6E61DE x6FC251 x7015DC x714C4D x76E7BA x7CB313 x7FD195 x81F86A x844B67 x84B7A4 x85CF67 x89686F x8E3218 x965499 x98DAA7 x9FEE87 xA04706 xA71790 xA801A4 xA8591E xA85D14 xAD23DA xAF5843 xAFDC1F xB5A755 xB6774C xBD5D04 xC2D2CF xC82DAF xC855AA xC8F896 xC96050 xCDAB17 xDF8070 xDF80B0 xE1E5C8 xE52AD9 xE56E10 xE715DC xEAC53B xEC9913 xEE8908 xF0ACDA xF7F93C xFD351A xDF00F0 x3B871C x15D9B2 x1FD39C x9319AA x28C317 xD60DF3 xF32BA0 xAB85CC xD719A6 } } }
+					s:STATE_LA_PAZ = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x045D66 x07D111 x0AAAAC x0CD27A x0D584B x11DE6C x12108F x131739 x1F3664 x22BE37 x23D4CF x253E79 x2815D0 x2CBF49 x4040D0 x42895F x451DFA x46BCB9 x4721A4 x4758AE x49B3A4 x4B6AB8 x4F58C9 x4F8420 x542F50 x57125B x59B309 x627358 x677249 x678125 x6B8F1E x725B6B x72B0FA x735E45 x7B95EA x84F56A x88E8DC x8FE404 x9084FB x913574 x931FDA x959B26 x95A83A x969B22 x9E207E xA00788 xA04030 xA0C0F0 xA2A5FA xB127BC xB19B32 xB4F357 xB94EE4 xBF0E01 xC0524B xC29D17 xC4AA63 xC8FBC2 xCECD40 xCF0442 xD08CB2 xD6FCA4 xDBFFFF xDEA235 xDEDC30 xDFF14D xE00010 xE1BCCE xE26287 xE527E3 xE74282 xEB3580 xED0E96 xF1BD3D xF3EEF0 xF4D455 xF940B8 xFBAC56 x0A51AC x1A8BA1 x20F378 x2410B7 x32FA5C x49B0BF x4C4D63 x7B4D37 xB5966F xF79A14 } } }
+					s:STATE_POTOSI = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x540F3D x82F7D6 xCEB68F x47733E x0AD269 xF2F873 x5AD6BE x77DD69 x32B79C x0D59CE x9AB55F xA08070 xA78878 x50379F x6955EB x270774 xEF3699 xF0A4ED xF6C024 xA040B0 x42886B x41FA9C x7E2F00 x0900B4 x0B0C75 x7D78F0 x4E93E5 x48CD30 xEE24B4 x97595D x7084E0 } } }
+					s:STATE_ANTOFAGASTA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x291C71 xEE0067 x7984DF x8BA717 xF5E20E x20E574 x40D35C x2000F0 xCC472E x8F918A xF39FDA x8238EF x82A274 xCAECEF x3FDC05 x1B2EC2 x6B33D0 x208070 x2DF128 xE96CF4 x4DCF72 xDE43F7 xCE7F3B x71C02C x694D06 } } }
+					c:PEU = { create_diplomatic_pact = { country = scope:dw_spawned type = colony } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.45 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:VNZ }
+				exists = c:AUS
+			}
+			create_country = {
+				tag = VNZ
+				province = p:xEA1264
+				on_created = {
+					save_scope_as = dw_spawned
+					set_country_type = recognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = army_reserves
+					add_technology_researched = artillery
+					add_technology_researched = banking
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = cotton_gin
+					add_technology_researched = currency_standards
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = empiricism
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = lathe
+					add_technology_researched = law_enforcement
+					add_technology_researched = line_infantry
+					add_technology_researched = mandatory_service
+					add_technology_researched = manufacturies
+					add_technology_researched = mass_communication
+					add_technology_researched = medical_degrees
+					add_technology_researched = military_drill
+					add_technology_researched = napoleonic_warfare
+					add_technology_researched = navigation
+					add_technology_researched = paddle_steamer
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = romanticism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = stock_exchange
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					add_technology_researched = atmospheric_engine
+					add_technology_researched = central_archives
+					add_technology_researched = central_banking
+					add_technology_researched = corporate_charters
+					add_technology_researched = dialectics
+					add_technology_researched = egalitarianism
+					add_technology_researched = general_staff
+					add_technology_researched = intensive_agriculture
+					add_technology_researched = joint_stock_companies
+					add_technology_researched = labor_movement
+					add_technology_researched = mechanical_tools
+					add_technology_researched = percussion_cap
+					add_technology_researched = power_of_the_purse
+					add_technology_researched = railways
+					add_technology_researched = screw_frigate
+					activate_law = law_type:law_peasant_levies
+					activate_law = law_type:law_appointed_bureaucrats
+					activate_law = law_type:law_state_religion
+					activate_law = law_type:law_racial_segregation
+					activate_law = law_type:law_autocracy
+					activate_law = law_type:law_interventionism
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_censorship
+					activate_law = law_type:law_colonial_administration
+					activate_law = law_type:law_no_home_affairs
+					activate_law = law_type:law_serfdom
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_local_police
+					activate_law = law_type:law_slave_trade
+					activate_law = law_type:law_per_capita_based_taxation
+					activate_law = law_type:law_mercantilism
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = medium
+					add_modifier = { name = dw_frontier_charter }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					set_variable = dw_nation_vnz_klein_venedig
+					s:STATE_ZULIA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0B05AC x0CDC94 x0DB8C7 x112339 x251032 x2F2B52 x3B3F04 x507041 x5847DC x695B1C x703080 x73C5F1 x75D6A1 x89104B x91A5A3 x922DCE x9EB190 xAF5192 xD92C8F xDBDB3C xEF3001 xF0B001 } } }
+					s:STATE_MIRANDA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x01BFD0 x022930 x08C971 x099669 x0D53B4 x10DF4E x11AC63 x18DFEA x1D5141 x24CD7D x265803 x2EEF96 x316874 x371070 x3E7DF4 x41D147 x48FFFF x4A0CB0 x4A49B3 x4B48A8 x4BFF4F x52E445 x5A88D4 x66F9D3 x6AD5E2 x6DA0B1 x777B24 x8040D0 x838543 x8BB742 x9204DB x9A2756 x9D84F7 xA3020D xAD68CA xAD84B8 xAED0EC xB0F080 xB80E5A xC04011 xC040D0 xC8A4B8 xD2B4D5 xD4656D xDE1F39 xED7983 xF085F7 xF64230 xFE9918 } } }
+					c:AUS = { create_diplomatic_pact = { country = scope:dw_spawned type = chartered_company } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.46 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:ALK }
+			}
+			create_country = {
+				tag = ALK
+				province = p:xD82BF2
+				on_created = {
+					save_scope_as = dw_spawned
+					set_country_type = recognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = army_reserves
+					add_technology_researched = artillery
+					add_technology_researched = banking
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = cotton_gin
+					add_technology_researched = currency_standards
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = empiricism
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = lathe
+					add_technology_researched = law_enforcement
+					add_technology_researched = line_infantry
+					add_technology_researched = mandatory_service
+					add_technology_researched = manufacturies
+					add_technology_researched = mass_communication
+					add_technology_researched = medical_degrees
+					add_technology_researched = military_drill
+					add_technology_researched = napoleonic_warfare
+					add_technology_researched = navigation
+					add_technology_researched = paddle_steamer
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = romanticism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = stock_exchange
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					add_technology_researched = atmospheric_engine
+					add_technology_researched = central_archives
+					add_technology_researched = central_banking
+					add_technology_researched = corporate_charters
+					add_technology_researched = dialectics
+					add_technology_researched = egalitarianism
+					add_technology_researched = general_staff
+					add_technology_researched = intensive_agriculture
+					add_technology_researched = joint_stock_companies
+					add_technology_researched = labor_movement
+					add_technology_researched = mechanical_tools
+					add_technology_researched = percussion_cap
+					add_technology_researched = power_of_the_purse
+					add_technology_researched = railways
+					add_technology_researched = screw_frigate
+					activate_law = law_type:law_professional_army
+					activate_law = law_type:law_appointed_bureaucrats
+					activate_law = law_type:law_state_religion
+					activate_law = law_type:law_national_supremacy
+					activate_law = law_type:law_landed_voting
+					activate_law = law_type:law_laissez_faire
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_censorship
+					activate_law = law_type:law_presidential_republic
+					activate_law = law_type:law_national_guard
+					activate_law = law_type:law_tenant_farmers
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_dedicated_police
+					activate_law = law_type:law_slavery_banned
+					activate_law = law_type:law_land_based_taxation
+					activate_law = law_type:law_protectionism
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = medium
+					add_modifier = { name = dw_frontier_charter }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					set_variable = dw_nation_alk_alyaska
+					s:STATE_ALASKA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0017A3 x01014E x014D28 x021948 x02B436 x02D229 x03C148 x0481C2 x050A36 x051CA7 x052092 x055B65 x05AA2F x05DAFE x062126 x064764 x07688A x079E6F x07BEB5 x07C641 x07CE0C x08D187 x0938B7 x093B34 x0948A5 x0975BC x098E2F x09D5DB x0A1FF9 x0A94C6 x0AAB61 x0AEDE7 x0AF925 x0B215E x0B8E9E x0BDD2C x0C1683 x0C2257 x0C2EAC x0C6194 x0C8377 x0C947B x0CD360 x0CFB30 x0D0BF4 x0DD63D x0EFBA2 x0EFCC4 x0F51A3 x0FA728 x1084B8 x109112 x10FB9E x118711 x11966B x125F4D x12848D x12A4C3 x12B6BA x12DF58 x134775 x135EA4 x136CAC x13A14F x145948 x147817 x14BE37 x150B2F x15B407 x15E299 x1608A2 x164737 x16BF3F x1711CF x17211C x175438 x176098 x177B79 x1780AF x18375A x187903 x191D87 x192984 x193407 x196F16 x19A941 x19E72F x1A3FD2 x1AADF8 x1ACBF6 x1AF72A x1B00F0 x1B7C13 x1B8BE4 x1B967E x1BB4AE x1C1D5C x1C913E x1D760A x1DA1F0 x1DBFB3 x1DCB1D x1E26E1 x1E6BCF x1EA9EC x1F1596 x1F2AB3 x1F2BC9 x1F3AE9 x1F8C10 x1F91CD x1F9404 x1FC5DB x1FD8CA x1FF2FE x1FF6F0 x20427C x20542B x206858 x2094F9 x209FA6 x20C17A x20CCD9 x2118D9 x2137C4 x214628 x21F1E2 x220552 x22103F x221290 x2246A1 x2251C7 x226493 x22FF97 x2320E4 x234E0D x239E2F x23D48A x23DD75 x242DE2 x24370A x2457C5 x24BE2A x253000 x253F33 x253FF9 x257BAE x25A09F x264B7A x26FFD5 x27049B x278079 x2833EA x283D3D x288902 x28B754 x28EC03 x28EC12 x2919A0 x29F3A6 x2A1C97 x2A245E x2A88BE x2A9054 x2AD37E x2B301E x2B83B7 x2BA484 x2BABD1 x2BB077 x2BBEDD x2BE1B4 x2BEA43 x2C09FA x2C4A4D x2C67FE x2C6A78 x2CEF6D x2CF213 x2D9E6C x2E34E5 x2E8502 x2ECA46 x2EF781 x2F56C5 x2FA59B x2FAD9F x2FD897 x2FDB96 x3050C5 x305FA1 x3080F3 x30B851 x30BF2A x313EB4 x31711B x31861A x32050F x32B588 x33369E x333DD5 x335E8E x3383E0 x338931 x339B2C x33B2D7 x33E102 x33F024 x3489FE x34B2EB x34BBBD x360420 x363D7D x365308 x3670BC x36D556 x37A238 x37C789 x37E27D x37EB3F x38170E x3828AD x38D5C7 x39275A x3927CD x392CBF x39FF7E x3A610F x3A766F x3A820B x3ACB3B x3B07FC x3B2981 x3BD86A x3BFC39 x3C10FA x3C131F x3C4807 x3C7542 x3C9B4E x3DB4D7 x3DC76F x3DCE92 x3DD5D3 x3DEC00 x3E24C2 x3E347B x3F01EE x3F3355 x3F4B9B x3F5233 x3F537F x3F7A53 x3F8861 x3FF213 x405DCA x40B2DE x40F546 x41185D x4125BE x4156EE x4178F3 x41A3C7 x41C4B1 x426CC6 x428625 x4303A0 x43162E x431843 x43525A x4352E8 x43BD4A x441080 x4439B6 x445E37 x449E10 x44ACBD x458462 x45A8BD x45AD0B x4611B7 x461F1E x46B363 x46C024 x47DAB9 x480772 x482346 x483E8A x4882E2 x4892C6 x489832 x48B422 x490E95 x491F76 x49B6A7 x49F08A x4A5AAC x4AA500 x4ACA7D x4B0B65 x4B17DB x4B6A2E x4B965D x4B9FCF x4BD9C0 x4BF073 x4C153A x4C6183 x4C7F1B x4CD34B x4D40FB x4D61C5 x4DD511 x4DDB14 x4E223C x4E2DE8 x4F5E4C x4FDC2B x500225 x503546 x5064B0 x50B90A x50E9C9 x50F6C0 x514DDC x51626E x5252F1 x525437 x52646B x52B770 x52D2F1 x52DE28 x52F647 x530023 x53399C x53460F x53D559 x53DDFF x53ECD7 x543A2C x54420B x5493CE x54CCD1 x556A9C x559FE2 x55B895 x55BDBD x55C7D7 x55DF4F x568651 x5691E1 x56AA1D x5701DA x57538A x576151 x577F5A x578EC0 x57DDA0 x58273A x583292 x586777 x5944CF x59792F x597D5B x598AE1 x5993E2 x5A3AC0 x5A76D4 x5AB097 x5B4881 x5BCBEF x5BF345 x5C1431 x5C153E x5C16DA x5C1B94 x5C2504 x5C257E x5C3A5B x5C61D9 x5C9007 x5C9E7F x5CF8E8 x5D05D1 x5D3DBE x5D47CB x5D63E2 x5D85E6 x5E40F0 x5E8C2F x5EB7E7 x5EDA62 x5EDB0A x5FCC5F x5FEBC5 x60097A x6023B2 x602C66 x603022 x60FD80 x60FF15 x61044C x612D4C x614A0B x6153B9 x615B55 x6191B6 x621713 x62BAA1 x62CBC5 x62CD2D x62DCD3 x63763A x6382DD x63A349 x63A92C x63D2B4 x641A73 x645235 x648923 x650AF8 x651ABF x657466 x65AFCB x65F4A4 x66DDBD x66E939 x66FD83 x6703FD x67FE84 x6849EB x686709 x688A87 x68A4C2 x68C2CF x68E22B x69404C x69F4C8 x6A2079 x6A6A6A x6A8756 x6A8F99 x6AC829 x6B1788 x6B643E x6B64B0 x6B7246 x6B7277 x6BA2F0 x6BDCBC x6BEC88 x6BF8A0 x6C2B3F x6CBD13 x6CCC4E x6D2760 x6D4AA5 x6D881E x6DB0BF x6DD994 x6E9306 x6E9D61 x6F0069 x6F0EE2 x6F12FB x6F77EF x6F83E3 x6F939A x6F98D3 x7164EB x718119 x72651D x727644 x72A43D x72B56D x73119D x73148E x736A5E x73C640 x73CFB5 x743984 x747BC4 x74E20C x7505CE x756618 x757B4E x758C34 x75E9F3 x762DCA x762FBB x764722 x765687 x76D66C x7721EC x779C7E x77EABF x781474 x787759 x78D3B9 x78DB78 x790E2B x7990AD x79EDDF x7A5194 x7A9E4A x7B0564 x7B4B44 x7B73F1 x7B994C x7BA13E x7BEC33 x7BFA16 x7C1DBC x7C2F94 x7C547D x7C56A7 x7C9D2C x7CBA6B x7CBE0B x7CC77F x7CF944 x7D1262 x7D1BF9 x7D2E7D x7DD59E x7E592E x7E7B8F x7E85A9 x7EA51A x7EA5BE x7EBFD2 x7EDDFF x7F179D x7F2642 x7F31C7 x7F4063 x7F9405 x805860 x81BDFD x81EBF5 x829FA5 x82A904 x82AFA4 x82B66A x831C37 x8394A1 x83CBFA x845384 x845ADE x8471CE x849EF6 x84B0F6 x84EB43 x857C6C x85F7FB x863BE3 x87179A x871BDC x873584 x875118 x878CBF x881E54 x88609E x89449F x895877 x89EE66 x8A9C85 x8AA630 x8AB034 x8B5AB4 x8C1A14 x8C1AF2 x8C3A89 x8C4339 x8C4397 x8C649B x8C656D x8C7D32 x8C8283 x8CED2A x8CFA62 x8D4313 x8D801C x8E0FC3 x8E111C x8E62F9 x8E6A1D x8EA9A3 x8F553A x8F7436 x8F9677 x8F97A6 x8FE2A1 x8FE5AB x8FF205 x905042 x907257 x90EB0E x910EE4 x916497 x9165B6 x9168F2 x919129 x91D2E4 x91D56A x922E7D x92CFCD x92E894 x93145A x93459C x93D9AF x943D34 x94668A x949950 x94BEF4 x954256 x9569C3 x960E69 x962817 x964EE4 x96B11B x96B4F6 x9709C3 x970FD6 x9721EB x97314F x977569 x97C429 x980CEE x989C23 x98B340 x98E7C3 x991DD8 x9A0689 x9A1ECB x9A9180 x9ADA02 x9B4806 x9B8D45 x9BC91A x9BE9C7 x9BF19F x9BF3C8 x9C1A90 x9C1CEF x9C23A8 x9CD17E x9D07DD x9D7645 x9DA82C x9E05B5 x9E2117 x9E3090 x9E34D9 x9E71D4 x9E9917 x9EC0CD x9F05DF x9F5DFB xA01E46 xA09BF8 xA0B9B8 xA0C734 xA11D55 xA16724 xA19C08 xA1D683 xA1E2EB xA25F8D xA29A6E xA2ABFA xA2F971 xA38174 xA3D3A6 xA42148 xA4730D xA48248 xA5A4F0 xA5AA6C xA5C0D6 xA6666F xA68D7B xA6C859 xA6F50B xA7B1F4 xA7B36A xA888D5 xA8A9CA xA8B818 xA924A2 xA97C02 xA98724 xA99FCF xA9C595 xA9DBA9 xA9EBA4 xAA098D xAA1837 xAA1A65 xAA1CD5 xAA6FE9 xAAC817 xAB9CFD xABDF84 xAC4581 xACEC06 xAD005A xAD5ACC xAD7828 xADA9EE xADC0BA xADC7CF xAE038D xAE1E42 xAE6212 xAF2FDB xAF6CAA xAFE705 xB017EA xB03FB7 xB06F38 xB091B4 xB0C6FE xB13372 xB14641 xB16711 xB171E7 xB1928E xB2529E xB2AFC0 xB2B25D xB2DD8C xB2FE95 xB35046 xB35CD6 xB37342 xB43459 xB47BD1 xB48393 xB542BF xB60FE3 xB62FF6 xB6C546 xB6FB53 xB71F67 xB7576C xB75FDB xB7CCF4 xB7F9F9 xB840EC xB85DF0 xB87E55 xB8BADD xB8D69A xB92E1C xB94969 xB95C03 xB97CB3 xBA43EF xBA71E6 xBAACF1 xBAF36E xBAF8DF xBBB0CF xBBCFD6 xBBE899 xBBE95B xBBEFB1 xBC18D0 xBC6EEB xBCA55C xBCFE54 xBD23EA xBD3E24 xBD4CC3 xBD645E xBDDFD3 xBE3282 xBE50E0 xBE7EF2 xBED6A4 xBEF1F0 xBF19E4 xBF25ED xBF2C65 xBF87AA xBFCBCE xBFD965 xBFDADD xBFF18A xC00000 xC039B7 xC06675 xC127C3 xC12EDD xC14112 xC2B7E3 xC31379 xC3425B xC39386 xC3D539 xC43B66 xC4D870 xC5631B xC58963 xC5F076 xC6746B xC68367 xC69FDD xC71793 xC74610 xC77507 xC7C953 xC7D063 xC7D17E xC7E903 xC83CB2 xC86C05 xC887C5 xC90E0E xC91FE0 xC9343B xC96779 xC96937 xC97635 xC98575 xCA14D8 xCA3299 xCA5DC8 xCAAAC5 xCB054C xCB2386 xCB79A9 xCB8FBE xCBAB01 xCBFADF xCC0B86 xCC2ED1 xCC5FFD xCC907A xCCB18D xCCE598 xCDD4E0 xCDD6E6 xCDDE8C xCDEC4F xCEE90B xCF080C xCF3FED xCF55DB xCF5EF8 xCF9C19 xD01802 xD051DB xD065F1 xD0B6C2 xD10FEC xD11235 xD11D05 xD14AD9 xD1BB99 xD1C123 xD1EF00 xD27808 xD27C82 xD2F9BB xD30D06 xD334F3 xD34196 xD3A476 xD3D52A xD3E02B xD43DAE xD4C390 xD4E147 xD4ED47 xD5BE4A xD67098 xD6791C xD68306 xD84651 xD84904 xD89E7C xD8FD31 xD91154 xD933E4 xD93A7E xD95C0B xD997BA xD9F1D6 xD9F480 xDB113E xDB358C xDB502E xDB754C xDB87B7 xDBD6A3 xDC03C9 xDD248D xDD4131 xDE84A4 xDF2A67 xE0AEE7 xE0FFCC xE120CF xE13253 xE13BE7 xE1A693 xE22284 xE22E41 xE29434 xE2E073 xE2EEB3 xE2FC83 xE335C5 xE35510 xE37E1A xE38EBD xE3B9DD xE3F393 xE412C4 xE440F8 xE47149 xE4D2C0 xE4F7C8 xE5C832 xE5CA6A xE66133 xE665B2 xE66B32 xE6FFCA xE7536B xE79B4F xE7A7A0 xE7BB84 xE83340 xE859C7 xE88D0A xE8956A xE8B145 xE98306 xE99351 xE9B02B xE9B55D xEA2558 xEAA023 xEAAEB2 xEAB445 xEB22CE xEB5425 xEB7797 xEC0332 xEC0F84 xEC3DB7 xEC738A xEC7C72 xEC87AD xED1257 xED30D2 xED78CE xEE6D5F xEE75BD xEE840F xEEA176 xEF0536 xEF956E xEFA80C xF04A61 xF0CB3D xF0F89B xF181C1 xF20258 xF2A65E xF2C82C xF2D85D xF323DB xF34270 xF3569C xF35E72 xF3698C xF38808 xF39AB9 xF3DC5C xF423DB xF48040 xF49BDC xF4A312 xF4E6EE xF4F758 xF504B3 xF54742 xF55596 xF59546 xF5FFDC xF61916 xF62433 xF66766 xF692C4 xF76975 xF7F983 xF81433 xF86B0B xF8A372 xF8D55C xF8E85E xF98C57 xF9970B xF9A1A2 xF9F1F9 xFA8312 xFA9725 xFAB0F8 xFB1C89 xFB564A xFC2D40 xFCA5FD xFD9F16 xFDA67A xFDB4ED xFE1835 xFE76E8 xFEA40C xFECC2E xFEE042 xFF0829 xFFA2D9 xFFEF4A } } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.47 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:ALK }
+			}
+			create_country = {
+				tag = ALK
+				province = p:xD82BF2
+				on_created = {
+					save_scope_as = dw_spawned
+					set_country_type = recognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = army_reserves
+					add_technology_researched = artillery
+					add_technology_researched = banking
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = cotton_gin
+					add_technology_researched = currency_standards
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = empiricism
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = lathe
+					add_technology_researched = law_enforcement
+					add_technology_researched = line_infantry
+					add_technology_researched = mandatory_service
+					add_technology_researched = manufacturies
+					add_technology_researched = mass_communication
+					add_technology_researched = medical_degrees
+					add_technology_researched = military_drill
+					add_technology_researched = napoleonic_warfare
+					add_technology_researched = navigation
+					add_technology_researched = paddle_steamer
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = romanticism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = stock_exchange
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					add_technology_researched = atmospheric_engine
+					add_technology_researched = central_archives
+					add_technology_researched = central_banking
+					add_technology_researched = corporate_charters
+					add_technology_researched = dialectics
+					add_technology_researched = egalitarianism
+					add_technology_researched = general_staff
+					add_technology_researched = intensive_agriculture
+					add_technology_researched = joint_stock_companies
+					add_technology_researched = labor_movement
+					add_technology_researched = mechanical_tools
+					add_technology_researched = percussion_cap
+					add_technology_researched = power_of_the_purse
+					add_technology_researched = railways
+					add_technology_researched = screw_frigate
+					activate_law = law_type:law_professional_army
+					activate_law = law_type:law_appointed_bureaucrats
+					activate_law = law_type:law_freedom_of_conscience
+					activate_law = law_type:law_racial_segregation
+					activate_law = law_type:law_wealth_voting
+					activate_law = law_type:law_laissez_faire
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_right_of_assembly
+					activate_law = law_type:law_presidential_republic
+					activate_law = law_type:law_national_guard
+					activate_law = law_type:law_tenant_farmers
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_dedicated_police
+					activate_law = law_type:law_slavery_banned
+					activate_law = law_type:law_land_based_taxation
+					activate_law = law_type:law_free_trade
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = medium
+					add_modifier = { name = dw_frontier_charter }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					add_primary_culture = cu:yankee
+					remove_primary_culture = cu:russian
+					set_variable = dw_nation_alk_yankee
+					s:STATE_ALASKA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0017A3 x01014E x014D28 x021948 x02B436 x02D229 x03C148 x0481C2 x050A36 x051CA7 x052092 x055B65 x05AA2F x05DAFE x062126 x064764 x07688A x079E6F x07BEB5 x07C641 x07CE0C x08D187 x0938B7 x093B34 x0948A5 x0975BC x098E2F x09D5DB x0A1FF9 x0A94C6 x0AAB61 x0AEDE7 x0AF925 x0B215E x0B8E9E x0BDD2C x0C1683 x0C2257 x0C2EAC x0C6194 x0C8377 x0C947B x0CD360 x0CFB30 x0D0BF4 x0DD63D x0EFBA2 x0EFCC4 x0F51A3 x0FA728 x1084B8 x109112 x10FB9E x118711 x11966B x125F4D x12848D x12A4C3 x12B6BA x12DF58 x134775 x135EA4 x136CAC x13A14F x145948 x147817 x14BE37 x150B2F x15B407 x15E299 x1608A2 x164737 x16BF3F x1711CF x17211C x175438 x176098 x177B79 x1780AF x18375A x187903 x191D87 x192984 x193407 x196F16 x19A941 x19E72F x1A3FD2 x1AADF8 x1ACBF6 x1AF72A x1B00F0 x1B7C13 x1B8BE4 x1B967E x1BB4AE x1C1D5C x1C913E x1D760A x1DA1F0 x1DBFB3 x1DCB1D x1E26E1 x1E6BCF x1EA9EC x1F1596 x1F2AB3 x1F2BC9 x1F3AE9 x1F8C10 x1F91CD x1F9404 x1FC5DB x1FD8CA x1FF2FE x1FF6F0 x20427C x20542B x206858 x2094F9 x209FA6 x20C17A x20CCD9 x2118D9 x2137C4 x214628 x21F1E2 x220552 x22103F x221290 x2246A1 x2251C7 x226493 x22FF97 x2320E4 x234E0D x239E2F x23D48A x23DD75 x242DE2 x24370A x2457C5 x24BE2A x253000 x253F33 x253FF9 x257BAE x25A09F x264B7A x26FFD5 x27049B x278079 x2833EA x283D3D x288902 x28B754 x28EC03 x28EC12 x2919A0 x29F3A6 x2A1C97 x2A245E x2A88BE x2A9054 x2AD37E x2B301E x2B83B7 x2BA484 x2BABD1 x2BB077 x2BBEDD x2BE1B4 x2BEA43 x2C09FA x2C4A4D x2C67FE x2C6A78 x2CEF6D x2CF213 x2D9E6C x2E34E5 x2E8502 x2ECA46 x2EF781 x2F56C5 x2FA59B x2FAD9F x2FD897 x2FDB96 x3050C5 x305FA1 x3080F3 x30B851 x30BF2A x313EB4 x31711B x31861A x32050F x32B588 x33369E x333DD5 x335E8E x3383E0 x338931 x339B2C x33B2D7 x33E102 x33F024 x3489FE x34B2EB x34BBBD x360420 x363D7D x365308 x3670BC x36D556 x37A238 x37C789 x37E27D x37EB3F x38170E x3828AD x38D5C7 x39275A x3927CD x392CBF x39FF7E x3A610F x3A766F x3A820B x3ACB3B x3B07FC x3B2981 x3BD86A x3BFC39 x3C10FA x3C131F x3C4807 x3C7542 x3C9B4E x3DB4D7 x3DC76F x3DCE92 x3DD5D3 x3DEC00 x3E24C2 x3E347B x3F01EE x3F3355 x3F4B9B x3F5233 x3F537F x3F7A53 x3F8861 x3FF213 x405DCA x40B2DE x40F546 x41185D x4125BE x4156EE x4178F3 x41A3C7 x41C4B1 x426CC6 x428625 x4303A0 x43162E x431843 x43525A x4352E8 x43BD4A x441080 x4439B6 x445E37 x449E10 x44ACBD x458462 x45A8BD x45AD0B x4611B7 x461F1E x46B363 x46C024 x47DAB9 x480772 x482346 x483E8A x4882E2 x4892C6 x489832 x48B422 x490E95 x491F76 x49B6A7 x49F08A x4A5AAC x4AA500 x4ACA7D x4B0B65 x4B17DB x4B6A2E x4B965D x4B9FCF x4BD9C0 x4BF073 x4C153A x4C6183 x4C7F1B x4CD34B x4D40FB x4D61C5 x4DD511 x4DDB14 x4E223C x4E2DE8 x4F5E4C x4FDC2B x500225 x503546 x5064B0 x50B90A x50E9C9 x50F6C0 x514DDC x51626E x5252F1 x525437 x52646B x52B770 x52D2F1 x52DE28 x52F647 x530023 x53399C x53460F x53D559 x53DDFF x53ECD7 x543A2C x54420B x5493CE x54CCD1 x556A9C x559FE2 x55B895 x55BDBD x55C7D7 x55DF4F x568651 x5691E1 x56AA1D x5701DA x57538A x576151 x577F5A x578EC0 x57DDA0 x58273A x583292 x586777 x5944CF x59792F x597D5B x598AE1 x5993E2 x5A3AC0 x5A76D4 x5AB097 x5B4881 x5BCBEF x5BF345 x5C1431 x5C153E x5C16DA x5C1B94 x5C2504 x5C257E x5C3A5B x5C61D9 x5C9007 x5C9E7F x5CF8E8 x5D05D1 x5D3DBE x5D47CB x5D63E2 x5D85E6 x5E40F0 x5E8C2F x5EB7E7 x5EDA62 x5EDB0A x5FCC5F x5FEBC5 x60097A x6023B2 x602C66 x603022 x60FD80 x60FF15 x61044C x612D4C x614A0B x6153B9 x615B55 x6191B6 x621713 x62BAA1 x62CBC5 x62CD2D x62DCD3 x63763A x6382DD x63A349 x63A92C x63D2B4 x641A73 x645235 x648923 x650AF8 x651ABF x657466 x65AFCB x65F4A4 x66DDBD x66E939 x66FD83 x6703FD x67FE84 x6849EB x686709 x688A87 x68A4C2 x68C2CF x68E22B x69404C x69F4C8 x6A2079 x6A6A6A x6A8756 x6A8F99 x6AC829 x6B1788 x6B643E x6B64B0 x6B7246 x6B7277 x6BA2F0 x6BDCBC x6BEC88 x6BF8A0 x6C2B3F x6CBD13 x6CCC4E x6D2760 x6D4AA5 x6D881E x6DB0BF x6DD994 x6E9306 x6E9D61 x6F0069 x6F0EE2 x6F12FB x6F77EF x6F83E3 x6F939A x6F98D3 x7164EB x718119 x72651D x727644 x72A43D x72B56D x73119D x73148E x736A5E x73C640 x73CFB5 x743984 x747BC4 x74E20C x7505CE x756618 x757B4E x758C34 x75E9F3 x762DCA x762FBB x764722 x765687 x76D66C x7721EC x779C7E x77EABF x781474 x787759 x78D3B9 x78DB78 x790E2B x7990AD x79EDDF x7A5194 x7A9E4A x7B0564 x7B4B44 x7B73F1 x7B994C x7BA13E x7BEC33 x7BFA16 x7C1DBC x7C2F94 x7C547D x7C56A7 x7C9D2C x7CBA6B x7CBE0B x7CC77F x7CF944 x7D1262 x7D1BF9 x7D2E7D x7DD59E x7E592E x7E7B8F x7E85A9 x7EA51A x7EA5BE x7EBFD2 x7EDDFF x7F179D x7F2642 x7F31C7 x7F4063 x7F9405 x805860 x81BDFD x81EBF5 x829FA5 x82A904 x82AFA4 x82B66A x831C37 x8394A1 x83CBFA x845384 x845ADE x8471CE x849EF6 x84B0F6 x84EB43 x857C6C x85F7FB x863BE3 x87179A x871BDC x873584 x875118 x878CBF x881E54 x88609E x89449F x895877 x89EE66 x8A9C85 x8AA630 x8AB034 x8B5AB4 x8C1A14 x8C1AF2 x8C3A89 x8C4339 x8C4397 x8C649B x8C656D x8C7D32 x8C8283 x8CED2A x8CFA62 x8D4313 x8D801C x8E0FC3 x8E111C x8E62F9 x8E6A1D x8EA9A3 x8F553A x8F7436 x8F9677 x8F97A6 x8FE2A1 x8FE5AB x8FF205 x905042 x907257 x90EB0E x910EE4 x916497 x9165B6 x9168F2 x919129 x91D2E4 x91D56A x922E7D x92CFCD x92E894 x93145A x93459C x93D9AF x943D34 x94668A x949950 x94BEF4 x954256 x9569C3 x960E69 x962817 x964EE4 x96B11B x96B4F6 x9709C3 x970FD6 x9721EB x97314F x977569 x97C429 x980CEE x989C23 x98B340 x98E7C3 x991DD8 x9A0689 x9A1ECB x9A9180 x9ADA02 x9B4806 x9B8D45 x9BC91A x9BE9C7 x9BF19F x9BF3C8 x9C1A90 x9C1CEF x9C23A8 x9CD17E x9D07DD x9D7645 x9DA82C x9E05B5 x9E2117 x9E3090 x9E34D9 x9E71D4 x9E9917 x9EC0CD x9F05DF x9F5DFB xA01E46 xA09BF8 xA0B9B8 xA0C734 xA11D55 xA16724 xA19C08 xA1D683 xA1E2EB xA25F8D xA29A6E xA2ABFA xA2F971 xA38174 xA3D3A6 xA42148 xA4730D xA48248 xA5A4F0 xA5AA6C xA5C0D6 xA6666F xA68D7B xA6C859 xA6F50B xA7B1F4 xA7B36A xA888D5 xA8A9CA xA8B818 xA924A2 xA97C02 xA98724 xA99FCF xA9C595 xA9DBA9 xA9EBA4 xAA098D xAA1837 xAA1A65 xAA1CD5 xAA6FE9 xAAC817 xAB9CFD xABDF84 xAC4581 xACEC06 xAD005A xAD5ACC xAD7828 xADA9EE xADC0BA xADC7CF xAE038D xAE1E42 xAE6212 xAF2FDB xAF6CAA xAFE705 xB017EA xB03FB7 xB06F38 xB091B4 xB0C6FE xB13372 xB14641 xB16711 xB171E7 xB1928E xB2529E xB2AFC0 xB2B25D xB2DD8C xB2FE95 xB35046 xB35CD6 xB37342 xB43459 xB47BD1 xB48393 xB542BF xB60FE3 xB62FF6 xB6C546 xB6FB53 xB71F67 xB7576C xB75FDB xB7CCF4 xB7F9F9 xB840EC xB85DF0 xB87E55 xB8BADD xB8D69A xB92E1C xB94969 xB95C03 xB97CB3 xBA43EF xBA71E6 xBAACF1 xBAF36E xBAF8DF xBBB0CF xBBCFD6 xBBE899 xBBE95B xBBEFB1 xBC18D0 xBC6EEB xBCA55C xBCFE54 xBD23EA xBD3E24 xBD4CC3 xBD645E xBDDFD3 xBE3282 xBE50E0 xBE7EF2 xBED6A4 xBEF1F0 xBF19E4 xBF25ED xBF2C65 xBF87AA xBFCBCE xBFD965 xBFDADD xBFF18A xC00000 xC039B7 xC06675 xC127C3 xC12EDD xC14112 xC2B7E3 xC31379 xC3425B xC39386 xC3D539 xC43B66 xC4D870 xC5631B xC58963 xC5F076 xC6746B xC68367 xC69FDD xC71793 xC74610 xC77507 xC7C953 xC7D063 xC7D17E xC7E903 xC83CB2 xC86C05 xC887C5 xC90E0E xC91FE0 xC9343B xC96779 xC96937 xC97635 xC98575 xCA14D8 xCA3299 xCA5DC8 xCAAAC5 xCB054C xCB2386 xCB79A9 xCB8FBE xCBAB01 xCBFADF xCC0B86 xCC2ED1 xCC5FFD xCC907A xCCB18D xCCE598 xCDD4E0 xCDD6E6 xCDDE8C xCDEC4F xCEE90B xCF080C xCF3FED xCF55DB xCF5EF8 xCF9C19 xD01802 xD051DB xD065F1 xD0B6C2 xD10FEC xD11235 xD11D05 xD14AD9 xD1BB99 xD1C123 xD1EF00 xD27808 xD27C82 xD2F9BB xD30D06 xD334F3 xD34196 xD3A476 xD3D52A xD3E02B xD43DAE xD4C390 xD4E147 xD4ED47 xD5BE4A xD67098 xD6791C xD68306 xD84651 xD84904 xD89E7C xD8FD31 xD91154 xD933E4 xD93A7E xD95C0B xD997BA xD9F1D6 xD9F480 xDB113E xDB358C xDB502E xDB754C xDB87B7 xDBD6A3 xDC03C9 xDD248D xDD4131 xDE84A4 xDF2A67 xE0AEE7 xE0FFCC xE120CF xE13253 xE13BE7 xE1A693 xE22284 xE22E41 xE29434 xE2E073 xE2EEB3 xE2FC83 xE335C5 xE35510 xE37E1A xE38EBD xE3B9DD xE3F393 xE412C4 xE440F8 xE47149 xE4D2C0 xE4F7C8 xE5C832 xE5CA6A xE66133 xE665B2 xE66B32 xE6FFCA xE7536B xE79B4F xE7A7A0 xE7BB84 xE83340 xE859C7 xE88D0A xE8956A xE8B145 xE98306 xE99351 xE9B02B xE9B55D xEA2558 xEAA023 xEAAEB2 xEAB445 xEB22CE xEB5425 xEB7797 xEC0332 xEC0F84 xEC3DB7 xEC738A xEC7C72 xEC87AD xED1257 xED30D2 xED78CE xEE6D5F xEE75BD xEE840F xEEA176 xEF0536 xEF956E xEFA80C xF04A61 xF0CB3D xF0F89B xF181C1 xF20258 xF2A65E xF2C82C xF2D85D xF323DB xF34270 xF3569C xF35E72 xF3698C xF38808 xF39AB9 xF3DC5C xF423DB xF48040 xF49BDC xF4A312 xF4E6EE xF4F758 xF504B3 xF54742 xF55596 xF59546 xF5FFDC xF61916 xF62433 xF66766 xF692C4 xF76975 xF7F983 xF81433 xF86B0B xF8A372 xF8D55C xF8E85E xF98C57 xF9970B xF9A1A2 xF9F1F9 xFA8312 xFA9725 xFAB0F8 xFB1C89 xFB564A xFC2D40 xFCA5FD xFD9F16 xFDA67A xFDB4ED xFE1835 xFE76E8 xFEA40C xFECC2E xFEE042 xFF0829 xFFA2D9 xFFEF4A } } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.48 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:ALK }
+				exists = c:RUS
+			}
+			create_country = {
+				tag = ALK
+				province = p:xD82BF2
+				on_created = {
+					save_scope_as = dw_spawned
+					set_country_type = recognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = army_reserves
+					add_technology_researched = artillery
+					add_technology_researched = banking
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = cotton_gin
+					add_technology_researched = currency_standards
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = empiricism
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = lathe
+					add_technology_researched = law_enforcement
+					add_technology_researched = line_infantry
+					add_technology_researched = mandatory_service
+					add_technology_researched = manufacturies
+					add_technology_researched = mass_communication
+					add_technology_researched = medical_degrees
+					add_technology_researched = military_drill
+					add_technology_researched = napoleonic_warfare
+					add_technology_researched = navigation
+					add_technology_researched = paddle_steamer
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = romanticism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = stock_exchange
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					add_technology_researched = atmospheric_engine
+					add_technology_researched = central_archives
+					add_technology_researched = central_banking
+					add_technology_researched = corporate_charters
+					add_technology_researched = dialectics
+					add_technology_researched = egalitarianism
+					add_technology_researched = general_staff
+					add_technology_researched = intensive_agriculture
+					add_technology_researched = joint_stock_companies
+					add_technology_researched = labor_movement
+					add_technology_researched = mechanical_tools
+					add_technology_researched = percussion_cap
+					add_technology_researched = power_of_the_purse
+					add_technology_researched = railways
+					add_technology_researched = screw_frigate
+					activate_law = law_type:law_professional_army
+					activate_law = law_type:law_appointed_bureaucrats
+					activate_law = law_type:law_state_religion
+					activate_law = law_type:law_racial_segregation
+					activate_law = law_type:law_autocracy
+					activate_law = law_type:law_interventionism
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_censorship
+					activate_law = law_type:law_colonial_administration
+					activate_law = law_type:law_no_home_affairs
+					activate_law = law_type:law_serfdom
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_local_police
+					activate_law = law_type:law_slavery_banned
+					activate_law = law_type:law_land_based_taxation
+					activate_law = law_type:law_mercantilism
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = medium
+					add_modifier = { name = dw_frontier_charter }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					set_variable = dw_nation_alk_rac
+					s:STATE_ALASKA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0017A3 x01014E x014D28 x021948 x02B436 x02D229 x03C148 x0481C2 x050A36 x051CA7 x052092 x055B65 x05AA2F x05DAFE x062126 x064764 x07688A x079E6F x07BEB5 x07C641 x07CE0C x08D187 x0938B7 x093B34 x0948A5 x0975BC x098E2F x09D5DB x0A1FF9 x0A94C6 x0AAB61 x0AEDE7 x0AF925 x0B215E x0B8E9E x0BDD2C x0C1683 x0C2257 x0C2EAC x0C6194 x0C8377 x0C947B x0CD360 x0CFB30 x0D0BF4 x0DD63D x0EFBA2 x0EFCC4 x0F51A3 x0FA728 x1084B8 x109112 x10FB9E x118711 x11966B x125F4D x12848D x12A4C3 x12B6BA x12DF58 x134775 x135EA4 x136CAC x13A14F x145948 x147817 x14BE37 x150B2F x15B407 x15E299 x1608A2 x164737 x16BF3F x1711CF x17211C x175438 x176098 x177B79 x1780AF x18375A x187903 x191D87 x192984 x193407 x196F16 x19A941 x19E72F x1A3FD2 x1AADF8 x1ACBF6 x1AF72A x1B00F0 x1B7C13 x1B8BE4 x1B967E x1BB4AE x1C1D5C x1C913E x1D760A x1DA1F0 x1DBFB3 x1DCB1D x1E26E1 x1E6BCF x1EA9EC x1F1596 x1F2AB3 x1F2BC9 x1F3AE9 x1F8C10 x1F91CD x1F9404 x1FC5DB x1FD8CA x1FF2FE x1FF6F0 x20427C x20542B x206858 x2094F9 x209FA6 x20C17A x20CCD9 x2118D9 x2137C4 x214628 x21F1E2 x220552 x22103F x221290 x2246A1 x2251C7 x226493 x22FF97 x2320E4 x234E0D x239E2F x23D48A x23DD75 x242DE2 x24370A x2457C5 x24BE2A x253000 x253F33 x253FF9 x257BAE x25A09F x264B7A x26FFD5 x27049B x278079 x2833EA x283D3D x288902 x28B754 x28EC03 x28EC12 x2919A0 x29F3A6 x2A1C97 x2A245E x2A88BE x2A9054 x2AD37E x2B301E x2B83B7 x2BA484 x2BABD1 x2BB077 x2BBEDD x2BE1B4 x2BEA43 x2C09FA x2C4A4D x2C67FE x2C6A78 x2CEF6D x2CF213 x2D9E6C x2E34E5 x2E8502 x2ECA46 x2EF781 x2F56C5 x2FA59B x2FAD9F x2FD897 x2FDB96 x3050C5 x305FA1 x3080F3 x30B851 x30BF2A x313EB4 x31711B x31861A x32050F x32B588 x33369E x333DD5 x335E8E x3383E0 x338931 x339B2C x33B2D7 x33E102 x33F024 x3489FE x34B2EB x34BBBD x360420 x363D7D x365308 x3670BC x36D556 x37A238 x37C789 x37E27D x37EB3F x38170E x3828AD x38D5C7 x39275A x3927CD x392CBF x39FF7E x3A610F x3A766F x3A820B x3ACB3B x3B07FC x3B2981 x3BD86A x3BFC39 x3C10FA x3C131F x3C4807 x3C7542 x3C9B4E x3DB4D7 x3DC76F x3DCE92 x3DD5D3 x3DEC00 x3E24C2 x3E347B x3F01EE x3F3355 x3F4B9B x3F5233 x3F537F x3F7A53 x3F8861 x3FF213 x405DCA x40B2DE x40F546 x41185D x4125BE x4156EE x4178F3 x41A3C7 x41C4B1 x426CC6 x428625 x4303A0 x43162E x431843 x43525A x4352E8 x43BD4A x441080 x4439B6 x445E37 x449E10 x44ACBD x458462 x45A8BD x45AD0B x4611B7 x461F1E x46B363 x46C024 x47DAB9 x480772 x482346 x483E8A x4882E2 x4892C6 x489832 x48B422 x490E95 x491F76 x49B6A7 x49F08A x4A5AAC x4AA500 x4ACA7D x4B0B65 x4B17DB x4B6A2E x4B965D x4B9FCF x4BD9C0 x4BF073 x4C153A x4C6183 x4C7F1B x4CD34B x4D40FB x4D61C5 x4DD511 x4DDB14 x4E223C x4E2DE8 x4F5E4C x4FDC2B x500225 x503546 x5064B0 x50B90A x50E9C9 x50F6C0 x514DDC x51626E x5252F1 x525437 x52646B x52B770 x52D2F1 x52DE28 x52F647 x530023 x53399C x53460F x53D559 x53DDFF x53ECD7 x543A2C x54420B x5493CE x54CCD1 x556A9C x559FE2 x55B895 x55BDBD x55C7D7 x55DF4F x568651 x5691E1 x56AA1D x5701DA x57538A x576151 x577F5A x578EC0 x57DDA0 x58273A x583292 x586777 x5944CF x59792F x597D5B x598AE1 x5993E2 x5A3AC0 x5A76D4 x5AB097 x5B4881 x5BCBEF x5BF345 x5C1431 x5C153E x5C16DA x5C1B94 x5C2504 x5C257E x5C3A5B x5C61D9 x5C9007 x5C9E7F x5CF8E8 x5D05D1 x5D3DBE x5D47CB x5D63E2 x5D85E6 x5E40F0 x5E8C2F x5EB7E7 x5EDA62 x5EDB0A x5FCC5F x5FEBC5 x60097A x6023B2 x602C66 x603022 x60FD80 x60FF15 x61044C x612D4C x614A0B x6153B9 x615B55 x6191B6 x621713 x62BAA1 x62CBC5 x62CD2D x62DCD3 x63763A x6382DD x63A349 x63A92C x63D2B4 x641A73 x645235 x648923 x650AF8 x651ABF x657466 x65AFCB x65F4A4 x66DDBD x66E939 x66FD83 x6703FD x67FE84 x6849EB x686709 x688A87 x68A4C2 x68C2CF x68E22B x69404C x69F4C8 x6A2079 x6A6A6A x6A8756 x6A8F99 x6AC829 x6B1788 x6B643E x6B64B0 x6B7246 x6B7277 x6BA2F0 x6BDCBC x6BEC88 x6BF8A0 x6C2B3F x6CBD13 x6CCC4E x6D2760 x6D4AA5 x6D881E x6DB0BF x6DD994 x6E9306 x6E9D61 x6F0069 x6F0EE2 x6F12FB x6F77EF x6F83E3 x6F939A x6F98D3 x7164EB x718119 x72651D x727644 x72A43D x72B56D x73119D x73148E x736A5E x73C640 x73CFB5 x743984 x747BC4 x74E20C x7505CE x756618 x757B4E x758C34 x75E9F3 x762DCA x762FBB x764722 x765687 x76D66C x7721EC x779C7E x77EABF x781474 x787759 x78D3B9 x78DB78 x790E2B x7990AD x79EDDF x7A5194 x7A9E4A x7B0564 x7B4B44 x7B73F1 x7B994C x7BA13E x7BEC33 x7BFA16 x7C1DBC x7C2F94 x7C547D x7C56A7 x7C9D2C x7CBA6B x7CBE0B x7CC77F x7CF944 x7D1262 x7D1BF9 x7D2E7D x7DD59E x7E592E x7E7B8F x7E85A9 x7EA51A x7EA5BE x7EBFD2 x7EDDFF x7F179D x7F2642 x7F31C7 x7F4063 x7F9405 x805860 x81BDFD x81EBF5 x829FA5 x82A904 x82AFA4 x82B66A x831C37 x8394A1 x83CBFA x845384 x845ADE x8471CE x849EF6 x84B0F6 x84EB43 x857C6C x85F7FB x863BE3 x87179A x871BDC x873584 x875118 x878CBF x881E54 x88609E x89449F x895877 x89EE66 x8A9C85 x8AA630 x8AB034 x8B5AB4 x8C1A14 x8C1AF2 x8C3A89 x8C4339 x8C4397 x8C649B x8C656D x8C7D32 x8C8283 x8CED2A x8CFA62 x8D4313 x8D801C x8E0FC3 x8E111C x8E62F9 x8E6A1D x8EA9A3 x8F553A x8F7436 x8F9677 x8F97A6 x8FE2A1 x8FE5AB x8FF205 x905042 x907257 x90EB0E x910EE4 x916497 x9165B6 x9168F2 x919129 x91D2E4 x91D56A x922E7D x92CFCD x92E894 x93145A x93459C x93D9AF x943D34 x94668A x949950 x94BEF4 x954256 x9569C3 x960E69 x962817 x964EE4 x96B11B x96B4F6 x9709C3 x970FD6 x9721EB x97314F x977569 x97C429 x980CEE x989C23 x98B340 x98E7C3 x991DD8 x9A0689 x9A1ECB x9A9180 x9ADA02 x9B4806 x9B8D45 x9BC91A x9BE9C7 x9BF19F x9BF3C8 x9C1A90 x9C1CEF x9C23A8 x9CD17E x9D07DD x9D7645 x9DA82C x9E05B5 x9E2117 x9E3090 x9E34D9 x9E71D4 x9E9917 x9EC0CD x9F05DF x9F5DFB xA01E46 xA09BF8 xA0B9B8 xA0C734 xA11D55 xA16724 xA19C08 xA1D683 xA1E2EB xA25F8D xA29A6E xA2ABFA xA2F971 xA38174 xA3D3A6 xA42148 xA4730D xA48248 xA5A4F0 xA5AA6C xA5C0D6 xA6666F xA68D7B xA6C859 xA6F50B xA7B1F4 xA7B36A xA888D5 xA8A9CA xA8B818 xA924A2 xA97C02 xA98724 xA99FCF xA9C595 xA9DBA9 xA9EBA4 xAA098D xAA1837 xAA1A65 xAA1CD5 xAA6FE9 xAAC817 xAB9CFD xABDF84 xAC4581 xACEC06 xAD005A xAD5ACC xAD7828 xADA9EE xADC0BA xADC7CF xAE038D xAE1E42 xAE6212 xAF2FDB xAF6CAA xAFE705 xB017EA xB03FB7 xB06F38 xB091B4 xB0C6FE xB13372 xB14641 xB16711 xB171E7 xB1928E xB2529E xB2AFC0 xB2B25D xB2DD8C xB2FE95 xB35046 xB35CD6 xB37342 xB43459 xB47BD1 xB48393 xB542BF xB60FE3 xB62FF6 xB6C546 xB6FB53 xB71F67 xB7576C xB75FDB xB7CCF4 xB7F9F9 xB840EC xB85DF0 xB87E55 xB8BADD xB8D69A xB92E1C xB94969 xB95C03 xB97CB3 xBA43EF xBA71E6 xBAACF1 xBAF36E xBAF8DF xBBB0CF xBBCFD6 xBBE899 xBBE95B xBBEFB1 xBC18D0 xBC6EEB xBCA55C xBCFE54 xBD23EA xBD3E24 xBD4CC3 xBD645E xBDDFD3 xBE3282 xBE50E0 xBE7EF2 xBED6A4 xBEF1F0 xBF19E4 xBF25ED xBF2C65 xBF87AA xBFCBCE xBFD965 xBFDADD xBFF18A xC00000 xC039B7 xC06675 xC127C3 xC12EDD xC14112 xC2B7E3 xC31379 xC3425B xC39386 xC3D539 xC43B66 xC4D870 xC5631B xC58963 xC5F076 xC6746B xC68367 xC69FDD xC71793 xC74610 xC77507 xC7C953 xC7D063 xC7D17E xC7E903 xC83CB2 xC86C05 xC887C5 xC90E0E xC91FE0 xC9343B xC96779 xC96937 xC97635 xC98575 xCA14D8 xCA3299 xCA5DC8 xCAAAC5 xCB054C xCB2386 xCB79A9 xCB8FBE xCBAB01 xCBFADF xCC0B86 xCC2ED1 xCC5FFD xCC907A xCCB18D xCCE598 xCDD4E0 xCDD6E6 xCDDE8C xCDEC4F xCEE90B xCF080C xCF3FED xCF55DB xCF5EF8 xCF9C19 xD01802 xD051DB xD065F1 xD0B6C2 xD10FEC xD11235 xD11D05 xD14AD9 xD1BB99 xD1C123 xD1EF00 xD27808 xD27C82 xD2F9BB xD30D06 xD334F3 xD34196 xD3A476 xD3D52A xD3E02B xD43DAE xD4C390 xD4E147 xD4ED47 xD5BE4A xD67098 xD6791C xD68306 xD84651 xD84904 xD89E7C xD8FD31 xD91154 xD933E4 xD93A7E xD95C0B xD997BA xD9F1D6 xD9F480 xDB113E xDB358C xDB502E xDB754C xDB87B7 xDBD6A3 xDC03C9 xDD248D xDD4131 xDE84A4 xDF2A67 xE0AEE7 xE0FFCC xE120CF xE13253 xE13BE7 xE1A693 xE22284 xE22E41 xE29434 xE2E073 xE2EEB3 xE2FC83 xE335C5 xE35510 xE37E1A xE38EBD xE3B9DD xE3F393 xE412C4 xE440F8 xE47149 xE4D2C0 xE4F7C8 xE5C832 xE5CA6A xE66133 xE665B2 xE66B32 xE6FFCA xE7536B xE79B4F xE7A7A0 xE7BB84 xE83340 xE859C7 xE88D0A xE8956A xE8B145 xE98306 xE99351 xE9B02B xE9B55D xEA2558 xEAA023 xEAAEB2 xEAB445 xEB22CE xEB5425 xEB7797 xEC0332 xEC0F84 xEC3DB7 xEC738A xEC7C72 xEC87AD xED1257 xED30D2 xED78CE xEE6D5F xEE75BD xEE840F xEEA176 xEF0536 xEF956E xEFA80C xF04A61 xF0CB3D xF0F89B xF181C1 xF20258 xF2A65E xF2C82C xF2D85D xF323DB xF34270 xF3569C xF35E72 xF3698C xF38808 xF39AB9 xF3DC5C xF423DB xF48040 xF49BDC xF4A312 xF4E6EE xF4F758 xF504B3 xF54742 xF55596 xF59546 xF5FFDC xF61916 xF62433 xF66766 xF692C4 xF76975 xF7F983 xF81433 xF86B0B xF8A372 xF8D55C xF8E85E xF98C57 xF9970B xF9A1A2 xF9F1F9 xFA8312 xFA9725 xFAB0F8 xFB1C89 xFB564A xFC2D40 xFCA5FD xFD9F16 xFDA67A xFDB4ED xFE1835 xFE76E8 xFEA40C xFECC2E xFEE042 xFF0829 xFFA2D9 xFFEF4A } } }
+					c:RUS = { create_diplomatic_pact = { country = scope:dw_spawned type = chartered_company } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.49 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:CRO }
+				exists = c:AUS
+			}
+			create_country = {
+				tag = CRO
+				province = p:x71A041
+				on_created = {
+					save_scope_as = dw_spawned
+					set_country_type = recognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = army_reserves
+					add_technology_researched = artillery
+					add_technology_researched = banking
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = cotton_gin
+					add_technology_researched = currency_standards
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = empiricism
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = lathe
+					add_technology_researched = law_enforcement
+					add_technology_researched = line_infantry
+					add_technology_researched = mandatory_service
+					add_technology_researched = manufacturies
+					add_technology_researched = mass_communication
+					add_technology_researched = medical_degrees
+					add_technology_researched = military_drill
+					add_technology_researched = napoleonic_warfare
+					add_technology_researched = navigation
+					add_technology_researched = paddle_steamer
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = romanticism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = stock_exchange
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					add_technology_researched = atmospheric_engine
+					add_technology_researched = central_archives
+					add_technology_researched = central_banking
+					add_technology_researched = corporate_charters
+					add_technology_researched = dialectics
+					add_technology_researched = egalitarianism
+					add_technology_researched = general_staff
+					add_technology_researched = intensive_agriculture
+					add_technology_researched = joint_stock_companies
+					add_technology_researched = labor_movement
+					add_technology_researched = mechanical_tools
+					add_technology_researched = percussion_cap
+					add_technology_researched = power_of_the_purse
+					add_technology_researched = railways
+					add_technology_researched = screw_frigate
+					activate_law = law_type:law_professional_army
+					activate_law = law_type:law_appointed_bureaucrats
+					activate_law = law_type:law_state_religion
+					activate_law = law_type:law_national_supremacy
+					activate_law = law_type:law_census_voting
+					activate_law = law_type:law_agrarianism
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_censorship
+					activate_law = law_type:law_monarchy
+					activate_law = law_type:law_national_guard
+					activate_law = law_type:law_tenant_farmers
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_dedicated_police
+					activate_law = law_type:law_slavery_banned
+					activate_law = law_type:law_land_based_taxation
+					activate_law = law_type:law_protectionism
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = medium
+					add_modifier = { name = dw_frontier_charter }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					set_variable = dw_nation_cro_slavonia
+					s:STATE_CROATIA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x458E4C x6D8BC6 x70DF00 x71A0C0 xB339EC xB39050 xF021C0 } } }
+					s:STATE_SLAVONIA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x106020 x13318D x1A4DF9 x51A021 x80CF00 x902161 x906121 } } }
+					c:AUS = { create_diplomatic_pact = { country = scope:dw_spawned type = crown_land } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.50 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -4445,11 +5171,6 @@ dw_panel.39 = {
 					add_modifier = { name = dw_frontier_charter_unrecognised }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ARMENIA = { add_claim = scope:dw_spawned }
-					s:STATE_AZERBAIJAN = { add_claim = scope:dw_spawned }
-					s:STATE_ELIZAVETPOL = { add_claim = scope:dw_spawned }
-					s:STATE_TABRIZ = { add_claim = scope:dw_spawned }
-					s:STATE_URMIA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_azb_shirvan
 					s:STATE_AZERBAIJAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x007060 x008FBF x0467D5 x0B74ED x0E8C3E x493F0B x69FE0D xBFD159 xD77566 xE7B07C } } }
 				}
@@ -4458,7 +5179,7 @@ dw_panel.39 = {
 	}
 }
 
-dw_panel.40 = {
+dw_panel.51 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -4518,9 +5239,6 @@ dw_panel.40 = {
 					add_modifier = { name = dw_frontier_charter_unrecognised }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_LOURENCO_MARQUES = { add_claim = scope:dw_spawned }
-					s:STATE_ZAMBEZI = { add_claim = scope:dw_spawned }
-					s:STATE_ZAMBEZIA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_msh_rozvi
 					s:STATE_ZAMBEZI = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0C1465 x115BA0 x13126A x13D2E6 x177BB7 x1C0736 x1DDFC8 x1E71AD x2121F7 x24BDE2 x261624 x26F723 x28169C x297680 x397111 x3AF96A x3B335C x3EC9D7 x3F5B96 x41B56A x42B2AD x4339A9 x4389FD x479CCF x4F5BA5 x503447 x540A1A x5DC4AA x687096 x692FBD x6BA7ED x6CCC83 x6CFDCA x6FD74E x717AEE x72538D x75DD71 x7C01BF x7E355F x7E3F56 x84FBAB x86AC48 x87A1D6 x8AEE59 x8BC875 x8C071E x8CFBA4 x8FA547 x902111 x90A011 x9389EA x9641D5 x9BC892 x9E48A3 x9E9DE0 x9EE89D xA265E8 xA55697 xA713CF xAE5737 xAF3E35 xB04FCB xC5026F xC5B524 xC7F1A1 xC8D3A2 xCA6529 xCC95E8 xCD5A23 xCFB732 xD09450 xE640D6 xEB2A0C xEEF770 xF75223 xFB6168 xFDD3A8 xFF008C xFFC747 } } }
 				}
@@ -4529,7 +5247,7 @@ dw_panel.40 = {
 	}
 }
 
-dw_panel.41 = {
+dw_panel.52 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -4589,9 +5307,6 @@ dw_panel.41 = {
 					add_modifier = { name = dw_frontier_charter_unrecognised }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_LOURENCO_MARQUES = { add_claim = scope:dw_spawned }
-					s:STATE_ZAMBEZI = { add_claim = scope:dw_spawned }
-					s:STATE_ZAMBEZIA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_msh_1836
 					s:STATE_ZAMBEZI = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x86AC48 x717AEE xC5B524 xAF3E35 xA713CF x6BA7ED x297680 x3F5B96 x902111 x5DC4AA x540A1A x1C0736 x6CFDCA xFF008C x261624 xCC95E8 x3AF96A x75DD71 xC5026F x687096 x397111 x4389FD x692FBD xCFB732 x6FD74E x87A1D6 x9EE89D xC8D3A2 xA55697 x8BC875 x7E355F x503447 x115BA0 x9389EA xEEF770 x26F723 xFB6168 x8AEE59 x84FBAB xC7F1A1 xAE5737 xE640D6 x90A011 x28169C x2121F7 x6CCC83 x479CCF x7E3F56 x4339A9 x13126A x3B335C x0C1465 x3EC9D7 x177BB7 x9E48A3 xD09450 x9BC892 x4F5BA5 x41B56A } } }
 				}
@@ -4600,7 +5315,7 @@ dw_panel.41 = {
 	}
 }
 
-dw_panel.42 = {
+dw_panel.53 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -4674,34 +5389,6 @@ dw_panel.42 = {
 					add_modifier = { name = dw_frontier_charter_unrecognised }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_BEIJING = { add_claim = scope:dw_spawned }
-					s:STATE_CHONGQING = { add_claim = scope:dw_spawned }
-					s:STATE_EASTERN_HUBEI = { add_claim = scope:dw_spawned }
-					s:STATE_FORMOSA = { add_claim = scope:dw_spawned }
-					s:STATE_FUJIAN = { add_claim = scope:dw_spawned }
-					s:STATE_GANSU = { add_claim = scope:dw_spawned }
-					s:STATE_GUANGDONG = { add_claim = scope:dw_spawned }
-					s:STATE_GUANGXI = { add_claim = scope:dw_spawned }
-					s:STATE_GUIZHOU = { add_claim = scope:dw_spawned }
-					s:STATE_HENAN = { add_claim = scope:dw_spawned }
-					s:STATE_HUNAN = { add_claim = scope:dw_spawned }
-					s:STATE_JIANGSU = { add_claim = scope:dw_spawned }
-					s:STATE_JIANGXI = { add_claim = scope:dw_spawned }
-					s:STATE_NANJING = { add_claim = scope:dw_spawned }
-					s:STATE_NINGXIA = { add_claim = scope:dw_spawned }
-					s:STATE_NORTHERN_ANHUI = { add_claim = scope:dw_spawned }
-					s:STATE_SHANDONG = { add_claim = scope:dw_spawned }
-					s:STATE_SHANXI = { add_claim = scope:dw_spawned }
-					s:STATE_SHAOZHOU = { add_claim = scope:dw_spawned }
-					s:STATE_SHENGJING = { add_claim = scope:dw_spawned }
-					s:STATE_SICHUAN = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTHERN_ANHUI = { add_claim = scope:dw_spawned }
-					s:STATE_SUZHOU = { add_claim = scope:dw_spawned }
-					s:STATE_WESTERN_HUBEI = { add_claim = scope:dw_spawned }
-					s:STATE_XIAN = { add_claim = scope:dw_spawned }
-					s:STATE_YUNNAN = { add_claim = scope:dw_spawned }
-					s:STATE_ZHEJIANG = { add_claim = scope:dw_spawned }
-					s:STATE_ZHILI = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_tpg_1853
 					s:STATE_NANJING = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0A91BF x11A5D0 x515790 xADEC31 xE07161 xF14A5E } } }
 					s:STATE_SUZHOU = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x301000 x61F061 x6E575B x86FF7E xB01101 xD0D0C0 xE9E92E } } }
@@ -4714,7 +5401,7 @@ dw_panel.42 = {
 	}
 }
 
-dw_panel.43 = {
+dw_panel.54 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -4776,10 +5463,6 @@ dw_panel.43 = {
 					add_modifier = { name = dw_frontier_charter_unrecognised }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_CAPE_COLONY = { add_claim = scope:dw_spawned }
-					s:STATE_NORTHERN_CAPE = { add_claim = scope:dw_spawned }
-					s:STATE_TRANSVAAL = { add_claim = scope:dw_spawned }
-					s:STATE_VRYSTAAT = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_trn_potchefstroom
 					s:STATE_TRANSVAAL = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x9A137B x6C1786 x3D3057 xD02190 x1EFDDB xA22DC2 xCF2BAB xBE553D x8BDC4D xD0A010 } } }
 				}
@@ -4788,7 +5471,7 @@ dw_panel.43 = {
 	}
 }
 
-dw_panel.44 = {
+dw_panel.55 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -4850,10 +5533,6 @@ dw_panel.44 = {
 					add_modifier = { name = dw_frontier_charter_unrecognised }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_CAPE_COLONY = { add_claim = scope:dw_spawned }
-					s:STATE_NORTHERN_CAPE = { add_claim = scope:dw_spawned }
-					s:STATE_TRANSVAAL = { add_claim = scope:dw_spawned }
-					s:STATE_VRYSTAAT = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_ora_winburg
 					s:STATE_VRYSTAAT = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x52B31E x373E53 xF17D3D x0A09B9 xF075D7 xCEE3D2 x9D6A16 xED7851 x424E43 x56929D x8EF6E1 x1B784D x83E266 x75FA4B x19AE59 x6253E3 } } }
 				}
@@ -4862,7 +5541,7 @@ dw_panel.44 = {
 	}
 }
 
-dw_panel.45 = {
+dw_panel.56 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -4924,10 +5603,6 @@ dw_panel.45 = {
 					add_modifier = { name = dw_frontier_charter_unrecognised }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_FUJIAN = { add_claim = scope:dw_spawned }
-					s:STATE_JIANGXI = { add_claim = scope:dw_spawned }
-					s:STATE_SHAOZHOU = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_BORNEO = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_lan_boni
 					s:STATE_WEST_BORNEO = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x029E85 x04BB3B x1C7417 x2A3D46 x42973E x4408AB x445D59 x477680 x4DD36E x56FE77 x60FDC2 x638173 x6D4CDF x706E00 x71D428 x76E306 x7FFBF0 x8A69A7 x939612 x9910E9 xA5A916 xA67A6E xA6D36E xA91194 xAD54BC xB7B05B xBC374E xC29C28 xCF4105 xD735DB xE02CB6 xE3C4F2 xF37396 xF8375D xF9BDCB xFCFD83 xFF8539 } } }
 					s:STATE_EAST_BORNEO = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x018070 x0596C2 x0A7250 x0A8175 x0E858D x0ED6AA x0FFCAE x10645D x13DD1D x1DF499 x1F6009 x2695FB x2D539F x330B36 x3631B8 x3660F5 x38416A x3BE572 x3E96AF x3EE142 x413B50 x496AEF x4D4D9B x4F7415 x527DD4 x672606 x6728CB x69AF77 x6A70EA x718F24 x71A232 x7BA8AD x88A1EC x8B8321 x8B9E4E x8BD8AF x8D8D4A x8F8FDE x952BEE x9B7A4D x9C48FE x9ED038 x9F4941 xA57C37 xAC440F xB8D3B7 xC03A53 xC72ED3 xC7410C xCC69E2 xD5155A xD6E8B0 xDB778E xDF0BCF xDFE51D xE49DDE xE9E984 xEA35E9 xF6BB4E xF8DD56 xFBB6C2 xFD2E40 xFF0B89 } } }
@@ -4938,7 +5613,7 @@ dw_panel.45 = {
 	}
 }
 
-dw_panel.46 = {
+dw_panel.57 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -4999,8 +5674,6 @@ dw_panel.46 = {
 					add_modifier = { name = dw_frontier_charter_unrecognised }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_HILL_PUNJAB = { add_claim = scope:dw_spawned }
-					s:STATE_PUNJAB = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_pan_sikh
 					s:STATE_PUNJAB = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x9CEEC1 xF58253 x713583 xE3CCA0 xA6DAD0 x3631C3 x80F0E0 x50D414 xE03121 xD921CB x91DEAB xAA60D3 xE2230E x918140 x9B38C0 xCD3942 x67DD93 xB94359 xE0C4D2 x4E722C x0EC528 x9AB208 xA0B0A0 xCA5BC1 x97232F x051899 xDB08EC x1D3609 x7074E3 xD458B6 x61F7C9 x767A66 x36E637 x12D43A xA1CA4A xF8614B x6C44CE x8F5440 x402C84 x94A5A8 xCEAF5E } } }
 					s:STATE_PASHTUNISTAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x76933F x20B0A0 x54D767 x54228F xAAE0FA x783680 xB843AB xC0234F xB943AF xE19C79 } } }
@@ -5012,7 +5685,7 @@ dw_panel.46 = {
 	}
 }
 
-dw_panel.47 = {
+dw_panel.58 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -5085,26 +5758,6 @@ dw_panel.47 = {
 					add_modifier = { name = dw_frontier_charter_unrecognised }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ABU_DHABI = { add_claim = scope:dw_spawned }
-					s:STATE_BAGHDAD = { add_claim = scope:dw_spawned }
-					s:STATE_BASRA = { add_claim = scope:dw_spawned }
-					s:STATE_BLUE_NILE = { add_claim = scope:dw_spawned }
-					s:STATE_CHAD = { add_claim = scope:dw_spawned }
-					s:STATE_DONGOLA = { add_claim = scope:dw_spawned }
-					s:STATE_EGYPTIAN_DESERT = { add_claim = scope:dw_spawned }
-					s:STATE_HAIL = { add_claim = scope:dw_spawned }
-					s:STATE_HEDJAZ = { add_claim = scope:dw_spawned }
-					s:STATE_KORDOFAN = { add_claim = scope:dw_spawned }
-					s:STATE_LARISTAN = { add_claim = scope:dw_spawned }
-					s:STATE_LIBYA = { add_claim = scope:dw_spawned }
-					s:STATE_LIBYAN_DESERT = { add_claim = scope:dw_spawned }
-					s:STATE_MATRUH = { add_claim = scope:dw_spawned }
-					s:STATE_NEJD = { add_claim = scope:dw_spawned }
-					s:STATE_OMAN = { add_claim = scope:dw_spawned }
-					s:STATE_TRANSJORDAN = { add_claim = scope:dw_spawned }
-					s:STATE_TRIPOLI = { add_claim = scope:dw_spawned }
-					s:STATE_UPPER_EGYPT = { add_claim = scope:dw_spawned }
-					s:STATE_YEMEN = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_sud_mahdist
 					s:STATE_BLUE_NILE = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x06007E x06C449 x0F7EE3 x13E4B8 x15DB9C x16A922 x17A459 x1C4271 x206A2D x225C9E x240F36 x2C750A x2DE57E x3E70FF x424711 x450DB6 x484A75 x4A3631 x4AB4A0 x4D7EAD x517433 x51CD3D x533C5E x562EFC x58F15D x5EF146 x680B5B x6A5420 x6BEF7F x6FE98F x714535 x725B86 x729E50 x7379D7 x7E0600 x7E7A63 x808221 x8091D6 x81160E x8154A6 x8281B5 x8CA984 x9A504A x9B9266 x9BAA9B xA3CA85 xA91158 xB4B090 xBBA32C xC0D1A9 xC356F5 xCF2126 xD07ADF xD25051 xD35B56 xD36817 xD42E9B xDAD386 xDFDE9B xE0A090 xE4297F xE53ACB xE55E00 xE8E92A xEE4B02 xEF7C3C xF47F03 xF7B5CB xFAD09B xFC0FEA xFE3C3F } } }
 					s:STATE_DONGOLA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x007E00 x04CAF0 x054B09 x0BFED1 x0DF96C x1090F8 x10DCE6 x11C147 x150E1A x161776 x1766AF x1A8ACE x1CF8E6 x1EA562 x2093F8 x20F9A6 x222DE0 x225A59 x2550D2 x266C2B x27F228 x283C56 x2BFA5C x2F0B7E x31A8AF x3231D7 x324CD5 x32DB72 x36EACA x3795A7 x3B5DB2 x3B8BED x3CE268 x3E717B x3FB182 x42F208 x44C39B x455297 x484F69 x4B0B6D x4D1F29 x4E155E x4E37E0 x4E6485 x51D68A x550B5E x5532D7 x56EB87 x58DC7E x59CB2E x5C4782 x5C9678 x5D63E5 x660662 x6846D2 x6D0641 x6F53E7 x7011A0 x71CE61 x746936 x76A5E2 x77680E x77814B x799DA6 x7A81FC x7B8083 x7B85E1 x7F40DC x851A9F x856C77 x86281A x8C56D8 x8C708E x8CCFBA x8EBBA0 x8FB172 x9030E0 x911D8A x957D19 x9D7E6E x9DD70D x9E053B xA09909 xA32C94 xA62EDD xA7E315 xA86A12 xAADC57 xB060C3 xB1A5A5 xB4CFDD xB89427 xB911BF xBC0905 xBF4351 xBFE20B xC1B811 xCC661D xCED49F xCF32AB xD09060 xD14C83 xD1DBCB xD6CE98 xD77A80 xD781FF xDA9F36 xDE20CA xDF3230 xE43B56 xE4A226 xE53B02 xE5D4C9 xE5DB69 xE7E845 xEAC7A6 xECB353 xEEA896 xF011A0 xF09021 xF16CDA xF1B993 xF4022B xF51BB4 xF53975 xF6E39D xFAA9A3 xFBB239 xFD501A xFE44B7 xFF331C xFF4AEC xFF4E48 xFFC1F5 } } }
@@ -5117,7 +5770,7 @@ dw_panel.47 = {
 	}
 }
 
-dw_panel.48 = {
+dw_panel.59 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -5178,26 +5831,6 @@ dw_panel.48 = {
 					add_modifier = { name = dw_frontier_charter_unrecognised }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ABU_DHABI = { add_claim = scope:dw_spawned }
-					s:STATE_BAGHDAD = { add_claim = scope:dw_spawned }
-					s:STATE_BASRA = { add_claim = scope:dw_spawned }
-					s:STATE_BLUE_NILE = { add_claim = scope:dw_spawned }
-					s:STATE_CHAD = { add_claim = scope:dw_spawned }
-					s:STATE_DONGOLA = { add_claim = scope:dw_spawned }
-					s:STATE_EGYPTIAN_DESERT = { add_claim = scope:dw_spawned }
-					s:STATE_HAIL = { add_claim = scope:dw_spawned }
-					s:STATE_HEDJAZ = { add_claim = scope:dw_spawned }
-					s:STATE_KORDOFAN = { add_claim = scope:dw_spawned }
-					s:STATE_LARISTAN = { add_claim = scope:dw_spawned }
-					s:STATE_LIBYA = { add_claim = scope:dw_spawned }
-					s:STATE_LIBYAN_DESERT = { add_claim = scope:dw_spawned }
-					s:STATE_MATRUH = { add_claim = scope:dw_spawned }
-					s:STATE_NEJD = { add_claim = scope:dw_spawned }
-					s:STATE_OMAN = { add_claim = scope:dw_spawned }
-					s:STATE_TRANSJORDAN = { add_claim = scope:dw_spawned }
-					s:STATE_TRIPOLI = { add_claim = scope:dw_spawned }
-					s:STATE_UPPER_EGYPT = { add_claim = scope:dw_spawned }
-					s:STATE_YEMEN = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_sud_funj
 					s:STATE_BLUE_NILE = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { xD35B56 x7E0600 xE8E92A x81160E x06007E x1C4271 x517433 x562EFC x2C750A xE53ACB x808221 xA3CA85 x4D7EAD x6FE98F x4A3631 xCF2126 x2DE57E xB4B090 xBBA32C x9B9266 x06C449 x424711 x15DB9C x484A75 xE4297F x533C5E x0F7EE3 xDFDE9B x714535 x9A504A x7E7A63 xFE3C3F xD25051 xF47F03 x6BEF7F x9BAA9B xA91158 xE55E00 xD36817 x729E50 x3E70FF x240F36 x5EF146 xDAD386 x8154A6 x450DB6 x206A2D x17A459 x58F15D xFC0FEA x8281B5 x7379D7 x8091D6 x13E4B8 xF7B5CB x6A5420 x725B86 xD42E9B x4AB4A0 x8CA984 x680B5B } } }
 					s:STATE_KORDOFAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { xC4132F xE47124 xCAA22A xD6D2BA x7EB8A8 xF762CD x40DB33 xBD0B08 x6EA7DD x626379 xE5BBE8 x3C65B2 x62C35D x9C967C x57FCDD xFCE1F9 xA668F8 xE39CEC x676377 xC5236B xA203EC x7C620A x7C421B x7CFD1D x0EEDAA x57E23D x74A2D3 x410939 x509EA3 xE7D087 xF020AE xF68453 xA11B63 xB241EF x5B6A6A x29D3A4 xA4E1B0 x2A8438 xCBAC14 x6BD07F x4A40BB xAA1C4C x784BF6 x16448D xD738FB x510933 xA02C79 xAEAA5D xCDE64E x1646F0 x99652C xA0B800 x032C4F xD08D75 x651EA8 xD0CBC3 xE18962 x61FBFB x902F75 x0E24E1 x2B2E2D } } }
@@ -5208,7 +5841,7 @@ dw_panel.48 = {
 	}
 }
 
-dw_panel.49 = {
+dw_panel.60 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -5269,26 +5902,6 @@ dw_panel.49 = {
 					add_modifier = { name = dw_frontier_charter_unrecognised }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ABU_DHABI = { add_claim = scope:dw_spawned }
-					s:STATE_BAGHDAD = { add_claim = scope:dw_spawned }
-					s:STATE_BASRA = { add_claim = scope:dw_spawned }
-					s:STATE_BLUE_NILE = { add_claim = scope:dw_spawned }
-					s:STATE_CHAD = { add_claim = scope:dw_spawned }
-					s:STATE_DONGOLA = { add_claim = scope:dw_spawned }
-					s:STATE_EGYPTIAN_DESERT = { add_claim = scope:dw_spawned }
-					s:STATE_HAIL = { add_claim = scope:dw_spawned }
-					s:STATE_HEDJAZ = { add_claim = scope:dw_spawned }
-					s:STATE_KORDOFAN = { add_claim = scope:dw_spawned }
-					s:STATE_LARISTAN = { add_claim = scope:dw_spawned }
-					s:STATE_LIBYA = { add_claim = scope:dw_spawned }
-					s:STATE_LIBYAN_DESERT = { add_claim = scope:dw_spawned }
-					s:STATE_MATRUH = { add_claim = scope:dw_spawned }
-					s:STATE_NEJD = { add_claim = scope:dw_spawned }
-					s:STATE_OMAN = { add_claim = scope:dw_spawned }
-					s:STATE_TRANSJORDAN = { add_claim = scope:dw_spawned }
-					s:STATE_TRIPOLI = { add_claim = scope:dw_spawned }
-					s:STATE_UPPER_EGYPT = { add_claim = scope:dw_spawned }
-					s:STATE_YEMEN = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_zai_qasimid
 					s:STATE_YEMEN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x00E3EF x02B35C x02F9FF x034B03 x075453 x0B9A27 x0C7E0C x1A7BB0 x1C7B77 x2197EF x2576C1 x2975A3 x299C0F x2A9E89 x2BD409 x308FDF x30A3E2 x314190 x346541 x37058F x3D1674 x3D7345 x3D86FC x49FCAB x54840B x567A83 x5C91FE x5DF9FC x5F3582 x60DFF9 x625380 x6290E6 x657048 x672267 x68B524 x6BD0A9 x6D2F95 x75D341 x7C3EA9 x7EC879 x8436FE x843C65 x84FA60 x872CEB x895FE6 x8B1488 x8BF4B8 x8D121D x8D6307 x8E96A7 x90602A x95D64E x9D6547 x9D8A78 x9E941B x9EDF3C xA0540A xA05CB5 xA1AAB0 xA2FDFA xAD1CE2 xB010DF xB08F60 xB090E0 xB79DED xB8A8D2 xBAA208 xBB387A xBDEA27 xC09525 xC790E8 xCF401E xCF61E1 xCF6C49 xD3F276 xD6CC22 xDD033C xDD732E xDFA579 xE5892F xE5DF3B xEF2E43 xF385EB xF86F58 xFA0283 xFE5027 } } }
 					s:STATE_HEDJAZ = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x926BB8 x862801 xB090A0 } } }
@@ -5298,7 +5911,7 @@ dw_panel.49 = {
 	}
 }
 
-dw_panel.50 = {
+dw_panel.61 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -5360,9 +5973,11 @@ dw_panel.50 = {
 					add_modifier = { name = dw_frontier_charter_unrecognised }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ALGIERS = { add_claim = scope:dw_spawned }
-					s:STATE_CONSTANTINE = { add_claim = scope:dw_spawned }
-					s:STATE_ORAN = { add_claim = scope:dw_spawned }
+					s:STATE_AL_RIF = { add_claim = scope:dw_spawned }
+					s:STATE_FEZ = { add_claim = scope:dw_spawned }
+					s:STATE_INNER_MOROCCO = { add_claim = scope:dw_spawned }
+					s:STATE_MARRAKECH = { add_claim = scope:dw_spawned }
+					s:STATE_TUNISIA = { add_claim = scope:dw_spawned }
 					set_variable = algeria_barbary_restored
 					remove_primary_culture = cu:maghrebi
 					set_variable = dw_nation_ald_barbary
@@ -5377,7 +5992,385 @@ dw_panel.50 = {
 	}
 }
 
-dw_panel.51 = {
+dw_panel.62 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:AFG }
+				NOT = { exists = c:HER }
+			}
+			create_country = {
+				tag = HER
+				province = p:xEF9ECA
+				on_created = {
+					save_scope_as = dw_spawned
+					change_tag = AFG
+					set_country_type = unrecognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = artillery
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = law_enforcement
+					add_technology_researched = manufacturies
+					add_technology_researched = military_drill
+					add_technology_researched = navigation
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					activate_law = law_type:law_professional_army
+					activate_law = law_type:law_hereditary_bureaucrats
+					activate_law = law_type:law_state_religion
+					activate_law = law_type:law_subjecthood
+					activate_law = law_type:law_autocracy
+					activate_law = law_type:law_traditionalism
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_censorship
+					activate_law = law_type:law_monarchy
+					activate_law = law_type:law_no_home_affairs
+					activate_law = law_type:law_serfdom
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_local_police
+					activate_law = law_type:law_no_womens_rights
+					activate_law = law_type:law_legacy_slavery
+					activate_law = law_type:law_land_based_taxation
+					activate_law = law_type:law_mercantilism
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = low
+					add_modifier = { name = dw_frontier_charter_unrecognised }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					add_primary_culture = cu:tajik
+					remove_primary_culture = cu:persian
+					set_variable = dw_nation_afg_durrani
+					s:STATE_KABUL = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x01CB5D x2130A0 x272245 x3D34F8 x3F6DF7 x401B5D x40F059 x4DE0D5 x5DF6B2 x6B01D6 x70FE4E x7C90B0 x885677 x8D643D x90FCC5 x91126C xA54030 xA89F7A xBAA598 xBB54C2 xD37042 xDCB746 xDFF634 xE0898D xE40309 xE81774 xF7D682 } } }
+					s:STATE_HERAT = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x052B79 x05AA3A x083D75 x138C13 x16930C x1822B5 x3D1F65 x40F060 x472ED3 x53CA4A x58040A x737EB6 x7E8E00 x7FF5A4 x87FE9C x8C8BDF x8D8CED x93A749 x959C8A xA31731 xA868B0 xA8DB52 xB850EC xC446C2 xC7AE53 xC83DD2 xD74653 xD8BDAE xE9D45F xEBA4E2 xED5D50 xFCBB4D } } }
+					s:STATE_KANDAHAR = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x1BC1AF x1BF39F x3276E4 x339975 x3991B0 x3ACBE0 x42A020 x52BEAF x55B1FD x621FFA x64ABBA xA0B020 xAE8F58 xBBE7A9 xC57D6B xCB758F xDA8A5E xE7F59C xF0407A xF1FBC5 } } }
+					s:STATE_CENTRAL_HIGHLANDS = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x04B03F x09828D x0EE28B x18B003 x27FE11 x2F26B8 x4414C8 x4F1DA7 x548EAA x5C6E60 x60B0A0 x68901F x6DBF4A x6F8118 x7AA1D1 x7FED21 x8831D3 x8FACBC x938A92 x99A835 xA45DA0 xAD7935 xAF1A31 xB6EB52 xDB584F xDC008F xE8122E } } }
+					s:STATE_BALKH = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0487A7 x0E5E2E x11B523 x16620F x216DD8 x357612 x3672D9 x3C909A x4D6A94 x4D7E7C x4E989A x54A683 x596A90 x5A2C89 x5E6C67 x69FEB3 x7520FB x7D64E2 x854685 x8BB3DE x8C7935 x9B29C7 xA030A0 xA77FF1 xB1300D xB4E735 xB6BC96 xB7ED78 xBFE803 xCA3319 xD7BD36 xE1BF87 xE63AF6 xE78EEE xEABDEE xEBD91F xF36208 xF902AB xF9780E } } }
+					s:STATE_PASHTUNISTAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x076502 x15A4E6 x20B0A0 x4C120A x54228F x54D767 x69B8C7 x7436D6 x76933F x783680 x8C9774 x9DA767 xA96256 xAAE0FA xAFD189 xB8051E xB843AB xB943AF xC0234F xE19C79 xE9EA78 xEC3398 xF8FE8B } } }
+					s:STATE_QUETTA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x1910AD x1DDD4D x34A39B x3C3D7F x454FE3 x4AAAC0 x5E7221 x6EA076 x6F000D x7CA0E0 x8BB146 xB8655C xC13040 xDB0F57 } } }
+					s:STATE_NORTHERN_BALUCHISTAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0BD446 x1D8E81 x21F614 x2E12A4 x349C39 x38045F x40F0E0 x412B8E x41F4EB x43A01E x4D421F x4D7261 x4DC5DC x5A406F x60A1CC x81D144 x83B3F5 x8D8DC9 xB10A2F xC0EF60 xECCEE2 } } }
+					s:STATE_KHORASAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x017021 x07C3C1 x09EC79 x16AE6E x235294 x250EA9 x2CC853 x35E580 x39C083 x3DDD90 x4058BB x41B208 x4CD18D x4F3FC9 x53B53B x56E6F2 x57893E x5BAC61 x6208A0 x62D297 x639DDD x6D2203 x6E6FDC x6E99FA x6FE987 x71BA88 x746A7C x84BB30 x868586 x888432 x89332A x8A3C3C x92941B x932884 x9369BF x943855 x95024E x95D808 x964953 x98DCCC x9C5383 x9C8A25 x9CB55A xA26087 xA6D67E xA7818E xA8549E xAA21EB xAC03B8 xAE765F xB0A555 xB7CE9D xB99ECB xBEA6BB xC0B020 xC0E354 xC0F0E0 xC6F164 xC7F975 xCFE904 xD37C65 xD3C02D xD6E8C2 xDEE397 xE10ECF xE3DC87 xE3E233 xE3EF67 xE91143 xEB9FD7 xEBB44F xEF1467 xF394BC xF4E0BD xF559AB } } }
+					s:STATE_SINDH = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x02BBA0 x105356 x11152D x1507B8 x16F3F6 x1A04E6 x23DFA9 x268E58 x315160 x3FFB31 x56F6E9 x59EE31 x5AF594 x60B021 x6E9D54 x705060 x73A9E3 x808515 x882A58 x8C4F5A x8FC69D xAE1ED1 xB2850D xC7D26A xCC14D7 xD7517F xDB079F xDD447A xE4B4A2 xF5592F xF90BDE xFBDCF5 } } }
+					s:STATE_PUNJAB = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x022D2B x051899 x0EC528 x12D43A x19E5C0 x1D3609 x2DBD82 x30122F x3631C3 x36E637 x402C84 x4E722C x50D414 x61F7C9 x67DD93 x6C44CE x706940 x7074E3 x713583 x767A66 x80F0E0 x8F5440 x918140 x91DEAB x94A5A8 x97232F x9AB208 x9B38C0 x9CEEC1 xA0B0A0 xA1CA4A xA6DAD0 xAA60D3 xB4E322 xB94359 xCA516D xCA5BC1 xCD3942 xCD3E9A xCEAF5E xCF602F xD458B6 xD597DC xD921CB xDB08EC xE03121 xE0C4D2 xE2230E xE3CCA0 xEFC3B4 xF58253 xF8614B } } }
+					s:STATE_KASHMIR = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x00161D x07D342 x150D2C x15F552 x18CED8 x1F1AF7 x217021 x21F020 x24EF26 x2969A3 x2B6E7C x2D5D46 x2DDFDB x2FF385 x37C3E4 x3FDA5A x43B99F x504561 x56684E x5990A7 x5A0252 x6326A6 x6AA44A x72F7C2 x808216 x874936 x963360 x964219 x9666D9 xA09736 xA875F3 xAA60FC xB0FE2D xB4AA65 xB637A4 xC49B8C xCCD333 xCDB7DB xD107A3 xD25436 xD71AAB xEDCC3E xF28F90 xF469BC xF48515 xF8D822 xFD692B } } }
+					s:STATE_BALUCHISTAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0279A0 x0BAF8C x109CC0 x113E0B x1161D9 x17D8AB x1D0224 x1EF53E x2B7441 x2E7961 x2FF46D x35754E x3C9B5F x3EFD1E x407060 x4070E0 x43F4B8 x4529BD x45F2DD x4B2EAD x4DC3FF x4E09C5 x4F800F x556C63 x56CF62 x5CBA3C x61D696 x626396 x62BEAA x675BCE x6D6D6B x782112 x7D60E7 x7FE584 x8DC922 x8ED831 x951063 x954C12 x968562 x978421 x97C017 x9EED5C xA3655B xA55509 xB0F79E xB2AAA7 xB7B2BD xBAE3D2 xBB836E xC070E0 xC6D9E8 xC6E602 xCD77FD xD4EC50 xD575B0 xD6DD8A xDEE571 xDF30A0 xE712E1 xE7A309 xE87BBF xE92A58 xEC696F xF1414C xF78D0D xF9577D } } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.63 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:AFG }
+				NOT = { exists = c:KAF }
+			}
+			create_country = {
+				tag = KAF
+				province = p:xEF9ECA
+				on_created = {
+					save_scope_as = dw_spawned
+					change_tag = AFG
+					set_country_type = unrecognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = artillery
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = law_enforcement
+					add_technology_researched = manufacturies
+					add_technology_researched = military_drill
+					add_technology_researched = navigation
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					activate_law = law_type:law_peasant_levies
+					activate_law = law_type:law_hereditary_bureaucrats
+					activate_law = law_type:law_state_religion
+					activate_law = law_type:law_subjecthood
+					activate_law = law_type:law_elder_council
+					activate_law = law_type:law_traditionalism
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_censorship
+					activate_law = law_type:law_chiefdom
+					activate_law = law_type:law_no_home_affairs
+					activate_law = law_type:law_serfdom
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_local_police
+					activate_law = law_type:law_no_womens_rights
+					activate_law = law_type:law_debt_slavery
+					activate_law = law_type:law_land_based_taxation
+					activate_law = law_type:law_mercantilism
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = low
+					add_modifier = { name = dw_frontier_charter_unrecognised }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					set_state_religion = rel:hindu
+					add_primary_culture = cu:tajik
+					set_variable = dw_nation_afg_peristan
+					s:STATE_KABUL = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x01CB5D x2130A0 x272245 x3D34F8 x3F6DF7 x401B5D x40F059 x4DE0D5 x5DF6B2 x6B01D6 x70FE4E x7C90B0 x885677 x8D643D x90FCC5 x91126C xA54030 xA89F7A xBAA598 xBB54C2 xD37042 xDCB746 xDFF634 xE0898D xE40309 xE81774 xF7D682 } } }
+					s:STATE_HERAT = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x052B79 x05AA3A x083D75 x138C13 x16930C x1822B5 x3D1F65 x40F060 x472ED3 x53CA4A x58040A x737EB6 x7E8E00 x7FF5A4 x87FE9C x8C8BDF x8D8CED x93A749 x959C8A xA31731 xA868B0 xA8DB52 xB850EC xC446C2 xC7AE53 xC83DD2 xD74653 xD8BDAE xE9D45F xEBA4E2 xED5D50 xFCBB4D } } }
+					s:STATE_KANDAHAR = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x1BC1AF x1BF39F x3276E4 x339975 x3991B0 x3ACBE0 x42A020 x52BEAF x55B1FD x621FFA x64ABBA xA0B020 xAE8F58 xBBE7A9 xC57D6B xCB758F xDA8A5E xE7F59C xF0407A xF1FBC5 } } }
+					s:STATE_CENTRAL_HIGHLANDS = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x04B03F x09828D x0EE28B x18B003 x27FE11 x2F26B8 x4414C8 x4F1DA7 x548EAA x5C6E60 x60B0A0 x68901F x6DBF4A x6F8118 x7AA1D1 x7FED21 x8831D3 x8FACBC x938A92 x99A835 xA45DA0 xAD7935 xAF1A31 xB6EB52 xDB584F xDC008F xE8122E } } }
+					s:STATE_BALKH = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0487A7 x0E5E2E x11B523 x16620F x216DD8 x357612 x3672D9 x3C909A x4D6A94 x4D7E7C x4E989A x54A683 x596A90 x5A2C89 x5E6C67 x69FEB3 x7520FB x7D64E2 x854685 x8BB3DE x8C7935 x9B29C7 xA030A0 xA77FF1 xB1300D xB4E735 xB6BC96 xB7ED78 xBFE803 xCA3319 xD7BD36 xE1BF87 xE63AF6 xE78EEE xEABDEE xEBD91F xF36208 xF902AB xF9780E } } }
+					s:STATE_PASHTUNISTAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x076502 x15A4E6 x20B0A0 x4C120A x54228F x54D767 x69B8C7 x7436D6 x76933F x783680 x8C9774 x9DA767 xA96256 xAAE0FA xAFD189 xB8051E xB843AB xB943AF xC0234F xE19C79 xE9EA78 xEC3398 xF8FE8B } } }
+					s:STATE_QUETTA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x1910AD x1DDD4D x34A39B x3C3D7F x454FE3 x4AAAC0 x5E7221 x6EA076 x6F000D x7CA0E0 x8BB146 xB8655C xC13040 xDB0F57 } } }
+					s:STATE_NORTHERN_BALUCHISTAN = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x0BD446 x1D8E81 x21F614 x2E12A4 x349C39 x38045F x40F0E0 x412B8E x41F4EB x43A01E x4D421F x4D7261 x4DC5DC x5A406F x60A1CC x81D144 x83B3F5 x8D8DC9 xB10A2F xC0EF60 xECCEE2 } } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.64 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:KAF }
+			}
+			create_country = {
+				tag = KAF
+				province = p:x272245
+				on_created = {
+					save_scope_as = dw_spawned
+					set_country_type = unrecognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = artillery
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = law_enforcement
+					add_technology_researched = manufacturies
+					add_technology_researched = military_drill
+					add_technology_researched = navigation
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					activate_law = law_type:law_peasant_levies
+					activate_law = law_type:law_hereditary_bureaucrats
+					activate_law = law_type:law_state_religion
+					activate_law = law_type:law_subjecthood
+					activate_law = law_type:law_elder_council
+					activate_law = law_type:law_traditionalism
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_censorship
+					activate_law = law_type:law_chiefdom
+					activate_law = law_type:law_no_home_affairs
+					activate_law = law_type:law_serfdom
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_local_police
+					activate_law = law_type:law_no_womens_rights
+					activate_law = law_type:law_debt_slavery
+					activate_law = law_type:law_land_based_taxation
+					activate_law = law_type:law_mercantilism
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = low
+					add_modifier = { name = dw_frontier_charter_unrecognised }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					set_state_religion = rel:sunni
+					set_variable = dw_nation_kaf_nuristan
+					s:STATE_KABUL = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { xBB54C2 xA89F7A x8D643D x91126C } } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.65 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:KAS }
+				exists = c:GBR
+			}
+			create_country = {
+				tag = KAS
+				province = p:x6326A6
+				on_created = {
+					save_scope_as = dw_spawned
+					set_country_type = unrecognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = artillery
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = law_enforcement
+					add_technology_researched = manufacturies
+					add_technology_researched = military_drill
+					add_technology_researched = navigation
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					activate_law = law_type:law_peasant_levies
+					activate_law = law_type:law_hereditary_bureaucrats
+					activate_law = law_type:law_state_religion
+					activate_law = law_type:law_subjecthood
+					activate_law = law_type:law_autocracy
+					activate_law = law_type:law_traditionalism
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_censorship
+					activate_law = law_type:law_monarchy
+					activate_law = law_type:law_no_home_affairs
+					activate_law = law_type:law_serfdom
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_local_police
+					activate_law = law_type:law_no_womens_rights
+					activate_law = law_type:law_debt_slavery
+					activate_law = law_type:law_land_based_taxation
+					activate_law = law_type:law_mercantilism
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = low
+					add_modifier = { name = dw_frontier_charter_unrecognised }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					set_variable = dw_nation_kas_jammu
+					s:STATE_KASHMIR = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x00161D x07D342 x150D2C x15F552 x18CED8 x1F1AF7 x217021 x21F020 x24EF26 x2969A3 x2B6E7C x2D5D46 x2DDFDB x2FF385 x37C3E4 x3FDA5A x43B99F x504561 x56684E x5990A7 x5A0252 x6AA44A x72F7C2 x808216 x874936 x963360 x964219 x9666D9 xA09736 xA875F3 xAA60FC xB0FE2D xB4AA65 xB637A4 xC49B8C xCCD333 xCDB7DB xD107A3 xD25436 xD71AAB xEDCC3E xF28F90 xF469BC xF48515 xF8D822 xFD692B } } }
+					s:STATE_HILL_PUNJAB = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x8FF69F x251424 x572FB9 xA98EF8 } } }
+					c:GBR = { create_diplomatic_pact = { country = scope:dw_spawned type = puppet } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.66 = {
+	type = country_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = {
+				NOT = { exists = c:SHS }
+				exists = c:GBR
+			}
+			create_country = {
+				tag = SHS
+				province = p:xD04A7B
+				on_created = {
+					save_scope_as = dw_spawned
+					set_country_type = unrecognized
+					add_technology_researched = academia
+					add_technology_researched = admiralty
+					add_technology_researched = artillery
+					add_technology_researched = centralization
+					add_technology_researched = colonization
+					add_technology_researched = democracy
+					add_technology_researched = distillation
+					add_technology_researched = drydocks
+					add_technology_researched = enclosure
+					add_technology_researched = gunsmithing
+					add_technology_researched = international_relations
+					add_technology_researched = international_trade
+					add_technology_researched = law_enforcement
+					add_technology_researched = manufacturies
+					add_technology_researched = military_drill
+					add_technology_researched = navigation
+					add_technology_researched = prospecting
+					add_technology_researched = rationalism
+					add_technology_researched = sericulture
+					add_technology_researched = shaft_mining
+					add_technology_researched = standing_army
+					add_technology_researched = steelworking
+					add_technology_researched = tech_bureaucracy
+					add_technology_researched = urban_planning
+					add_technology_researched = urbanization
+					activate_law = law_type:law_peasant_levies
+					activate_law = law_type:law_hereditary_bureaucrats
+					activate_law = law_type:law_state_religion
+					activate_law = law_type:law_subjecthood
+					activate_law = law_type:law_autocracy
+					activate_law = law_type:law_traditionalism
+					activate_law = law_type:law_religious_schools
+					activate_law = law_type:law_censorship
+					activate_law = law_type:law_monarchy
+					activate_law = law_type:law_no_home_affairs
+					activate_law = law_type:law_serfdom
+					activate_law = law_type:law_migration_controls
+					activate_law = law_type:law_local_police
+					activate_law = law_type:law_no_womens_rights
+					activate_law = law_type:law_debt_slavery
+					activate_law = law_type:law_land_based_taxation
+					activate_law = law_type:law_mercantilism
+					activate_law = law_type:law_frontier_colonization
+					set_tax_level = low
+					add_modifier = { name = dw_frontier_charter_unrecognised }
+					set_variable = dw_centralised
+					capital = { create_building = { building = building_government_administration level = 1 } }
+					set_variable = dw_nation_shs_federated
+					s:STATE_SHAN_STATES = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x26A4FC x375F42 x39659E x422870 x5116F0 x70292A x766EA5 x7D71CA x887519 x97D55A xAFC613 xB09BEA xD9D4B0 xDF2487 x1D8BBD x2414D9 x27DBA6 x2C8D05 x334200 x34E09D x4D639B x5745FF x66C0CA x747429 x772D64 x9F7026 xA125B4 xC20B31 xE7608F xEAF30B xF1F906 xF65E92 xF6A5C7 } } }
+					c:GBR = { create_diplomatic_pact = { country = scope:dw_spawned type = puppet } }
+				}
+			}
+		}
+	}
+}
+
+dw_panel.67 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -5438,9 +6431,6 @@ dw_panel.51 = {
 					add_modifier = { name = dw_frontier_charter_unrecognised }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_ACEH = { add_claim = scope:dw_spawned }
-					s:STATE_NORTH_SUMATRA = { add_claim = scope:dw_spawned }
-					s:STATE_SOUTH_SUMATRA = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_sak_sumatra
 					s:STATE_ACEH = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x07B7F0 x0DDF49 x1C8420 x30AED9 x388ABB x4544B1 x4F7793 x5BDF4D x60E050 x616150 x7E3D68 x9A7E0B xA0DFD0 xAB0290 xBE17D2 xC266CF xC5091B xD4118B xD5A22C xE3CB2E xEB815E } } }
 					s:STATE_NORTH_SUMATRA = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x01317D x01C030 x257D2C x339E85 x35213F x3F7EA0 x48428B x4E9BC1 x5157D3 x5BE3D2 x6021D0 x677AA6 x6ED39E x79A66E x7AC280 x7C7431 x8171EA x85B004 x87F7B6 x8A3E15 x8B7A14 x91B001 x9377DF x983FEB x9D4BD1 xA0CEED xA1341F xA2F773 xD2D88C xD3A66E xDA82F4 xDC4677 xE0A0F0 xE4C2D6 xEAF2DC xEC5DEA } } }
@@ -5451,7 +6441,7 @@ dw_panel.51 = {
 	}
 }
 
-dw_panel.52 = {
+dw_panel.68 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -5512,9 +6502,6 @@ dw_panel.52 = {
 					add_modifier = { name = dw_frontier_charter_unrecognised }
 					set_variable = dw_centralised
 					capital = { create_building = { building = building_government_administration level = 1 } }
-					s:STATE_EAST_BORNEO = { add_claim = scope:dw_spawned }
-					s:STATE_NORTH_BORNEO = { add_claim = scope:dw_spawned }
-					s:STATE_WEST_BORNEO = { add_claim = scope:dw_spawned }
 					set_variable = dw_nation_klt_kalimantan
 					s:STATE_WEST_BORNEO = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x029E85 x04BB3B x1C7417 x2A3D46 x42973E x4408AB x445D59 x477680 x4DD36E x56FE77 x60FDC2 x638173 x6D4CDF x706E00 x71D428 x76E306 x7FFBF0 x8A69A7 x939612 x9910E9 xA5A916 xA67A6E xA6D36E xA91194 xAD54BC xB7B05B xBC374E xC29C28 xCF4105 xD735DB xE02CB6 xE3C4F2 xF37396 xF8375D xF9BDCB xFCFD83 xFF8539 } } }
 					s:STATE_EAST_BORNEO = { set_owner_of_provinces = { country = scope:dw_spawned provinces = { x018070 x0596C2 x0A7250 x0A8175 x0E858D x0ED6AA x0FFCAE x10645D x13DD1D x1DF499 x1F6009 x2695FB x2D539F x330B36 x3631B8 x3660F5 x38416A x3BE572 x3E96AF x3EE142 x413B50 x496AEF x4D4D9B x4F7415 x527DD4 x672606 x6728CB x69AF77 x6A70EA x718F24 x71A232 x7BA8AD x88A1EC x8B8321 x8B9E4E x8BD8AF x8D8D4A x8F8FDE x952BEE x9B7A4D x9C48FE x9ED038 x9F4941 xA57C37 xAC440F xB8D3B7 xC03A53 xC72ED3 xC7410C xCC69E2 xD5155A xD6E8B0 xDB778E xDF0BCF xDFE51D xE49DDE xE9E984 xEA35E9 xF6BB4E xF8DD56 xFBB6C2 xFD2E40 xFF0B89 } } }
@@ -5525,7 +6512,7 @@ dw_panel.52 = {
 	}
 }
 
-dw_panel.53 = {
+dw_panel.69 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -5635,7 +6622,7 @@ dw_panel.53 = {
 	}
 }
 
-dw_panel.54 = {
+dw_panel.70 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -5767,7 +6754,7 @@ dw_panel.54 = {
 	}
 }
 
-dw_panel.55 = {
+dw_panel.71 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -5869,7 +6856,7 @@ dw_panel.55 = {
 	}
 }
 
-dw_panel.56 = {
+dw_panel.72 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -5986,7 +6973,7 @@ dw_panel.56 = {
 	}
 }
 
-dw_panel.57 = {
+dw_panel.73 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -6134,7 +7121,7 @@ dw_panel.57 = {
 	}
 }
 
-dw_panel.58 = {
+dw_panel.74 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -6246,7 +7233,7 @@ dw_panel.58 = {
 	}
 }
 
-dw_panel.59 = {
+dw_panel.75 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -6338,7 +7325,7 @@ dw_panel.59 = {
 	}
 }
 
-dw_panel.60 = {
+dw_panel.76 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -6415,7 +7402,7 @@ dw_panel.60 = {
 	}
 }
 
-dw_panel.61 = {
+dw_panel.77 = {
 	type = country_event
 	hidden = yes
 	immediate = {
@@ -6479,7 +7466,7 @@ dw_panel.61 = {
 	}
 }
 
-dw_panel.62 = {
+dw_panel.78 = {
 	type = country_event
 	hidden = yes
 	immediate = {

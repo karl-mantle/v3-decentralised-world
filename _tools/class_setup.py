@@ -275,8 +275,13 @@ KINDS = {
 #   "capital_province": optional, a province of its capital state to spawn on instead (Venice, not Verona)
 #   "cultures":  optional, its own primary cultures instead of its tag's (Courland's Eastern Germans)
 #   "ruler_culture": optional, a new ruler of that culture when placed (Majapahit needs a Javan king)
-# It gets its kind's technology, these laws, Frontier Colonisation, the Frontier Charter, an admin
-# building (if its kind has Bureaucracy) and claims on its capital and homelands.
+#   "religion":  optional, its own state religion (Nuristan's Sunni Islam)
+#   "formed_from": optional (untested in game): spawned as that tag, then change_tag to its own, for
+#                names that test was_formed_from (the Durrani Empire from HER); needs that tag absent
+#   "claims":    optional, its historical claims (state regions). Potential nations get no others;
+#                singles claim their capital and homelands.
+# It gets its kind's technology, these laws, Frontier Colonisation, the Frontier Charter and an admin
+# building (if its kind has Bureaucracy).
 POTENTIAL_NATIONS = [
     # ---- recognised
     {"id": "GER_RELEASE", "tag": "GER", "name": "Germany", "subtitle": "Frankfurt National Assembly, 1848",
@@ -1072,7 +1077,7 @@ POTENTIAL_NATIONS = [
      ]},
     {"id": "SCA_KALMAR", "tag": "SCA", "name": "Kalmar Union", "subtitle": "Union of the three crowns, 1397",
      "description": "Queen Margaret of Denmark united the crowns of Denmark, Norway and Sweden at Kalmar in 1397, ruling from Copenhagen over Scandinavia, Finland, Iceland and Greenland. Swedish revolts strained it for a century until Gustav Vasa broke away in 1523.",
-     "flag": "SCA_kalmar_union", "kind": "recognised", "capital_state": "STATE_ZEALAND",
+     "flag": "SCA_kalmar_union", "formed_from": "DEN", "kind": "recognised", "capital_state": "STATE_ZEALAND",
      "territory": {"states": ["STATE_ZEALAND", "STATE_JUTLAND", "STATE_SCANIA", "STATE_GOTLAND", "STATE_GOTALAND",
                               "STATE_SVEALAND", "STATE_NORRLAND", "STATE_EASTERN_NORWAY", "STATE_WESTERN_NORWAY",
                               "STATE_NORTHERN_NORWAY", "STATE_ICELAND", "STATE_GREENLAND", "STATE_UUSIMAA",
@@ -1184,6 +1189,246 @@ POTENTIAL_NATIONS = [
          "law_legacy_slavery",                # slavery
          "law_land_based_taxation",           # taxation
          "law_free_trade",                    # trade_policy
+     ]},
+    {"id": "ARG_RIVER_PLATE", "tag": "ARG", "name": "River Plate", "subtitle": "British invasions, 1806",
+     "description": "In 1806 and 1807 British expeditions seized Buenos Aires and then Montevideo, hoping to open the Spanish River Plate to British trade. The creole militias drove them out, and the victory fed the push for independence.",
+     "flag": "ARG", "overlord": "GBR", "subject_type": "colony", "kind": "recognised",
+     "territory": {"sections": {"STATE_BUENOS_AIRES": "platinean", "STATE_URUGUAY": "platinean"}},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_cultural_exclusion",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_laissez_faire",                 # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_dedicated_police",              # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_free_trade",                    # trade_policy
+     ]},
+    {"id": "ECU_QUITO", "tag": "ECU", "name": "Quito", "subtitle": "Royal Audiencia of Quito",
+     "description": "Spain ruled the northern Andes from Quito through a royal audiencia from 1563, reaching from Pasto and Popayán in the north to the Amazon missions of Maynas, a land of highland haciendas and Indian tribute.",
+     "flag": "ECU", "overlord": "SPA", "subject_type": "colony", "kind": "recognised",
+     "territory": {"states": ["STATE_ECUADOR", "STATE_PASTAZA", "STATE_CAUCA"]},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_legacy_slavery",                # slavery
+         "law_per_capita_based_taxation",     # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "URU_CISPLATINA", "tag": "URU", "name": "Cisplatina", "subtitle": "Province of the Empire of Brazil, 1821",
+     "description": "Portugal annexed the Banda Oriental in 1821 as the Cisplatine Province, kept by Brazil after independence. The Thirty-Three Orientals rose in 1825 and, after a war with Argentina, Uruguay won its independence in 1828.",
+     "flag": "URU_subject_BRZ", "overlord": "BRZ", "subject_type": "puppet", "kind": "recognised",
+     "territory": {"states": ["STATE_URUGUAY"]},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_legacy_slavery",                # slavery
+         "law_per_capita_based_taxation",     # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "URU_BANDA_ORIENTAL", "tag": "URU", "name": "Banda Oriental", "subtitle": "Spanish east bank of the Uruguay",
+     "description": "The east bank of the Uruguay river was a Spanish borderland against Portuguese Brazil, ruled from Montevideo, founded in 1724, with the Jesuit Seven Missions to the north until they were lost in 1801.",
+     "flag": "URU_subject_SPA", "overlord": "SPA", "subject_type": "colony", "kind": "recognised",
+     "territory": {"states": ["STATE_URUGUAY"], "sections": {"STATE_RIO_GRANDE_DO_SUL": "guarani"}},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_legacy_slavery",                # slavery
+         "law_per_capita_based_taxation",     # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "BOL_CHARCAS", "tag": "BOL", "name": "Charcas", "subtitle": "Royal Audiencia of Charcas",
+     "description": "From La Plata (Sucre) the Audiencia of Charcas governed Upper Peru and the silver mountain of Potosí, the richest mine in the world, with the Tucumán country to the south under its rule until 1783.",
+     "flag": "BOL_subject_SPA", "overlord": "SPA", "subject_type": "colony", "kind": "recognised",
+     "territory": {"vanilla_1836": "BOL", "states": ["STATE_TUCUMAN", "STATE_JUJUY"]},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_legacy_slavery",                # slavery
+         "law_per_capita_based_taxation",     # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "BOL_UPPER_PERU", "tag": "BOL", "name": "Upper Peru", "subtitle": "Highlands under Lima",
+     "description": "The Spanish called the highlands of Charcas Upper Peru, ruled from Lima until 1776 and again during the wars of independence, when royalist armies from Peru held La Paz and Potosí until Sucre's victory in 1825.",
+     "flag": "BOL", "overlord": "PEU", "subject_type": "colony", "kind": "recognised",
+     "territory": {"vanilla_1836": "BOL"},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_legacy_slavery",                # slavery
+         "law_per_capita_based_taxation",     # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "VNZ_KLEIN_VENEDIG", "tag": "VNZ", "name": "Klein-Venedig", "subtitle": "Welser colony, 1528",
+     "description": "Charles V pledged Venezuela to the Welser banking house of Augsburg in 1528. From Coro its German governors hunted for El Dorado across the Llanos and traded in slaves, until the Crown revoked the grant in 1546.",
+     "flag": "VNZ_monarchy", "overlord": "AUS", "subject_type": "chartered_company", "kind": "recognised",
+     "capital_state": "STATE_ZULIA", "territory": {"states": ["STATE_ZULIA", "STATE_MIRANDA"]},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_interventionism",               # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slave_trade",                   # slavery
+         "law_per_capita_based_taxation",     # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "ALK_ALYASKA", "tag": "ALK", "name": "Alyaska", "subtitle": "Independent Russian America",
+     "description": "Had the Russian settlers of Novo-Arkhangelsk broken from St Petersburg instead of being sold to the United States in 1867, Russian America might have lived on as a free Russian republic on the Pacific.",
+     "flag": "ALK", "kind": "recognised", "territory": {"states": ["STATE_ALASKA"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_landed_voting",                 # distribution_of_power
+         "law_laissez_faire",                 # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_presidential_republic",         # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_dedicated_police",              # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
+    {"id": "ALK_YANKEE", "tag": "ALK", "name": "Alaska", "subtitle": "Yankee Alaska",
+     "description": "Bought from Russia in 1867 and filled by the Klondike and Nome gold rushes, Alaska was settled by Americans from the lower states. Here its Yankee settlers govern it as a republic of their own.",
+     "flag": "ALK", "cultures": ["yankee"], "kind": "recognised", "territory": {"states": ["STATE_ALASKA"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_wealth_voting",                 # distribution_of_power
+         "law_laissez_faire",                 # economic_system
+         "law_religious_schools",             # education_system
+         "law_right_of_assembly",             # free_speech
+         "law_presidential_republic",         # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_dedicated_police",              # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_free_trade",                    # trade_policy
+     ]},
+    {"id": "ALK_RAC", "tag": "ALK", "name": "Russian-American Company", "subtitle": "Russian America, 1799",
+     "description": "Chartered by Paul I in 1799, the Russian-American Company ran the fur trade of Alaska from Novo-Arkhangelsk, forcing Aleut hunters into its service, until Russia sold Alaska to the United States in 1867.",
+     "flag": "ALK_russian_company", "overlord": "RUS", "subject_type": "chartered_company", "kind": "recognised",
+     "territory": {"states": ["STATE_ALASKA"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_racial_segregation",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_interventionism",               # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "CRO_SLAVONIA", "tag": "CRO", "name": "Croatia-Slavonia", "subtitle": "Kingdom of Croatia-Slavonia, 1868",
+     "description": "The Triune Kingdom's Croatian and Slavonian lands kept their own Ban and Sabor under the Habsburg crown, autonomous within Hungary from 1868 and joined by the Military Frontier in 1881, while Dalmatia stayed Austrian.",
+     "flag": "CRO", "overlord": "AUS", "subject_type": "crown_land", "kind": "recognised",
+     "territory": {"states": ["STATE_CROATIA", "STATE_SLAVONIA"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_national_supremacy",            # citizenship
+         "law_census_voting",                 # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_national_guard",                # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_dedicated_police",              # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_protectionism",                 # trade_policy
      ]},
     # ---- unrecognised
     {"id": "AZB_SHIRVAN", "tag": "AZB", "name": "Shirvan", "subtitle": "Realm of the Shirvanshahs",
@@ -1436,6 +1681,7 @@ POTENTIAL_NATIONS = [
     {"id": "ALD_BARBARY", "tag": "ALD", "name": "Barbary", "subtitle": "Amazigh Algeria",
      "description": "Vanilla's Berber restoration of Algeria: the Amazigh of Kabylia and the Aurès take Algiers, set the Arab past aside and claim all of the Maghreb, heirs to the corsairs of the Barbary Coast.",
      "flag": "ALD_barbary", "variables": ["algeria_barbary_restored"], "cultures": ["berber"],
+     "claims": ["STATE_TUNISIA", "STATE_AL_RIF", "STATE_FEZ", "STATE_MARRAKECH", "STATE_INNER_MOROCCO"],   # as vanilla's event
      "kind": "unrecognised", "capital_state": "STATE_ALGIERS", "territory": {"releasable": "ALD"},
      "laws": [
          "law_professional_army",             # army_model
@@ -1454,6 +1700,123 @@ POTENTIAL_NATIONS = [
          "law_local_police",                  # policing
          "law_no_womens_rights",              # rights_of_women
          "law_slave_trade",                   # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "AFG_DURRANI", "tag": "AFG", "name": "Durrani Empire", "subtitle": "Ahmad Shah's empire, 1762",
+     "description": "Ahmad Shah Durrani, crowned at Kandahar in 1747, built the last great Afghan empire: from Mashhad to Kashmir and from the Amu Darya to the Arabian Sea, breaking the Marathas at Panipat in 1761.",
+     "flag": "AFG_durrani", "formed_from": "HER", "kind": "unrecognised",
+     "territory": {"states": ["STATE_KABUL", "STATE_HERAT", "STATE_KANDAHAR", "STATE_CENTRAL_HIGHLANDS", "STATE_BALKH", "STATE_PASHTUNISTAN", "STATE_QUETTA", "STATE_NORTHERN_BALUCHISTAN", "STATE_KHORASAN", "STATE_SINDH", "STATE_PUNJAB", "STATE_KASHMIR",
+                                                   "STATE_BALUCHISTAN"]},
+     "laws": [
+         "law_professional_army",             # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_legacy_slavery",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "AFG_PERISTAN", "tag": "AFG", "name": "Peristan", "subtitle": "The Kafirs' Afghanistan",
+     "description": "The Kafirs of the Hindu Kush kept their old gods in their mountain valleys until Amir Abdur Rahman conquered them in 1896. Peristan, the land of the fairies, is the Afghanistan they might have made had they won instead.",
+     "flag": "AFG", "formed_from": "KAF", "religion": "hindu", "cultures": ["kho", "pashtun", "tajik"],
+     "kind": "unrecognised", "territory": {"states": ["STATE_KABUL", "STATE_HERAT", "STATE_KANDAHAR", "STATE_CENTRAL_HIGHLANDS", "STATE_BALKH", "STATE_PASHTUNISTAN", "STATE_QUETTA", "STATE_NORTHERN_BALUCHISTAN"]},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_elder_council",                 # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_chiefdom",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_debt_slavery",                  # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "KAF_NURISTAN", "tag": "KAF", "name": "Nuristan", "subtitle": "Land of Light, 1896",
+     "description": "After Abdur Rahman's conquest in 1896 the Kafirs were made Muslims and their valleys renamed Nuristan, the Land of Light. Here the Nuristanis keep their mountain independence under their new faith.",
+     "flag": "KAF_muslim", "religion": "sunni", "kind": "unrecognised",
+     "territory": {"sections": {"STATE_KABUL": "kho"}},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_elder_council",                 # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_chiefdom",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_debt_slavery",                  # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "KAS_JAMMU", "tag": "KAS", "name": "Jammu and Kashmir", "subtitle": "Princely state, 1846",
+     "description": "After the First Anglo-Sikh War, Britain sold Kashmir to the Dogra raja Gulab Singh of Jammu in 1846. His princely state, the largest in India, joined Jammu, the Vale, Ladakh, Baltistan and Gilgit under British paramountcy.",
+     "flag": "KAS", "overlord": "GBR", "subject_type": "puppet", "kind": "unrecognised",
+     "territory": {"states": ["STATE_KASHMIR"],
+                   "provinces": ["x8FF69F", "x251424", "x572FB9", "xA98EF8"]},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_debt_slavery",                  # slavery
+         "law_land_based_taxation",           # taxation
+         "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "SHS_FEDERATED", "tag": "SHS", "name": "Federated Shan States", "subtitle": "British protectorate, 1922",
+     "description": "Britain left the Shan sawbwas to rule their hill principalities after taking Upper Burma in 1886, and in 1922 joined them as the Federated Shan States under a British commissioner at Taunggyi.",
+     "flag": "SHS", "overlord": "GBR", "subject_type": "puppet", "kind": "unrecognised",
+     "territory": {"sections": {"STATE_SHAN_STATES": "shan"}},
+     "laws": [
+         "law_peasant_levies",                # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_religious_schools",             # education_system
+         "law_censorship",                    # free_speech
+         "law_monarchy",                      # governance_principles
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_migration_controls",            # migration
+         "law_local_police",                  # policing
+         "law_no_womens_rights",              # rights_of_women
+         "law_debt_slavery",                  # slavery
          "law_land_based_taxation",           # taxation
          "law_mercantilism",                  # trade_policy
      ]},

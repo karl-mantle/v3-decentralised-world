@@ -14,7 +14,8 @@ Countries come in three kinds (starting tech and laws for each are in class_setu
   * recognised and unrecognised - centralised states, placed by the player (as an observer) from the
     spawn panel: POTENTIAL_NATIONS with their own borders, or SINGLES on one province, with their
     kind's tech, their laws, Frontier Colonisation and the colonisation bonuses (unrecognised ones
-    colonise twice as fast), and claims on their homelands.
+    colonise twice as fast); singles also claim their homelands, potential nations only their own
+    historical claims.
 Starting diplomacy, treaties, power blocs, armies, lobbies, historical trade, vanilla claims
 and the 1836 historical situation (starting journals, events, radicals, debts...) are wiped.
 """
@@ -440,8 +441,8 @@ def ds_targets(s, culture):
     n = sum(len(sec[c]) for c in to)
     return [(ds_of_culture[c], len(sec[c]) / n) for c in to]
 
-# ---------------------------------------------------------------- claims (placed nations, added on spawn)
-# Capital state, plus:
+# ---------------------------------------------------------------- claims (singles, added on spawn)
+# Potential nations get only their entry's "claims". Singles claim their capital state, plus:
 #  - culture-state releasables (no defined state list) and unions (major formables): every
 #    homeland state of every primary culture;
 #  - formables with a defined state list (e.g. England): those states.
@@ -1006,13 +1007,19 @@ for group, entries in (("potential", POTENTIAL_NATIONS), ("single", SINGLES)):
         cults = v.get("cultures") or defs[tag]["cultures"]      # "cultures": its own primary cultures
         bad = [c for c in cults + [v.get("ruler_culture") or cults[0]] if c not in culture_religion]
         assert not bad, "%s: no such culture %s" % (vid, bad)
-        rel = defs[tag]["religion"] or (culture_religion.get(cults[0]) if cults else None)
+        rel = v.get("religion") or defs[tag]["religion"] or (culture_religion.get(cults[0]) if cults else None)
+        if v.get("formed_from"):
+            assert v["formed_from"] in defs, "%s: formed_from %s is not a vanilla tag" % (vid, v["formed_from"])
         pop = sum(sum(state_culture_pops[s].values()) * len(ps) / len(regions[s]["provinces"])
                   for s, ps in by_state.items())
         panel_rows[vid] = dict(
             tab=tab, group=group, v=v, tag=tag, kind=kind, setup=setup, provs=provs, by_state=by_state,
             cap=cap, cap_p=cap_p, cults=cults, rel=rel, pop=pop, rgb=defs[tag]["color"] or color_for(tag),
-            claims=claim_targets(tag, cap)[0])
+            # singles claim their capital and homelands; potential nations only their own historical
+            # claims ("claims": [state, ...])
+            claims=claim_targets(tag, cap)[0] if group == "single" else sorted(v.get("claims", [])))
+        bad = [s for s in panel_rows[vid]["claims"] if s not in states]
+        assert not bad, "%s: no such claimed state %s" % (vid, bad)
 
 # the scripted GUIs behind the rows, scoped to the played or observed country: shown and valid while
 # the tag does not exist. A click fires a hidden event (dw_panel.N) that does the spawn, as
@@ -1025,8 +1032,13 @@ for vid, e in panel_rows.items():
                   % GOV_ADMIN_LEVEL)
     on += ["s:%s = { add_claim = scope:dw_spawned }" % s for s in e["claims"]]
     on += ["set_variable = %s" % x for x in e["v"].get("variables", [])]   # e.g. for a dynamic name
-    if e["v"].get("cultures"):          # its own primary cultures instead of its tag's
-        own = defs[e["tag"]]["cultures"]
+    src = e["v"].get("formed_from")
+    if src:      # spawned as that tag, then changed to its own, for names testing was_formed_from
+        on.insert(0, "change_tag = %s" % e["tag"])
+    if e["v"].get("religion"):          # its own state religion, e.g. Nuristan's Sunni Islam
+        on.append("set_state_religion = rel:%s" % e["v"]["religion"])
+    if e["v"].get("cultures") or src:   # its own primary cultures (or its tag's, if spawned as another)
+        own = defs[src or e["tag"]]["cultures"]
         on += ["add_primary_culture = cu:%s" % c for c in e["cults"] if c not in own]
         on += ["remove_primary_culture = cu:%s" % c for c in own if c not in e["cults"]]
     if e["v"].get("ruler_culture"):     # a new ruler of that culture, e.g. Majapahit's Javan king
@@ -1042,6 +1054,8 @@ for vid, e in panel_rows.items():
     # protectorate) when created
     ov = e["v"].get("overlord")
     need = "\n\t\texists = c:%s" % ov if ov else ""
+    if src:
+        need += "\n\t\tNOT = { exists = c:%s }" % src
     if ov:
         on.append("c:%s = { create_diplomatic_pact = { country = scope:dw_spawned type = %s } }"
                   % (ov, e["v"].get("subject_type", "protectorate")))
@@ -1072,7 +1086,7 @@ for vid, e in panel_rows.items():
 	}
 }
 """ % (e["event"], e["tag"], need.replace("\n\t\t", "\n\t\t\t\t"),
-       "\n".join("\t\t\t" + l for l in create_on_province(e["tag"], e["cap_p"], on))))
+       "\n".join("\t\t\t" + l for l in create_on_province(src or e["tag"], e["cap_p"], on))))
 write("common/scripted_guis/zz_dw_spawn_sguis.txt", "\n".join(sgui))
 write("events/dw_panel_spawn_events.txt", "\n".join(panel_events))
 
