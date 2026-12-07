@@ -392,11 +392,7 @@
 		}
 	}
 	s:STATE_URALSK = {
-		region_state:DS150 = {
-			create_pop = {
-				culture = kazak
-				size = 11200
-			}
+		region_state:DS39 = {
 			create_pop = {
 				culture = russian
 				size = 20112
@@ -406,16 +402,8 @@
 				size = 3060
 			}
 			create_pop = {
-				culture = kazak
-				size = 51200
-			}
-			create_pop = {
 				culture = tatar
 				size = 1200
-			}
-			create_pop = {
-				culture = kazak
-				size = 105489
 			}
 			create_pop = {
 				culture = russian
@@ -426,12 +414,28 @@
 				size = 1400
 			}
 			create_pop = {
+				culture = russian
+				size = 40
+			}
+		}
+		region_state:DS154 = {
+			create_pop = {
 				culture = turkmen
 				size = 9607
 			}
+		}
+		region_state:DS150 = {
 			create_pop = {
-				culture = russian
-				size = 40
+				culture = kazak
+				size = 11200
+			}
+			create_pop = {
+				culture = kazak
+				size = 51200
+			}
+			create_pop = {
+				culture = kazak
+				size = 105489
 			}
 			create_pop = {
 				culture = kazak
@@ -452,11 +456,7 @@
 		}
 	}
 	s:STATE_SEMIRECHE = {
-		region_state:DS150 = {
-			create_pop = {
-				culture = kazak
-				size = 195124
-			}
+		region_state:DS39 = {
 			create_pop = {
 				culture = tatar
 				size = 3420
@@ -465,6 +465,12 @@
 				culture = russian
 				size = 21100
 			}
+		}
+		region_state:DS150 = {
+			create_pop = {
+				culture = kazak
+				size = 195124
+			}
 			create_pop = {
 				culture = kazak
 				size = 18000
@@ -472,18 +478,10 @@
 		}
 	}
 	s:STATE_AKMOLINSK = {
-		region_state:DS150 = {
-			create_pop = {
-				culture = kazak
-				size = 113348
-			}
+		region_state:DS39 = {
 			create_pop = {
 				culture = tatar
 				size = 2240
-			}
-			create_pop = {
-				culture = kazak
-				size = 6000
 			}
 			create_pop = {
 				culture = russian
@@ -494,8 +492,24 @@
 				size = 1581
 			}
 		}
+		region_state:DS150 = {
+			create_pop = {
+				culture = kazak
+				size = 113348
+			}
+			create_pop = {
+				culture = kazak
+				size = 6000
+			}
+		}
 	}
 	s:STATE_JETISY = {
+		region_state:DS153 = {
+			create_pop = {
+				culture = kirgiz
+				size = 40000
+			}
+		}
 		region_state:DS150 = {
 			create_pop = {
 				culture = kazak
@@ -505,25 +519,38 @@
 				culture = uighur
 				size = 43000
 			}
-			create_pop = {
-				culture = kirgiz
-				size = 40000
-			}
 		}
 	}
 	s:STATE_KHIVA = {
-		region_state:DS151 = {
+		region_state:DS150 = {
 			create_pop = {
-				culture = uzbek
-				size = 428468
+				culture = kazak
+				size = 61010
 			}
+			create_pop = {
+				culture = kazak
+				size = 9021
+			}
+		}
+		region_state:DS154 = {
 			create_pop = {
 				culture = turkmen
 				size = 180427
 			}
 			create_pop = {
-				culture = kazak
-				size = 61010
+				pop_type = slaves
+				culture = turkmen
+				size = 20102
+			}
+			create_pop = {
+				culture = turkmen
+				size = 12222
+			}
+		}
+		region_state:DS151 = {
+			create_pop = {
+				culture = uzbek
+				size = 428468
 			}
 			create_pop = {
 				pop_type = slaves
@@ -536,26 +563,13 @@
 			}
 			create_pop = {
 				pop_type = slaves
-				culture = turkmen
-				size = 20102
-			}
-			create_pop = {
-				pop_type = slaves
 				culture = persian
 				size = 223100
-			}
-			create_pop = {
-				culture = turkmen
-				size = 12222
 			}
 			create_pop = {
 				pop_type = slaves
 				culture = persian
 				size = 2010
-			}
-			create_pop = {
-				culture = kazak
-				size = 9021
 			}
 			create_pop = {
 				pop_type = slaves
@@ -565,19 +579,13 @@
 		}
 	}
 	s:STATE_UZBEKIA = {
-		region_state:DS151 = {
-			create_pop = {
-				culture = uzbek
-				size = 692396
-			}
-			create_pop = {
-				culture = turkmen
-				size = 38000
-			}
+		region_state:DS150 = {
 			create_pop = {
 				culture = kazak
 				size = 80004
 			}
+		}
+		region_state:DS152 = {
 			create_pop = {
 				culture = tajik
 				size = 68204
@@ -586,6 +594,16 @@
 				pop_type = slaves
 				culture = tajik
 				size = 15000
+			}
+		}
+		region_state:DS151 = {
+			create_pop = {
+				culture = uzbek
+				size = 692396
+			}
+			create_pop = {
+				culture = turkmen
+				size = 38000
 			}
 			create_pop = {
 				pop_type = slaves
@@ -614,14 +632,20 @@
 		}
 	}
 	s:STATE_TAJIKISTAN = {
+		region_state:DS151 = {
+			create_pop = {
+				culture = uzbek
+				size = 125200
+			}
+			create_pop = {
+				culture = uzbek
+				size = 9124
+			}
+		}
 		region_state:DS152 = {
 			create_pop = {
 				culture = tajik
 				size = 181004
-			}
-			create_pop = {
-				culture = uzbek
-				size = 125200
 			}
 			create_pop = {
 				pop_type = slaves
@@ -642,10 +666,6 @@
 				size = 191004
 			}
 			create_pop = {
-				culture = uzbek
-				size = 9124
-			}
-			create_pop = {
 				pop_type = slaves
 				culture = tajik
 				size = 8020
@@ -662,11 +682,7 @@
 		}
 	}
 	s:STATE_KIRGHIZIA = {
-		region_state:DS153 = {
-			create_pop = {
-				culture = kirgiz
-				size = 182150
-			}
+		region_state:DS151 = {
 			create_pop = {
 				culture = uzbek
 				size = 130196
@@ -675,6 +691,16 @@
 				pop_type = slaves
 				culture = uzbek
 				size = 20000
+			}
+			create_pop = {
+				culture = uzbek
+				size = 25000
+			}
+		}
+		region_state:DS153 = {
+			create_pop = {
+				culture = kirgiz
+				size = 182150
 			}
 			create_pop = {
 				pop_type = slaves
@@ -708,10 +734,6 @@
 				size = 30150
 			}
 			create_pop = {
-				culture = uzbek
-				size = 25000
-			}
-			create_pop = {
 				culture = kazak
 				size = 16002
 			}
@@ -727,6 +749,20 @@
 		}
 	}
 	s:STATE_SYRDARYA = {
+		region_state:DS151 = {
+			create_pop = {
+				culture = uzbek
+				size = 5105
+			}
+			create_pop = {
+				culture = uzbek
+				size = 4100
+			}
+			create_pop = {
+				culture = uzbek
+				size = 31005
+			}
+		}
 		region_state:DS150 = {
 			create_pop = {
 				culture = kazak
@@ -737,10 +773,6 @@
 				size = 21520
 			}
 			create_pop = {
-				culture = uzbek
-				size = 5105
-			}
-			create_pop = {
 				culture = kazak
 				size = 36500
 			}
@@ -749,16 +781,8 @@
 				size = 55000
 			}
 			create_pop = {
-				culture = uzbek
-				size = 4100
-			}
-			create_pop = {
 				culture = kazak
 				size = 125000
-			}
-			create_pop = {
-				culture = uzbek
-				size = 31005
 			}
 		}
 	}
@@ -802,18 +826,27 @@
 		}
 	}
 	s:STATE_FERGANA = {
-		region_state:DS151 = {
-			create_pop = {
-				culture = uzbek
-				size = 540592
-			}
+		region_state:DS153 = {
 			create_pop = {
 				culture = kirgiz
 				size = 201520
 			}
+		}
+		region_state:DS152 = {
 			create_pop = {
 				culture = tajik
 				size = 71600
+			}
+			create_pop = {
+				culture = tajik
+				pop_type = slaves
+				size = 12221
+			}
+		}
+		region_state:DS151 = {
+			create_pop = {
+				culture = uzbek
+				size = 540592
 			}
 			create_pop = {
 				culture = sephardic
@@ -823,11 +856,6 @@
 				culture = uighur
 				pop_type = slaves
 				size = 11021
-			}
-			create_pop = {
-				culture = tajik
-				pop_type = slaves
-				size = 12221
 			}
 		}
 	}

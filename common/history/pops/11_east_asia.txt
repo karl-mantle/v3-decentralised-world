@@ -1,5 +1,47 @@
 ﻿POPS = {
 	s:STATE_DZUNGARIA = {
+		region_state:DS181 = {
+			create_pop = {
+				culture = manchu
+				size = 9000
+			}
+		}
+		region_state:DS177 = {
+			create_pop = {
+				culture = uighur
+				size = 4000
+			}
+			create_pop = {
+				culture = uighur
+				size = 12000
+			}
+			create_pop = {
+				culture = uighur
+				size = 10000
+			}
+		}
+		region_state:DS179 = {
+			create_pop = {
+				culture = kazak
+				size = 10000
+			}
+			create_pop = {
+				culture = mongol
+				size = 12000
+			}
+			create_pop = {
+				culture = mongol
+				size = 1000
+			}
+			create_pop = {
+				culture = kazak
+				size = 500
+			}
+			create_pop = {
+				culture = mongol
+				size = 1000
+			}
+		}
 		region_state:DS176 = {
 			create_pop = {
 				culture = han
@@ -16,26 +58,6 @@
 				size = 60000
 			}
 			create_pop = {
-				culture = uighur
-				size = 4000
-			}
-			create_pop = {
-				culture = kazak
-				size = 10000
-			}
-			create_pop = {
-				culture = mongol
-				size = 12000
-			}
-			create_pop = {
-				culture = manchu
-				size = 9000
-			}
-			create_pop = {
-				culture = uighur
-				size = 12000
-			}
-			create_pop = {
 				culture = han
 				size = 200
 			}
@@ -44,25 +66,21 @@
 				religion = sunni
 				size = 500
 			}
-			create_pop = {
-				culture = mongol
-				size = 1000
-			}
-			create_pop = {
-				culture = kazak
-				size = 500
-			}
-			create_pop = {
-				culture = mongol
-				size = 1000
-			}
-			create_pop = {
-				culture = uighur
-				size = 10000
-			}
 		}
 	}
 	s:STATE_TIANSHAN = {
+		region_state:DS153 = {
+			create_pop = {
+				culture = kirgiz
+				size = 16000
+			}
+		}
+		region_state:DS152 = {
+			create_pop = {
+				culture = tajik
+				size = 9000
+			}
+		}
 		region_state:DS177 = {
 			create_pop = {
 				culture = han
@@ -84,14 +102,6 @@
 			create_pop = {
 				culture = manchu
 				size = 500
-			}
-			create_pop = {
-				culture = kirgiz
-				size = 16000
-			}
-			create_pop = {
-				culture = tajik
-				size = 9000
 			}
 			create_pop = {
 				culture = tibetan

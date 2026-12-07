@@ -1904,6 +1904,101 @@ STATE_SPLITS = {
         "convert": {"kazak": "mongol"},            # Kazakhs reached Kobdo only from the 1860s
     },
 
+    # Central Asia region, reviewed against 1836: vanilla's 1836 khanates and hordes are the record
+    # (Khiva KHI, Bukhara BUK, Kokand KOK, the Kazakh Juzes KZH/OZH/UZH, the Bukey Horde BKH, Turkmen TRM)
+    "STATE_UZBEKIA": {
+        "sections": {
+            "kazak": [(5560, 1070), (5600, 1058), (5530, 1080)],                      # the Kyzylkum
+            "turkmen": [(5520, 1180), (5540, 1195)],                                  # the Ersari of the Amu Darya
+            "tajik": {"pocket": [(5650, 1170, 4)]},                                   # the hills of Urgut and Panjakent
+            "uzbek": [(5625, 1152), (5565, 1156), (5595, 1127), (5587, 1171)],
+        },
+    },
+    "STATE_KHIVA": {
+        "sections": {
+            "kazak": {"owners": ["KZH"]},                                             # the Aral shore (with the Karakalpaks)
+            "turkmen": {"owners": ["TRM"]},                                           # the Yomut
+            "uzbek": {"owners": ["KHI"]},
+        },
+    },
+    "STATE_FERGANA": {
+        "sections": {
+            "kirgiz": {"provinces": ["x4B7066", "xB24B12", "xFB192C", "x1C545C"]},    # the mountain rim
+            "tajik": {"provinces": ["x542EFD", "xC78F24"]},                           # Khujand and Isfara
+            "uzbek": [(5674, 1110), (5715, 1124), (5731, 1125)],                      # Tashkent, Kokand, Andijan
+        },
+    },
+    "STATE_KIRGHIZIA": {
+        "sections": {
+            "uzbek": {"pocket": [(5755, 1130, 4)]},                                   # Osh, Uzgen and Jalal-Abad
+            "kirgiz": [(5790, 1066), (5737, 1079), (5872, 1080), (5850, 1110)],
+        },
+    },
+    "STATE_TAJIKISTAN": {
+        "sections": {
+            "uzbek": {"pocket": [(5664, 1203, 3)]},                                   # the Lakai and Kungrad of Kurgan-Tube
+            "tajik": [(5661, 1172), (5713, 1158), (5729, 1214)],
+        },
+    },
+    "STATE_SYRDARYA": {
+        "sections": {
+            "uzbek": {"pocket": [(5648, 1051, 2), (5678, 1082, 2)]},                  # Turkestan and Chimkent
+            "kazak": [(5592, 1005), (5510, 992), (5700, 1020), (5650, 950)],
+        },
+    },
+    "STATE_URALSK": {
+        "sections": {
+            "russian": {"owners": ["RUS"]},                                           # the Ural Cossacks: Uralsk, Guryev
+            "turkmen": {"owners": ["TRM"]},                                           # Mangyshlak
+            "kazak": [(5324, 945), (5200, 900), (5350, 880)],                         # the Junior Juz and the Bukey Horde
+        },
+        "pops": {
+            "tatar": ["russian"],
+        },
+    },
+    "STATE_SEMIRECHE": {
+        "sections": {
+            "russian": {"owners": ["RUS"]},                                           # the Irtysh line: Semipalatinsk, Ust-Kamenogorsk
+            "kazak": [(5813, 870), (5850, 920), (5800, 800)],
+        },
+        "pops": {
+            "tatar": ["russian"],
+        },
+    },
+    "STATE_AKMOLINSK": {
+        "sections": {
+            "russian": {"owners": ["RUS"]},                                           # the Ishim line, Petropavlovsk
+            "kazak": [(5600, 850), (5650, 800)],
+        },
+        "pops": {
+            "tatar": ["russian"], "mordvin": ["russian"],
+        },
+    },
+    "STATE_DZUNGARIA": {
+        "sections": {
+            "manchu": {"pocket": [(5938, 1035, 2)]},                                  # the Ili garrison: Manchu, Sibe, Solon
+            "uighur": [(5950, 1050), (5960, 1020)],                                   # the Taranchi of the Ili valley
+            "mongol": [(6000, 940), (6060, 960), (5970, 990), (6150, 930)],          # Torghuts and Olots: Tarbagatai, Khobuksar
+            "han": [(6091, 1036), (6150, 1050), (6230, 1060), (6200, 1100)],         # Urumqi and Barkol
+        },
+        "pops": {
+            "kazak": ["mongol"],
+        },
+    },
+    "STATE_TIANSHAN": {
+        "sections": {
+            "kirgiz": {"provinces": ["x6F4ACC", "xE6D691", "x5314CE"]},              # Ulugqat, Artux and the western mountains
+            "tajik": {"provinces": ["x0D13D1", "x2EAC48"]},                           # the Sarikol Tajiks at Tashkurgan
+            "uighur": [(5931, 1110), (5909, 1215), (5860, 1170), (6000, 1150)],
+        },
+    },
+    "STATE_JETISY": {
+        "sections": {
+            "kirgiz": [(5826, 1050), (5900, 1050), (5860, 1055)],                    # the Tian Shan
+            "kazak": [(5830, 900), (5917, 931), (5850, 980), (6000, 900)],           # the Senior Juz
+        },
+    },
+
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
     # Ashkenazi and East German pockets in the states of the old Russian and Austrian empires where
     # they are at least 1.5% of the pops, sized by that share (states split above have theirs there).
