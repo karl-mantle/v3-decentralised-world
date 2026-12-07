@@ -33,7 +33,7 @@ SPLIT_CULTURE_ORDER = [
     "swahili", "yao", "nyamwezi", "sukuma", "maasai", "rundi", "chewa", "sena", "nguni", "kikuyu", "afar", "sidama", "boer", "griqua", "kavango_bantu",
     "bassa", "senufo", "dyula", "ewe", "tiv", "ibibio",
     "luba", "fang", "baguirmi", "sara", "naga", "kachin",
-    "hakka", "batak", "balinese", "moro", "ilocano",
+    "hakka", "batak", "balinese", "moro", "ilocano", "lushai", "mon", "zhuang", "champa",
 ]
 
 # Class 3 capitals: by default the state with most of the culture's pops. Pin one here when that state
@@ -2815,6 +2815,88 @@ STATE_SPLITS = {
             "tagalog": [(6865, 1768)],
         },
         "convert": {"ilocano": {"lumad": 0.1}},   # vanilla's 12k Lumad undercount the Igorot
+    },
+
+    # Indochina region, reviewed against 1836: vanilla's 1836 nations (Burma, the Shan, the Kuki-Chin,
+    # Chiang Mai, Luang Prabang, Champasak, the Tai of Sip Song Chau Tai, the Degar highlanders) and the
+    # peoples inside the big kingdoms: the Kachin hills, the Mon and Karen of Lower Burma, Siam's Pattani
+    # Malays, the Lao and Khmer of Isan, the Khmer Krom, the Tay of Viet Bac
+    "STATE_KACHIN": {
+        "sections": {
+            "kachin": [(6315, 1450), (6340, 1490), (6330, 1515)],                       # the Kachin hills, independent in 1836
+            "burmese": [(6280, 1500), (6265, 1540), (6300, 1540)],
+        },
+        "convert": {"burmese": {"kachin": 0.1}},
+        "pops": {"shan": ["burmese"], "thai": ["burmese"]},
+    },
+    "STATE_SHAN_STATES": {
+        "sections": {
+            "karen": {"pocket": [(6300, 1655, 2)]},                                     # Karenni, the Red Karen states
+            "shan": [(6330, 1600)],
+        },
+    },
+    "STATE_MANDALAY": {
+        "sections": {
+            "lushai": {"owners": ["KKI"]},                                              # the Chin hills
+            "burmese": {"owners": ["BUR"]},
+        },
+    },
+    "STATE_ARAKAN": {
+        "sections": {
+            "lushai": {"owners": ["KKI"]},                                              # the Chin of the Arakan Yoma
+            "burmese": {"owners": ["BIC"]},                                             # vanilla's Rakhine are Burmese
+        },
+        "pops": {"bengali": ["burmese"]},
+    },
+    "STATE_PEGU": {
+        "sections": {
+            "mon": {"provinces": ["xB13330", "xC2EA2C", "xC9BBA0"]},                    # Martaban, Thaton, Pegu
+            "karen": {"provinces": ["x1FD921", "xCF7060"]},                             # the Karen hills east of the Sittang
+            "burmese": [(6270, 1710)],
+        },
+    },
+    "STATE_TENASSERIM": {
+        "sections": {
+            "mon": {"provinces": ["xFE3639"]},                                          # Amherst and Kyaikkami
+            "karen": {"provinces": ["x9381F1", "xB36203", "x3911C1"]},                  # the Dawna hills
+            "burmese": {"owners": ["BIC"]},                                             # Tavoy and Mergui
+            "malay": {"provinces": ["x9E6CEE", "xBE9208", "x8000B0", "xA060D0", "xFB4ADA"]},  # Pattani, Siam's Malay vassal
+            "thai": {"owners": ["SIA"]},                                                # Chumphon, Surat, Nakhon Si Thammarat, Songkhla
+        },
+    },
+    "STATE_CHIANG_MAI": {
+        "sections": {
+            "shan": {"provinces": ["x2C97B1", "x94A916", "x507060", "xB17111"]},        # Mae Hong Son, Fang
+            "lao": {"provinces": ["xABF7A2", "xFBF0A4", "x88EF9B"]},                    # the principality of Nan
+            "thai": [(6350, 1680)],                                                     # Chiang Mai, Lamphun, Lampang, Phrae
+        },
+    },
+    "STATE_NAKHON_RATCHASIMA": {
+        "sections": {
+            "khmer": {"pocket": [(6462, 1776, 3)]},                                     # Surin, Buriram, Sisaket
+            "thai": [(6420, 1785), (6405, 1755), (6400, 1800)],                         # Korat
+            "lao": [(6450, 1720), (6480, 1750), (6430, 1700)],                          # the Khorat plateau
+        },
+    },
+    "STATE_MEKONG": {
+        "sections": {
+            "champa": {"owners": ["DGR"]},                                              # vanilla's Degar: the Central Highlands
+            "khmer": {"provinces": ["x4080B0", "x474B0B", "x4923A3", "x223DD3"]},        # the Khmer Krom of the western delta
+            "vietnamese": [(6539, 1856)],
+        },
+    },
+    "STATE_TONKIN": {
+        "sections": {
+            "lao": {"owners": ["SCT"]},                                                 # the Black and White Tai
+            "zhuang": {"provinces": ["x70B09F", "xD49EE0", "x32BFFB", "xCF906A", "xC37AF1"]},  # the Tay and Nung of Viet Bac
+            "vietnamese": [(6502, 1621)],
+        },
+        "convert": {"vietnamese": {"zhuang": 0.05}},
+        "pops": {"miao": ["zhuang"]},
+    },
+    "STATE_ANNAM": {
+        "sections": {"vietnamese": [(6520, 1700)]},
+        "convert": {"miao": "champa"},            # vanilla's Annam Hmong stand for the Cham and the highlanders
     },
 
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies

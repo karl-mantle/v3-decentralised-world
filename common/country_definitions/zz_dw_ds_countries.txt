@@ -2243,7 +2243,7 @@ DS283 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { kachin }
-	capital = STATE_EASTERN_HIMALAYAS
+	capital = STATE_KACHIN
 }
 
 DS284 = {
@@ -2284,4 +2284,36 @@ DS288 = {
 	tier = principality
 	cultures = { ilocano }
 	capital = STATE_LUZON
+}
+
+DS289 = {
+	color = { 117 219 74 }
+	country_type = decentralized
+	tier = principality
+	cultures = { lushai }
+	capital = STATE_MANDALAY
+}
+
+DS290 = {
+	color = { 97 104 226 }
+	country_type = decentralized
+	tier = principality
+	cultures = { mon }
+	capital = STATE_PEGU
+}
+
+DS291 = {
+	color = { 193 155 112 }
+	country_type = decentralized
+	tier = principality
+	cultures = { zhuang }
+	capital = STATE_TONKIN
+}
+
+DS292 = {
+	color = { 119 97 155 }
+	country_type = decentralized
+	tier = principality
+	cultures = { champa }
+	capital = STATE_MEKONG
 }

@@ -2,7 +2,7 @@ Decentralised World - generation report
 
 Class 1 (recognised): ENG
 Class 2 (unrecognised): CHI
-Class 3 (decentralised, one per majority culture): 286 (DS01 .. DS288), covering 676 states
+Class 3 (decentralised, one per majority culture): 290 (DS01 .. DS292), covering 676 states
 
 Class 1/2 tags (tag, class, capital state, province, claims):
   ENG  class 1  STATE_HOME_COUNTIES          x7543C8  6 claims (defined formation states): EAST_ANGLIA HOME_COUNTIES LANCASHIRE MIDLANDS WEST_COUNTRY YORKSHIRE
@@ -192,16 +192,16 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS180  Evenki                   evenki               95 160 77    STATE_AMUR  [OUTER_MANCHURIA NORTHERN_MANCHURIA SAKHALIN UPPER_YENISEYSK OKHOTSK YAKUTSK TRANS_BAIKAL IRKUTSK KOLYMA AMUR]
   DS181  Manchu                   manchu               233 207 84   STATE_SOUTHERN_MANCHURIA  [DZUNGARIA SOUTHERN_MANCHURIA NORTHERN_MANCHURIA SHENGJING]
   DS182  Min                      min                  76 184 196   STATE_FUJIAN  [FUJIAN FORMOSA]
-  DS183  Khmers                   khmer                58 170 67    STATE_CAMBODIA  [CAMBODIA]
-  DS184  Thai                     thai                 79 188 221   STATE_BANGKOK  [BANGKOK CHIANG_MAI]
+  DS183  Khmers                   khmer                58 170 67    STATE_CAMBODIA  [CAMBODIA MEKONG NAKHON_RATCHASIMA]
+  DS184  Thai                     thai                 79 188 221   STATE_BANGKOK  [BANGKOK CHIANG_MAI NAKHON_RATCHASIMA TENASSERIM]
   DS185  Vietnamese               vietnamese           183 75 154   STATE_ANNAM  [TONKIN ANNAM MEKONG]
-  DS186  Lao                      lao                  63 204 178   STATE_NAKHON_RATCHASIMA  [LAOS NAKHON_RATCHASIMA]
-  DS187  Karens                   karen                76 181 142   STATE_TENASSERIM  [TENASSERIM]
-  DS188  Burmese                  burmese              219 74 202   STATE_PEGU  [KACHIN PEGU ARAKAN MANDALAY]
-  DS189  Shans                    shan                 135 197 219  STATE_SHAN_STATES  [SHAN_STATES]
+  DS186  Lao                      lao                  63 204 178   STATE_NAKHON_RATCHASIMA  [TONKIN LAOS CHIANG_MAI NAKHON_RATCHASIMA]
+  DS187  Karens                   karen                76 181 142   STATE_TENASSERIM  [TENASSERIM SHAN_STATES PEGU]
+  DS188  Burmese                  burmese              219 74 202   STATE_PEGU  [TENASSERIM KACHIN PEGU ARAKAN MANDALAY]
+  DS189  Shans                    shan                 135 197 219  STATE_SHAN_STATES  [CHIANG_MAI SHAN_STATES]
   DS190  Japanese                 japanese             123 160 80   STATE_KANTO  [HOKKAIDO TOHOKU KANTO TOKAI KANSAI KYUSHU CHUGOKU SHIKOKU KYOTO HOKUSHINETSU]
   DS191  Koreans                  korean               152 69 158   STATE_YANGHO  [SEOUL BUSAN SARIWON PYONGYANG YANGHO]
-  DS192  Malay                    malay                51 60 165    STATE_MALAYA  [MALAYA]
+  DS192  Malay                    malay                51 60 165    STATE_MALAYA  [TENASSERIM MALAYA]
   DS193  Dayaks                   dayak                72 186 87    STATE_EAST_BORNEO  [NORTH_BORNEO WEST_BORNEO EAST_BORNEO]
   DS194  Borneans                 bornean              183 108 99   STATE_EAST_BORNEO  [NORTH_BORNEO WEST_BORNEO EAST_BORNEO]
   DS195  Javanese                 javan                193 72 206   STATE_WEST_JAVA  [WEST_JAVA EAST_JAVA CENTRAL_JAVA]
@@ -291,9 +291,13 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS280  Baguirmi                 baguirmi             67 138 188   STATE_WADDAI  [WADDAI]
   DS281  Saras                    sara                 72 219 175   STATE_WADDAI  [WADDAI]
   DS282  Nagas                    naga                 74 200 214   STATE_EASTERN_HIMALAYAS  [EASTERN_HIMALAYAS]
-  DS283  Kachins                  kachin               100 224 156  STATE_EASTERN_HIMALAYAS  [EASTERN_HIMALAYAS]
+  DS283  Kachins                  kachin               100 224 156  STATE_KACHIN  [KACHIN EASTERN_HIMALAYAS]
   DS284  Hakkas                   hakka                61 150 57    STATE_WEST_BORNEO  [WEST_BORNEO]
   DS285  Bataks                   batak                102 147 57   STATE_ACEH  [NORTH_SUMATRA ACEH]
   DS286  Balinese                 balinese             221 73 107   STATE_SUNDA_ISLANDS  [SUNDA_ISLANDS]
   DS287  Moros                    moro                 175 156 79   STATE_MINDANAO  [NORTH_BORNEO MINDANAO LUZON]
   DS288  Ilocanos                 ilocano              122 193 180  STATE_LUZON  [LUZON]
+  DS289  Lushai                   lushai               117 219 74   STATE_MANDALAY  [ARAKAN MANDALAY]
+  DS290  Mons                     mon                  97 104 226   STATE_PEGU  [TENASSERIM PEGU]
+  DS291  Zhuangs                  zhuang               193 155 112  STATE_TONKIN  [TONKIN]
+  DS292  Champas                  champa               119 97 155   STATE_MEKONG  [MEKONG]
