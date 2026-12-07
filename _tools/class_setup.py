@@ -1430,6 +1430,30 @@ POTENTIAL_NATIONS = [
          "law_land_based_taxation",           # taxation
          "law_protectionism",                 # trade_policy
      ]},
+    {"id": "YUG_ILLYRIA", "tag": "YUG", "name": "Illyria", "subtitle": "Illyrian Provinces, 1809",
+     "description": "Napoleon took Carniola, Gorizia, Trieste, Istria, Croatia south of the Sava and Dalmatia from Austria in 1809 and ruled them from Ljubljana as the Illyrian Provinces of France. Marmont's schools in Slovene and Croatian helped wake the Illyrian movement that later dreamt of uniting the South Slavs.",
+     "flag": "YUG", "overlord": "FRA", "subject_type": "puppet", "religion": "catholic",
+     "kind": "recognised", "capital_state": "STATE_SLOVENIA",
+     "territory": {"states": ["STATE_SLOVENIA", "STATE_ISTRIA", "STATE_CROATIA", "STATE_DALMATIA"],
+                   "sections": {"STATE_STYRIA": "slovene"}},
+     "laws": [
+         "law_mass_conscription",             # army_model
+         "law_appointed_bureaucrats",         # bureaucracy
+         "law_freedom_of_conscience",         # church_and_state
+         "law_cultural_exclusion",            # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_agrarianism",                   # economic_system
+         "law_public_schools",                # education_system
+         "law_censorship",                    # free_speech
+         "law_colonial_administration",       # governance_principles
+         "law_secret_police",                 # internal_security
+         "law_tenant_farmers",                # land_reform
+         "law_migration_controls",            # migration
+         "law_dedicated_police",              # policing
+         "law_slavery_banned",                # slavery
+         "law_land_based_taxation",           # taxation
+         "law_protectionism",                 # trade_policy
+     ]},
     # ---- unrecognised
     {"id": "AZB_SHIRVAN", "tag": "AZB", "name": "Shirvan", "subtitle": "Realm of the Shirvanshahs",
      "flag": "AZB_shirvan",
@@ -1819,6 +1843,27 @@ POTENTIAL_NATIONS = [
          "law_debt_slavery",                  # slavery
          "law_land_based_taxation",           # taxation
          "law_mercantilism",                  # trade_policy
+     ]},
+    {"id": "MTB_MTHWAKAZI", "tag": "MTB", "name": "Mthwakazi", "subtitle": "Ndebele kingdom, 1840",
+     "description": "Driven north from the highveld by the Boers, Mzilikazi's Ndebele crossed the Limpopo and founded a new kingdom around Bulawayo in 1840, its age regiments raiding the Shona for tribute and cattle. Lobengula ruled it until Rhodes's Company conquered it in 1893.",
+     "kind": "unrecognised", "capital_province": "x24BDE2", "territory": {"states": ["STATE_ZAMBEZI"]},
+     "laws": [
+         "law_warrior_caste",                 # army_model
+         "law_hereditary_bureaucrats",        # bureaucracy
+         "law_state_religion",                # church_and_state
+         "law_subjecthood",                   # citizenship
+         "law_autocracy",                     # distribution_of_power
+         "law_traditionalism",                # economic_system
+         "law_no_schools",                    # education_system
+         "law_no_home_affairs",               # internal_security
+         "law_serfdom",                       # land_reform
+         "law_no_police",                     # policing
+         "law_land_based_taxation",           # taxation
+         "law_isolationism",                  # trade_policy
+         "law_no_womens_rights",              # rights_of_women
+         "law_debt_slavery",                  # slavery
+         "law_chiefs_distribute_aid",         # welfare
+         "law_monarchy",                      # governance_principles
      ]},
     {"id": "SAK_SUMATRA", "tag": "SAK", "name": "Sumatra", "subtitle": "The island united under Siak",
      "description": "Siak Sri Indrapura, the strongest Malay sultanate of Sumatra's east coast in the 18th century, held sway over the pepper and tin trade of the Straits. Here it unites the whole island, from Aceh to Lampung, under one sultan.",

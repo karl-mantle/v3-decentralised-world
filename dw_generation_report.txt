@@ -1,7 +1,7 @@
 Decentralised World - generation report
 
 Decentralised tags (one per majority culture): 299 (DS01 .. DS301), covering 676 states
-Placed from the spawn panel: 68 potential nations, 10 singles
+Placed from the spawn panel: 70 potential nations, 10 singles
 
 Spawn panel rows (id, tab, tag, kind, capital, capital province, states, provinces, ~pops, claims):
   GER_RELEASE    rec    GER  recognised   STATE_BRANDENBURG        xF8D457   31 states  293 provinces  41.8M  0 claims
@@ -53,6 +53,7 @@ Spawn panel rows (id, tab, tag, kind, capital, capital province, states, provinc
   ALK_YANKEE     rec    ALK  recognised   STATE_ALASKA             xD82BF2    1 states 1028 provinces  58k  0 claims
   ALK_RAC        rec    ALK  recognised   STATE_ALASKA             xD82BF2    1 states 1028 provinces  58k  0 claims
   CRO_SLAVONIA   rec    CRO  recognised   STATE_CROATIA            x71A041    2 states   15 provinces  1.2M  0 claims
+  YUG_ILLYRIA    rec    YUG  recognised   STATE_SLOVENIA           x44F127    5 states   22 provinces  2.5M  0 claims
   AZB_SHIRVAN    unrec  AZB  unrecognised STATE_AZERBAIJAN         x6EB08E    1 states   11 provinces  285k  0 claims
   MSH_ROZVI      unrec  MSH  unrecognised STATE_ZAMBEZI            x2A4E0D    1 states   80 provinces  424k  0 claims
   MSH_1836       unrec  MSH  unrecognised STATE_ZAMBEZI            x24BDE2    1 states   60 provinces  318k  0 claims
@@ -70,6 +71,7 @@ Spawn panel rows (id, tab, tag, kind, capital, capital province, states, provinc
   KAF_NURISTAN   unrec  KAF  unrecognised STATE_KABUL              x272245    1 states    5 provinces  193k  0 claims
   KAS_JAMMU      unrec  KAS  unrecognised STATE_KASHMIR            x6326A6    2 states   51 provinces  2.1M  0 claims
   SHS_FEDERATED  unrec  SHS  unrecognised STATE_SHAN_STATES        xD04A7B    1 states   34 provinces  1.0M  0 claims
+  MTB_MTHWAKAZI  unrec  MTB  unrecognised STATE_ZAMBEZI            x24BDE2    1 states   80 provinces  424k  0 claims
   SAK_SUMATRA    unrec  SAK  unrecognised STATE_NORTH_SUMATRA      xAE71B4    3 states   88 provinces  1.4M  0 claims
   KLT_KALIMANTAN unrec  KLT  unrecognised STATE_WEST_BORNEO        xFFE074    3 states  140 provinces  1.1M  0 claims
   GBR_single     single GBR  recognised   STATE_HOME_COUNTIES      x7543C8    1 states    1 provinces  312k  11 claims
