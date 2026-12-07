@@ -1167,22 +1167,20 @@
 		}
 	}
 	s:STATE_EASTERN_MALI = {
-		region_state:DS59 = {
-			create_pop = {
-				culture = bambara
-				size = 435108
-			}
-			create_pop = {
-				culture = senufo
-				size = 32000
-			}
+		region_state:DS60 = {
 			create_pop = {
 				culture = mande
-				size = 375996
+				size = 93999
 			}
 			create_pop = {
 				culture = fulbe
 				size = 111996
+			}
+		}
+		region_state:DS59 = {
+			create_pop = {
+				culture = bambara
+				size = 435108
 			}
 			create_pop = {
 				pop_type = slaves
@@ -1190,16 +1188,28 @@
 				size = 25000
 			}
 		}
-	}
-	s:STATE_WESTERN_MALI = {
-		region_state:DS60 = {
+		region_state:DS273 = {
 			create_pop = {
-				culture = fulbe
-				size = 40004
+				culture = senufo
+				size = 32000
 			}
 			create_pop = {
-				culture = bambara
-				size = 67996
+				culture = mande
+				size = 93999
+			}
+		}
+		region_state:DS74 = {
+			create_pop = {
+				culture = mande
+				size = 187998
+			}
+		}
+	}
+	s:STATE_WESTERN_MALI = {
+		region_state:DS74 = {
+			create_pop = {
+				culture = fulbe
+				size = 20002
 			}
 			create_pop = {
 				pop_type = slaves
@@ -1208,11 +1218,7 @@
 			}
 			create_pop = {
 				culture = fulbe
-				size = 140000
-			}
-			create_pop = {
-				culture = bambara
-				size = 68000
+				size = 70000
 			}
 			create_pop = {
 				culture = mande
@@ -1222,6 +1228,24 @@
 				pop_type = slaves
 				culture = mande
 				size = 14000
+			}
+		}
+		region_state:DS59 = {
+			create_pop = {
+				culture = fulbe
+				size = 20002
+			}
+			create_pop = {
+				culture = bambara
+				size = 67996
+			}
+			create_pop = {
+				culture = fulbe
+				size = 70000
+			}
+			create_pop = {
+				culture = bambara
+				size = 68000
 			}
 		}
 	}
@@ -1246,10 +1270,6 @@
 				size = 2000
 			}
 			create_pop = {
-				culture = tuareg
-				size = 40396
-			}
-			create_pop = {
 				culture = songhai
 				size = 149000
 			}
@@ -1267,15 +1287,6 @@
 				size = 17000
 			}
 			create_pop = {
-				culture = tuareg
-				size = 9000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = tuareg
-				size = 1000
-			}
-			create_pop = {
 				culture = songhai
 				size = 3000
 			}
@@ -1284,8 +1295,9 @@
 				size = 2000
 			}
 			create_pop = {
-				culture = bidan
-				size = 9000
+				pop_type = slaves
+				culture = mande
+				size = 1000
 			}
 			create_pop = {
 				pop_type = slaves
@@ -1293,22 +1305,38 @@
 				size = 1000
 			}
 			create_pop = {
-				culture = bidan
-				size = 9000
-			}
-			create_pop = {
 				pop_type = slaves
 				culture = mande
 				size = 1000
 			}
+		}
+		region_state:DS57 = {
+			create_pop = {
+				culture = tuareg
+				size = 40396
+			}
+			create_pop = {
+				culture = tuareg
+				size = 9000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = tuareg
+				size = 1000
+			}
+		}
+		region_state:DS58 = {
 			create_pop = {
 				culture = bidan
 				size = 9000
 			}
 			create_pop = {
-				pop_type = slaves
-				culture = mande
-				size = 1000
+				culture = bidan
+				size = 9000
+			}
+			create_pop = {
+				culture = bidan
+				size = 9000
 			}
 		}
 	}
@@ -1337,10 +1365,6 @@
 				size = 10000
 			}
 			create_pop = {
-				culture = teda
-				size = 8000
-			}
-			create_pop = {
 				culture = tuareg
 				size = 9000
 			}
@@ -1365,6 +1389,12 @@
 			create_pop = {
 				culture = fulbe
 				size = 5000
+			}
+		}
+		region_state:DS62 = {
+			create_pop = {
+				culture = teda
+				size = 8000
 			}
 		}
 	}

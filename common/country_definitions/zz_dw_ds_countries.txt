@@ -475,7 +475,7 @@ DS60 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { fulbe }
-	capital = STATE_WESTERN_MALI
+	capital = STATE_GUINEA
 }
 
 DS61 = {
@@ -2148,4 +2148,52 @@ DS271 = {
 	tier = principality
 	cultures = { kavango_bantu }
 	capital = STATE_HEREROLAND
+}
+
+DS272 = {
+	color = { 160 81 143 }
+	country_type = decentralized
+	tier = principality
+	cultures = { bassa }
+	capital = STATE_LIBERIA
+}
+
+DS273 = {
+	color = { 165 124 91 }
+	country_type = decentralized
+	tier = principality
+	cultures = { senufo }
+	capital = STATE_IVORY_COAST
+}
+
+DS274 = {
+	color = { 140 226 155 }
+	country_type = decentralized
+	tier = principality
+	cultures = { dyula }
+	capital = STATE_IVORY_COAST
+}
+
+DS275 = {
+	color = { 163 135 83 }
+	country_type = decentralized
+	tier = principality
+	cultures = { ewe }
+	capital = STATE_TOGO
+}
+
+DS276 = {
+	color = { 216 104 216 }
+	country_type = decentralized
+	tier = principality
+	cultures = { tiv }
+	capital = STATE_NIGERIA
+}
+
+DS277 = {
+	color = { 107 173 165 }
+	country_type = decentralized
+	tier = principality
+	cultures = { ibibio }
+	capital = STATE_NIGER_DELTA
 }

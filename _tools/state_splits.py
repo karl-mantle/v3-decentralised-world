@@ -31,6 +31,7 @@ SPLIT_CULTURE_ORDER = [
     "nordestino", "tupinamba", "amazonic", "sami", "karelian", "east_german", "ashkenazi", "szekely",
     "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro", "sorb", "mari", "udmurt", "mordvin", "bashkir", "ossetian", "ainu", "abkhazian", "kho", "nuer", "luo",
     "swahili", "yao", "nyamwezi", "sukuma", "maasai", "rundi", "chewa", "sena", "nguni", "kikuyu", "afar", "sidama", "boer", "griqua", "kavango_bantu",
+    "bassa", "senufo", "dyula", "ewe", "tiv", "ibibio",
 ]
 
 # Class 3 capitals: by default the state with most of the culture's pops. Pin one here when that state
@@ -40,6 +41,9 @@ SPLIT_CAPITALS = {
     "armenian": "STATE_ERZURUM",          # as before the Tiflis and Javakheti pockets were added
     "ossetian": "STATE_NORTH_CAUCASUS",   # not South Ossetia
     "nilotic": "STATE_RIFT_VALLEY",       # not the Toposa and Bari of Equatoria
+    "dyula": "STATE_IVORY_COAST",         # Kong, not the Bobo-Dioulasso land of Volta
+    "tiv": "STATE_NIGERIA",               # the Benue valley, not vanilla's Igala and Idoma "Tiv"
+    "equatorial_bantu": "STATE_SOUTH_CAMEROON",   # not the Niger Delta's Ijaw
 }
 
 STATE_SPLITS = {
@@ -2452,6 +2456,163 @@ STATE_SPLITS = {
             "hawaiian": [(495, 1605)],
         },
         "convert": {"han": "hawaiian"},          # Chinese settlement in Hawaii began in the 1850s
+    },
+
+    # West Africa region, reviewed against 1836: vanilla's 1836 nations are the record (Jolof, Cayor and
+    # the Serer kingdoms Wolof; Futa Toro, Bundu and Futa Jallon Fulbe; Kaabu, Mandinka and Susu Mande;
+    # Kong Dyula and Senufo; Massina's river towns Songhai; the Kel Adagh, Kel Ataram and Air Tuareg)
+    "STATE_SENEGAL": {
+        "sections": {
+            "wolof": {"owners": ["FRA", "JLF", "CAY", "SRR"]},                          # Saint-Louis, Goree, Jolof, Cayor, Sine-Saloum
+            "fulbe": {"owners": ["FTR", "BND"]},                                        # Futa Toro, Bundu
+            "mande": {"owners": ["SIL", "DIO", "KBU", "POR"]},                          # the Gambia, Casamance, Kaabu
+        },
+        "pops": {"bambara": ["mande"], "bidan": ["fulbe"]},
+    },
+    "STATE_GUINEA": {
+        "sections": {
+            "fulbe": {"owners": ["FTJ"]},                                               # Futa Jallon
+            "mande": {"owners": ["MDK", "SSU", "KBU", "POR"]},
+        },
+        "pops": {"dyula": ["mande"]},
+    },
+    "STATE_SIERRA_LEONE": {
+        "sections": {
+            "afro_caribbean": {"owners": ["SIL"]},                                      # the Krio colony at Freetown
+            "kissi": {"owners": ["TMN"]},                                               # Temne
+            "mande": {"owners": ["MDK"]},                                               # Mende, Kono, Kuranko
+        },
+        "pops": {"equatorial_bantu": ["afro_caribbean"], "yoruba": ["afro_caribbean"], "british": ["afro_caribbean"], "fulbe": ["mande"]},
+    },
+    "STATE_LIBERIA": {
+        "sections": {
+            "afro_american": {"provinces": ["x0075FC"]},                                # Monrovia, the American Colonization Society's town
+            "bassa": {"provinces": ["xDF8050", "xA17EB9"]},                             # Grand Bassa
+            "kru": {"owners": ["KRU"], "provinces": ["xA94E67", "x4D5020"]},            # Sinoe and the Grebo at Cape Palmas
+            "mande": {"owners": ["MDK"]},                                               # Vai, Gola, Kpelle, Loma, Mano
+        },
+        "pops": {"kissi": ["mande"]},
+    },
+    "STATE_WINDWARD_COAST": {
+        "sections": {
+            "mande": {"owners": ["KBD"]},                                               # Kabadougou (Odienne)
+            "akan": {"owners": ["BLE"]},                                                # Baule
+            "kru": {"owners": ["KRU"]},                                                 # Bete, Dida, We
+        },
+        "pops": {"dyula": ["mande"]},
+    },
+    "STATE_IVORY_COAST": {
+        "sections": {
+            "akan": {"owners": ["BLE", "AYI", "FRA"], "provinces": ["xE0C050", "x2F7E3F"]},  # Baule, Anyi, Assinie, Abron Gyaman
+            "senufo": [(3962, 1885), (3978, 1905)],                                     # Korhogo, Ferkessedougou
+            "dyula": [(4008, 1900), (4025, 1892)],                                      # Kong, Bouna
+        },
+    },
+    "STATE_GOLD_COAST": {
+        "sections": {
+            "mossi": {"provinces": ["xF02A4B", "xAAFDFC", "xE797D7", "x925167", "x76AA0B", "x801552", "xD845A1",
+                                    "xE80D2D", "x15B10C", "x961786", "xEC0AF9", "xFBC3B8"]},  # Mamprusi, Dagomba, Frafra, Wa
+            "akan": [(4049, 1940)],                                                     # Ashanti, Gonja, the Fante coast
+        },
+        "convert": {"akan": {"mossi": 0.15}},
+        "pops": {"ewe": ["akan"]},
+    },
+    "STATE_TOGO": {
+        "sections": {
+            "mossi": {"provinces": ["xEDF00C", "x162D0C", "xE8CC9C", "xE35197", "xAF65D3", "x87D283", "x938637"]},  # Moba, Kabye, Tem, Bassar
+            "akan": {"provinces": ["xD6D784", "x51AD34"]},                              # Krachi and Buem, under Ashanti
+            "ewe": {"owners": ["EWE"], "provinces": ["x8D0A5A", "xD10A98"]},
+        },
+        "convert": {"akan": {"mossi": 0.7}},     # vanilla makes northern Togo's Gur peoples Akan
+        "pops": {"fon": ["ewe"], "fulbe": ["mossi"]},
+    },
+    "STATE_DAHOMEY": {
+        "sections": {
+            "fon": {"owners": ["DAH"]},
+            "mande": {"owners": ["BRG"]},                                               # Borgu (vanilla's Bariba are Mande)
+        },
+        "pops": {"yoruba": ["fon"], "akan": ["fon"], "fulbe": ["mande"], "songhai": ["mande"]},
+    },
+    "STATE_VOLTA": {
+        "sections": {
+            "dyula": {"owners": ["KNG"]},                                               # Gwiriko, Kong's kingdom at Bobo-Dioulasso
+            "fulbe": {"provinces": ["xA2539E", "xE652E3", "x5BB5E2", "x80BF3F"]},       # Liptako (Dori) and Jelgooji (Djibo)
+            "mossi": [(4063, 1814)],
+        },
+        "pops": {"mande": {"dyula": 0.7, "mossi": 0.3}, "bambara": ["dyula"]},
+    },
+    "STATE_WESTERN_MALI": {
+        "sections": {
+            "mande": {"provinces": ["x7169E0", "x901121"], "anchors": [(3835, 1790), (3845, 1815), (3875, 1817)]},  # Gajaaga, Khasso, Bambouk, Kita, Manding
+            "bambara": [(3870, 1765), (3905, 1775), (3930, 1790), (3950, 1765), (3899, 1819), (3935, 1812)],  # Kaarta, Beledougou, Bamako, Koulikoro
+        },
+        "pops": {"fulbe": {"bambara": 0.5, "mande": 0.5}},
+    },
+    "STATE_EASTERN_MALI": {
+        "sections": {
+            "fulbe": [(3994, 1797), (4020, 1760), (3985, 1765), (4040, 1745), (4010, 1785)],  # Massina: the delta, Hamdallahi, Djenne, Bandiagara
+            "bambara": [(3959, 1813), (3945, 1790), (3985, 1812)],                      # Segou
+            "senufo": [(3957, 1843), (3965, 1829), (3975, 1850)],                       # Kenedougou (Sikasso), the Minianka
+            "mande": [(3920, 1850), (3915, 1838)],                                      # Wassoulou, Bougouni
+        },
+        "pops": {"mande": {"mande": 0.5, "fulbe": 0.25, "senufo": 0.25}},
+    },
+    "STATE_TIMBUKTU": {
+        "sections": {
+            "songhai": {"owners": ["MSN"]},                                             # the Niger bend from Timbuktu to Gao
+            "tuareg": {"owners": ["ADG", "ATR"]},                                       # Kel Adagh, Kel Ataram
+            "bidan": {"owners": ["RGB", "ADR", "OUA"]},
+        },
+        "pops": {"fulbe": ["songhai"], "mande": ["songhai"]},
+    },
+    "STATE_NIGER": {
+        "sections": {
+            "tuareg": {"owners": ["AIR", "DIN", "AJJ"]},                                # Kel Air, Kel Dinnik, Kel Ajjer
+            "teda": {"owners": ["TBI"]},                                                # Tubu of Kawar and Djado
+        },
+        "pops": {"hausa": ["tuareg"], "fulbe": ["tuareg"]},
+    },
+    "STATE_OUTER_HAUSALAND": {
+        "sections": {
+            "songhai": [(4130, 1785), (4155, 1800), (4120, 1765)],                      # Zarma: Niamey, Dosso, Tillaberi
+            "hausa": [(4212, 1790), (4255, 1785), (4294, 1798)],                        # Arewa, Gobir, Maradi, Damagaram
+            "kanuri": [(4350, 1785), (4385, 1780), (4345, 1765)],                       # Bornu's Manga and Komadugu
+            "tuareg": [(4192, 1743), (4237, 1741), (4275, 1752)],                       # the Sahel north of Tahoua
+        },
+        "convert": {"equatorial_bantu": {"hausa": 0.6, "songhai": 0.4}, "dyula": "songhai"},  # no Bantu or Dyula lived here
+        "pops": {"*": ["hausa"]},
+    },
+    "STATE_HAUSALAND": {
+        "sections": {
+            "mande": {"owners": ["BRG"]},                                               # Borgu (Bussa, Kaiama)
+            "yoruba": {"provinces": ["x80DF90", "x6F05D2"]},                            # Igbomina and the Okun Yoruba
+            "equatorial_bantu": [(4222, 1900), (4240, 1893)],                           # Nupe
+            "hausa": [(4214, 1814), (4200, 1850), (4240, 1840), (4232, 1872)],          # Sokoto, Gwandu, Kebbi, Zamfara
+        },
+    },
+    "STATE_NIGERIA": {
+        "sections": {
+            "fulbe": [(4342, 1862), (4368, 1866), (4386, 1890), (4402, 1862)],          # the emirates: Bauchi, Gombe, Adamawa (Yola)
+            "equatorial_bantu": [(4300, 1885), (4325, 1898), (4350, 1910), (4340, 1922), (4368, 1925)],  # Middle Belt: Jukun, Mumuye, Chamba
+            "tiv": [(4308, 1924), (4318, 1936)],                                        # the Benue valley
+        },
+        "pops": {"hausa": ["fulbe"]},
+    },
+    "STATE_NIGER_DELTA": {
+        "sections": {
+            "ibibio": {"provinces": ["x255D8A", "x4D3C3A", "x8B459B", "x337660"]},      # Old Calabar (Efik), Ibibio
+            "equatorial_bantu": {"provinces": ["x1B328B", "x016090", "x01A050", "x938816"]},  # vanilla's Ijaw: Bonny, Kalabari, Brass, Nembe
+            "ibo": [(4258, 1965)],
+        },
+    },
+    "STATE_BENIN": {
+        "sections": {
+            "yoruba": {"provinces": ["xE11C43", "xEC13AB"]},                            # Owo, Akoko
+            "edo": {"provinces": ["xF1E4DA", "xCF11A0", "xB8FA68", "x7B4B80", "xBEF3BD"]},  # Benin, Esan, Etsako
+            "tiv": {"provinces": ["x691E00", "xFF1D7C", "xD42491", "x8A898E"]},          # vanilla's Tiv here: Igala and Idoma
+            "ibo": {"provinces": ["xEBFCB5", "xB3DBE6", "x6F99BE", "xC0E090"]},          # Ika, Nsukka, Abakaliki
+        },
+        "convert": {"fulbe": {"edo": 0.5, "tiv": 0.5}},   # no Fulbe settled south of Nupe in 1836
     },
 
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies
