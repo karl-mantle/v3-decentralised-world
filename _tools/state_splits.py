@@ -2538,12 +2538,13 @@ STATE_SPLITS = {
     },
     "STATE_YEMEN": {
         "sections": {
-            # the edge of the Empty Quarter (from x75D341 north) and Hadramawt and Mahra
+            # the settled Wadi Hadramawt (Shibam, Seiyun, Tarim) and Mukalla, in the Kathiri and Qu'aiti lands
+            "yemenite": {"pocket": [(5212, 1755, 5)], "anchors": [(5150, 1760)]},
+            # the edge of the Empty Quarter (from x75D341 north), the Hadramawt plateau tribes and Mahra
             "bedouin": {"provinces": ["x75D341", "x0B9A27", "x5F3582", "xCF61E1", "x3D86FC", "x90602A", "x8BF4B8",
-                                      "x346541", "x2A9E89", "xC790E8", "xDFA579", "x299C0F", "x02B35C", "x8D121D",
+                                      "x346541", "x2A9E89", "xC790E8", "xDFA579", "x299C0F", "x02B35C", "x8D121D", "x37058F",
                                       "xAD1CE2"],
                         "pocket": [(5280, 1720, 11)]},
-            "yemenite": [(5150, 1760)],
         },
     },
 

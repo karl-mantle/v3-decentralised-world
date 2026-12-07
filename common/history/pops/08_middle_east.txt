@@ -144,31 +144,6 @@
 		}
 	}
 	s:STATE_YEMEN = {
-		region_state:DS51 = {
-			create_pop = {
-				culture = bedouin
-				religion = sunni
-				size = 48000
-			}
-			create_pop = {
-				culture = bedouin
-				religion = sunni
-				size = 16400
-			}
-			create_pop = {
-				culture = bedouin
-				size = 33000
-			}
-			create_pop = {
-				culture = bedouin
-				size = 39000
-			}
-			create_pop = {
-				culture = bedouin
-				religion = sunni
-				size = 12000
-			}
-		}
 		region_state:DS137 = {
 			create_pop = {
 				pop_type = slaves
@@ -243,6 +218,31 @@
 				culture = sudanese
 				religion = animist
 				size = 8100
+			}
+		}
+		region_state:DS51 = {
+			create_pop = {
+				culture = bedouin
+				religion = sunni
+				size = 48000
+			}
+			create_pop = {
+				culture = bedouin
+				religion = sunni
+				size = 16400
+			}
+			create_pop = {
+				culture = bedouin
+				size = 33000
+			}
+			create_pop = {
+				culture = bedouin
+				size = 39000
+			}
+			create_pop = {
+				culture = bedouin
+				religion = sunni
+				size = 12000
 			}
 		}
 	}
