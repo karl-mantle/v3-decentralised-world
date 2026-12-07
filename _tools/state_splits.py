@@ -33,7 +33,7 @@ SPLIT_CULTURE_ORDER = [
     "swahili", "yao", "nyamwezi", "sukuma", "maasai", "rundi", "chewa", "sena", "nguni", "kikuyu", "afar", "sidama", "boer", "griqua", "kavango_bantu",
     "bassa", "senufo", "dyula", "ewe", "tiv", "ibibio",
     "luba", "fang", "baguirmi", "sara", "naga", "kachin",
-    "hakka", "batak", "balinese", "moro", "ilocano", "lushai", "mon", "zhuang", "champa", "miao", "yi", "yuanzhumin", "gondi", "chhattisgarhi", "bageli", "pahari", "manipuri",
+    "hakka", "batak", "balinese", "moro", "ilocano", "lushai", "mon", "zhuang", "champa", "miao", "yi", "yuanzhumin", "gondi", "chhattisgarhi", "bageli", "pahari", "manipuri", "deccani",
 ]
 
 # Class 3 capitals: by default the state with most of the culture's pops. Pin one here when that state
@@ -3033,6 +3033,49 @@ STATE_SPLITS = {
             "assamese": {"owners": ["BIC", "ASM"]},                                     # Kamrup, Cachar; Purandar Singha's Upper Assam
         },
         "pops": {"bengali": {"assamese": 0.6, "lushai": 0.4}},
+    },
+
+    # South India region, reviewed against 1836: the Nizam's Hyderabad by language (Marathwada, Telangana,
+    # the Kannada south-west, the Deccani capital); the southern Maratha country and Bellary Kannada;
+    # Jeypore and Ganjam Oriya; Kurnool's nawabs; Jaffna and the east coast Tamil. No European sections:
+    # Goa, Pondicherry and Tranquebar go to the peoples around them
+    "STATE_HYDERABAD": {
+        "sections": {
+            "deccani": {"pocket": [(5877, 1709, 3)]},                                   # Hyderabad city, the Nizam's court
+            "marathi": [(5820, 1650), (5850, 1665), (5863, 1691), (5830, 1680)],        # Marathwada: Aurangabad, Parbhani, Nanded
+            "kannada": [(5849, 1725), (5840, 1740), (5865, 1738)],                      # Gulbarga, Raichur
+            "telegu": [(5903, 1679), (5900, 1655), (5920, 1700), (5895, 1725)],         # Telangana: Warangal
+        },
+    },
+    "STATE_BOMBAY": {
+        "sections": {
+            "kannada": {"provinces": ["xED0654", "x405FB4", "x052B29", "xD070A0", "x11B0A0"]},  # Belgaum, Dharwar, Bijapur, North Kanara
+            "marathi": [(5769, 1710)],
+        },
+        "convert": {"sindi": "marathi"},          # Sindhis came to Bombay in 1947
+    },
+    "STATE_KURNOOL": {
+        "sections": {
+            "deccani": {"owners": ["KNO"]},                                             # the Nawabs of Kurnool
+            "kannada": {"provinces": ["xF46AEC", "x669373", "x461A00"]},                # Bellary, Adoni
+            "telegu": [(5880, 1770)],
+        },
+        "pops": {"pathan": ["deccani"]},
+    },
+    "STATE_CIRCARS": {
+        "sections": {
+            "oriya": {"owners": ["JEY"], "provinces": ["xF8BB81", "x73B187"]},          # Jeypore, Ganjam
+            "telegu": [(5961, 1710)],
+        },
+        "convert": {"tamil": "telegu"},           # no Tamils lived in the Northern Circars
+        "pops": {"gondi": ["oriya"], "chhattisgarhi": ["oriya"]},
+    },
+    "STATE_CEYLON": {
+        "sections": {
+            "tamil": {"provinces": ["x8D6FA8", "xC23350", "x602050"]},                  # Jaffna, Trincomalee, Batticaloa
+            "sinhala": [(5930, 1940)],
+        },
+        "pops": {"mashriqi": ["tamil"]},          # vanilla's Moors, Tamil-speaking Muslims
     },
 
     # ---------------------------------------------------------------- Europe: Jewish shtetls and German colonies

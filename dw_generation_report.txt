@@ -2,7 +2,7 @@ Decentralised World - generation report
 
 Class 1 (recognised): ENG
 Class 2 (unrecognised): CHI
-Class 3 (decentralised, one per majority culture): 298 (DS01 .. DS300), covering 676 states
+Class 3 (decentralised, one per majority culture): 299 (DS01 .. DS301), covering 676 states
 
 Class 1/2 tags (tag, class, capital state, province, claims):
   ENG  class 1  STATE_HOME_COUNTIES          x7543C8  6 claims (defined formation states): EAST_ANGLIA HOME_COUNTIES LANCASHIRE MIDLANDS WEST_COUNTRY YORKSHIRE
@@ -177,14 +177,14 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS165  Rajputs                  rajput               196 102 62   STATE_RAJPUTANA  [MALWA RAJPUTANA]
   DS166  Kashmiri                 kashmiri             135 162 219  STATE_KASHMIR  [KASHMIR]
   DS167  Punjabi                  panjabi              98 129 173   STATE_PUNJAB  [PASHTUNISTAN PUNJAB HILL_PUNJAB]
-  DS168  Marathi                  marathi              100 160 173  STATE_BOMBAY  [CENTRAL_PROVINCES BOMBAY]
+  DS168  Marathi                  marathi              100 160 173  STATE_BOMBAY  [CENTRAL_PROVINCES HYDERABAD BOMBAY]
   DS169  Sindi                    sindi                139 145 90   STATE_SINDH  [SINDH]
   DS170  Sinhalese                sinhala              96 196 152   STATE_CEYLON  [CEYLON]
-  DS171  Odias                    oriya                211 216 108  STATE_ORISSA  [CENTRAL_PROVINCES ORISSA]
+  DS171  Odias                    oriya                211 216 108  STATE_ORISSA  [CENTRAL_PROVINCES ORISSA CIRCARS]
   DS172  Telugu                   telegu               108 68 181   STATE_HYDERABAD  [CIRCARS HYDERABAD KURNOOL]
-  DS173  Kannadigas               kannada              86 149 188   STATE_MYSORE  [MYSORE]
+  DS173  Kannadigas               kannada              86 149 188   STATE_MYSORE  [MYSORE HYDERABAD BOMBAY KURNOOL]
   DS174  Malayalis                malayalam            84 116 147   STATE_TRAVANCORE  [TRAVANCORE]
-  DS175  Tamils                   tamil                153 175 63   STATE_MADRAS  [MADRAS]
+  DS175  Tamils                   tamil                153 175 63   STATE_MADRAS  [CEYLON MADRAS]
   DS176  Han                      han                  190 80 48    STATE_SOUTHERN_ANHUI  [DZUNGARIA SICHUAN YUNNAN GUIZHOU HINGGAN GUANGXI BEIJING SOUTHERN_MANCHURIA SHANXI NINGXIA GANSU XIAN CHONGQING ZHEJIANG JIANGSU NANJING HENAN ZHILI JIANGXI SOUTHERN_ANHUI NORTHERN_ANHUI WESTERN_HUBEI EASTERN_HUBEI HUNAN SHANDONG SUZHOU SHENGJING]
   DS177  Uighurs                  uighur               84 92 109    STATE_TIANSHAN  [DZUNGARIA TIANSHAN]
   DS178  Yue                      yue                  90 72 191    STATE_GUANGDONG  [SHAOZHOU GUANGXI GUANGDONG]
@@ -309,3 +309,4 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS298  Bagheli                  bageli               135 99 163   STATE_BUNDELKHAND  [BUNDELKHAND]
   DS299  Pahari                   pahari               68 97 142    STATE_HILL_PUNJAB  [AGRA HILL_PUNJAB]
   DS300  Manipuri                 manipuri             108 160 59   STATE_ASSAM  [ASSAM]
+  DS301  Deccani                  deccani              98 188 196   STATE_HYDERABAD  [HYDERABAD KURNOOL]

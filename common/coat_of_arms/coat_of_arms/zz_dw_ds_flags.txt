@@ -1487,3 +1487,8 @@ DS300 = {
 	pattern = "pattern_solid.tga"
 	color1 = hsv360 { 91 63 63 }
 }
+
+DS301 = {
+	pattern = "pattern_solid.tga"
+	color1 = hsv360 { 185 50 77 }
+}

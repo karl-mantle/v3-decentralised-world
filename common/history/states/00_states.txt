@@ -1451,8 +1451,12 @@
 	}
 	s:STATE_CEYLON = {
 		create_state = {
+			country = c:DS175
+			owned_provinces = { x8D6FA8 x602050 xC23350 }
+		}
+		create_state = {
 			country = c:DS170
-			owned_provinces = { xA0EFCC xA0A0D0 x23CE5A x8D6FA8 xDF2050 xDAB923 x1DA090 xC18817 x8A707A x967CCE x602050 xC23350 x47B038 x95AAA3 x5B5C22 }
+			owned_provinces = { xA0EFCC xA0A0D0 x23CE5A xDF2050 xDAB923 x1DA090 xC18817 x8A707A x967CCE x47B038 x95AAA3 x5B5C22 }
 		}
 
 		add_homeland = cu:tamil
@@ -3848,8 +3852,12 @@
 	}
 	s:STATE_CIRCARS = {
 		create_state = {
+			country = c:DS171
+			owned_provinces = { xF8BB81 x73B187 x6B15F1 x7166FA xC744F9 x3EC5D1 xB3DED5 xD19AD8 xB00B6B }
+		}
+		create_state = {
 			country = c:DS172
-			owned_provinces = { x0AC82E x11F0A0 x180640 x207C4F x365CC3 x42F4F2 x477063 x8B1F32 x9070A0 x9193B1 xCDFBE6 xCFF020 xE2CF64 xE9BCE7 xEBBB7A xF8BB81 x73B187 x6B15F1 x7166FA xC744F9 x3EC5D1 xB3DED5 xD19AD8 xB00B6B }
+			owned_provinces = { x0AC82E x11F0A0 x180640 x207C4F x365CC3 x42F4F2 x477063 x8B1F32 x9070A0 x9193B1 xCDFBE6 xCFF020 xE2CF64 xE9BCE7 xEBBB7A }
 		}
 
 		add_homeland = cu:telegu
@@ -3937,8 +3945,20 @@
 	}
 	s:STATE_HYDERABAD = {
 		create_state = {
+			country = c:DS301
+			owned_provinces = { x75599C x4FCA8A xE3DECE }
+		}
+		create_state = {
+			country = c:DS168
+			owned_provinces = { x5E950F xE2709D x782368 xACAC7B xB4928F x90B0A0 x6C4C5A xC90323 x6B578E x9257D2 xD7D0CD x0607C9 x774B02 xF189CD x49EAE4 xA1516D xFDC9AD x511610 }
+		}
+		create_state = {
+			country = c:DS173
+			owned_provinces = { x990C20 x25B964 xFFACEF xB08536 x67DBD9 x50F020 }
+		}
+		create_state = {
 			country = c:DS172
-			owned_provinces = { xC5F1D7 x75599C xD07020 x990C20 x4FCA8A x5E950F xE2709D x782368 xACAC7B xB4928F x90B0A0 x6C4C5A xC90323 x6B578E x9257D2 xD7D0CD x0607C9 xDE9FE5 x0B9150 x293762 x8729D5 x01F273 xE7E1D9 x774B02 x507020 xD0440A x1E32E0 x2B94C1 x25B964 xE3DECE xFFACEF xF189CD x49EAE4 xB08536 xA1516D x67DBD9 x50F020 xFDC9AD x511610 x78A5B6 x5EC767 xB83EA4 x90F0A0 xDF9BF7 xD9F23D }
+			owned_provinces = { xC5F1D7 xD07020 xDE9FE5 x0B9150 x293762 x8729D5 x01F273 xE7E1D9 x507020 xD0440A x1E32E0 x2B94C1 x78A5B6 x5EC767 xB83EA4 x90F0A0 xDF9BF7 xD9F23D }
 		}
 
 		add_homeland = cu:telegu
@@ -3970,8 +3990,12 @@
 	}
 	s:STATE_BOMBAY = {
 		create_state = {
+			country = c:DS173
+			owned_provinces = { x11B0A0 x052B29 x405FB4 xD070A0 xED0654 }
+		}
+		create_state = {
 			country = c:DS168
-			owned_provinces = { x51F0A0 xB0D0E0 xEBE18C x5B30D1 xF8B0CF xEBD7BE x90B021 x195332 x2D4B90 x6CC5CE xDDFDE6 x53A379 x1B071A xD4CACE x1C8B97 x9031A0 xB863FE xC9CD8E x11B0A0 x7629BF x4D118A x052B29 xD04F5D x405FB4 xD070A0 xED0654 x3E5505 x33E560 xE73C3C x47EE55 x4F5C91 xCC722D xE01853 x187C37 xCF3817 xD6660F x40CE40 x42ACA6 x1131A0 }
+			owned_provinces = { x51F0A0 xB0D0E0 xEBE18C x5B30D1 xF8B0CF xEBD7BE x90B021 x195332 x2D4B90 x6CC5CE xDDFDE6 x53A379 x1B071A xD4CACE x1C8B97 x9031A0 xB863FE xC9CD8E x7629BF x4D118A xD04F5D x3E5505 x33E560 xE73C3C x47EE55 x4F5C91 xCC722D xE01853 x187C37 xCF3817 xD6660F x40CE40 x42ACA6 x1131A0 }
 		}
 
 		add_homeland = cu:marathi
@@ -8459,8 +8483,16 @@
 	}
 	s:STATE_KURNOOL = {
 		create_state = {
+			country = c:DS301
+			owned_provinces = { x84EE56 xF91482 }
+		}
+		create_state = {
+			country = c:DS173
+			owned_provinces = { x461A00 x669373 xF46AEC }
+		}
+		create_state = {
 			country = c:DS172
-			owned_provinces = { x063403 x0F1912 x338BFB x34BB3B x35AB0E x461A00 x5170A0 x54D463 x59BBE1 x669373 xF2F82A xF46AEC x84EE56 xF91482 }
+			owned_provinces = { x063403 x0F1912 x338BFB x34BB3B x35AB0E x5170A0 x54D463 x59BBE1 xF2F82A }
 		}
 
 		add_homeland = cu:telegu
