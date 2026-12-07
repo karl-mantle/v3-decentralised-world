@@ -1768,30 +1768,30 @@
 		}
 	}
 	s:STATE_EQUATORIA = {
-		region_state:DS84 = {
+		region_state:DS256 = {
 			create_pop = {
-				culture = nilotic
-				size = 80360
+				culture = luo
+				size = 50000
 			}
 			create_pop = {
-				culture = sudanese
-				size = 6000
+				pop_type = slaves
+				culture = luo
+				size = 2000
 			}
 			create_pop = {
 				culture = luo
 				size = 50000
 			}
 			create_pop = {
-				culture = dinka
-				size = 140000
+				pop_type = slaves
+				culture = luo
+				size = 10000
 			}
+		}
+		region_state:DS78 = {
 			create_pop = {
-				culture = fur
-				size = 26000
-			}
-			create_pop = {
-				culture = nuba
-				size = 19000
+				culture = nilotic
+				size = 80360
 			}
 			create_pop = {
 				pop_type = slaves
@@ -1799,13 +1799,41 @@
 				size = 4000
 			}
 			create_pop = {
-				pop_type = slaves
-				culture = sudanese
-				size = 2000
+				culture = nilotic
+				size = 48036
+			}
+			create_pop = {
+				culture = nilotic
+				size = 76000
 			}
 			create_pop = {
 				pop_type = slaves
-				culture = luo
+				culture = nilotic
+				size = 4000
+			}
+		}
+		region_state:DS255 = {
+			create_pop = {
+				culture = nuer
+				size = 188000
+			}
+		}
+		region_state:DS240 = {
+			create_pop = {
+				culture = sudanese
+				size = 6000
+			}
+			create_pop = {
+				culture = dinka
+				size = 140000
+			}
+			create_pop = {
+				culture = nuba
+				size = 19000
+			}
+			create_pop = {
+				pop_type = slaves
+				culture = sudanese
 				size = 2000
 			}
 			create_pop = {
@@ -1815,17 +1843,8 @@
 			}
 			create_pop = {
 				pop_type = slaves
-				culture = fur
-				size = 2000
-			}
-			create_pop = {
-				pop_type = slaves
 				culture = nuba
 				size = 1000
-			}
-			create_pop = {
-				culture = nuer
-				size = 188000
 			}
 			create_pop = {
 				culture = sudanese
@@ -1840,17 +1859,16 @@
 				culture = nuba
 				size = 15000
 			}
+		}
+		region_state:DS54 = {
 			create_pop = {
-				culture = nilotic
-				size = 48036
+				culture = fur
+				size = 26000
 			}
 			create_pop = {
-				culture = azande
-				size = 218804
-			}
-			create_pop = {
-				culture = luo
-				size = 50000
+				pop_type = slaves
+				culture = fur
+				size = 2000
 			}
 			create_pop = {
 				culture = fur
@@ -1858,22 +1876,14 @@
 			}
 			create_pop = {
 				pop_type = slaves
-				culture = luo
-				size = 10000
-			}
-			create_pop = {
-				pop_type = slaves
 				culture = fur
 				size = 5000
 			}
+		}
+		region_state:DS84 = {
 			create_pop = {
-				culture = nilotic
-				size = 76000
-			}
-			create_pop = {
-				pop_type = slaves
-				culture = nilotic
-				size = 4000
+				culture = azande
+				size = 218804
 			}
 		}
 	}

@@ -335,19 +335,25 @@
 				size = 8000
 			}
 		}
-		region_state:DS54 = {
+		region_state:DS53 = {
 			create_pop = {
-				culture = fur
-				size = 199192
+				culture = sudanese
+				size = 19919
 			}
 			create_pop = {
-				culture = dinka
+				culture = sudanese
 				size = 14400
 			}
 			create_pop = {
 				pop_type = slaves
-				culture = dinka
+				culture = sudanese
 				size = 14400
+			}
+		}
+		region_state:DS54 = {
+			create_pop = {
+				culture = fur
+				size = 179273
 			}
 		}
 	}

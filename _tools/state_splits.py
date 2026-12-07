@@ -29,7 +29,7 @@ To check a split, regenerate and then render it (writes _previews/<STATE>.png):
 SPLIT_CULTURE_ORDER = [
     "iroquoian", "algonquian", "pueblo", "apache", "comanche", "cajun", "muskogean", "zapotec", "miskito",
     "nordestino", "tupinamba", "amazonic", "sami", "karelian", "east_german", "ashkenazi", "szekely",
-    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro", "sorb", "mari", "udmurt", "mordvin", "bashkir", "ossetian", "ainu", "abkhazian", "kho",
+    "bosniak", "aragonese", "beja", "nuba", "dinka", "assyrian", "scottish_gaelic", "haratin", "mixtec", "guajiro", "sorb", "mari", "udmurt", "mordvin", "bashkir", "ossetian", "ainu", "abkhazian", "kho", "nuer", "luo",
 ]
 
 # Class 3 capitals: by default the state with most of the culture's pops. Pin one here when that state
@@ -38,6 +38,7 @@ SPLIT_CAPITALS = {
     "karelian": "STATE_EAST_KARELIA",
     "armenian": "STATE_ERZURUM",          # as before the Tiflis and Javakheti pockets were added
     "ossetian": "STATE_NORTH_CAUCASUS",   # not South Ossetia
+    "nilotic": "STATE_RIFT_VALLEY",       # not the Toposa and Bari of Equatoria
 }
 
 STATE_SPLITS = {
@@ -2451,7 +2452,23 @@ STATE_SPLITS = {
     "STATE_DARFUR": {
         "sections": {
             "bedouin": {"pocket": [(4705, 1675, 12)]},   # the north-east desert
-            "fur": [(4703, 1860)],
+            "sudanese": {"pocket": [(4665, 1872, 5)]},   # the Baggara Arabs of the south: Rizeigat, Habbaniya, Ta'aisha
+            "fur": [(4703, 1860), (4672, 1829), (4649, 1843)],
+        },
+        # vanilla's Darfur Dinka lived south of the Bahr el Arab; the Baggara were undercounted
+        "convert": {"dinka": "sudanese", "fur": {"sudanese": 0.1}},
+    },
+    "STATE_EQUATORIA": {
+        "sections": {
+            "luo": {"pocket": [(4747, 1893, 4)]},                                     # the Shilluk kingdom by Malakal
+            "nilotic": {"owners": ["TPS"], "pocket": [(4815, 1994, 4)]},              # the Toposa, and the Bari at Gondokoro
+            "nuer": {"owners": ["NUE"]},
+            "dinka": {"owners": ["DNK"]},
+            "fur": [(4680, 1895), (4700, 1905), (4655, 1900)],                       # Dar Fertit: Kresh, Banda, Bongo
+            "azande": [(4680, 1990), (4720, 1990), (4650, 1975), (4660, 1945), (4700, 1955), (4640, 1930)],   # the Zande kingdoms
+        },
+        "pops": {
+            "nuba": ["dinka"], "sudanese": ["dinka"],
         },
     },
     "STATE_NORTH_CAMEROON": {    # by Lake Chad

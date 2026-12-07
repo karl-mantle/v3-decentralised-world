@@ -1899,7 +1899,7 @@ DS240 = {
 	country_type = decentralized
 	tier = principality
 	cultures = { dinka }
-	capital = STATE_KORDOFAN
+	capital = STATE_EQUATORIA
 }
 
 DS241 = {
@@ -2012,4 +2012,20 @@ DS254 = {
 	tier = principality
 	cultures = { kho }
 	capital = STATE_PASHTUNISTAN
+}
+
+DS255 = {
+	color = { 165 153 89 }
+	country_type = decentralized
+	tier = principality
+	cultures = { nuer }
+	capital = STATE_EQUATORIA
+}
+
+DS256 = {
+	color = { 155 142 55 }
+	country_type = decentralized
+	tier = principality
+	cultures = { luo }
+	capital = STATE_EQUATORIA
 }

@@ -2,7 +2,7 @@ Decentralised World - generation report
 
 Class 1 (recognised): ENG
 Class 2 (unrecognised): CHI
-Class 3 (decentralised, one per majority culture): 252 (DS01 .. DS254), covering 676 states
+Class 3 (decentralised, one per majority culture): 254 (DS01 .. DS256), covering 676 states
 
 Class 1/2 tags (tag, class, capital state, province, claims):
   ENG  class 1  STATE_HOME_COUNTIES          x7543C8  6 claims (defined formation states): EAST_ANGLIA HOME_COUNTIES LANCASHIRE MIDLANDS WEST_COUNTRY YORKSHIRE
@@ -63,8 +63,8 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS50  Misri                    misri                226 218 112  STATE_LOWER_EGYPT  [LOWER_EGYPT UPPER_EGYPT MIDDLE_EGYPT EGYPTIAN_DESERT MATRUH SINAI]
   DS51  Bedouins                 bedouin              154 164 89   STATE_TRIPOLI  [UPPER_EGYPT EGYPTIAN_DESERT MATRUH SINAI DONGOLA DARFUR BLUE_NILE SAHARA EAST_SAHARA CHAD WADDAI NORTH_CAMEROON NEJD OMAN ABU_DHABI YEMEN HEDJAZ HAIL TRANSJORDAN PALESTINE SYRIA BAGHDAD BASRA LARISTAN TRIPOLI LIBYA LIBYAN_DESERT]
   DS52  Tigrayans                tigray               163 102 116  STATE_ERITREA  [ERITREA]
-  DS53  Sudanese                 sudanese             162 77 104   STATE_BLUE_NILE  [DONGOLA KORDOFAN BLUE_NILE]
-  DS54  Fur                      fur                  75 88 140    STATE_DARFUR  [DARFUR]
+  DS53  Sudanese                 sudanese             162 77 104   STATE_BLUE_NILE  [DONGOLA KORDOFAN DARFUR BLUE_NILE]
+  DS54  Fur                      fur                  75 88 140    STATE_DARFUR  [DARFUR EQUATORIA]
   DS55  Maghrebi                 maghrebi             124 156 211  STATE_TUNISIA  [MARRAKECH FEZ AL_RIF INNER_MOROCCO ALGIERS CONSTANTINE ORAN TUNISIA TRIPOLI LIBYA]
   DS56  Amazighs                 berber               136 161 216  STATE_CONSTANTINE  [MATRUH MARRAKECH FEZ AL_RIF INNER_MOROCCO ALGIERS CONSTANTINE ORAN TUNISIA SAHARA EAST_SAHARA TRIPOLI LIBYA]
   DS57  Tuareg                   tuareg               70 67 150    STATE_NIGER  [EAST_SAHARA NIGER LIBYAN_DESERT]
@@ -88,7 +88,7 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS75  Fon                      fon                  140 214 139  STATE_DAHOMEY  [DAHOMEY]
   DS76  Lacustrine Bantu         lacustrine_bantu     104 170 147  STATE_ZANZIBAR  [LINDI ZANZIBAR KENYA KAZEMBE ZAMBIA]
   DS77  Rwandans                 ruanda               168 112 216  STATE_TANGANYIKA  [TANGANYIKA]
-  DS78  Nilotes                  nilotic              160 198 121  STATE_RIFT_VALLEY  [RIFT_VALLEY]
+  DS78  Nilotes                  nilotic              160 198 121  STATE_RIFT_VALLEY  [RIFT_VALLEY EQUATORIA]
   DS79  Oromos                   oromo                56 153 122   STATE_AMHARA  [OROMIA AMHARA]
   DS80  Amharas                  amhara               93 139 226   STATE_GONDER  [GONDER]
   DS81  Somali                   somali               106 142 85   STATE_SOMALILAND  [SOMALILAND]
@@ -248,7 +248,7 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS237  Aragonese                aragonese            86 133 183   STATE_ARAGON  [ARAGON]
   DS238  Bejas                    beja                 142 137 92   STATE_DONGOLA  [DONGOLA]
   DS239  Nubas                    nuba                 133 80 160   STATE_BLUE_NILE  [KORDOFAN BLUE_NILE]
-  DS240  Dinkas                   dinka                87 133 142   STATE_KORDOFAN  [KORDOFAN BLUE_NILE]
+  DS240  Dinkas                   dinka                87 133 142   STATE_EQUATORIA  [KORDOFAN BLUE_NILE EQUATORIA]
   DS241  Assyrians                assyrian             115 209 191  STATE_MOSUL  [MOSUL DEIR_EZ_ZOR DIYARBAKIR URMIA]
   DS242  Gaels                    scottish_gaelic      186 135 59   STATE_HIGHLANDS  [HIGHLANDS LOWLANDS]
   DS243  Haratins                 haratin              103 219 136  STATE_MAURITANIA  [MAURITANIA INNER_MAURITANIA]
@@ -263,3 +263,5 @@ Class 3 tags (tag, name, culture, flag/map colour, capital, states):
   DS252  Ainu                     ainu                 153 62 178   STATE_HOKKAIDO  [SAKHALIN HOKKAIDO]
   DS253  Abkhazians               abkhazian            35 100 125   STATE_GREATER_CAUCASUS  [GREATER_CAUCASUS]
   DS254  Chitrali                 kho                  123 44 98    STATE_PASHTUNISTAN  [PASHTUNISTAN KABUL]
+  DS255  Nuers                    nuer                 165 153 89   STATE_EQUATORIA  [EQUATORIA]
+  DS256  Luos                     luo                  155 142 55   STATE_EQUATORIA  [EQUATORIA]
