@@ -1458,19 +1458,47 @@ types dw_spawn_panel_types {
 %(heads)s
 		}
 
-		blockoverride "scrollarea_content" {
-			vbox = {
-				ignoreinvisible = yes
-				margin_top = 4
-%(lists)s
-				textbox = {
-					visible = "[Not(%(root)s)]"
-					size = { 500 60 }
-					align = hcenter|nobaseline
-					multiline = yes
-					text = "DW_NO_COUNTRY"
+		# vanilla's scroll area asks for its content's height, which with many rows is taller than the
+		# screen; this one asks for none and takes the height left under the header, scrolling the rest
+		blockoverride "entire_scrollarea" {
+			scrollarea = {
+				name = "default_block_window_scrollarea"
+				size = { 554 0 }
+				layoutpolicy_vertical = expanding
+				layoutpolicy_horizontal = preferred
+				scrollbarpolicy_horizontal = always_off
+				scrollbar_vertical = {
+					using = vertical_scrollbar
 				}
-				expand = {}
+				scrollwidget = {
+					container = {
+						name = "content_container"
+						parentanchor = hcenter
+						state = {
+							name = show
+							duration = 0.2
+							alpha = 1
+							using = Animation_Curve_Default
+						}
+						state = {
+							name = hide
+							duration = 0
+							alpha = 0
+						}
+						vbox = {
+							ignoreinvisible = yes
+							margin_top = 4
+%(lists)s
+							textbox = {
+								visible = "[Not(%(root)s)]"
+								size = { 500 60 }
+								align = hcenter|nobaseline
+								multiline = yes
+								text = "DW_NO_COUNTRY"
+							}
+						}
+					}
+				}
 			}
 		}
 	}
