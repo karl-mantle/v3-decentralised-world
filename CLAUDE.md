@@ -33,6 +33,7 @@ After regenerating, check the diff of the output and the report.
 - **Decentralised tags**: every province goes to the decentralised tag of its state's majority culture (largest culture among all the state's vanilla pops), **one tag per culture worldwide**. The tag's primary culture is that culture, its capital is its state with the most of that culture's pops, its map colour is the culture's colour, its **flag is a solid field of that same colour**, and its name is the culture name in the plural ("Norwegians"; odd plurals go in `DS_NAME_OVERRIDES`). Far-flung same-culture land (Bedouin in Tripoli and Nejd, English in Bermuda) is one country for now; edge cases get handled later.
 - All vanilla country history is wiped; the decentralised tags' tech, laws, effects and tax come from `decentralised_setup.py`. All vanilla starting buildings and vanilla claims are wiped.
 - Starting diplomacy, treaties, power blocs, armies, lobbies and historical trade are wiped.
+- **`decentralised_world` global variable**, set at game start in `common/history/global/zz_dw_global.txt`, so other mods can tell this map is loaded (the Nations panel places All Tags nations on one province when it is set). Keep its name stable.
 - **No 1836 historical situation**: global-history journals, events, radicals, debts, modifiers, truces and involvement are stripped (`HISTORY_GLOBAL_DROP`). Generic auto-activating JEs (urbanisation, prestige goods, ideologies) and later tag-specific JEs are left alone.
 
 ## Split states (state by state, as the user reviews regions)

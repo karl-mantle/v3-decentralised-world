@@ -1,0 +1,3 @@
+﻿GLOBAL = {
+	set_global_variable = decentralised_world
+}

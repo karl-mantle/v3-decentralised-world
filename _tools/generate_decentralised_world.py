@@ -634,6 +634,9 @@ for f in glob.glob(os.path.join(H, "global", "*.txt")):
     new, dropped = drop_statements(strip_comments(read(f)), HISTORY_GLOBAL_DROP)
     write("common/history/global/" + os.path.basename(f), new.lstrip(BOM))
     hist_dropped.update(dropped)
+# a marker other mods can test (has_global_variable = decentralised_world), e.g. to place nations
+# on one province here instead of on their full land
+write("common/history/global/zz_dw_global.txt", "GLOBAL = {\n\tset_global_variable = decentralised_world\n}\n")
 
 # ---------------------------------------------------------------- localisation
 vanilla_loc = {}
