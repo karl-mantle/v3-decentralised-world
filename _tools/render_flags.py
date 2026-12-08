@@ -145,11 +145,14 @@ def script(f):
 
 
 flag_defs = {}       # tag -> [(priority, trigger or None, coa)]
+subject_cantons = {}  # coa -> the canton a country with that flag puts on its subjects' flags
 for f in glob.glob(os.path.join(C, "flag_definitions", "*.txt")):
     for k, v in script(f):
         if k and isinstance(v, list):
-            flag_defs[k] = [(number(get(d, "priority", 0)), get(d, "trigger"), get(d, "coa"))
-                            for d in get_all(v, "flag_definition") if isinstance(d, list)]
+            defs = [d for d in get_all(v, "flag_definition") if isinstance(d, list)]
+            flag_defs[k] = [(number(get(d, "priority", 0)), get(d, "trigger"), get(d, "coa")) for d in defs]
+            for d in defs:
+                subject_cantons.setdefault(get(d, "coa"), get(d, "subject_canton") or get(d, "coa"))
 
 # What a placed nation's flag trigger can see: its laws (and their variants' parents), its tag,
 # religion and cultures. Anything else (dynasties, overlords, land, wars) counts as false, so a
@@ -317,6 +320,14 @@ def render(key, w, h, overrides=None, is_sub=False):
     return canvas
 
 
+def overlord_canton(tag):
+    """The canton an overlord puts on its subjects' flags: its own flag's subject_canton, its flag
+    being the one its single entry shows, else its default."""
+    single = next((s for s in SINGLES if s["tag"] == tag), None)
+    coa = flag_key(single) if single else flag_key({"tag": tag})
+    return subject_cantons.get(coa, coa)
+
+
 def flag_key(v):
     if v.get("flag"):
         return v["flag"]
@@ -346,9 +357,10 @@ for v in POTENTIAL_NATIONS + SINGLES:
         print("%s: no coat of arms %s; drawing %s instead" % (v["id"], key, FALLBACK_COA))
         key = FALLBACK_COA
     canvas = render(key, W, H)
-    if v.get("flag_canton"):    # the overlord's flag in the top-left quarter, as the game draws it
-        cw, ch = W // 2, H // 2
-        alpha_over(canvas, render(v["flag_canton"], cw, ch), 0, 0)
+    if v.get("flag_canton"):    # the overlord's canton in the top-left corner, as the game draws it
+        sx, sy = (number(x) for x in v.get("flag_canton_scale", [0.5, 0.5]))
+        cw, ch = round(sx * W), round(sy * H)
+        alpha_over(canvas, render(overlord_canton(v["flag_canton"]), cw, ch), 0, 0)
     img = Image.fromarray((np.clip(canvas, 0, 1) * 255).astype(np.uint8), "RGBA")
     img.save(os.path.join(out_dir, "%s.dds" % v["id"]), pixel_format="DXT5")
     done.append((v, key, img))

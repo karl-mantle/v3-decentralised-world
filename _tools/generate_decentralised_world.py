@@ -1373,7 +1373,7 @@ def tab_lists(tab):
         for d in ("asc", "desc"):
             order = sorted(rows, key=lambda kv: kv[1]["v"]["name"].lower())
             order = sorted(order, key=lambda kv: keyf(kv[1]), reverse=(d == "desc"))
-            lists.append("\t\t\t\t\tvbox = {\n\t\t\t\t\t\tvisible = \"[%s]\"\n\t\t\t\t\t\tspacing = 2\n%s\n\t\t\t\t\t}" % (
+            lists.append("\t\t\t\t\tflowcontainer = {\n\t\t\t\t\t\tdirection = vertical\n\t\t\t\t\t\tvisible = \"[%s]\"\n\t\t\t\t\t\tspacing = 2\n%s\n\t\t\t\t\t}" % (
                 sort_var_is(var, "%s_%s" % (key, d), key == "name" and d == "asc"),
                 "\n".join("\t\t\t\t\t\tdw_row_%s = {}" % vid for vid, _ in order)))
     if not rows:
@@ -1381,7 +1381,10 @@ def tab_lists(tab):
                      '\t\t\t\t\t\ttext = "DW_EMPTY_LIST"\n\t\t\t\t\t}')
     # observing no country, rows cannot be placed (no scope for the scripted GUI or the console
     # event's checks), so the tab shows a note instead
-    return """				vbox = {
+    # flowcontainers, not vboxes: a vbox kept room for its hidden sort orders and centred the shown
+    # one in it, leaving big gaps above and below the rows
+    return """				flowcontainer = {
+					direction = vertical
 					visible = "[And(%s, %s)]"
 					ignoreinvisible = yes
 %s
@@ -1485,7 +1488,8 @@ types dw_spawn_panel_types {
 							duration = 0
 							alpha = 0
 						}
-						vbox = {
+						flowcontainer = {
+							direction = vertical
 							ignoreinvisible = yes
 							margin_top = 4
 %(lists)s

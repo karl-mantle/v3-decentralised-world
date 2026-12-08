@@ -251,9 +251,11 @@ KINDS = {
 #   "flag":      optional: the vanilla coat of arms drawn as its flag (common/coat_of_arms, e.g.
 #                "GER_monarchy"); by default the tag's untriggered flag_definitions entry. Flags are
 #                drawn by _tools/render_flags.py: rerun it, then the generator, after changing these.
-#   "flag_canton": optional: a coat of arms drawn in the top-left quarter, as the game puts an
-#                overlord's flag in a subject's canton when its flag definition allows it
-#                (e.g. "GBR" for the British Raj)
+#   "flag_canton": optional: the overlord's tag, when the game draws its canton (its flag's
+#                subject_canton) in the top-left corner: only when the subject's flag definition has
+#                allow_overlord_canton = yes, and the flag is then its coa_with_overlord_canton
+#                (e.g. the British Raj: "flag": "BIC_subject", "flag_canton": "GBR")
+#   "flag_canton_scale": optional: the definition's overlord_canton_scale, default [0.5, 0.5]
 #   "name":      the name shown in the list
 #   "subtitle":  (POTENTIAL_NATIONS) any text shown under the name, and as the heading in its
 #                tooltip (e.g. "Meiji Restoration, 1868"). Singles show their capital state instead.
@@ -707,7 +709,7 @@ POTENTIAL_NATIONS = [
      ]},
     {"id": "HBC_COMPANY", "tag": "HBC", "name": "Hudson’s Bay Company", "subtitle": "Rupert's Land and the Columbia District, 1821",
      "description": "Chartered in 1670 over every river draining into Hudson Bay, the Company absorbed its rival North West Company in 1821 and ran the fur trade from Labrador to the Pacific, Oregon included, under the British crown, until it sold Rupert's Land to Canada in 1870.",
-     "flag": "HBC", "overlord": "GBR", "subject_type": "chartered_company",
+     "flag": "HBC_subject", "flag_canton": "GBR", "overlord": "GBR", "subject_type": "chartered_company",
      "kind": "recognised",
      "territory": {"vanilla_1836": "HBC", "states": ["STATE_WASHINGTON", "STATE_OREGON", "STATE_IDAHO"]},
      "laws": [
@@ -730,7 +732,7 @@ POTENTIAL_NATIONS = [
      ]},
     {"id": "SAF_CAPE", "tag": "SAF", "name": "Cape Colony", "subtitle": "Colony of the Cape of Good Hope, 1895",
      "description": "Taken from the Dutch in 1806, the Cape grew from Table Bay to the Orange River and beyond, a self-governing colony from 1872 with a franchise open to men of every colour who met its property test. By 1895 it had absorbed the Transkei, Griqualand West and British Bechuanaland.",
-     "flag": "SAF", "overlord": "GBR", "subject_type": "colony",
+     "flag": "SAF_ensign", "flag_canton": "GBR", "overlord": "GBR", "subject_type": "colony",
      "kind": "recognised",
      "territory": {"states": ["STATE_CAPE_COLONY", "STATE_EASTERN_CAPE", "STATE_NORTHERN_CAPE"]},
      "laws": [
@@ -777,7 +779,7 @@ POTENTIAL_NATIONS = [
      ]},
     {"id": "ORA_SOVEREIGNTY", "tag": "ORA", "name": "Orange River Sovereignty", "subtitle": "British rule beyond the Orange, 1848",
      "description": "Governor Harry Smith proclaimed British sovereignty over the land between the Orange and the Vaal in 1848 and beat the Boers at Boomplaats. Run by a British Resident at Bloemfontein, it was given up in 1854 to become the Orange Free State.",
-     "flag": "ORA_subject_GBR", "overlord": "GBR", "subject_type": "colony",
+     "flag": "ORA_subject_GBR", "flag_canton": "GBR", "overlord": "GBR", "subject_type": "colony",
      "kind": "recognised", "territory": {"states": ["STATE_VRYSTAAT"]},
      "laws": [
          "law_professional_army",             # army_model
@@ -799,7 +801,7 @@ POTENTIAL_NATIONS = [
      ]},
     {"id": "ORG_COLUMBIA", "tag": "ORG", "name": "Columbia District", "subtitle": "Hudson's Bay Company department, 1821",
      "description": "West of the Rockies, the Hudson's Bay Company ran the fur trade of the Oregon Country from Fort Vancouver on the Columbia under Chief Factor John McLoughlin, from the Snake River to New Caledonia, until the Oregon Treaty of 1846 split it at the 49th parallel.",
-     "flag": "ORG_subject_GBR", "overlord": "GBR", "subject_type": "colony",
+     "flag": "ORG_subject_GBR", "flag_canton": "GBR", "overlord": "GBR", "subject_type": "colony",
      "kind": "recognised", "territory": {"vanilla_1836": "ORG", "states": ["STATE_IDAHO"]},
      "laws": [
          "law_national_militia",              # army_model
@@ -869,7 +871,7 @@ POTENTIAL_NATIONS = [
      ]},
     {"id": "LAT_COURLAND", "tag": "LAT", "name": "Courland", "subtitle": "Duchy of Courland and Semigallia",
      "description": "The Baltic German dukes of Courland ruled the Latvian lands south and west of the Daugava from Mitau, a Polish fief from 1561 that even founded colonies on Tobago and the Gambia. In 1918 its German knighthood revived the duchy under the Kaiser.",
-     "flag": "LAT", "overlord": "GER", "subject_type": "puppet", "cultures": ["east_german", "latvian"],
+     "flag": "RUS_courland", "overlord": "GER", "subject_type": "puppet", "cultures": ["east_german", "latvian"],
      "kind": "recognised", "territory": {"states": ["STATE_COURLAND"]},
      "laws": [
          "law_professional_army",             # army_model
@@ -1003,7 +1005,7 @@ POTENTIAL_NATIONS = [
      ]},
     {"id": "TRN_COLONY", "tag": "TRN", "name": "Transvaal Colony", "subtitle": "Crown colony, 1902",
      "description": "Britain annexed the South African Republic in the Boer War and ruled it as a crown colony from Pretoria under Lord Milner, rebuilding the gold mines of the Rand with imported Chinese labour, until it joined the Union in 1910.",
-     "flag": "TRN_subject_GBR", "overlord": "GBR", "subject_type": "colony",
+     "flag": "TRN_subject_GBR", "flag_canton": "GBR", "overlord": "GBR", "subject_type": "colony",
      "kind": "recognised", "territory": {"states": ["STATE_TRANSVAAL"]},
      "laws": [
          "law_professional_army",             # army_model
@@ -1025,7 +1027,7 @@ POTENTIAL_NATIONS = [
      ]},
     {"id": "TAS_VDL", "tag": "TAS", "name": "Van Diemen’s Land", "subtitle": "Penal colony, 1825",
      "description": "Separated from New South Wales in 1825, Van Diemen's Land was Britain's harshest penal colony, run by Governor Arthur with convict labour and a police state, while settlers dispossessed the Palawa in the Black War. It took the name Tasmania in 1856.",
-     "flag": "TAS", "overlord": "GBR", "subject_type": "colony",
+     "flag": "TAS_subject", "flag_canton": "GBR", "overlord": "GBR", "subject_type": "colony",
      "kind": "recognised", "capital_state": "STATE_TASMANIA", "territory": {"states": ["STATE_TASMANIA"]},
      "laws": [
          "law_professional_army",             # army_model
@@ -1047,7 +1049,7 @@ POTENTIAL_NATIONS = [
      ]},
     {"id": "TUS_ETRURIA", "tag": "TUS", "name": "Etruria", "subtitle": "Napoleonic kingdom, 1801",
      "description": "Napoleon turned the Grand Duchy of Tuscany into the Kingdom of Etruria in 1801 and gave it to the Bourbon princes of Parma in exchange for Louisiana, a French client until he annexed it outright in 1807.",
-     "flag": "TUS", "overlord": "FRA", "subject_type": "puppet",
+     "flag": "TUS_subject", "flag_canton": "FRA", "flag_canton_scale": [0.337, 0.337], "overlord": "FRA", "subject_type": "puppet",
      "kind": "recognised", "territory": {"states": ["STATE_TUSCANY"]},
      "laws": [
          "law_professional_army",             # army_model
@@ -1207,7 +1209,7 @@ POTENTIAL_NATIONS = [
      ]},
     {"id": "ARG_RIVER_PLATE", "tag": "ARG", "name": "River Plate", "subtitle": "British invasions, 1806",
      "description": "In 1806 and 1807 British expeditions seized Buenos Aires and then Montevideo, hoping to open the Spanish River Plate to British trade. The creole militias drove them out, and the victory fed the push for independence.",
-     "flag": "ARG", "overlord": "GBR", "subject_type": "colony", "kind": "recognised",
+     "flag": "ARG_subject", "flag_canton": "GBR", "overlord": "GBR", "subject_type": "colony", "kind": "recognised",
      "territory": {"sections": {"STATE_BUENOS_AIRES": "platinean", "STATE_URUGUAY": "platinean"}},
      "laws": [
          "law_professional_army",             # army_model
@@ -1229,7 +1231,7 @@ POTENTIAL_NATIONS = [
      ]},
     {"id": "ECU_QUITO", "tag": "ECU", "name": "Quito", "subtitle": "Royal Audiencia of Quito",
      "description": "Spain ruled the northern Andes from Quito through a royal audiencia from 1563, reaching from Pasto and Popayán in the north to the Amazon missions of Maynas, a land of highland haciendas and Indian tribute.",
-     "flag": "ECU", "overlord": "SPA", "subject_type": "colony", "kind": "recognised",
+     "flag": "ECU_subject", "flag_canton": "SPA", "overlord": "SPA", "subject_type": "colony", "kind": "recognised",
      "territory": {"states": ["STATE_ECUADOR", "STATE_PASTAZA", "STATE_CAUCA"]},
      "laws": [
          "law_peasant_levies",                # army_model
@@ -1317,7 +1319,7 @@ POTENTIAL_NATIONS = [
      ]},
     {"id": "BOL_UPPER_PERU", "tag": "BOL", "name": "Upper Peru", "subtitle": "Highlands under Lima",
      "description": "The Spanish called the highlands of Charcas Upper Peru, ruled from Lima until 1776 and again during the wars of independence, when royalist armies from Peru held La Paz and Potosí until Sucre's victory in 1825.",
-     "flag": "BOL", "overlord": "PEU", "subject_type": "colony", "kind": "recognised",
+     "flag": "BOL_subject", "flag_canton": "PEU", "overlord": "PEU", "subject_type": "colony", "kind": "recognised",
      "territory": {"vanilla_1836": "BOL"},
      "laws": [
          "law_peasant_levies",                # army_model
@@ -1425,7 +1427,7 @@ POTENTIAL_NATIONS = [
      ]},
     {"id": "CRO_SLAVONIA", "tag": "CRO", "name": "Croatia-Slavonia", "subtitle": "Kingdom of Croatia-Slavonia, 1868",
      "description": "The Triune Kingdom's Croatian and Slavonian lands kept their own Ban and Sabor under the Habsburg crown, autonomous within Hungary from 1868 and joined by the Military Frontier in 1881, while Dalmatia stayed Austrian.",
-     "flag": "CRO", "overlord": "AUS", "subject_type": "crown_land", "kind": "recognised",
+     "flag": "CRO_dictatorship", "overlord": "AUS", "subject_type": "crown_land", "kind": "recognised",
      "territory": {"states": ["STATE_CROATIA", "STATE_SLAVONIA"]},
      "laws": [
          "law_professional_army",             # army_model

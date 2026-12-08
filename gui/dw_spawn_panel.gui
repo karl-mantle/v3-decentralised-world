@@ -18503,13 +18503,16 @@ types dw_spawn_panel_types {
 							duration = 0
 							alpha = 0
 						}
-						vbox = {
+						flowcontainer = {
+							direction = vertical
 							ignoreinvisible = yes
 							margin_top = 4
-				vbox = {
+				flowcontainer = {
+					direction = vertical
 					visible = "[And(Not(Or(GetVariableSystem.HasValue('dw_spawn_tab', 'unrec'), GetVariableSystem.HasValue('dw_spawn_tab', 'single'))), GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 					ignoreinvisible = yes
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[Or(GetVariableSystem.HasValue('dw_rec_sort', 'name_asc'), Not(GetVariableSystem.Exists('dw_rec_sort')))]"
 						spacing = 2
 						dw_row_ALK_YANKEE = {}
@@ -18563,7 +18566,8 @@ types dw_spawn_panel_types {
 						dw_row_BOL_UPPER_PERU = {}
 						dw_row_TAS_VDL = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_rec_sort', 'name_desc')]"
 						spacing = 2
 						dw_row_TAS_VDL = {}
@@ -18617,7 +18621,8 @@ types dw_spawn_panel_types {
 						dw_row_ALK_ALYASKA = {}
 						dw_row_ALK_YANKEE = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_rec_sort', 'tag_asc')]"
 						spacing = 2
 						dw_row_AFS_CONGO = {}
@@ -18671,7 +18676,8 @@ types dw_spawn_panel_types {
 						dw_row_WAL_1859 = {}
 						dw_row_YUG_ILLYRIA = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_rec_sort', 'tag_desc')]"
 						spacing = 2
 						dw_row_YUG_ILLYRIA = {}
@@ -18725,7 +18731,8 @@ types dw_spawn_panel_types {
 						dw_row_ALK_RAC = {}
 						dw_row_AFS_CONGO = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_rec_sort', 'culture_asc')]"
 						spacing = 2
 						dw_row_HBC_COMPANY = {}
@@ -18779,7 +18786,8 @@ types dw_spawn_panel_types {
 						dw_row_ALK_YANKEE = {}
 						dw_row_ORG_COLUMBIA = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_rec_sort', 'culture_desc')]"
 						spacing = 2
 						dw_row_ORG_COLUMBIA = {}
@@ -18833,7 +18841,8 @@ types dw_spawn_panel_types {
 						dw_row_TAS_VDL = {}
 						dw_row_HBC_COMPANY = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_rec_sort', 'religion_asc')]"
 						spacing = 2
 						dw_row_AFS_CONGO = {}
@@ -18887,7 +18896,8 @@ types dw_spawn_panel_types {
 						dw_row_NEJ_SAUDI = {}
 						dw_row_CAM_KHMER = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_rec_sort', 'religion_desc')]"
 						spacing = 2
 						dw_row_CAM_KHMER = {}
@@ -18942,10 +18952,12 @@ types dw_spawn_panel_types {
 						dw_row_AFS_CONGO = {}
 					}
 				}
-				vbox = {
+				flowcontainer = {
+					direction = vertical
 					visible = "[And(GetVariableSystem.HasValue('dw_spawn_tab', 'unrec'), GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 					ignoreinvisible = yes
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[Or(GetVariableSystem.HasValue('dw_unrec_sort', 'name_asc'), Not(GetVariableSystem.Exists('dw_unrec_sort')))]"
 						spacing = 2
 						dw_row_ALD_BARBARY = {}
@@ -18969,7 +18981,8 @@ types dw_spawn_panel_types {
 						dw_row_SAK_SUMATRA = {}
 						dw_row_ORA_WINBURG = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_unrec_sort', 'name_desc')]"
 						spacing = 2
 						dw_row_ORA_WINBURG = {}
@@ -18993,7 +19006,8 @@ types dw_spawn_panel_types {
 						dw_row_LAN_BONI = {}
 						dw_row_ALD_BARBARY = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_unrec_sort', 'tag_asc')]"
 						spacing = 2
 						dw_row_AFG_DURRANI = {}
@@ -19017,7 +19031,8 @@ types dw_spawn_panel_types {
 						dw_row_TRN_POTCHEFSTROOM = {}
 						dw_row_ZAI_QASIMID = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_unrec_sort', 'tag_desc')]"
 						spacing = 2
 						dw_row_ZAI_QASIMID = {}
@@ -19041,7 +19056,8 @@ types dw_spawn_panel_types {
 						dw_row_AFG_DURRANI = {}
 						dw_row_AFG_PERISTAN = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_unrec_sort', 'culture_asc')]"
 						spacing = 2
 						dw_row_ALD_BARBARY = {}
@@ -19065,7 +19081,8 @@ types dw_spawn_panel_types {
 						dw_row_SAK_SUMATRA = {}
 						dw_row_ZAI_QASIMID = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_unrec_sort', 'culture_desc')]"
 						spacing = 2
 						dw_row_ZAI_QASIMID = {}
@@ -19089,7 +19106,8 @@ types dw_spawn_panel_types {
 						dw_row_AZB_SHIRVAN = {}
 						dw_row_ALD_BARBARY = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_unrec_sort', 'religion_asc')]"
 						spacing = 2
 						dw_row_MSH_1836 = {}
@@ -19113,7 +19131,8 @@ types dw_spawn_panel_types {
 						dw_row_SAK_SUMATRA = {}
 						dw_row_SHS_FEDERATED = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_unrec_sort', 'religion_desc')]"
 						spacing = 2
 						dw_row_SHS_FEDERATED = {}
@@ -19138,10 +19157,12 @@ types dw_spawn_panel_types {
 						dw_row_MSH_ROZVI = {}
 					}
 				}
-				vbox = {
+				flowcontainer = {
+					direction = vertical
 					visible = "[And(GetVariableSystem.HasValue('dw_spawn_tab', 'single'), GetMetaPlayer.GetPlayedOrObservedCountry.IsValid)]"
 					ignoreinvisible = yes
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[Or(GetVariableSystem.HasValue('dw_single_sort', 'name_asc'), Not(GetVariableSystem.Exists('dw_single_sort')))]"
 						spacing = 2
 						dw_row_ATL_single = {}
@@ -19206,7 +19227,8 @@ types dw_spawn_panel_types {
 						dw_row_USA_single = {}
 						dw_row_YUG_single = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_single_sort', 'name_desc')]"
 						spacing = 2
 						dw_row_YUG_single = {}
@@ -19271,7 +19293,8 @@ types dw_spawn_panel_types {
 						dw_row_AOT_single = {}
 						dw_row_ATL_single = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_single_sort', 'tag_asc')]"
 						spacing = 2
 						dw_row_AOT_single = {}
@@ -19336,7 +19359,8 @@ types dw_spawn_panel_types {
 						dw_row_USA_single = {}
 						dw_row_YUG_single = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_single_sort', 'tag_desc')]"
 						spacing = 2
 						dw_row_YUG_single = {}
@@ -19401,7 +19425,8 @@ types dw_spawn_panel_types {
 						dw_row_ARA_single = {}
 						dw_row_AOT_single = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_single_sort', 'culture_asc')]"
 						spacing = 2
 						dw_row_ETH_single = {}
@@ -19466,7 +19491,8 @@ types dw_spawn_panel_types {
 						dw_row_FSA_single = {}
 						dw_row_USA_single = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_single_sort', 'culture_desc')]"
 						spacing = 2
 						dw_row_USA_single = {}
@@ -19531,7 +19557,8 @@ types dw_spawn_panel_types {
 						dw_row_ARM_single = {}
 						dw_row_ETH_single = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_single_sort', 'religion_asc')]"
 						spacing = 2
 						dw_row_AOT_single = {}
@@ -19596,7 +19623,8 @@ types dw_spawn_panel_types {
 						dw_row_TRH_single = {}
 						dw_row_SIA_single = {}
 					}
-					vbox = {
+					flowcontainer = {
+						direction = vertical
 						visible = "[GetVariableSystem.HasValue('dw_single_sort', 'religion_desc')]"
 						spacing = 2
 						dw_row_SIA_single = {}
