@@ -1067,3 +1067,666 @@ dw_spawn_SIA_single = {
 		trigger_event = { id = dw_panel.80 }
 	}
 }
+
+dw_spawn_HRE_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:HRE }
+	}
+	is_valid = {
+		NOT = { exists = c:HRE }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.81 }
+	}
+}
+
+dw_spawn_FND_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:FND }
+	}
+	is_valid = {
+		NOT = { exists = c:FND }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.82 }
+	}
+}
+
+dw_spawn_BHT_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:BHT }
+	}
+	is_valid = {
+		NOT = { exists = c:BHT }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.83 }
+	}
+}
+
+dw_spawn_ARA_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:ARA }
+	}
+	is_valid = {
+		NOT = { exists = c:ARA }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.84 }
+	}
+}
+
+dw_spawn_AUS_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:AUS }
+	}
+	is_valid = {
+		NOT = { exists = c:AUS }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.85 }
+	}
+}
+
+dw_spawn_BRZ_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:BRZ }
+	}
+	is_valid = {
+		NOT = { exists = c:BRZ }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.86 }
+	}
+}
+
+dw_spawn_BYZ_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:BYZ }
+	}
+	is_valid = {
+		NOT = { exists = c:BYZ }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.87 }
+	}
+}
+
+dw_spawn_RHN_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:RHN }
+	}
+	is_valid = {
+		NOT = { exists = c:RHN }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.88 }
+	}
+}
+
+dw_spawn_DRA_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:DRA }
+	}
+	is_valid = {
+		NOT = { exists = c:DRA }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.89 }
+	}
+}
+
+dw_spawn_KUK_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:KUK }
+	}
+	is_valid = {
+		NOT = { exists = c:KUK }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.90 }
+	}
+}
+
+dw_spawn_ETH_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:ETH }
+	}
+	is_valid = {
+		NOT = { exists = c:ETH }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.91 }
+	}
+}
+
+dw_spawn_GER_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:GER }
+	}
+	is_valid = {
+		NOT = { exists = c:GER }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.92 }
+	}
+}
+
+dw_spawn_GCO_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:GCO }
+	}
+	is_valid = {
+		NOT = { exists = c:GCO }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.93 }
+	}
+}
+
+dw_spawn_TPG_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:TPG }
+	}
+	is_valid = {
+		NOT = { exists = c:TPG }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.94 }
+	}
+}
+
+dw_spawn_IBE_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:IBE }
+	}
+	is_valid = {
+		NOT = { exists = c:IBE }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.95 }
+	}
+}
+
+dw_spawn_HND_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:HND }
+	}
+	is_valid = {
+		NOT = { exists = c:HND }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.96 }
+	}
+}
+
+dw_spawn_IDN_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:IDN }
+	}
+	is_valid = {
+		NOT = { exists = c:IDN }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.97 }
+	}
+}
+
+dw_spawn_ITA_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:ITA }
+	}
+	is_valid = {
+		NOT = { exists = c:ITA }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.98 }
+	}
+}
+
+dw_spawn_JAP_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:JAP }
+	}
+	is_valid = {
+		NOT = { exists = c:JAP }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.99 }
+	}
+}
+
+dw_spawn_MGB_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:MGB }
+	}
+	is_valid = {
+		NOT = { exists = c:MGB }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.100 }
+	}
+}
+
+dw_spawn_MHR_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:MHR }
+	}
+	is_valid = {
+		NOT = { exists = c:MHR }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.101 }
+	}
+}
+
+dw_spawn_PAK_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:PAK }
+	}
+	is_valid = {
+		NOT = { exists = c:PAK }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.102 }
+	}
+}
+
+dw_spawn_PBC_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:PBC }
+	}
+	is_valid = {
+		NOT = { exists = c:PBC }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.103 }
+	}
+}
+
+dw_spawn_PLC_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:PLC }
+	}
+	is_valid = {
+		NOT = { exists = c:PLC }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.104 }
+	}
+}
+
+dw_spawn_PNS_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:PNS }
+	}
+	is_valid = {
+		NOT = { exists = c:PNS }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.105 }
+	}
+}
+
+dw_spawn_PLT_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:PLT }
+	}
+	is_valid = {
+		NOT = { exists = c:PLT }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.106 }
+	}
+}
+
+dw_spawn_SCA_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:SCA }
+	}
+	is_valid = {
+		NOT = { exists = c:SCA }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.107 }
+	}
+}
+
+dw_spawn_CAU_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:CAU }
+	}
+	is_valid = {
+		NOT = { exists = c:CAU }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.108 }
+	}
+}
+
+dw_spawn_TRH_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:TRH }
+	}
+	is_valid = {
+		NOT = { exists = c:TRH }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.109 }
+	}
+}
+
+dw_spawn_TUR_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:TUR }
+	}
+	is_valid = {
+		NOT = { exists = c:TUR }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.110 }
+	}
+}
+
+dw_spawn_TIS_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:TIS }
+	}
+	is_valid = {
+		NOT = { exists = c:TIS }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.111 }
+	}
+}
+
+dw_spawn_UNL_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:UNL }
+	}
+	is_valid = {
+		NOT = { exists = c:UNL }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.112 }
+	}
+}
+
+dw_spawn_YUG_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:YUG }
+	}
+	is_valid = {
+		NOT = { exists = c:YUG }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.113 }
+	}
+}
+
+dw_spawn_ATL_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:ATL }
+	}
+	is_valid = {
+		NOT = { exists = c:ATL }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.114 }
+	}
+}
+
+dw_spawn_AOT_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:AOT }
+	}
+	is_valid = {
+		NOT = { exists = c:AOT }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.115 }
+	}
+}
+
+dw_spawn_ARM_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:ARM }
+	}
+	is_valid = {
+		NOT = { exists = c:ARM }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.116 }
+	}
+}
+
+dw_spawn_ASS_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:ASS }
+	}
+	is_valid = {
+		NOT = { exists = c:ASS }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.117 }
+	}
+}
+
+dw_spawn_AST_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:AST }
+	}
+	is_valid = {
+		NOT = { exists = c:AST }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.118 }
+	}
+}
+
+dw_spawn_CSA_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:CSA }
+	}
+	is_valid = {
+		NOT = { exists = c:CSA }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.119 }
+	}
+}
+
+dw_spawn_FSA_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:FSA }
+	}
+	is_valid = {
+		NOT = { exists = c:FSA }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.120 }
+	}
+}
+
+dw_spawn_GEO_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:GEO }
+	}
+	is_valid = {
+		NOT = { exists = c:GEO }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.121 }
+	}
+}
+
+dw_spawn_IDS_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:IDS }
+	}
+	is_valid = {
+		NOT = { exists = c:IDS }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.122 }
+	}
+}
+
+dw_spawn_KAZ_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:KAZ }
+	}
+	is_valid = {
+		NOT = { exists = c:KAZ }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.123 }
+	}
+}
+
+dw_spawn_KUR_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:KUR }
+	}
+	is_valid = {
+		NOT = { exists = c:KUR }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.124 }
+	}
+}
+
+dw_spawn_MEX_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:MEX }
+	}
+	is_valid = {
+		NOT = { exists = c:MEX }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.125 }
+	}
+}
+
+dw_spawn_POR_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:POR }
+	}
+	is_valid = {
+		NOT = { exists = c:POR }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.126 }
+	}
+}
+
+dw_spawn_ROM_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:ROM }
+	}
+	is_valid = {
+		NOT = { exists = c:ROM }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.127 }
+	}
+}
+
+dw_spawn_PAP_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:PAP }
+	}
+	is_valid = {
+		NOT = { exists = c:PAP }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.128 }
+	}
+}
+
+dw_spawn_RAJ_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:RAJ }
+	}
+	is_valid = {
+		NOT = { exists = c:RAJ }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.129 }
+	}
+}
+
+dw_spawn_PAN_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:PAN }
+	}
+	is_valid = {
+		NOT = { exists = c:PAN }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.130 }
+	}
+}
+
+dw_spawn_PRU_single = {
+	scope = country
+	is_shown = {
+		NOT = { exists = c:PRU }
+	}
+	is_valid = {
+		NOT = { exists = c:PRU }
+	}
+	effect = {
+		trigger_event = { id = dw_panel.131 }
+	}
+}

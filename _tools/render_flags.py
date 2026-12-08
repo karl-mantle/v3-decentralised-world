@@ -6,6 +6,8 @@ The game's UI can only draw the flag of a country that exists, so this draws eac
 coat of arms (common/coat_of_arms) into gfx/interface/dw_flags/<id>.dds, which the panel shows.
 An entry's "flag" names the coat of arms (e.g. "GER_monarchy"); without one it is the tag's default
 from common/flag_definitions (a definition with no trigger), else the coat of arms named after the tag.
+A single gets the flag its laws give it: the highest-priority definition whose trigger its laws, religion
+and cultures meet (anything else a trigger tests, such as an overlord or a dynasty, counts as false).
 
 It reproduces the coat of arms format closely enough for a small flag: patterns (red = colour 1,
 green = colour 2, blue = colour 3), coloured emblems (alpha = shape, green blends colour 1 into
@@ -22,7 +24,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from class_setup import POTENTIAL_NATIONS, SINGLES   # noqa: E402
+from class_setup import POTENTIAL_NATIONS, SINGLES, SINGLE_LAWS, SINGLE_REPUBLICS   # noqa: E402
 
 W, H = 144, 96                       # 3:2 like vanilla flags; a multiple of 4 for DXT5
 FALLBACK_COA = "SPA_anarchist"       # drawn for entries with no coat of arms: a black and red diagonal
@@ -137,13 +139,77 @@ def rgb(c):
     return np.array(r, dtype=float)
 
 
-flag_defs = {}       # tag -> [(priority, has trigger, coa)]
+def script(f):
+    """A trigger file's items; comparisons (?=, >=, <, ...) read as '=', which the evaluator ignores."""
+    return parse(tokens(re.sub(r"[?!<>]=|[<>]", "=", open(f, encoding="utf-8-sig").read())))[0]
+
+
+flag_defs = {}       # tag -> [(priority, trigger or None, coa)]
 for f in glob.glob(os.path.join(C, "flag_definitions", "*.txt")):
-    items, _ = parse(tokens(open(f, encoding="utf-8-sig").read()))
-    for k, v in items:
+    for k, v in script(f):
         if k and isinstance(v, list):
-            flag_defs[k] = [(number(get(d, "priority", 0)), get(d, "trigger") is not None, get(d, "coa"))
+            flag_defs[k] = [(number(get(d, "priority", 0)), get(d, "trigger"), get(d, "coa"))
                             for d in get_all(v, "flag_definition") if isinstance(d, list)]
+
+# What a placed nation's flag trigger can see: its laws (and their variants' parents), its tag,
+# religion and cultures. Anything else (dynasties, overlords, land, wars) counts as false, so a
+# flag needing it is not picked; "x = no" on such a thing holds.
+scripted = {}
+for f in glob.glob(os.path.join(C, "scripted_triggers", "*.txt")):
+    for k, v in script(f):
+        if k and isinstance(v, list):
+            scripted[k] = v
+law_parent, law_group = {}, {}
+for f in glob.glob(os.path.join(C, "laws", "*.txt")):
+    for k, v in script(f):
+        if k and isinstance(v, list):
+            law_group[k] = get(v, "group")
+            if get(v, "parent"):
+                law_parent[k] = get(v, "parent")
+country_def = {}
+for f in glob.glob(os.path.join(C, "country_definitions", "*.txt")):
+    for k, v in script(f):
+        if k and isinstance(v, list):
+            country_def[k] = v
+
+
+def holds(items, ctx):
+    """Whether every item of a trigger block holds for ctx (dict: tag, laws, religion, cultures)."""
+    return all(leaf(k, v, ctx) for k, v in items if k)
+
+
+def leaf(k, v, ctx):
+    if k in ("AND", "scope:actor", "root", "this"):
+        return holds(v, ctx) if isinstance(v, list) else True
+    if k == "OR":
+        return any(leaf(a, b, ctx) for a, b in v if a)
+    if k in ("NOT", "NOR"):
+        return not any(leaf(a, b, ctx) for a, b in v if a)
+    if k == "NAND":
+        return not holds(v, ctx)
+    if k == "exists":
+        return v in ("scope:actor", "root", "this")
+    if k in ("has_law", "has_law_or_variant") and isinstance(v, str):
+        law = v.split(":")[-1]
+        return any(l == law or (k == "has_law_or_variant" and law_parent.get(l) == law) for l in ctx["laws"])
+    if k == "religion" or k == "has_state_religion":
+        return isinstance(v, str) and v.split(":")[-1] == ctx["religion"]
+    if k in ("country_has_primary_culture", "has_primary_culture"):
+        return isinstance(v, str) and v.split(":")[-1] in ctx["cultures"]
+    if k == "is_country_type":
+        return v == ctx["country_type"]
+    if k in scripted and v in ("yes", "no"):
+        return holds(scripted[k], ctx) == (v == "yes")
+    return v == "no"                             # something the panel cannot know: false
+
+
+def single_laws(v, kind):
+    """A single's laws, as the generator's single_setup gives them (but for slavery, which no flag tests)."""
+    laws = list(SINGLE_LAWS[kind]["laws"])
+    if v["tag"] in SINGLE_REPUBLICS:
+        laws = [l for l in laws if law_group.get(l) != "lawgroup_governance_principles"] + [SINGLE_REPUBLICS[v["tag"]]]
+        laws = ["law_national_supremacy" if l == "law_subjecthood" else l for l in laws]
+    return laws
 
 _textures = {}
 
@@ -214,7 +280,8 @@ def render(key, w, h, overrides=None, is_sub=False):
         masks = {1: np.clip(1 - np.maximum(g, b)[..., 0], 0, 1), 2: g[..., 0], 3: b[..., 0]}
     else:
         masks = {}
-    for k, v in coa:
+    # emblems first, then sub coats of arms on top of them, as the game draws them
+    for k, v in [x for x in coa if x[0] != "sub"] + [x for x in coa if x[0] == "sub"]:
         if k == "colored_emblem":
             t = texture("colored_emblems", get(v, "texture"))
             c1, c2, c3 = (col(get(v, "color%d" % n, d)) for n, d in ((1, "yellow"), (2, "red"), (3, "red")))
@@ -254,6 +321,15 @@ def flag_key(v):
     if v.get("flag"):
         return v["flag"]
     tag = TAG_REPLACEMENTS.get(v["tag"], v["tag"])
+    d = country_def.get(tag, [])
+    if v in SINGLES:            # the flag its laws give it: the highest-priority definition whose trigger holds
+        ctype = get(d, "country_type", "recognized")
+        kind = v.get("kind") or ("recognised" if ctype in ("recognized", "colonial") else "unrecognised")
+        ctx = {"laws": single_laws(v, kind), "religion": get(d, "religion"), "country_type": ctype,
+               "cultures": get(d, "cultures") or []}
+        ok = [(p, coa) for p, trig, coa in flag_defs.get(tag, [])
+              if coa in coas and (trig is None or holds(trig, ctx))]
+        return max(ok, key=lambda x: x[0])[1] if ok else tag
     plain = sorted((p, coa) for p, trig, coa in flag_defs.get(tag, []) if not trig and coa in coas)
     return plain[0][1] if plain else tag
 
@@ -269,7 +345,11 @@ for v in POTENTIAL_NATIONS + SINGLES:
     if key not in coas:     # no coat of arms: vanilla's black and red anarchist flag (pattern_per_bend)
         print("%s: no coat of arms %s; drawing %s instead" % (v["id"], key, FALLBACK_COA))
         key = FALLBACK_COA
-    img = Image.fromarray((np.clip(render(key, W, H), 0, 1) * 255).astype(np.uint8), "RGBA")
+    canvas = render(key, W, H)
+    if v.get("flag_canton"):    # the overlord's flag in the top-left quarter, as the game draws it
+        cw, ch = W // 2, H // 2
+        alpha_over(canvas, render(v["flag_canton"], cw, ch), 0, 0)
+    img = Image.fromarray((np.clip(canvas, 0, 1) * 255).astype(np.uint8), "RGBA")
     img.save(os.path.join(out_dir, "%s.dds" % v["id"]), pixel_format="DXT5")
     done.append((v, key, img))
 print("drew %d flags into %s" % (len(done), OUT_DIR))

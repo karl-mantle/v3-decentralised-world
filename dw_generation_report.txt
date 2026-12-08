@@ -1,7 +1,7 @@
 Decentralised World - generation report
 
 Decentralised tags (one per majority culture): 299 (DS01 .. DS301), covering 676 states
-Placed from the spawn panel: 70 potential nations, 10 singles
+Placed from the spawn panel: 70 potential nations, 61 singles
 
 Spawn panel rows (id, tab, tag, kind, capital, capital province, states, provinces, ~pops, claims):
   GER_RELEASE    rec    GER  recognised   STATE_BRANDENBURG        xF8D457   31 states  293 provinces  41.8M  0 claims
@@ -84,6 +84,57 @@ Spawn panel rows (id, tab, tag, kind, capital, capital province, states, provinc
   PER_single     single PER  unrecognised STATE_IRAKAJEMI          xC0F0A0    1 states    1 provinces  47k  15 claims
   MUG_single     single MUG  unrecognised STATE_DELHI              xE0EFA0    1 states    1 provinces  311k  2 claims
   SIA_single     single SIA  unrecognised STATE_BANGKOK            x10AFE0    1 states    1 provinces  82k  4 claims
+  HRE_single     single HRE  recognised   STATE_AUSTRIA            x316141    1 states    1 provinces  183k  47 claims
+  FND_single     single FND  recognised   STATE_PANAMA             x8A8A20    1 states    1 provinces  9k  20 claims
+  BHT_single     single BHT  recognised   STATE_DELHI              xE0EFA0    1 states    1 provinces  311k  28 claims
+  ARA_single     single ARA  unrecognised STATE_HEDJAZ             xE19850    1 states    1 provinces  4k  21 claims
+  AUS_single     single AUS  recognised   STATE_AUSTRIA            x316141    1 states    1 provinces  183k  12 claims
+  BRZ_single     single BRZ  recognised   STATE_RIO_DE_JANEIRO     x96ACE0    1 states    1 provinces  36k  16 claims
+  BYZ_single     single BYZ  recognised   STATE_EASTERN_THRACE     xF0A020    1 states    1 provinces  192k  12 claims
+  RHN_single     single RHN  recognised   STATE_HESSE              x11C0A0    1 states    1 provinces  176k  14 claims
+  DRA_single     single DRA  unrecognised STATE_MADRAS             x07104C    1 states    1 provinces  340k  8 claims
+  KUK_single     single KUK  recognised   STATE_CENTRAL_HUNGARY    x5C685C    1 states    1 provinces  63k  31 claims
+  ETH_single     single ETH  unrecognised STATE_GONDER             xDF2090    1 states    1 provinces  55k  3 claims
+  GER_single     single GER  recognised   STATE_BRANDENBURG        xF8D457    1 states    1 provinces  102k  31 claims
+  GCO_single     single GCO  recognised   STATE_CUNDINAMARCA       x6E10FF    1 states    1 provinces  31k  8 claims
+  TPG_single     single TPG  unrecognised STATE_NANJING            x8111D0    1 states    1 provinces  1.6M  28 claims
+  IBE_single     single IBE  recognised   STATE_NEW_CASTILE        xDCD24C    1 states    1 provinces  88k  21 claims
+  HND_single     single HND  unrecognised STATE_DELHI              xE0EFA0    1 states    1 provinces  311k  10 claims
+  IDN_single     single IDN  recognised   STATE_WEST_JAVA          x5CC6B6    1 states    1 provinces  483k  14 claims
+  ITA_single     single ITA  recognised   STATE_LAZIO              xB5726E    1 states    1 provinces  335k  17 claims
+  JAP_single     single JAP  unrecognised STATE_KYOTO              x705040    1 states    1 provinces  344k  10 claims
+  MGB_single     single MGB  unrecognised STATE_TUNISIA            x80D0A0    1 states    1 provinces  34k  16 claims
+  MHR_single     single MHR  unrecognised STATE_BOMBAY             xB0D0E0    1 states    1 provinces  346k  4 claims
+  PAK_single     single PAK  unrecognised STATE_SINDH              xC7D26A    1 states    1 provinces  61k  6 claims
+  PBC_single     single PBC  recognised   STATE_LA_PAZ             xDE2B7D    1 states    1 provinces  10k  11 claims
+  PLC_single     single PLC  recognised   STATE_WEST_GALICIA       x906060    1 states    1 provinces  175k  11 claims
+  PNS_single     single PNS  unrecognised STATE_HAWAIIAN_ISLANDS   xB5403E    1 states    1 provinces  64k  16 claims
+  PLT_single     single PLT  recognised   STATE_BUENOS_AIRES       x365A5B    1 states    1 provinces  3k  11 claims
+  SCA_single     single SCA  recognised   STATE_SVEALAND           x9686A5    1 states    1 provinces  19k  16 claims
+  CAU_single     single CAU  recognised   STATE_GREATER_CAUCASUS   x3537D5    1 states    1 provinces  76k  5 claims
+  TRH_single     single TRH  unrecognised STATE_UZBEKIA            xD056DC    1 states    1 provinces  16k  16 claims
+  TUR_single     single TUR  recognised   STATE_EASTERN_THRACE     xF0A020    1 states    1 provinces  192k  22 claims
+  TIS_single     single TIS  unrecognised STATE_OKLAHOMA           xD6ADF2    1 states    1 provinces  2k  13 claims
+  UNL_single     single UNL  recognised   STATE_HOLLAND            x777732    1 states    1 provinces  310k  5 claims
+  YUG_single     single YUG  recognised   STATE_WESTERN_SERBIA     xF9E78E    1 states    1 provinces  64k  17 claims
+  ATL_single     single ATL  recognised   STATE_SANTO_DOMINGO      x7252EC    1 states    1 provinces  16k  5 claims
+  AOT_single     single AOT  unrecognised STATE_NORTH_ISLAND       x1000F0    1 states    1 provinces  3k  2 claims
+  ARM_single     single ARM  recognised   STATE_ARMENIA            x805000    1 states    1 provinces  36k  10 claims
+  ASS_single     single ASS  recognised   STATE_MOSUL              x6F55BA    1 states    1 provinces  33k  4 claims
+  AST_single     single AST  recognised   STATE_NEW_SOUTH_WALES    xFDFB3F    1 states    1 provinces  1k  9 claims
+  CSA_single     single CSA  recognised   STATE_VIRGINIA           x056BA1    1 states    1 provinces  29k  17 claims
+  FSA_single     single FSA  recognised   STATE_NEW_YORK           xE217B5    1 states    1 provinces  63k  23 claims
+  GEO_single     single GEO  recognised   STATE_GREATER_CAUCASUS   x3537D5    1 states    1 provinces  76k  1 claims
+  IDS_single     single IDS  recognised   STATE_PUNJAB             xCD3E9A    1 states    1 provinces  110k  4 claims
+  KAZ_single     single KAZ  unrecognised STATE_SEMIRECHE          x2477C7    1 states    1 provinces  2k  6 claims
+  KUR_single     single KUR  unrecognised STATE_MOSUL              x6F55BA    1 states    1 provinces  33k  10 claims
+  MEX_single     single MEX  recognised   STATE_MEXICO             x0EBDEC    1 states    1 provinces  113k  17 claims
+  POR_single     single POR  recognised   STATE_ESTREMADURA        xD0A080    1 states    1 provinces  198k  6 claims
+  ROM_single     single ROM  recognised   STATE_WALLACHIA          xD11E19    1 states    1 provinces  93k  9 claims
+  PAP_single     single PAP  recognised   STATE_LAZIO              xB5726E    1 states    1 provinces  335k  17 claims
+  RAJ_single     single RAJ  unrecognised STATE_RAJPUTANA          xE0F021    1 states    1 provinces  74k  1 claims
+  PAN_single     single PAN  unrecognised STATE_PUNJAB             xCD3E9A    1 states    1 provinces  110k  2 claims
+  PRU_single     single PRU  recognised   STATE_BRANDENBURG        xF8D457    1 states    1 provinces  102k  7 claims
 
 Stripped from vanilla global history: add_contextless_journal_entry x6, add_involvement x1, add_journal_entry x1, add_modifier x10, add_radicals x7, add_radicals_in_state x32, add_treasury x6, create_bidirectional_truce x2, trigger_event x3
 

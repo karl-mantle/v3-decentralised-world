@@ -924,6 +924,8 @@ def single_setup(tag, kind):
     laws = list(s["laws"])
     if tag in SINGLE_REPUBLICS:
         laws = [l for l in laws if l not in GOVERNANCE_LAWS] + [SINGLE_REPUBLICS[tag]]
+        # subjecthood needs a monarchy: an unrecognised republic gets the recognised set's law instead
+        laws = ["law_national_supremacy" if l == "law_subjecthood" else l for l in laws]
     slavery = SLAVERY_OVERRIDES.get(tag) or (SINGLE_SLAVERY_FROM_VANILLA and vanilla_slavery.get(tag))
     if slavery:
         laws = [l for l in laws if l not in SLAVERY_LAWS] + [slavery]
