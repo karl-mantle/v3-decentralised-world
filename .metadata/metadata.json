@@ -3,7 +3,7 @@
   "id": "",
   "version": "1.0.0",
   "supported_game_version": "1.15.*",
-  "short_description": "The whole world is decentralised: as an observer, place recognised and unrecognised nations, with their own borders or on a single province with Frontier Colonisation, among culture-based decentralised peoples.",
+  "short_description": "The whole world is decentralised: every province starts in a culture-based decentralised nation, one per culture, with history-inspired splits of mixed states. No other country is on the map at start.",
   "tags": [],
   "relationships": [],
   "game_custom_data": {
