@@ -1,0 +1,30 @@
+﻿on_monthly_pulse_country = {
+	on_actions = { dw_frontier_charter_check }
+}
+
+# Root = the country. The Frontier Charter while it borders a decentralised country's state.
+dw_frontier_charter_check = {
+	effect = {
+		if = {
+			limit = {
+				NOT = { is_country_type = decentralized }
+				any_neighbouring_state = {
+					owner = { is_country_type = decentralized }
+				}
+			}
+			if = {
+				limit = { is_country_type = unrecognized }
+				if = { limit = { has_modifier = dw_frontier_charter } remove_modifier = dw_frontier_charter }
+				if = { limit = { NOT = { has_modifier = dw_frontier_charter_unrecognised } } add_modifier = { name = dw_frontier_charter_unrecognised } }
+			}
+			else = {
+				if = { limit = { has_modifier = dw_frontier_charter_unrecognised } remove_modifier = dw_frontier_charter_unrecognised }
+				if = { limit = { NOT = { has_modifier = dw_frontier_charter } } add_modifier = { name = dw_frontier_charter } }
+			}
+		}
+		else = {
+			if = { limit = { has_modifier = dw_frontier_charter } remove_modifier = dw_frontier_charter }
+			if = { limit = { has_modifier = dw_frontier_charter_unrecognised } remove_modifier = dw_frontier_charter_unrecognised }
+		}
+	}
+}

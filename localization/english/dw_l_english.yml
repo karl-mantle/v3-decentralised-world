@@ -896,3 +896,7 @@
  DS301: "Deccani"
  DS301_ADJ: "Deccani"
  DS301_FLAVOR_TEXT: "$DECENTRALIZED_FLAVOR_TEXT$"
+ dw_frontier_charter: "Frontier Charter"
+ dw_frontier_charter_desc: "Our people have been granted broad licence to settle the lands beyond our borders."
+ dw_frontier_charter_unrecognised: "Frontier Charter"
+ dw_frontier_charter_unrecognised_desc: "Outside the European order and its rules, our settlers push into the lands beyond our borders twice as fast."

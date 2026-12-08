@@ -11,6 +11,8 @@ The whole world starts decentralised: every province goes to a culture-based dec
 (DS01, DS02, ...), one per culture, which holds its culture's land (the state's majority culture,
 or, in split states, a culture section; see state_splits.py). Their technology and laws are in
 decentralised_setup.py. No other country is on the map at start.
+Any other country that borders a decentralised country's state gets a Frontier Charter, a colonisation
+boost (twice as strong for unrecognised countries), and colonisation defines are eased for everyone.
 Vanilla country history, starting buildings, diplomacy, treaties, power blocs, armies, lobbies,
 historical trade, vanilla claims and the 1836 historical situation (starting journals, events,
 radicals, debts...) are wiped.
@@ -40,6 +42,21 @@ DS_NAME_OVERRIDES = {
     "xhosa": "Xhosa", "wolof": "Wolof", "azande": "Azande", "navajo": "Navajo", "tuareg": "Tuareg",
     "siouan": "Sioux", "dakota": "Dakota",
 }
+# Frontier Charter: any country (not a decentralised one) that borders a state of a decentralised
+# country, i.e. land it could colonise, gets this static modifier; it is checked monthly and removed
+# once the country borders none.
+COLONY_CREATION_FACTOR = 0.2      # flat bonus (state_colony_growth_creation_factor)
+COLONY_SPEED_MULT = 1.0           # +100% colony growth speed
+COLONIAL_AFFAIRS_COST_MULT = -1.0 # no bureaucracy cost for the Colonial Affairs institution
+# unrecognised countries colonise this many times as fast as others: their charter has this times
+# the creation factor, and a speed bonus giving this times the recognised speed
+UNRECOGNISED_COLONY_FACTOR = 2
+# Define overrides (NPops), for every country. Vanilla slows a colony by 1/(1 + 0.25 per 100k people
+# in the colonising + colonised states), which stalls colonies in populous Europe/Asia, and a
+# one-province country only ever gets the minimum base growth.
+COLONY_MIN_BASE_GROWTH = 0.01     # vanilla MIN_BASE_COLONIAL_GROWTH = 0.005
+COLONY_POP_MALUS = 0.05           # vanilla COLONY_SPEED_MALUS_PER_POPULATION_INCREMENT = 0.25
+COLONY_MAX_GROWTH = 0.04          # vanilla MAX_COLONIAL_GROWTH = 0.02 (per colony per day)
 # split states: sections grow out from their anchors over neighbouring provinces; a step costs its
 # distance, times these factors when it crosses a terrain change, a mountain edge or a river, so
 # section borders follow the land instead of running in straight lines between anchors
@@ -516,6 +533,66 @@ for t in ds_tags:
 out.append("}")
 write("common/history/population/zz_dw_ds_population.txt", "\n".join(out) + "\n")
 
+# ---------------------------------------------------------------- colonisation
+# The Frontier Charter: every country but the decentralised ones that borders a decentralised
+# country's state (colonisable land) gets dw_frontier_charter, or, if unrecognised,
+# dw_frontier_charter_unrecognised, which colonises UNRECOGNISED_COLONY_FACTOR times as fast (that
+# many times the creation factor, and a speed bonus making 1 + mult that many times 1 + mult).
+# A monthly check, hooked onto vanilla's on_monthly_pulse_country through on_actions = { } so its
+# events are kept, adds the right charter and removes it once the country borders no such state.
+CHARTER = {"recognised": "dw_frontier_charter", "unrecognised": "dw_frontier_charter_unrecognised"}
+_charter = ("%s = {\n\ticon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds\n"
+            "\tstate_colony_growth_creation_factor = %s\n\tstate_colony_growth_speed_mult = %s\n"
+            "\tcountry_institution_cost_institution_colonial_affairs_mult = %s\n}\n")
+write("common/static_modifiers/zz_dw_static_modifiers.txt",
+      _charter % (CHARTER["recognised"], COLONY_CREATION_FACTOR, COLONY_SPEED_MULT, COLONIAL_AFFAIRS_COST_MULT)
+      + _charter % (CHARTER["unrecognised"], round(COLONY_CREATION_FACTOR * UNRECOGNISED_COLONY_FACTOR, 3),
+                    round((1 + COLONY_SPEED_MULT) * UNRECOGNISED_COLONY_FACTOR - 1, 3), COLONIAL_AFFAIRS_COST_MULT))
+write("common/defines/zz_dw_defines.txt",
+      "NPops = {\n\tMIN_BASE_COLONIAL_GROWTH = %s\n\tCOLONY_SPEED_MALUS_PER_POPULATION_INCREMENT = %s\n"
+      "\tMAX_COLONIAL_GROWTH = %s\n}\n"
+      % (COLONY_MIN_BASE_GROWTH, COLONY_POP_MALUS, COLONY_MAX_GROWTH))
+
+
+def charter_swap(keep, drop):
+    """effect lines: remove the `drop` charters if present, add `keep` (if any) unless present"""
+    out = ["if = { limit = { has_modifier = %s } remove_modifier = %s }" % (m, m) for m in drop]
+    if keep:
+        out.append("if = { limit = { NOT = { has_modifier = %s } } add_modifier = { name = %s } }" % (keep, keep))
+    return "\n".join("\t\t\t\t" + l for l in out)
+
+
+rec, unrec = CHARTER["recognised"], CHARTER["unrecognised"]
+write("common/on_actions/zz_dw_on_actions.txt", """on_monthly_pulse_country = {
+	on_actions = { dw_frontier_charter_check }
+}
+
+# Root = the country. The Frontier Charter while it borders a decentralised country's state.
+dw_frontier_charter_check = {
+	effect = {
+		if = {
+			limit = {
+				NOT = { is_country_type = decentralized }
+				any_neighbouring_state = {
+					owner = { is_country_type = decentralized }
+				}
+			}
+			if = {
+				limit = { is_country_type = unrecognized }
+%s
+			}
+			else = {
+%s
+			}
+		}
+		else = {
+%s
+		}
+	}
+}
+""" % (charter_swap(unrec, [rec]), charter_swap(rec, [unrec]),
+       charter_swap(None, [rec, unrec]).replace("\t\t\t\t", "\t\t\t")))
+
 # ---------------------------------------------------------------- wipes
 WIPES = {
     "diplomacy": "DIPLOMACY", "military_formations": "MILITARY_FORMATIONS",
@@ -578,6 +655,10 @@ for t in ds_tags:
     adj = vanilla_loc.get(c, c.replace("_", " ").title())
     ds_info[t]["name"] = n = DS_NAME_OVERRIDES.get(c, plural(adj))
     loc += [' %s: "%s"' % (t, n), ' %s_ADJ: "%s"' % (t, adj), ' %s_FLAVOR_TEXT: "$DECENTRALIZED_FLAVOR_TEXT$"' % t]
+loc += [' dw_frontier_charter: "Frontier Charter"',
+        ' dw_frontier_charter_desc: "Our people have been granted broad licence to settle the lands beyond our borders."',
+        ' dw_frontier_charter_unrecognised: "Frontier Charter"',
+        ' dw_frontier_charter_unrecognised_desc: "Outside the European order and its rules, our settlers push into the lands beyond our borders twice as fast."']
 write("localization/english/dw_l_english.yml", "\n".join(loc) + "\n")
 
 # vanilla history files that mention a replaced tag and weren't generated above: override them
