@@ -7,7 +7,7 @@
 - Target game version: 1.15.* (game auto-updates; after a patch, regenerate and check the diff for vanilla changes)
 
 ## Separate from the Nations panel
-This mod is the map: every province starts in a culture-based decentralised tag, and no other country is on the map. It also keeps the colonisation boosts (see Colonisation). The Nations panel (placing recognised and unrecognised nations, the prosperity and homeland decisions) moved to its own mod and repo, **Add Nations Panel** (`mod/v3-add-nations-panel`). The two are fully independent: neither reads the other's files or data, and nothing here should assume the panel is loaded (or the reverse). Panel changes go in that repo.
+This mod is the map: every province starts in a culture-based decentralised tag, and no other country is on the map. It also keeps the colonisation boosts (see Colonisation) and the prosperity and homeland decisions (see Decisions), which moved back here from the panel. The Nations panel (placing recognised and unrecognised nations: their land, laws and technology, nothing else) moved to its own mod and repo, **Add Nations Panel** (`mod/v3-add-nations-panel`). The two are fully independent: neither reads the other's files or data, and nothing here should assume the panel is loaded (or the reverse). Panel changes go in that repo.
 
 ## Source of truth
 `_tools/generate_decentralised_world.py` generates everything under `common/` and `localization/`, plus `dw_generation_report.txt` and `.metadata/metadata.json`.
@@ -52,6 +52,12 @@ Any country but a decentralised one that borders a state owned by a decentralise
 Goal: every centralised country next to decentralised land should actually expand. Vanilla colonial growth is per 1000 incorporated pops (tiny for a one-province country, so it sits at `MIN_BASE_COLONIAL_GROWTH`), and colonies slow down a lot in populous states (`COLONY_SPEED_MALUS_PER_POPULATION_INCREMENT`). The knobs are `COLONY_*` in the script settings: the charter (creation factor, +100% speed, and free Colonial Affairs via `COLONIAL_AFFAIRS_COST_MULT = -1`; the unrecognised charter has twice the creation factor and +300% speed, so twice the rate) plus `common/defines/zz_dw_defines.txt` (for every country: min base growth 0.01, population malus 0.05, per-colony cap `MAX_COLONIAL_GROWTH` 0.04 instead of 0.02). These values were picked by hand, so expect to tune them after playtests.
 
 Playtest (observer, 1836-1895, commit 06dc25d, before the class system, with ~480 centralised one-province states that all had the charter): colonisation worked. 289 of 355 surviving centralised states grew past 5 provinces and decentralised land fell from 31k to 8k provinces. Europe stayed a crowded patchwork (England 9 provinces, France 16), which was accepted as intended.
+
+## Decisions (common/decisions/zz_dw_decisions.txt)
+Moved here from the Nations panel, which now only places nations. They are for **every country but a decentralised one** (`NOT = { is_country_type = decentralized }`), however it appeared (placed by the panel, released, formed), the user's choice since this mod can't see the panel's data. The AI always takes them.
+- **Embrace Prosperity** (once per country): `PROSPERITY_YEARS` (15) yearly static modifiers `dw_prosperity_N`. Year N = year-1 values × (1 − `PROSPERITY_DECAY`)^(N-1), i.e. 0.9^(N-1) with the current 0.10. The year-1 values are in `PROSPERITY_MODIFIERS`: +150% colony speed, +10 SoL, +1000 minting. The `dw_prosperity_step` on_action swaps the modifier each year.
+- **Incorporate Our Lands**: shown while `dw_prosperity_active` (15 years). It incorporates every unincorporated owned state.
+- **Claim Our Homelands** (once per country): claims every state region that has a state with `is_homeland_of_country_cultures = ROOT` and isn't owned by the taker.
 
 ## Checking a playtest
 - Logs rotate (`error.1-5.log`), so after a long run the startup errors are gone. Ask for a short launch to check startup.

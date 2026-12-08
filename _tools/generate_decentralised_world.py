@@ -57,6 +57,17 @@ UNRECOGNISED_COLONY_FACTOR = 2
 COLONY_MIN_BASE_GROWTH = 0.01     # vanilla MIN_BASE_COLONIAL_GROWTH = 0.005
 COLONY_POP_MALUS = 0.05           # vanilla COLONY_SPEED_MALUS_PER_POPULATION_INCREMENT = 0.25
 COLONY_MAX_GROWTH = 0.04          # vanilla MAX_COLONIAL_GROWTH = 0.02 (per colony per day)
+# Decisions for every country but the decentralised ones (moved here from the Nations panel):
+# "Embrace Prosperity", once per country, a one-off boost that fades each year (year N uses the
+# year-1 values times (1 - PROSPERITY_DECAY) ** (N - 1)); "Incorporate Our Lands" while it lasts;
+# "Claim Our Homelands", once per country.
+PROSPERITY_YEARS = 15
+PROSPERITY_DECAY = 0.10
+PROSPERITY_MODIFIERS = {          # year-1 values
+    "state_colony_growth_speed_mult": 1.5,     # +150% colonisation rate
+    "state_standard_of_living_add": 10,        # +10 standard of living
+    "country_minting_add": 1000,               # minting
+}
 # split states: sections grow out from their anchors over neighbouring provinces; a step costs its
 # distance, times these factors when it crosses a terrain change, a mountain edge or a river, so
 # section borders follow the land instead of running in straight lines between anchors
@@ -544,10 +555,17 @@ CHARTER = {"recognised": "dw_frontier_charter", "unrecognised": "dw_frontier_cha
 _charter = ("%s = {\n\ticon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds\n"
             "\tstate_colony_growth_creation_factor = %s\n\tstate_colony_growth_speed_mult = %s\n"
             "\tcountry_institution_cost_institution_colonial_affairs_mult = %s\n}\n")
+# Prosperity modifiers: one static modifier per year, swapped yearly by the dw_prosperity_step on_action
+prosperity_mods = []
+for n in range(1, PROSPERITY_YEARS + 1):
+    f = (1 - PROSPERITY_DECAY) ** (n - 1)
+    body = "".join("\t%s = %s\n" % (k, round(v * f, 3)) for k, v in PROSPERITY_MODIFIERS.items())
+    prosperity_mods.append("dw_prosperity_%d = {\n\ticon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds\n%s}\n" % (n, body))
 write("common/static_modifiers/zz_dw_static_modifiers.txt",
       _charter % (CHARTER["recognised"], COLONY_CREATION_FACTOR, COLONY_SPEED_MULT, COLONIAL_AFFAIRS_COST_MULT)
       + _charter % (CHARTER["unrecognised"], round(COLONY_CREATION_FACTOR * UNRECOGNISED_COLONY_FACTOR, 3),
-                    round((1 + COLONY_SPEED_MULT) * UNRECOGNISED_COLONY_FACTOR - 1, 3), COLONIAL_AFFAIRS_COST_MULT))
+                    round((1 + COLONY_SPEED_MULT) * UNRECOGNISED_COLONY_FACTOR - 1, 3), COLONIAL_AFFAIRS_COST_MULT)
+      + "\n" + "\n".join(prosperity_mods))
 write("common/defines/zz_dw_defines.txt",
       "NPops = {\n\tMIN_BASE_COLONIAL_GROWTH = %s\n\tCOLONY_SPEED_MALUS_PER_POPULATION_INCREMENT = %s\n"
       "\tMAX_COLONIAL_GROWTH = %s\n}\n"
@@ -591,7 +609,80 @@ dw_frontier_charter_check = {
 	}
 }
 """ % (charter_swap(unrec, [rec]), charter_swap(rec, [unrec]),
-       charter_swap(None, [rec, unrec]).replace("\t\t\t\t", "\t\t\t")))
+       charter_swap(None, [rec, unrec]).replace("\t\t\t\t", "\t\t\t"))
+      + "\n# Root = the country. Each year of Embrace Prosperity: the next, weaker modifier.\n"
+      + "\n".join(["dw_prosperity_step = {", "\teffect = {",
+                   "\t\tchange_variable = { name = dw_prosperity_year add = 1 }"]
+                  + ["\t\tif = { limit = { has_modifier = dw_prosperity_%d } remove_modifier = dw_prosperity_%d }" % (n, n)
+                     for n in range(1, PROSPERITY_YEARS + 1)]
+                  + ["\t\tif = { limit = { var:dw_prosperity_year = %d } add_modifier = { name = dw_prosperity_%d days = 400 } }" % (n, n)
+                     for n in range(2, PROSPERITY_YEARS + 1)]
+                  + ["\t\tif = {", "\t\t\tlimit = { var:dw_prosperity_year <= %d }" % PROSPERITY_YEARS,
+                     "\t\t\ttrigger_event = { on_action = dw_prosperity_step years = 1 }",
+                     "\t\t}", "\t\telse = { remove_variable = dw_prosperity_year }", "\t}", "}"]) + "\n")
+
+# ---------------------------------------------------------------- decisions
+# For every country but the decentralised ones, however it appeared (placed by a mod, released,
+# formed): Embrace Prosperity (once), Incorporate Our Lands (while prosperous) and Claim Our
+# Homelands (once). The AI always takes them.
+write("common/decisions/zz_dw_decisions.txt", """# Embrace Prosperity: once per country, PROSPERITY_YEARS years of fading bonuses
+dw_embrace_prosperity_decision = {
+	is_shown = {
+		NOT = { is_country_type = decentralized }
+		NOT = { has_variable = dw_prosperity_taken }
+	}
+	possible = {
+		NOT = { is_country_type = decentralized }
+	}
+	when_taken = {
+		set_variable = dw_prosperity_taken
+		set_variable = { name = dw_prosperity_active years = %(years)d }
+		set_variable = { name = dw_prosperity_year value = 1 }
+		add_modifier = { name = dw_prosperity_1 days = 400 }
+		trigger_event = { on_action = dw_prosperity_step years = 1 }
+	}
+	ai_chance = { value = 1000 }
+}
+
+# While prosperous: incorporate every owned state at once
+dw_incorporate_states_decision = {
+	is_shown = {
+		has_variable = dw_prosperity_active
+	}
+	possible = {
+		any_scope_state = { is_incorporated = no }
+	}
+	when_taken = {
+		every_scope_state = {
+			limit = { is_incorporated = no }
+			set_state_type = incorporated
+		}
+	}
+	ai_chance = { value = 1000 }
+}
+
+# Once per country: claim every state region that is a homeland of our primary cultures
+dw_homeland_claims_decision = {
+	is_shown = {
+		NOT = { is_country_type = decentralized }
+		NOT = { has_variable = dw_homeland_claims_taken }
+	}
+	possible = {
+		NOT = { is_country_type = decentralized }
+	}
+	when_taken = {
+		set_variable = dw_homeland_claims_taken
+		every_state = {
+			limit = {
+				is_homeland_of_country_cultures = ROOT
+				NOT = { owner = ROOT }
+			}
+			state_region = { add_claim = ROOT }
+		}
+	}
+	ai_chance = { value = 1000 }
+}
+""" % {"years": PROSPERITY_YEARS})
 
 # ---------------------------------------------------------------- wipes
 WIPES = {
@@ -662,6 +753,19 @@ loc += [' dw_frontier_charter: "Frontier Charter"',
         ' dw_frontier_charter_desc: "Our people have been granted broad licence to settle the lands beyond our borders."',
         ' dw_frontier_charter_unrecognised: "Frontier Charter"',
         ' dw_frontier_charter_unrecognised_desc: "Outside the European order and its rules, our settlers push into the lands beyond our borders twice as fast."']
+loc += [
+    ' dw_embrace_prosperity_decision: "Embrace Prosperity"',
+    ' dw_embrace_prosperity_decision_desc: "Throw open the granaries and the mints. For %d years our nation will grow and settle as never before, though the boom fades a little each year. This can only be done once."' % PROSPERITY_YEARS,
+    ' dw_embrace_prosperity_decision_tooltip: "Grants %d years of Prosperity, weakening by %d%% each year."' % (PROSPERITY_YEARS, round(PROSPERITY_DECAY * 100)),
+    ' dw_incorporate_states_decision: "Incorporate Our Lands"',
+    ' dw_incorporate_states_decision_desc: "While prosperity lasts, we can bring all our unincorporated lands fully into the nation."',
+    ' dw_incorporate_states_decision_tooltip: "All our unincorporated states become incorporated."',
+    ' dw_homeland_claims_decision: "Claim Our Homelands"',
+    ' dw_homeland_claims_decision_desc: "Declare that every homeland of our people belongs within our borders. This can only be done once."',
+    ' dw_homeland_claims_decision_tooltip: "We gain a claim on every state that is a homeland of our primary cultures."',
+]
+loc += [' dw_prosperity_%d: "Prosperity (Year %d)"' % (n, n) for n in range(1, PROSPERITY_YEARS + 1)]
+loc += [' dw_prosperity_%d_desc: "A boom of settlement and wealth, fading with each passing year."' % n for n in range(1, PROSPERITY_YEARS + 1)]
 write("localization/english/dw_l_english.yml", "\n".join(loc) + "\n")
 
 # vanilla history files that mention a replaced tag and weren't generated above: override them
