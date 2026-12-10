@@ -48,6 +48,16 @@ dw_prosperity_step = {
 		if = { limit = { has_modifier = dw_prosperity_13 } remove_modifier = dw_prosperity_13 }
 		if = { limit = { has_modifier = dw_prosperity_14 } remove_modifier = dw_prosperity_14 }
 		if = { limit = { has_modifier = dw_prosperity_15 } remove_modifier = dw_prosperity_15 }
+		if = { limit = { has_modifier = dw_prosperity_16 } remove_modifier = dw_prosperity_16 }
+		if = { limit = { has_modifier = dw_prosperity_17 } remove_modifier = dw_prosperity_17 }
+		if = { limit = { has_modifier = dw_prosperity_18 } remove_modifier = dw_prosperity_18 }
+		if = { limit = { has_modifier = dw_prosperity_19 } remove_modifier = dw_prosperity_19 }
+		if = { limit = { has_modifier = dw_prosperity_20 } remove_modifier = dw_prosperity_20 }
+		if = { limit = { has_modifier = dw_prosperity_21 } remove_modifier = dw_prosperity_21 }
+		if = { limit = { has_modifier = dw_prosperity_22 } remove_modifier = dw_prosperity_22 }
+		if = { limit = { has_modifier = dw_prosperity_23 } remove_modifier = dw_prosperity_23 }
+		if = { limit = { has_modifier = dw_prosperity_24 } remove_modifier = dw_prosperity_24 }
+		if = { limit = { has_modifier = dw_prosperity_25 } remove_modifier = dw_prosperity_25 }
 		if = { limit = { var:dw_prosperity_year = 2 } add_modifier = { name = dw_prosperity_2 days = 400 } }
 		if = { limit = { var:dw_prosperity_year = 3 } add_modifier = { name = dw_prosperity_3 days = 400 } }
 		if = { limit = { var:dw_prosperity_year = 4 } add_modifier = { name = dw_prosperity_4 days = 400 } }
@@ -62,10 +72,81 @@ dw_prosperity_step = {
 		if = { limit = { var:dw_prosperity_year = 13 } add_modifier = { name = dw_prosperity_13 days = 400 } }
 		if = { limit = { var:dw_prosperity_year = 14 } add_modifier = { name = dw_prosperity_14 days = 400 } }
 		if = { limit = { var:dw_prosperity_year = 15 } add_modifier = { name = dw_prosperity_15 days = 400 } }
+		if = { limit = { var:dw_prosperity_year = 16 } add_modifier = { name = dw_prosperity_16 days = 400 } }
+		if = { limit = { var:dw_prosperity_year = 17 } add_modifier = { name = dw_prosperity_17 days = 400 } }
+		if = { limit = { var:dw_prosperity_year = 18 } add_modifier = { name = dw_prosperity_18 days = 400 } }
+		if = { limit = { var:dw_prosperity_year = 19 } add_modifier = { name = dw_prosperity_19 days = 400 } }
+		if = { limit = { var:dw_prosperity_year = 20 } add_modifier = { name = dw_prosperity_20 days = 400 } }
+		if = { limit = { var:dw_prosperity_year = 21 } add_modifier = { name = dw_prosperity_21 days = 400 } }
+		if = { limit = { var:dw_prosperity_year = 22 } add_modifier = { name = dw_prosperity_22 days = 400 } }
+		if = { limit = { var:dw_prosperity_year = 23 } add_modifier = { name = dw_prosperity_23 days = 400 } }
+		if = { limit = { var:dw_prosperity_year = 24 } add_modifier = { name = dw_prosperity_24 days = 400 } }
+		if = { limit = { var:dw_prosperity_year = 25 } add_modifier = { name = dw_prosperity_25 days = 400 } }
 		if = {
-			limit = { var:dw_prosperity_year <= 15 }
+			limit = { var:dw_prosperity_year <= 25 }
 			trigger_event = { on_action = dw_prosperity_step years = 1 }
 		}
 		else = { remove_variable = dw_prosperity_year }
+	}
+}
+
+# Root = the country. Each year of Embrace Colonialism: the next, weaker modifier.
+dw_colonialism_step = {
+	effect = {
+		change_variable = { name = dw_colonialism_year add = 1 }
+		if = { limit = { has_modifier = dw_colonialism_1 } remove_modifier = dw_colonialism_1 }
+		if = { limit = { has_modifier = dw_colonialism_2 } remove_modifier = dw_colonialism_2 }
+		if = { limit = { has_modifier = dw_colonialism_3 } remove_modifier = dw_colonialism_3 }
+		if = { limit = { has_modifier = dw_colonialism_4 } remove_modifier = dw_colonialism_4 }
+		if = { limit = { has_modifier = dw_colonialism_5 } remove_modifier = dw_colonialism_5 }
+		if = { limit = { has_modifier = dw_colonialism_6 } remove_modifier = dw_colonialism_6 }
+		if = { limit = { has_modifier = dw_colonialism_7 } remove_modifier = dw_colonialism_7 }
+		if = { limit = { has_modifier = dw_colonialism_8 } remove_modifier = dw_colonialism_8 }
+		if = { limit = { has_modifier = dw_colonialism_9 } remove_modifier = dw_colonialism_9 }
+		if = { limit = { has_modifier = dw_colonialism_10 } remove_modifier = dw_colonialism_10 }
+		if = { limit = { has_modifier = dw_colonialism_11 } remove_modifier = dw_colonialism_11 }
+		if = { limit = { has_modifier = dw_colonialism_12 } remove_modifier = dw_colonialism_12 }
+		if = { limit = { has_modifier = dw_colonialism_13 } remove_modifier = dw_colonialism_13 }
+		if = { limit = { has_modifier = dw_colonialism_14 } remove_modifier = dw_colonialism_14 }
+		if = { limit = { has_modifier = dw_colonialism_15 } remove_modifier = dw_colonialism_15 }
+		if = { limit = { has_modifier = dw_colonialism_16 } remove_modifier = dw_colonialism_16 }
+		if = { limit = { has_modifier = dw_colonialism_17 } remove_modifier = dw_colonialism_17 }
+		if = { limit = { has_modifier = dw_colonialism_18 } remove_modifier = dw_colonialism_18 }
+		if = { limit = { has_modifier = dw_colonialism_19 } remove_modifier = dw_colonialism_19 }
+		if = { limit = { has_modifier = dw_colonialism_20 } remove_modifier = dw_colonialism_20 }
+		if = { limit = { has_modifier = dw_colonialism_21 } remove_modifier = dw_colonialism_21 }
+		if = { limit = { has_modifier = dw_colonialism_22 } remove_modifier = dw_colonialism_22 }
+		if = { limit = { has_modifier = dw_colonialism_23 } remove_modifier = dw_colonialism_23 }
+		if = { limit = { has_modifier = dw_colonialism_24 } remove_modifier = dw_colonialism_24 }
+		if = { limit = { has_modifier = dw_colonialism_25 } remove_modifier = dw_colonialism_25 }
+		if = { limit = { var:dw_colonialism_year = 2 } add_modifier = { name = dw_colonialism_2 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 3 } add_modifier = { name = dw_colonialism_3 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 4 } add_modifier = { name = dw_colonialism_4 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 5 } add_modifier = { name = dw_colonialism_5 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 6 } add_modifier = { name = dw_colonialism_6 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 7 } add_modifier = { name = dw_colonialism_7 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 8 } add_modifier = { name = dw_colonialism_8 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 9 } add_modifier = { name = dw_colonialism_9 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 10 } add_modifier = { name = dw_colonialism_10 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 11 } add_modifier = { name = dw_colonialism_11 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 12 } add_modifier = { name = dw_colonialism_12 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 13 } add_modifier = { name = dw_colonialism_13 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 14 } add_modifier = { name = dw_colonialism_14 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 15 } add_modifier = { name = dw_colonialism_15 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 16 } add_modifier = { name = dw_colonialism_16 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 17 } add_modifier = { name = dw_colonialism_17 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 18 } add_modifier = { name = dw_colonialism_18 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 19 } add_modifier = { name = dw_colonialism_19 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 20 } add_modifier = { name = dw_colonialism_20 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 21 } add_modifier = { name = dw_colonialism_21 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 22 } add_modifier = { name = dw_colonialism_22 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 23 } add_modifier = { name = dw_colonialism_23 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 24 } add_modifier = { name = dw_colonialism_24 days = 400 } }
+		if = { limit = { var:dw_colonialism_year = 25 } add_modifier = { name = dw_colonialism_25 days = 400 } }
+		if = {
+			limit = { var:dw_colonialism_year <= 25 }
+			trigger_event = { on_action = dw_colonialism_step years = 1 }
+		}
+		else = { remove_variable = dw_colonialism_year }
 	}
 }
