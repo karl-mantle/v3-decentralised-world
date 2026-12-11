@@ -809,17 +809,17 @@ for t in ds_tags:
     adj = vanilla_loc.get(c, c.replace("_", " ").title())
     ds_info[t]["name"] = n = DS_NAME_OVERRIDES.get(c, plural(adj))
     loc += [' %s: "%s"' % (t, n), ' %s_ADJ: "%s"' % (t, adj), ' %s_FLAVOR_TEXT: "$DECENTRALIZED_FLAVOR_TEXT$"' % t]
-loc += [' dw_colonialism: "Colonialism"',
+loc += [' dw_colonialism: "Embraced Colonialism"',
         ' dw_colonialism_desc: "Our people have been granted broad licence to settle the lands beyond our borders."',
-        ' dw_colonialism_unrecognised: "Colonialism"',
+        ' dw_colonialism_unrecognised: "Embraced Colonialism"',
         ' dw_colonialism_unrecognised_desc: "Outside the European order and its rules, our settlers push into the lands beyond our borders twice as fast."']
 loc += [
     ' dw_embrace_prosperity_decision: "Embrace Prosperity"',
     ' dw_embrace_prosperity_decision_desc: "Throw open the granaries and the mints. For %d years our nation will grow rich as never before, though the boom fades a little each year. This can only be done once."' % PROSPERITY_YEARS,
-    ' dw_embrace_prosperity_decision_tooltip: "Grants %d years of Prosperity, weakening by %d%% each year."' % (PROSPERITY_YEARS, round(PROSPERITY_DECAY * 100)),
+    ' dw_embrace_prosperity_decision_tooltip: "Grants %d years of Embraced Prosperity, weakening by %d%% each year."' % (PROSPERITY_YEARS, round(PROSPERITY_DECAY * 100)),
     ' dw_embrace_colonialism_decision: "Embrace Colonialism"',
     ' dw_embrace_colonialism_decision_desc: "Charter companies, fund expeditions and send settlers into the lands beyond our borders. For %d years our colonies will grow as never before. This can only be done once."' % COLONIALISM_YEARS,
-    ' dw_embrace_colonialism_decision_tooltip: "Enacts Frontier Colonization, researching Colonization if needed, and grants %d years of Colonialism: faster colonies and a free Colonial Affairs institution."' % COLONIALISM_YEARS,
+    ' dw_embrace_colonialism_decision_tooltip: "Enacts Frontier Colonization, researching Colonization if needed, and grants %d years of Embraced Colonialism: faster colonies and a free Colonial Affairs institution."' % COLONIALISM_YEARS,
     ' dw_incorporate_states_decision: "Incorporate Our Lands"',
     ' dw_incorporate_states_decision_desc: "While prosperity lasts, we can bring all our unincorporated lands fully into the nation."',
     ' dw_incorporate_states_decision_tooltip: "All our unincorporated states become incorporated."',
@@ -827,7 +827,7 @@ loc += [
     ' dw_homeland_claims_decision_desc: "Declare that every homeland of our people belongs within our borders. This can only be done once."',
     ' dw_homeland_claims_decision_tooltip: "We gain a claim on every state that is a homeland of our primary cultures."',
 ]
-loc += [' dw_prosperity_%d: "Prosperity (Year %d)"' % (n, n) for n in range(1, PROSPERITY_YEARS + 1)]
+loc += [' dw_prosperity_%d: "Embraced Prosperity"' % n for n in range(1, PROSPERITY_YEARS + 1)]
 loc += [' dw_prosperity_%d_desc: "A boom of wealth and good living, fading with each passing year."' % n for n in range(1, PROSPERITY_YEARS + 1)]
 write("localization/english/dw_l_english.yml", "\n".join(loc) + "\n")
 
