@@ -11,8 +11,9 @@ The whole world starts decentralised: every province goes to a culture-based dec
 (DS01, DS02, ...), one per culture, which holds its culture's land (the state's majority culture,
 or, in split states, a culture section; see state_splits.py). Their technology and laws are in
 decentralised_setup.py. No other country is on the map at start.
-Any other country that borders a decentralised country's state gets a Frontier Charter, a colonisation
-boost (twice as strong for unrecognised countries), and colonisation defines are eased for everyone.
+Any other country can take Embrace Colonialism, which enacts Frontier Colonization and gives 25 years of
+Colonialism, a colonisation boost (twice as strong for unrecognised countries); colonisation defines
+are eased for everyone.
 Vanilla country history, starting buildings, diplomacy, treaties, power blocs, armies, lobbies,
 historical trade, vanilla claims and the 1836 historical situation (starting journals, events,
 radicals, debts...) are wiped.
@@ -42,13 +43,12 @@ DS_NAME_OVERRIDES = {
     "xhosa": "Xhosa", "wolof": "Wolof", "azande": "Azande", "navajo": "Navajo", "tuareg": "Tuareg",
     "siouan": "Sioux", "dakota": "Dakota",
 }
-# Frontier Charter: any country (not a decentralised one) that borders a state of a decentralised
-# country, i.e. land it could colonise, gets this static modifier; it is checked monthly and removed
-# once the country borders none.
+# Colonialism: Embrace Colonialism (below) gives this static modifier for COLONIALISM_YEARS years,
+# at full strength throughout.
 COLONY_CREATION_FACTOR = 0.2      # flat bonus (state_colony_growth_creation_factor)
-COLONY_SPEED_MULT = 1.0           # +100% colony growth speed
+COLONY_SPEED_MULT = 1.5           # +150% colony growth speed
 COLONIAL_AFFAIRS_COST_MULT = -1.0 # no bureaucracy cost for the Colonial Affairs institution
-# unrecognised countries colonise this many times as fast as others: their charter has this times
+# unrecognised countries colonise this many times as fast as others: their modifier has this times
 # the creation factor, and a speed bonus giving this times the recognised speed
 UNRECOGNISED_COLONY_FACTOR = 2
 # Define overrides (NPops), for every country. Vanilla slows a colony by 1/(1 + 0.25 per 100k people
@@ -58,10 +58,11 @@ COLONY_MIN_BASE_GROWTH = 0.01     # vanilla MIN_BASE_COLONIAL_GROWTH = 0.005
 COLONY_POP_MALUS = 0.05           # vanilla COLONY_SPEED_MALUS_PER_POPULATION_INCREMENT = 0.25
 COLONY_MAX_GROWTH = 0.04          # vanilla MAX_COLONIAL_GROWTH = 0.02 (per colony per day)
 # Decisions for every country but the decentralised ones (moved here from the Nations panel):
-# "Embrace Prosperity" and "Embrace Colonialism", once per country each, one-off boosts that fade
-# each year (year N uses the year-1 values times (1 - DECAY) ** (N - 1)); "Incorporate Our Lands"
-# while prosperity lasts; "Claim Our Homelands", once per country. Embrace Colonialism also enacts
-# Frontier Colonisation, researching Colonization and the technologies it needs first.
+# "Embrace Prosperity", once per country, a one-off boost that fades each year (year N uses the
+# year-1 values times (1 - PROSPERITY_DECAY) ** (N - 1)); "Embrace Colonialism", once per country,
+# which enacts Frontier Colonization (researching Colonization and the technologies it needs first)
+# and gives Colonialism for COLONIALISM_YEARS years; "Incorporate Our Lands" while prosperity lasts;
+# "Claim Our Homelands", once per country.
 PROSPERITY_YEARS = 25
 PROSPERITY_DECAY = 0.10
 PROSPERITY_MODIFIERS = {          # year-1 values
@@ -69,10 +70,6 @@ PROSPERITY_MODIFIERS = {          # year-1 values
     "country_minting_add": 1000,               # minting
 }
 COLONIALISM_YEARS = 25
-COLONIALISM_DECAY = 0.10
-COLONIALISM_MODIFIERS = {         # year-1 values
-    "state_colony_growth_speed_mult": 1.5,     # +150% colonisation rate
-}
 COLONIALISM_LAW = "law_frontier_colonization"
 COLONIALISM_TECH = "colonization"  # the law's unlocking technology
 # split states: sections grow out from their anchors over neighbouring provinces; a step costs its
@@ -552,20 +549,20 @@ out.append("}")
 write("common/history/population/zz_dw_ds_population.txt", "\n".join(out) + "\n")
 
 # ---------------------------------------------------------------- colonisation
-# The Frontier Charter: every country but the decentralised ones that borders a decentralised
-# country's state (colonisable land) gets dw_frontier_charter, or, if unrecognised,
-# dw_frontier_charter_unrecognised, which colonises UNRECOGNISED_COLONY_FACTOR times as fast (that
-# many times the creation factor, and a speed bonus making 1 + mult that many times 1 + mult).
-# A monthly check, hooked onto vanilla's on_monthly_pulse_country through on_actions = { } so its
-# events are kept, adds the right charter and removes it once the country borders no such state.
-CHARTER = {"recognised": "dw_frontier_charter", "unrecognised": "dw_frontier_charter_unrecognised"}
-_charter = ("%s = {\n\ticon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds\n"
-            "\tstate_colony_growth_creation_factor = %s\n\tstate_colony_growth_speed_mult = %s\n"
-            "\tcountry_institution_cost_institution_colonial_affairs_mult = %s\n}\n")
-# Fading boosts (Prosperity, Colonialism): one static modifier per year, dw_<name>_1 .. _<years>,
-# swapped yearly by the dw_<name>_step on_action
-FADING = {"prosperity": (PROSPERITY_YEARS, PROSPERITY_DECAY, PROSPERITY_MODIFIERS),
-          "colonialism": (COLONIALISM_YEARS, COLONIALISM_DECAY, COLONIALISM_MODIFIERS)}
+# Colonialism, from Embrace Colonialism: dw_colonialism, or dw_colonialism_unrecognised for an
+# unrecognised country, which colonises UNRECOGNISED_COLONY_FACTOR times as fast (that many times the
+# creation factor, and a speed bonus making 1 + mult that many times 1 + mult). A monthly check, hooked
+# onto vanilla's on_monthly_pulse_country through on_actions = { } so its events are kept, keeps the
+# right one while dw_colonialism_active is set (swapping it if the country type changes) and removes
+# it when the variable expires.
+COLONIALISM = {"recognised": "dw_colonialism", "unrecognised": "dw_colonialism_unrecognised"}
+_colonialism = ("%s = {\n\ticon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds\n"
+                "\tstate_colony_growth_creation_factor = %s\n\tstate_colony_growth_speed_mult = %s\n"
+                "\tcountry_institution_cost_institution_colonial_affairs_mult = %s\n}\n")
+
+# Fading boosts (Prosperity): one static modifier per year, dw_<name>_1 .. _<years>, swapped yearly by
+# the dw_<name>_step on_action
+FADING = {"prosperity": (PROSPERITY_YEARS, PROSPERITY_DECAY, PROSPERITY_MODIFIERS)}
 
 
 def fading_mods(name):
@@ -615,39 +612,34 @@ while _todo:
         _todo += _unlocks[_t]
 colonialism_techs.reverse()
 write("common/static_modifiers/zz_dw_static_modifiers.txt",
-      _charter % (CHARTER["recognised"], COLONY_CREATION_FACTOR, COLONY_SPEED_MULT, COLONIAL_AFFAIRS_COST_MULT)
-      + _charter % (CHARTER["unrecognised"], round(COLONY_CREATION_FACTOR * UNRECOGNISED_COLONY_FACTOR, 3),
-                    round((1 + COLONY_SPEED_MULT) * UNRECOGNISED_COLONY_FACTOR - 1, 3), COLONIAL_AFFAIRS_COST_MULT)
-      + "\n" + "\n".join(fading_mods("prosperity")) + "\n" + "\n".join(fading_mods("colonialism")))
+      _colonialism % (COLONIALISM["recognised"], COLONY_CREATION_FACTOR, COLONY_SPEED_MULT, COLONIAL_AFFAIRS_COST_MULT)
+      + _colonialism % (COLONIALISM["unrecognised"], round(COLONY_CREATION_FACTOR * UNRECOGNISED_COLONY_FACTOR, 3),
+                        round((1 + COLONY_SPEED_MULT) * UNRECOGNISED_COLONY_FACTOR - 1, 3), COLONIAL_AFFAIRS_COST_MULT)
+      + "\n" + "\n".join(fading_mods("prosperity")))
 write("common/defines/zz_dw_defines.txt",
       "NPops = {\n\tMIN_BASE_COLONIAL_GROWTH = %s\n\tCOLONY_SPEED_MALUS_PER_POPULATION_INCREMENT = %s\n"
       "\tMAX_COLONIAL_GROWTH = %s\n}\n"
       % (COLONY_MIN_BASE_GROWTH, COLONY_POP_MALUS, COLONY_MAX_GROWTH))
 
 
-def charter_swap(keep, drop):
-    """effect lines: remove the `drop` charters if present, add `keep` (if any) unless present"""
+def modifier_swap(keep, drop):
+    """effect lines: remove the `drop` modifiers if present, add `keep` (if any) unless present"""
     out = ["if = { limit = { has_modifier = %s } remove_modifier = %s }" % (m, m) for m in drop]
     if keep:
         out.append("if = { limit = { NOT = { has_modifier = %s } } add_modifier = { name = %s } }" % (keep, keep))
     return "\n".join("\t\t\t\t" + l for l in out)
 
 
-rec, unrec = CHARTER["recognised"], CHARTER["unrecognised"]
+rec, unrec = COLONIALISM["recognised"], COLONIALISM["unrecognised"]
 write("common/on_actions/zz_dw_on_actions.txt", """on_monthly_pulse_country = {
-	on_actions = { dw_frontier_charter_check }
+	on_actions = { dw_colonialism_check }
 }
 
-# Root = the country. The Frontier Charter while it borders a decentralised country's state.
-dw_frontier_charter_check = {
+# Root = the country. Colonialism while Embrace Colonialism lasts, the unrecognised kind if unrecognised.
+dw_colonialism_check = {
 	effect = {
 		if = {
-			limit = {
-				NOT = { is_country_type = decentralized }
-				any_neighbouring_state = {
-					owner = { is_country_type = decentralized }
-				}
-			}
+			limit = { has_variable = dw_colonialism_active }
 			if = {
 				limit = { is_country_type = unrecognized }
 %s
@@ -661,12 +653,10 @@ dw_frontier_charter_check = {
 		}
 	}
 }
-""" % (charter_swap(unrec, [rec]), charter_swap(rec, [unrec]),
-       charter_swap(None, [rec, unrec]).replace("\t\t\t\t", "\t\t\t"))
+""" % (modifier_swap(unrec, [rec]), modifier_swap(rec, [unrec]),
+       modifier_swap(None, [rec, unrec]).replace("\t\t\t\t", "\t\t\t"))
       + "\n# Root = the country. Each year of Embrace Prosperity: the next, weaker modifier.\n"
-      + fading_step("prosperity")
-      + "\n# Root = the country. Each year of Embrace Colonialism: the next, weaker modifier.\n"
-      + fading_step("colonialism"))
+      + fading_step("prosperity"))
 
 # ---------------------------------------------------------------- decisions
 # For every country but the decentralised ones, however it appeared (placed by a mod, released,
@@ -689,8 +679,7 @@ dw_embrace_prosperity_decision = {
 	ai_chance = { value = 1000 }
 }
 
-# Embrace Colonialism: once per country, Frontier Colonisation and COLONIALISM_YEARS years of fading
-# colony growth
+# Embrace Colonialism: once per country, Frontier Colonization and COLONIALISM_YEARS years of Colonialism
 dw_embrace_colonialism_decision = {
 	is_shown = {
 		NOT = { is_country_type = decentralized }
@@ -703,7 +692,12 @@ dw_embrace_colonialism_decision = {
 		set_variable = dw_colonialism_taken
 %(techs)s
 		activate_law = law_type:%(law)s
-%(colonialism_start)s
+		set_variable = { name = dw_colonialism_active years = %(col_years)d }
+		if = {
+			limit = { is_country_type = unrecognized }
+			add_modifier = { name = dw_colonialism_unrecognised }
+		}
+		else = { add_modifier = { name = dw_colonialism } }
 	}
 	ai_chance = { value = 1000 }
 }
@@ -747,7 +741,7 @@ dw_homeland_claims_decision = {
 	ai_chance = { value = 1000 }
 }
 """ % {"years": PROSPERITY_YEARS, "prosperity_start": fading_start("prosperity"),
-       "colonialism_start": fading_start("colonialism"), "law": COLONIALISM_LAW,
+       "col_years": COLONIALISM_YEARS, "law": COLONIALISM_LAW,
        "techs": "\n".join("\t\tadd_technology_researched = %s" % t for t in colonialism_techs)})
 
 # ---------------------------------------------------------------- wipes
@@ -815,17 +809,17 @@ for t in ds_tags:
     adj = vanilla_loc.get(c, c.replace("_", " ").title())
     ds_info[t]["name"] = n = DS_NAME_OVERRIDES.get(c, plural(adj))
     loc += [' %s: "%s"' % (t, n), ' %s_ADJ: "%s"' % (t, adj), ' %s_FLAVOR_TEXT: "$DECENTRALIZED_FLAVOR_TEXT$"' % t]
-loc += [' dw_frontier_charter: "Frontier Charter"',
-        ' dw_frontier_charter_desc: "Our people have been granted broad licence to settle the lands beyond our borders."',
-        ' dw_frontier_charter_unrecognised: "Frontier Charter"',
-        ' dw_frontier_charter_unrecognised_desc: "Outside the European order and its rules, our settlers push into the lands beyond our borders twice as fast."']
+loc += [' dw_colonialism: "Colonialism"',
+        ' dw_colonialism_desc: "Our people have been granted broad licence to settle the lands beyond our borders."',
+        ' dw_colonialism_unrecognised: "Colonialism"',
+        ' dw_colonialism_unrecognised_desc: "Outside the European order and its rules, our settlers push into the lands beyond our borders twice as fast."']
 loc += [
     ' dw_embrace_prosperity_decision: "Embrace Prosperity"',
     ' dw_embrace_prosperity_decision_desc: "Throw open the granaries and the mints. For %d years our nation will grow rich as never before, though the boom fades a little each year. This can only be done once."' % PROSPERITY_YEARS,
     ' dw_embrace_prosperity_decision_tooltip: "Grants %d years of Prosperity, weakening by %d%% each year."' % (PROSPERITY_YEARS, round(PROSPERITY_DECAY * 100)),
     ' dw_embrace_colonialism_decision: "Embrace Colonialism"',
-    ' dw_embrace_colonialism_decision_desc: "Charter companies, fund expeditions and send settlers into the lands beyond our borders. For %d years our colonies will grow as never before, though the drive fades a little each year. This can only be done once."' % COLONIALISM_YEARS,
-    ' dw_embrace_colonialism_decision_tooltip: "Enacts Frontier Colonization, researching Colonization if needed, and grants %d years of Colonialism, weakening by %d%% each year."' % (COLONIALISM_YEARS, round(COLONIALISM_DECAY * 100)),
+    ' dw_embrace_colonialism_decision_desc: "Charter companies, fund expeditions and send settlers into the lands beyond our borders. For %d years our colonies will grow as never before. This can only be done once."' % COLONIALISM_YEARS,
+    ' dw_embrace_colonialism_decision_tooltip: "Enacts Frontier Colonization, researching Colonization if needed, and grants %d years of Colonialism: faster colonies and a free Colonial Affairs institution."' % COLONIALISM_YEARS,
     ' dw_incorporate_states_decision: "Incorporate Our Lands"',
     ' dw_incorporate_states_decision_desc: "While prosperity lasts, we can bring all our unincorporated lands fully into the nation."',
     ' dw_incorporate_states_decision_tooltip: "All our unincorporated states become incorporated."',
@@ -835,8 +829,6 @@ loc += [
 ]
 loc += [' dw_prosperity_%d: "Prosperity (Year %d)"' % (n, n) for n in range(1, PROSPERITY_YEARS + 1)]
 loc += [' dw_prosperity_%d_desc: "A boom of wealth and good living, fading with each passing year."' % n for n in range(1, PROSPERITY_YEARS + 1)]
-loc += [' dw_colonialism_%d: "Colonialism (Year %d)"' % (n, n) for n in range(1, COLONIALISM_YEARS + 1)]
-loc += [' dw_colonialism_%d_desc: "A drive to settle the lands beyond our borders, fading with each passing year."' % n for n in range(1, COLONIALISM_YEARS + 1)]
 write("localization/english/dw_l_english.yml", "\n".join(loc) + "\n")
 
 # vanilla history files that mention a replaced tag and weren't generated above: override them

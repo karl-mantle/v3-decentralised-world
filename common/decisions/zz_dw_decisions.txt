@@ -17,8 +17,7 @@ dw_embrace_prosperity_decision = {
 	ai_chance = { value = 1000 }
 }
 
-# Embrace Colonialism: once per country, Frontier Colonisation and COLONIALISM_YEARS years of fading
-# colony growth
+# Embrace Colonialism: once per country, Frontier Colonization and COLONIALISM_YEARS years of Colonialism
 dw_embrace_colonialism_decision = {
 	is_shown = {
 		NOT = { is_country_type = decentralized }
@@ -34,9 +33,12 @@ dw_embrace_colonialism_decision = {
 		add_technology_researched = international_relations
 		add_technology_researched = colonization
 		activate_law = law_type:law_frontier_colonization
-		set_variable = { name = dw_colonialism_year value = 1 }
-		add_modifier = { name = dw_colonialism_1 days = 400 }
-		trigger_event = { on_action = dw_colonialism_step years = 1 }
+		set_variable = { name = dw_colonialism_active years = 25 }
+		if = {
+			limit = { is_country_type = unrecognized }
+			add_modifier = { name = dw_colonialism_unrecognised }
+		}
+		else = { add_modifier = { name = dw_colonialism } }
 	}
 	ai_chance = { value = 1000 }
 }

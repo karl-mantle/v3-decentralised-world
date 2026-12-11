@@ -1,13 +1,13 @@
-﻿dw_frontier_charter = {
+﻿dw_colonialism = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 	state_colony_growth_creation_factor = 0.2
-	state_colony_growth_speed_mult = 1.0
+	state_colony_growth_speed_mult = 1.5
 	country_institution_cost_institution_colonial_affairs_mult = -1.0
 }
-dw_frontier_charter_unrecognised = {
+dw_colonialism_unrecognised = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 	state_colony_growth_creation_factor = 0.4
-	state_colony_growth_speed_mult = 3.0
+	state_colony_growth_speed_mult = 4.0
 	country_institution_cost_institution_colonial_affairs_mult = -1.0
 }
 
@@ -159,129 +159,4 @@ dw_prosperity_25 = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 	state_standard_of_living_add = 0.798
 	country_minting_add = 79.766
-}
-
-dw_colonialism_1 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 1.5
-}
-
-dw_colonialism_2 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 1.35
-}
-
-dw_colonialism_3 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 1.215
-}
-
-dw_colonialism_4 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 1.094
-}
-
-dw_colonialism_5 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.984
-}
-
-dw_colonialism_6 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.886
-}
-
-dw_colonialism_7 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.797
-}
-
-dw_colonialism_8 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.717
-}
-
-dw_colonialism_9 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.646
-}
-
-dw_colonialism_10 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.581
-}
-
-dw_colonialism_11 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.523
-}
-
-dw_colonialism_12 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.471
-}
-
-dw_colonialism_13 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.424
-}
-
-dw_colonialism_14 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.381
-}
-
-dw_colonialism_15 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.343
-}
-
-dw_colonialism_16 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.309
-}
-
-dw_colonialism_17 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.278
-}
-
-dw_colonialism_18 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.25
-}
-
-dw_colonialism_19 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.225
-}
-
-dw_colonialism_20 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.203
-}
-
-dw_colonialism_21 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.182
-}
-
-dw_colonialism_22 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.164
-}
-
-dw_colonialism_23 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.148
-}
-
-dw_colonialism_24 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.133
-}
-
-dw_colonialism_25 = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
-	state_colony_growth_speed_mult = 0.12
 }
