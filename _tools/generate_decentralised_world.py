@@ -68,6 +68,13 @@ PROSPERITY_DECAY = 0.10
 PROSPERITY_MODIFIERS = {          # year-1 values
     "state_standard_of_living_add": 10,        # +10 standard of living
     "country_minting_add": 1000,               # minting
+    # literacy: new colonial pops are mostly illiterate
+    "state_education_access_add": 0.25,        # vanilla laws and techs give 0.05-0.25
+    "state_pop_qualifications_mult": 0.5,      # +50% qualifications, so they can take skilled jobs sooner
+    # economy: a new country has no construction sector and its colonies no infrastructure
+    "country_construction_add": 20,            # flat construction points; vanilla gives 5-15
+    "state_infrastructure_add": 10,            # per state
+    "state_tax_capacity_add": 25,              # per state
 }
 COLONIALISM_YEARS = 25
 COLONIALISM_LAW = "law_frontier_colonization"
