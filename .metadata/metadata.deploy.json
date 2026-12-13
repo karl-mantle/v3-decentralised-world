@@ -1,0 +1,13 @@
+{
+  "name": "Decentralised World",
+  "id": "",
+  "version": "1.0.0",
+  "supported_game_version": "1.15.*",
+  "short_description": "Replaces all tags on Victoria 3's 1836 start date with decentralised culture-based tags.",
+  "picture": "thumbnail.png",
+  "tags": [],
+  "relationships": [],
+  "game_custom_data": {
+    "multiplayer_synchronized": true
+  }
+}
